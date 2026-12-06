@@ -62,6 +62,11 @@ final class ComposerToolbarTests: XCTestCase {
         addButton.tap()
         let camera = app.cells.containing(.staticText, identifier: "Camera").firstMatch
         XCTAssertTrue(camera.waitForExistence(timeout: 5))
+        XCTAssertTrue(keyboard.exists)
+        XCTAssertEqual(camera.frame.minX, 28, accuracy: 1.0 / 3)
+        XCTAssertEqual(camera.frame.minY, 302, accuracy: 1.0 / 3)
+        XCTAssertEqual(camera.frame.width, 320, accuracy: 1.0 / 3)
+        XCTAssertEqual(camera.frame.height, 66, accuracy: 1.0 / 3)
         capture(app, "menu")
         app.coordinate(withNormalizedOffset: CGVector(dx: 0.9, dy: 0.2)).tap()
         XCTAssertFalse(camera.exists)
@@ -70,6 +75,54 @@ final class ComposerToolbarTests: XCTestCase {
         XCTAssertTrue(camera.waitForExistence(timeout: 5))
         camera.tap()
         XCTAssertTrue(camera.waitForNonExistence(timeout: 5))
+    }
+
+    @MainActor
+    func testSendMenuPlacementKeyboardClosed() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launch()
+
+        let addButton = app.buttons["add"]
+        XCTAssertTrue(addButton.waitForExistence(timeout: 5))
+        addButton.tap()
+        let camera = app.cells.containing(.staticText, identifier: "Camera").firstMatch
+        XCTAssertTrue(camera.waitForExistence(timeout: 5))
+        XCTAssertFalse(app.keyboards.firstMatch.exists)
+        XCTAssertEqual(camera.frame.minX, 28, accuracy: 1.0 / 3)
+        XCTAssertEqual(camera.frame.minY, 410 + 1.0 / 3, accuracy: 1.0 / 3)
+        XCTAssertEqual(camera.frame.width, 320, accuracy: 1.0 / 3)
+        XCTAssertEqual(camera.frame.height, 66, accuracy: 1.0 / 3)
+        capture(app, "menu-closed")
+        app.coordinate(withNormalizedOffset: CGVector(dx: 0.9, dy: 0.2)).tap()
+        XCTAssertFalse(camera.exists)
+    }
+
+    @MainActor
+    func testSendMenuPlacementKeyboardOpen() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launch()
+
+        let message = app.descendants(matching: .any).matching(identifier: "messageBodyField").firstMatch
+        XCTAssertTrue(message.waitForExistence(timeout: 5))
+        message.tap()
+        let keyboard = app.keyboards.firstMatch
+        XCTAssertTrue(keyboard.waitForExistence(timeout: 5))
+        let addButton = app.buttons["add"]
+        XCTAssertEqual(addButton.frame, CGRect(x: 16, y: 490, width: 40, height: 40))
+        addButton.tap()
+        let camera = app.cells.containing(.staticText, identifier: "Camera").firstMatch
+        XCTAssertTrue(camera.waitForExistence(timeout: 5))
+        XCTAssertTrue(keyboard.exists)
+        XCTAssertEqual(camera.frame.minX, 28, accuracy: 1.0 / 3)
+        XCTAssertEqual(camera.frame.minY, 302, accuracy: 1.0 / 3)
+        XCTAssertEqual(camera.frame.width, 320, accuracy: 1.0 / 3)
+        XCTAssertEqual(camera.frame.height, 66, accuracy: 1.0 / 3)
+        capture(app, "menu-open")
+        app.coordinate(withNormalizedOffset: CGVector(dx: 0.9, dy: 0.2)).tap()
+        XCTAssertFalse(camera.exists)
+        XCTAssertTrue(keyboard.exists)
     }
 
     @MainActor

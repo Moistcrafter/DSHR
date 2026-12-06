@@ -207,11 +207,14 @@ NSString *CKHierarchy(UIView *view) {
 
 @interface UIPopoverPresentationController (ComposerPopoverGlass)
 - (void)_setShouldHideArrow:(BOOL)hidden;
+- (void)_setIgnoresKeyboardNotifications:(BOOL)ignores;
 - (void)setBackgroundEffect:(UIVisualEffect *)effect;
 @end
 
 void CKApplySendMenuPopoverChrome(UIPopoverPresentationController *popover) {
     [popover _setShouldHideArrow:YES];
+    // CKChatSceneDelegate and CKMessagesController both return YES at 0x1d08989ec / 0x1d0d47648.
+    [popover _setIgnoresKeyboardNotifications:YES];
     if ([popover respondsToSelector:@selector(setBackgroundEffect:)]) {
         id glass = [[NSClassFromString(@"_UIViewGlass") alloc] initWithVariant:0];
         [glass setSubvariant:@"messagesTapback"];
