@@ -1,0 +1,127 @@
+Reference and composer use identical spring parameters during both callbacks.
+
+Messages
+before focus inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 69.0)
+  CKGlassSendMenuButton presented frame (28.0, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (80.0, 0.6666666666666643, 294.0, 40.333333333333336)
+UIKeyboardWillShowNotification duration=0.3833 curve=7 inherited=0.38330
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 69.0)
+  CKGlassSendMenuButton presented frame (28.0, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (80.0, 0.6666666666666643, 294.0, 40.333333333333336)
+  bounds.size duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+  position duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+UIKeyboardWillShowNotification+70ms inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 67.69019347429276)
+  CKGlassSendMenuButton presented frame (26.690193474292755, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (78.69019347429276, 0.6666666666666643, 296.6196130514145, 40.333333333333336)
+  bounds.size duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+  position duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+UIKeyboardWillShowNotification+130ms inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 67.69019347429276)
+  CKGlassSendMenuButton presented frame (26.690193474292755, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (78.69019347429276, 0.6666666666666643, 296.6196130514145, 40.333333333333336)
+  bounds.size duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+  position duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+UIKeyboardWillShowNotification+210ms inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 60.34504723548889)
+  CKGlassSendMenuButton presented frame (19.34504723548889, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (71.34504723548889, 0.6666666666666643, 311.3099055290222, 40.333333333333336)
+  bounds.size duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+  position duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+UIKeyboardWillShowNotification+450ms inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 57.03049993515015)
+  CKGlassSendMenuButton presented frame (16.030499935150146, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (68.03049993515015, 0.6666666666666643, 317.9390001296997, 40.333333333333336)
+  bounds.size duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+  position duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+UIKeyboardWillHideNotification duration=0.3833 curve=7 inherited=0.38330
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 57.0)
+  CKGlassSendMenuButton presented frame (16.0, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (68.0, 0.6666666666666643, 318.0, 40.333333333333336)
+  bounds.size duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+  position duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+UIKeyboardWillHideNotification+70ms inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 62.70779263973236)
+  CKGlassSendMenuButton presented frame (21.70779263973236, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (73.70779263973236, 0.6666666666666643, 306.5844147205353, 40.333333333333336)
+  bounds.size duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+  position duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+UIKeyboardWillHideNotification+130ms inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 66.54199433326721)
+  CKGlassSendMenuButton presented frame (25.541994333267212, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (77.54199433326721, 0.6666666666666643, 298.9160113334656, 40.333333333333336)
+  bounds.size duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+  position duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+UIKeyboardWillHideNotification+210ms inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 68.51653361320496)
+  CKGlassSendMenuButton presented frame (27.516533613204956, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (79.51653361320496, 0.6666666666666643, 294.9669327735901, 40.333333333333336)
+  bounds.size duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+  position duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+UIKeyboardWillHideNotification+450ms inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 69.0)
+  CKGlassSendMenuButton presented frame (28.0, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (80.0, 0.6666666666666643, 294.0, 40.333333333333336)
+
+ComposerToolbar
+before focus inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 69.0)
+  CKGlassSendMenuButton presented frame (28.0, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (80.0, 0.6666666666666643, 294.0, 40.333333333333336)
+UIKeyboardWillShowNotification duration=0.3833 curve=7 inherited=0.38330
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 69.0)
+  CKGlassSendMenuButton presented frame (28.0, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (80.0, 0.6666666666666643, 294.0, 40.333333333333336)
+  bounds.size duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+  position duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+UIKeyboardWillShowNotification+70ms inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 63.68650424480438)
+  CKGlassSendMenuButton presented frame (22.686504244804382, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (74.68650424480438, 0.6666666666666643, 304.62699151039124, 40.333333333333336)
+  bounds.size duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+  position duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+UIKeyboardWillShowNotification+130ms inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 59.50600504875183)
+  CKGlassSendMenuButton presented frame (18.50600504875183, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (70.50600504875183, 0.6666666666666643, 312.98798990249634, 40.333333333333336)
+  bounds.size duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+  position duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+UIKeyboardWillShowNotification+210ms inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 57.560166120529175)
+  CKGlassSendMenuButton presented frame (16.560166120529175, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (68.56016612052917, 0.6666666666666643, 316.87966775894165, 40.333333333333336)
+  bounds.size duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+  position duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+UIKeyboardWillShowNotification+450ms inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 57.0)
+  CKGlassSendMenuButton presented frame (16.0, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (68.0, 0.6666666666666643, 318.0, 40.333333333333336)
+UIKeyboardWillHideNotification duration=0.3833 curve=7 inherited=0.38330
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 57.0)
+  CKGlassSendMenuButton presented frame (16.0, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (68.0, 0.6666666666666643, 318.0, 40.333333333333336)
+  bounds.size duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+  position duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+UIKeyboardWillHideNotification+70ms inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 62.89963209629059)
+  CKGlassSendMenuButton presented frame (21.89963209629059, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (73.89963209629059, 0.6666666666666643, 306.2007358074188, 40.333333333333336)
+  bounds.size duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+  position duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+UIKeyboardWillHideNotification+130ms inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 66.68067240715027)
+  CKGlassSendMenuButton presented frame (25.68067240715027, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (77.68067240715027, 0.6666666666666643, 298.63865518569946, 40.333333333333336)
+  bounds.size duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+  position duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+UIKeyboardWillHideNotification+210ms inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 68.55889463424683)
+  CKGlassSendMenuButton presented frame (27.558894634246826, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (79.55889463424683, 0.6666666666666643, 294.88221073150635, 40.333333333333336)
+  bounds.size duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+  position duration=0.38330000 mass=1 stiffness=555.0265000000001 damping=47.118
+UIKeyboardWillHideNotification+450ms inherited=0.00000
+  CKMessageEntryView presented frame (0.0, 0.0, 402.0, 69.0)
+  CKGlassSendMenuButton presented frame (28.0, 1.0, 40.0, 40.0)
+  CKMessageEntryClipView presented frame (80.0, 0.6666666666666643, 294.0, 40.333333333333336)

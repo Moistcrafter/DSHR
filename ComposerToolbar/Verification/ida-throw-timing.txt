@@ -1,0 +1,187 @@
+
+=== 0x1d0cffd4c -[CKThrowAnimationManager init] ===
+id __fastcall -[CKThrowAnimationManager init](void *a1)
+{
+  id v1; // x19
+  id v2; // x20
+  objc_super v4; // [xsp+0h] [xbp-20h] BYREF
+
+  v4.receiver = a1;
+  v4.super_class = (Class)&OBJC_CLASS_$_CKThrowAnimationManager;
+  v1 = objc_msgSendSuper2(&v4, (SEL)0x238003E92LL);
+  if ( v1 != nullptr )
+  {
+    v2 = objc_alloc_init((Class)&OBJC_CLASS_$_CKChatControllerDummyAnimator);
+    objc_msgSend(v2, "setAnimationDelegate:", v1);
+    objc_msgSend(v1, "setAnimator:", v2);
+    objc_release(v2);
+  }
+  return v1;
+}
+
+
+=== 0x1d0cc5108 -[CKChatControllerDummyAnimator beginAnimationWithSendAnimationContext:] ===
+void __fastcall -[CKChatControllerDummyAnimator beginAnimationWithSendAnimationContext:](
+        void *a1,
+        __int64 a2,
+        void *a3)
+{
+  void *v4; // x19
+  void *v5; // x20
+  dispatch_group_s *v6; // x22
+  id v7; // [xsp+8h] [xbp-28h]
+
+  v7 = objc_retain(a3);
+  objc_msgSend(a1, "_prepareToAnimateForSendAnimationContext:", v7);
+  v4 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "_animationCompletionBlockWithSendAnimationContext:", v7));
+  v5 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "impactIdentifier"));
+  if ( (unsigned int)objc_msgSend(v5, "isEqualToString:", CFSTR("com.apple.MobileSMS.expressivesend.impact")) != 0 )
+  {
+    objc_msgSend(a1, "_beginImpactAnimationWithContext:", v7);
+  }
+  else if ( (unsigned int)objc_msgSend(v5, "isEqualToString:", CFSTR("com.apple.MobileSMS.expressivesend.gentle")) != 0 )
+  {
+    objc_msgSend(a1, "_beginGentleAnimationWithContext:", v7);
+  }
+  else if ( (unsigned int)objc_msgSend(v5, "isEqualToString:", CFSTR("com.apple.MobileSMS.expressivesend.loud")) != 0 )
+  {
+    objc_msgSend(a1, "_beginLoudAnimationsWithContext:", v7);
+  }
+  else if ( (unsigned int)objc_msgSend(v5, "isEqualToString:", CFSTR("com.apple.MobileSMS.expressivesend.focus")) != 0 )
+  {
+    objc_msgSend(a1, "_beginFocusAnimationWithContext:", v7);
+  }
+  else if ( (unsigned int)objc_msgSend(v5, "isEqualToString:", CFSTR("com.apple.MobileSMS.expressivesend.pop")) != 0 )
+  {
+    objc_msgSend(a1, "setPopAnimationCompletionBlock:", v4);
+    objc_msgSend(a1, "_beginPopAnimationWithContext:", v7);
+  }
+  else if ( v5 == nullptr )
+  {
+    v6 = dispatch_group_create();
+    objc_msgSend(a1, "setThrowAnimationGroup:", v6);
+    objc_msgSend(a1, "_beginThrowAnimationWithContext:", v7);
+    dispatch_group_notify(v6, MEMORY[0x221AC9F30], v4);
+    objc_release(v6);
+  }
+  objc_msgSend(MEMORY[0x221979C90], "commit");
+  objc_release(v5);
+  objc_release(v4);
+  objc_release(v7);
+}
+
+
+=== 0x1d0cc5320 -[CKChatControllerDummyAnimator __beginThrowAnimationWithThrowBalloonViewAttributesCollection:framesOfAddedChatItems:entryViewSize:] ===
+void __fastcall -[CKChatControllerDummyAnimator __beginThrowAnimationWithThrowBalloonViewAttributesCollection:framesOfAddedChatItems:entryViewSize:](
+        void *a1,
+        double a2,
+        double a3,
+        __int64 a4,
+        void *a5,
+        void *a6)
+{
+  id v10; // x21
+  id v11; // x19
+  id v12; // x0
+  id v13; // x20
+  id v14; // [xsp+0h] [xbp-80h]
+  _QWORD v15[4]; // [xsp+8h] [xbp-78h] BYREF
+  void *v16; // [xsp+28h] [xbp-58h]
+  void *v17; // [xsp+30h] [xbp-50h]
+  void *obj; // [xsp+38h] [xbp-48h]
+  double v19; // [xsp+40h] [xbp-40h]
+  double v20; // [xsp+48h] [xbp-38h]
+
+  v10 = objc_retain(a6);
+  v11 = objc_retain(a5);
+  v12 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "throwAnimationGroup"));
+  v15[0] = MEMORY[0x221ACAC10];
+  v15[1] = 3221225472LL;
+  v15[2] = __132-[CKChatControllerDummyAnimator __beginThrowAnimationWithThrowBalloonViewAttributesCollection:framesOfAddedChatItems:entryViewSize:]_block_invoke;
+  v15[3] = &unk_22398D388;
+  v16 = v10;
+  v17 = a1;
+  obj = v12;
+  v19 = a2;
+  v20 = a3;
+  v13 = objc_retain(v12);
+  v14 = objc_retain(v10);
+  objc_msgSend(v11, "enumerateObjectsUsingBlock:", v15);
+  objc_release(v11);
+  objc_release(obj);
+  objc_release(v16);
+  objc_release(v13);
+  objc_release(v14);
+}
+
+
+=== 0x1d0cc6734 -[CKChatControllerDummyAnimator _beginThrowAnimationWithContext:] ===
+void __fastcall -[CKChatControllerDummyAnimator _beginThrowAnimationWithContext:](void *a1, __int64 a2, void *a3)
+{
+  id v4; // x20
+  double v5; // d0
+  double v6; // d8
+  double v7; // d1
+  double v8; // d9
+  void *v9; // x21
+  id v10; // [xsp+8h] [xbp-38h]
+
+  v4 = objc_retain(a3);
+  objc_msgSend(v4, "entryViewSize");
+  v6 = v5;
+  v8 = v7;
+  v10 = objc_claimAutoreleasedReturnValue(objc_msgSend(v4, "throwBalloonViewAttributesCollection"));
+  v9 = objc_claimAutoreleasedReturnValue(objc_msgSend(v4, "framesOfAddedChatItems"));
+  objc_release(v4);
+  objc_msgSend(
+    a1,
+    "__beginThrowAnimationWithThrowBalloonViewAttributesCollection:framesOfAddedChatItems:entryViewSize:",
+    v10,
+    v9,
+    v6,
+    v8);
+  objc_release(v9);
+  objc_release(v10);
+}
+
+
+=== 0x1d0a46bbc -[CKUIBehavior throwMessageAnimationDuration] ===
+double __fastcall -[CKUIBehavior throwMessageAnimationDuration](void *a1)
+{
+  double v1; // d0
+
+  objc_msgSend(a1, "_transcriptAnimationScaleFactor");
+  return v1 * 0.5;
+}
+
+
+=== 0x1d0c42370 -[CKChatController(GlassThrowSendAnimation) makeThrowAnimationManagerForComposition:] ===
+id __fastcall -[CKChatController(GlassThrowSendAnimation) makeThrowAnimationManagerForComposition:](
+        void *a1,
+        __int64 a2,
+        void *a3)
+{
+  id v4; // x20
+  __int64 v5; // x0
+  __int64 v6; // x22
+  void *v7; // x21
+  unsigned int v8; // w22
+
+  v4 = objc_retain(a3);
+  v5 = objc_opt_class(&OBJC_CLASS_$_CKComposeChatController);
+  if ( (objc_opt_isKindOfClass(a1, v5) & 1) != 0 )
+    v6 = 1;
+  else
+    v6 = (__int64)objc_msgSend(a1, "isInline");
+  v7 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKThrowAnimationManager, "glassThrowSendAnimationManager"));
+  objc_msgSend(v7, "setThrowManagerDelegate:", a1);
+  objc_msgSend(v7, "setSendAnimationManagerDelegate:", a1);
+  objc_msgSend(v7, "setSendAnimationBalloonProvider:", a1);
+  objc_msgSend(v7, "setPlacesContainerViewInWindow:", v6);
+  v8 = (unsigned int)objc_msgSend(v4, "isAudioComposition");
+  objc_release(v4);
+  if ( v8 != 0 )
+    objc_msgSend(a1, "configureThrowAnimationManagerForAudioSendAnimation:", v7);
+  return objc_autoreleaseReturnValue(v7);
+}
+

@@ -1,0 +1,174 @@
+Attributes: Application, 0x107a36800, pid: 9118, label: 'ComposerToolbar'
+Element subtree:
+ →Application, 0x107a36800, pid: 9118, label: 'ComposerToolbar'
+    Window (Main), 0x107a37340, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10b82d180, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10a891f40, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10a891b80, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x10a891e00, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x10a891a40, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x10a892800, {{0.0, 805.0}, {402.0, 69.0}}, identifier: 'MessageEntryView'
+                Other, 0x10a893700, {{0.0, 805.0}, {402.0, 69.0}}
+                  Button, 0x10a892440, {{28.0, 806.0}, {40.0, 40.0}}, label: 'add'
+                Other, 0x10a8926c0, {{0.0, 805.0}, {402.0, 69.0}}
+                  Other, 0x10a892300, {{0.0, 805.0}, {402.0, 69.0}}
+                    Other, 0x10a892080, {{0.0, 805.0}, {402.0, 69.0}}
+                      Other, 0x10a891040, {{0.0, 805.0}, {402.0, 69.0}}
+                        Other, 0x10a8917c0, {{0.0, 805.0}, {402.0, 69.0}}
+                          Other, 0x10a890dc0, {{0.0, 805.0}, {402.0, 69.0}}
+                      Other, 0x10a8921c0, {{0.0, 805.0}, {402.0, 69.0}}
+                        Other, 0x10b3f0c80, {{0.0, 805.0}, {402.0, 69.0}}
+                Other, 0x10b3f1b80, {{80.0, 805.7}, {294.0, 40.3}}
+                  ScrollView, 0x10b3f0280, {{80.0, 805.7}, {294.0, 40.3}}
+                    TextView, 0x10b3f03c0, {{91.0, 805.7}, {238.7, 40.3}}, identifier: 'messageBodyField', label: 'Message', placeholderValue: 'iMessage', Keyboard Focused
+                      Other, 0x10b3f0500, {{91.0, 805.7}, {0.0, 0.0}}, identifier: '_UITextSelectionRangeAdjustmentContainerView'
+                        Other, 0x10b3f0640, {{91.0, 805.7}, {0.0, 0.0}}, identifier: 'com.apple.text.grabber.leading'
+                          Other, 0x10b3f0780, {{83.7, 792.2}, {16.5, 16.5}}
+                          Other, 0x10b3f08c0, {{91.0, 805.7}, {2.0, 0.0}}
+                        Other, 0x10b3f0a00, {{91.0, 805.7}, {0.0, 0.0}}, identifier: 'com.apple.text.grabber.leading'
+                          Other, 0x10b3f0b40, {{83.7, 792.2}, {16.5, 16.5}}
+                          Other, 0x10b3f3c00, {{91.0, 805.7}, {2.0, 0.0}}
+                      Other, 0x10b3f1e00, {{296.7, 805.7}, {30.0, 40.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                        Other, 0x10b3f3d40, {{323.7, 807.0}, {3.0, 36.0}}
+                      Other, 0x10b3f3e80, {{91.0, 822.8}, {238.7, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                        Other, 0x10b3f1900, {{94.0, 840.0}, {232.7, 3.0}}
+                    Other, 0x10b3f17c0, {{80.0, 799.8}, {273.8, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                      Other, 0x10b3f3340, {{83.2, 817.0}, {267.7, 3.0}}
+                    Other, 0x10b3f3480, {{336.0, 822.7}, {30.0, 0.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                      Other, 0x10b3f35c0, {{363.0, 784.0}, {3.0, 36.0}}
+                    Other, 0x10b3f3700, {{336.0, 822.7}, {30.0, 0.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                      Other, 0x10b3f3840, {{363.0, 784.0}, {3.0, 36.0}}
+                    Other, 0x10b3f3980, {{80.0, 799.8}, {273.8, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                      Other, 0x10b3f3ac0, {{83.2, 817.0}, {267.7, 3.0}}
+      Other, 0x10b3f1cc0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10b3f1f40, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'PopoverDismissRegion', label: 'dismiss popup'
+        Popover, 0x10b3f2080, {{28.0, 389.3}, {320.0, 456.6}}
+          Other, 0x10b3f21c0, {{28.0, 389.3}, {320.0, 456.6}}
+            Other, 0x10b3f2300, {{28.0, 389.3}, {320.0, 456.6}}
+              Other, 0x10b3f2440, {{28.0, 389.3}, {320.0, 456.6}}
+                Other, 0x10b3f2580, {{28.0, 389.3}, {320.0, 456.3}}
+                  CollectionView, 0x10b3f1a40, {{28.0, 389.3}, {320.0, 456.3}}
+                    Cell, 0x10b3f0f00, {{28.0, 410.3}, {320.0, 66.0}}, identifier: 'com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension', label: 'Camera'
+                      Other, 0x10b3f1040, {{28.0, 410.3}, {320.0, 66.0}}
+                        Other, 0x10b3f1180, {{28.0, 410.3}, {320.0, 66.0}}
+                          Image, 0x10b3f1680, {{55.0, 416.3}, {54.0, 54.0}}, identifier: 'send-menu-camera-glass-calistoga'
+                        Other, 0x10b3f12c0, {{28.0, 410.3}, {320.0, 66.0}}
+                          StaticText, 0x10b3f1540, {{127.0, 429.0}, {81.3, 28.7}}, label: 'Camera'
+                    Cell, 0x10b3f1400, {{28.0, 476.3}, {320.0, 66.0}}, identifier: 'com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.mobileslideshow.PhotosMessagesApp', label: 'Photos'
+                      Other, 0x10b3f2940, {{28.0, 476.3}, {320.0, 66.0}}
+                        Other, 0x10b3f2a80, {{28.0, 476.3}, {320.0, 66.0}}
+                          Image, 0x10b3f2bc0, {{55.0, 482.3}, {54.0, 54.0}}, identifier: 'send-menu-photos-glass-calistoga'
+                        Other, 0x10b3f30c0, {{28.0, 476.3}, {320.0, 66.0}}
+                          StaticText, 0x10b3f3200, {{127.0, 495.0}, {72.3, 28.7}}, label: 'Photos'
+                    Cell, 0x10b3f2d00, {{28.0, 542.3}, {320.0, 66.0}}, identifier: 'com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.siri.AudioMessagesApp.AudioMessagesExtension', label: 'Audio'
+                      Other, 0x10b3f2e40, {{28.0, 542.3}, {320.0, 66.0}}
+                        Other, 0x10b3f2f80, {{28.0, 542.3}, {320.0, 66.0}}
+                          Image, 0x10b3f26c0, {{55.0, 548.3}, {54.0, 54.0}}, identifier: 'send-menu-audio-glass-calistoga'
+                        Other, 0x10b3f2800, {{28.0, 542.3}, {320.0, 66.0}}
+                          StaticText, 0x10b828000, {{127.0, 561.0}, {60.0, 28.7}}, label: 'Audio'
+                    Cell, 0x10b828140, {{28.0, 608.3}, {320.0, 66.0}}, identifier: 'com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.siri.parsec.HashtagImagesApp.HashtagImagesExtension', label: '#images'
+                      Other, 0x10b828280, {{28.0, 608.3}, {320.0, 66.0}}
+                        Other, 0x10b8283c0, {{28.0, 608.3}, {320.0, 66.0}}
+                          Image, 0x10b828500, {{64.0, 621.3}, {36.0, 40.0}}
+                        Other, 0x10b828640, {{28.0, 608.3}, {320.0, 66.0}}
+                          StaticText, 0x10b828780, {{127.0, 627.0}, {89.7, 28.7}}, label: '#images'
+                    Cell, 0x10b8288c0, {{28.0, 674.3}, {320.0, 66.0}}, identifier: 'com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.PassbookUIService.PeerPaymentMessagesExtension', label: 'Apple Cash'
+                      Other, 0x10b828a00, {{28.0, 674.3}, {320.0, 66.0}}
+                        Other, 0x10b828b40, {{28.0, 674.3}, {320.0, 66.0}}
+                          Image, 0x10b828c80, {{64.0, 687.3}, {36.0, 40.0}}
+                        Other, 0x10b828dc0, {{28.0, 674.3}, {320.0, 66.0}}
+                          StaticText, 0x10b828f00, {{127.0, 693.0}, {119.7, 28.7}}, label: 'Apple Cash'
+                    Cell, 0x10b829040, {{28.0, 740.3}, {320.0, 66.0}}, identifier: 'com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.SafetyMonitorApp.SafetyMonitorMessages', label: 'Check In'
+                      Other, 0x10b829180, {{28.0, 740.3}, {320.0, 66.0}}
+                        Other, 0x10b8292c0, {{28.0, 740.3}, {320.0, 66.0}}
+                          Image, 0x10b829400, {{55.0, 746.3}, {54.0, 54.0}}, identifier: 'send-menu-check-in-glass-calistoga'
+                        Other, 0x10b829540, {{28.0, 740.3}, {320.0, 66.0}}
+                          StaticText, 0x10b829680, {{127.0, 759.0}, {91.0, 28.7}}, label: 'Check In'
+                    Cell, 0x10b8297c0, {{28.0, 806.3}, {320.0, 66.0}}, identifier: 'com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.DigitalTouchBalloonProvider', label: 'Digital Touch'
+                      Other, 0x10b829900, {{28.0, 806.3}, {320.0, 66.0}}
+                        Other, 0x10b829a40, {{28.0, 806.3}, {320.0, 66.0}}
+                          Image, 0x10b829b80, {{55.0, 812.3}, {54.0, 54.0}}, identifier: 'send-menu-digital-touch-glass-calistoga'
+                        Other, 0x10b829cc0, {{28.0, 806.3}, {320.0, 66.0}}
+                          StaticText, 0x10b829e00, {{127.0, 825.0}, {133.7, 28.7}}, label: 'Digital Touch'
+          Other, 0x10b829f40, {{28.0, 389.3}, {320.0, 456.6}}
+            Other, 0x10b82a080, {{28.0, 389.3}, {320.0, 456.6}}
+              Other, 0x10b82a1c0, {{28.0, 389.3}, {320.0, 456.6}}
+                Other, 0x10b82a300, {{28.0, 389.3}, {320.0, 456.3}}
+                  Other, 0x10b82a440, {{28.0, 389.3}, {320.0, 456.3}}
+                    Other, 0x10b82a580, {{28.0, 389.3}, {320.0, 456.3}}
+                Other, 0x10b82a6c0, {{28.0, 389.3}, {320.0, 456.3}}
+                  Other, 0x10b82a800, {{28.0, 389.3}, {320.0, 456.3}}
+    Window, 0x10b82a940, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10b82aa80, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10b82abc0, {{0.0, 0.0}, {402.0, 874.0}}
+    Window, 0x10b82ad00, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10b82ae40, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10b82af80, {{0.0, 874.0}, {402.0, 270.0}}
+          Other, 0x10b82b0c0, {{0.0, 874.0}, {402.0, 44.0}}, identifier: 'SystemInputAssistantView'
+            Other, 0x10b82b200, {{0.0, 874.0}, {402.0, 44.0}}
+              Other, 0x10b82b340, {{0.0, 874.0}, {402.0, 10.0}}, identifier: 'CenterPageView'
+                Other, 0x10b82b480, {{0.0, 274.0}, {402.0, 1210.0}}
+                  ScrollView, 0x10b82b5c0, {{0.0, 874.0}, {402.0, 10.0}}
+                Other, 0x10b82b700, {{0.0, 874.0}, {402.0, 10.0}}
+                  Other, 0x10b82b840, {{0.0, 874.0}, {402.0, 10.0}}
+                    Other, 0x10b82b980, {{0.0, 874.0}, {402.0, 10.0}}
+                      Other, 0x10b82bac0, {{0.0, 874.0}, {402.0, 10.0}}
+                        Other, 0x10b82bc00, {{0.0, 0.0}, {134.0, 3.3}}
+                          Other, 0x10b82bd40, {{0.0, 0.0}, {134.0, 3.3}}
+                            Other, 0x10b82be80, {{0.0, 0.0}, {134.0, 3.3}}
+                              Other, 0x10bb98000, {{0.0, 0.0}, {134.0, 3.3}}
+                                Other, 0x10bb98140, {{0.0, 0.0}, {134.0, 3.3}}, label: 'Typing Predictions'
+                                  Other, 0x10bb98280, {{0.0, 0.0}, {134.0, 3.3}}
+                                    Other, 0x10bb983c0, {{10.0, 0.0}, {114.0, 3.3}}
+                                      Button, 0x10bb98500, {{10.0, 0.0}, {114.0, 3.3}}, identifier: 'RecentPaste'
+          Other, 0x10bb98640, {{0.0, 874.0}, {402.0, 271.0}}
+            Other, 0x10bb98780, {{0.0, 874.0}, {402.0, 271.0}}
+              Other, 0x10bb988c0, {{0.0, 874.0}, {402.0, 271.0}}
+          Other, 0x10bb98a00, {{0.0, 918.0}, {402.0, 226.0}}
+            Keyboard, 0x10bb98b40, {{0.0, 918.0}, {402.0, 226.0}}
+              Other, 0x10bb98c80, {{0.0, 918.0}, {402.0, 226.0}}
+                Other, 0x10bb98dc0, {{0.0, 918.0}, {402.0, 226.0}}, identifier: 'UIKeyboardLayoutStar Preview'
+                  Key, 0x10bb98f00, {{0.0, 918.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                  Key, 0x10bb99040, {{4.7, 925.0}, {39.3, 54.0}}, label: 'Q'
+                  Key, 0x10bb99180, {{44.0, 925.0}, {39.7, 54.0}}, label: 'W'
+                  Key, 0x10bb992c0, {{83.7, 925.0}, {39.3, 54.0}}, label: 'E'
+                  Key, 0x10bb99400, {{123.0, 925.0}, {39.7, 54.0}}, label: 'R'
+                  Key, 0x10bb99540, {{162.7, 925.0}, {39.3, 54.0}}, label: 'T'
+                  Key, 0x10bb99680, {{202.0, 925.0}, {39.7, 54.0}}, label: 'Y'
+                  Key, 0x10bb997c0, {{241.7, 925.0}, {39.3, 54.0}}, label: 'U'
+                  Key, 0x10bb99900, {{281.0, 925.0}, {39.7, 54.0}}, label: 'I'
+                  Key, 0x10bb99a40, {{320.7, 925.0}, {39.3, 54.0}}, label: 'O'
+                  Key, 0x10bb99b80, {{360.0, 925.0}, {39.7, 54.0}}, label: 'P'
+                  Key, 0x10bb99cc0, {{0.0, 918.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                  Key, 0x10bb99e00, {{0.0, 918.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                  Key, 0x10bb99f40, {{24.3, 979.0}, {39.3, 54.0}}, label: 'A'
+                  Key, 0x10bb9a080, {{63.7, 979.0}, {39.7, 54.0}}, label: 'S'
+                  Key, 0x10bb9a1c0, {{103.3, 979.0}, {39.3, 54.0}}, label: 'D'
+                  Key, 0x10bb9a300, {{142.7, 979.0}, {39.7, 54.0}}, label: 'F'
+                  Key, 0x10bb9a440, {{182.3, 979.0}, {39.3, 54.0}}, label: 'G'
+                  Key, 0x10bb9a580, {{221.7, 979.0}, {39.7, 54.0}}, label: 'H'
+                  Key, 0x10bb9a6c0, {{261.3, 979.0}, {39.3, 54.0}}, label: 'J'
+                  Key, 0x10bb9a800, {{300.7, 979.0}, {39.7, 54.0}}, label: 'K'
+                  Key, 0x10bb9a940, {{340.3, 979.0}, {39.3, 54.0}}, label: 'L'
+                  Key, 0x10bb9aa80, {{0.0, 918.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                  Button, 0x10bb9abc0, {{4.7, 1033.0}, {51.3, 54.0}}, identifier: 'shift', label: 'shift', Selected
+                  Key, 0x10bb9ad00, {{0.0, 918.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                  Key, 0x10bb9ae40, {{63.7, 1033.0}, {39.7, 54.0}}, label: 'Z'
+                  Key, 0x10bb9af80, {{103.3, 1033.0}, {39.3, 54.0}}, label: 'X'
+                  Key, 0x10bb9b0c0, {{142.7, 1033.0}, {39.7, 54.0}}, label: 'C'
+                  Key, 0x10bb9b200, {{182.3, 1033.0}, {39.3, 54.0}}, label: 'V'
+                  Key, 0x10bb9b340, {{221.7, 1033.0}, {39.7, 54.0}}, label: 'B'
+                  Key, 0x10bb9b480, {{261.3, 1033.0}, {39.3, 54.0}}, label: 'N'
+                  Key, 0x10bb9b5c0, {{300.7, 1033.0}, {39.7, 54.0}}, label: 'M'
+                  Key, 0x10bb9b700, {{0.0, 918.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                  Key, 0x10bb9b840, {{348.0, 1033.0}, {51.7, 54.0}}, identifier: 'delete', label: 'delete'
+                  Key, 0x10bb9b980, {{4.7, 1087.0}, {98.7, 54.0}}, identifier: 'more', label: 'numbers'
+                  Key, 0x10bb9bac0, {{103.3, 1087.0}, {197.3, 54.0}}, identifier: 'space', label: 'space'
+                  Button, 0x10bb9bc00, {{300.7, 1087.0}, {99.0, 54.0}}, identifier: 'Return', label: 'return'
+Path to element:
+ →Application, 0x107a36800, pid: 9118, label: 'ComposerToolbar'
+Query chain:
+ →Find: Target Application 'local.recovery.ComposerToolbar'
+  Output: {
+    Application, 0x10bb9bd40, pid: 9118, label: 'ComposerToolbar'
+  }

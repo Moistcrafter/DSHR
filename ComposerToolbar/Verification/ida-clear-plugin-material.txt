@@ -1,0 +1,343 @@
+=== 0x1d0a64b54 -[CKUIBehavior balloonOutlineWidthForScreenScale:] ===
+double __fastcall -[CKUIBehavior balloonOutlineWidthForScreenScale:](double a1)
+{
+  if ( a1 <= 0.0 )
+    return 3.0;
+  else
+    return 3.0 / a1;
+}
+
+=== 0x1d0a66848 -[CKUIBehavior materialButtonBackgroundMaterialColor] ===
+id __fastcall -[CKUIBehavior materialButtonBackgroundMaterialColor](__int64 a1, __int64 a2)
+{
+  if ( materialButtonBackgroundMaterialColor.once != -1 )
+    -[CKUIBehavior materialButtonBackgroundMaterialColor].cold.1(a1, a2);
+  return objc_retainAutoreleaseReturnValue((id)materialButtonBackgroundMaterialColor.sBehavior);
+}
+
+=== 0x1d0a66878 ___53-[CKUIBehavior materialButtonBackgroundMaterialColor]_block_invoke ===
+void __53-[CKUIBehavior materialButtonBackgroundMaterialColor]_block_invoke()
+{
+  id v0; // x0
+  void *v1; // x1
+
+  v0 = objc_claimAutoreleasedReturnValue(
+         objc_msgSend(
+           MEMORY[0x221A98CC8],
+           "colorWithRed:green:blue:alpha:",
+           0.39215686274509803,
+           0.39215686274509803,
+           0.396078431372549,
+           1.0));
+  v1 = (void *)materialButtonBackgroundMaterialColor.sBehavior;
+  materialButtonBackgroundMaterialColor.sBehavior = (__int64)v0;
+  objc_release(v1);
+}
+
+=== 0x1d1239cd0 sub_1D1239CD0 ===
+id __swiftcall sub_1D1239CD0(void *__swiftself self, char a2, double a3, double a4, double a5, double a6)
+{
+  const Swift::Metadata *ObjectType; // x19
+  __int64 v12; // x22
+  __int64 v13; // x23
+  id v14; // x0
+  id v15; // x20
+  Swift::Metadata *v16; // x0
+  _OWORD *v17; // x21
+  __int64 v18; // x0
+  __int64 v19; // x8
+  __int64 v20; // x0
+  void *v21; // x19
+  objc_super v23; // [xsp+0h] [xbp-60h] BYREF
+
+  ObjectType = swift_getObjectType(self);
+  v12 = qword_22EADC4B8;
+  self[qword_22EADC4B8] = 0;
+  v13 = qword_22EADC4C0;
+  v14 = objc_retainAutoreleasedReturnValue(objc_msgSend((id)objc_opt_self(MEMORY[0x221A98CC8]), "grayColor"));
+  *(_QWORD *)&self[v13] = v14;
+  self[v12] = a2;
+  v23.receiver = self;
+  v23.super_class = (Class)`type metadata accessor for CKUnborderedBackdropMaterialView`((Swift::MetadataRequest)v14).value;
+  v15 = objc_msgSendSuper2(&v23, (SEL)0x23819C55FLL, a3, a4, a5, a6);
+  sub_1D1239EC0(objc_msgSend(v15, "setOverrideUserInterfaceStyle:", 2));
+  v16 = __swift_instantiateConcreteTypeFromMangledNameV2((void **)&unk_22EABDB60, &unk_1D131F3A0);
+  v17 = swift_allocObject(v16, 0x40u, 7u);
+  v17[1] = xmmword_1D1318920;
+  v18 = sub_1D15856CC(0);
+  v19 = MEMORY[0x221A96DF0];
+  *((_QWORD *)v17 + 4) = v18;
+  *((_QWORD *)v17 + 5) = v19;
+  v20 = sub_1D0D9D7B4();
+  *((_QWORD *)v17 + 6) = &`type metadata for CKTranscriptBackgroundLuminosityTrait`;
+  *((_QWORD *)v17 + 7) = v20;
+  v21 = (void *)sub_1D1588FFC(v17, sub_1D123A354, 0, ObjectType);
+  swift_release_x21(v17);
+  swift_unknownObjectRelease(v21);
+  return v15;
+}
+
+=== 0x1d1239ec0 sub_1D1239EC0 ===
+void __swiftcall sub_1D1239EC0(void *__swiftself self)
+{
+  __int64 v2; // x0
+  char *v3; // x21
+  __int64 v4; // x19
+  char *v5; // x23
+  __int64 v6; // x22
+  void *v7; // x25
+  void *v8; // x26
+  id v9; // x25
+  void *v10; // x27
+  char v11; // w28
+  void *v12; // x27
+  char v13; // w28
+  void *v14; // x26
+  char v15; // w20
+  void *v16; // x20
+  void *v17; // x25
+  __int64 v18; // x0
+  __int64 v19; // x26
+  void *v20; // x27
+  void *v21; // x20
+  void *v22; // x27
+  void *v23; // x28
+  void *v24; // x24
+  const Swift::ClassMetadata *v25; // x0
+  void *v26; // x0
+  void *v27; // x27
+  __int64 v28; // x0
+  __int64 v29; // [xsp+0h] [xbp-70h] BYREF
+  __int64 v30; // [xsp+8h] [xbp-68h]
+  __int64 v31; // [xsp+10h] [xbp-60h]
+  __int64 v32; // [xsp+18h] [xbp-58h]
+
+  v2 = sub_1D1588228(0);
+  v30 = *(_QWORD *)(v2 - 8);
+  v31 = v2;
+  v3 = (char *)&v29 - ((*(_QWORD *)(v30 + 64) + 15LL) & 0xFFFFFFFFFFFFFFF0LL);
+  v29 = sub_1D1588240(0);
+  v4 = *(_QWORD *)(v29 - 8);
+  v5 = (char *)&v29 - ((*(_QWORD *)(v4 + 64) + 15LL) & 0xFFFFFFFFFFFFFFF0LL);
+  v6 = qword_22EADC4C0;
+  v7 = *(void **)&self[qword_22EADC4C0];
+  v8 = (void *)objc_opt_self(MEMORY[0x221A98CC8]);
+  v9 = objc_retain(v7);
+  v10 = objc_retainAutoreleasedReturnValue(objc_msgSend(v8, "grayColor"));
+  sub_1D0D8DDC4(0, &qword_22EAC0890, 0x221A98CC8uLL);
+  v11 = sub_1D158908C(v10, v9);
+  objc_release(v10);
+  if ( (v11 & 1) != 0 )
+  {
+    objc_release(v9);
+    sub_1D15881C8();
+  }
+  else
+  {
+    v12 = objc_retainAutoreleasedReturnValue(objc_msgSend(v8, "blueColor"));
+    v13 = sub_1D158908C(v12, v9);
+    objc_release(v12);
+    if ( (v13 & 1) != 0 )
+    {
+      objc_release(v9);
+      sub_1D15881BC();
+    }
+    else
+    {
+      v14 = objc_retainAutoreleasedReturnValue(objc_msgSend(v8, "greenColor"));
+      v15 = sub_1D158908C(v14, v9);
+      objc_release(v9);
+      objc_release(v14);
+      if ( (v15 & 1) != 0 )
+      {
+        sub_1D15881E0();
+      }
+      else
+      {
+        v16 = objc_retainAutoreleasedReturnValue(objc_msgSend(*(id *)&self[v6], "CGColor"));
+        sub_1D15881D4();
+        objc_release(v16);
+      }
+    }
+  }
+  v17 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "traitCollection"));
+  objc_msgSend(v17, "transcriptBackgroundLuminosity");
+  v18 = sub_1D1588234(v17);
+  v19 = sub_1D158821C(v18);
+  v32 = v19;
+  if ( self[qword_22EADC4B8] == 1 )
+  {
+    v20 = objc_msgSend(objc_allocWithZone(MEMORY[0x221979B10]), "initWithType:", *MEMORY[0x22197A090]);
+    if ( (unsigned __int64)v19 >> 62 != 0 )
+    {
+      v28 = v19 <= -1 ? v19 : v19 & 0xFFFFFFFFFFFFFF8LL;
+      if ( sub_1D158968C(v28) < 0 )
+        __break(1u);
+    }
+    sub_1D0F8507C(0, 0, v20);
+    objc_release(v20);
+    v19 = v32;
+  }
+  v21 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "layer"));
+  v22 = (void *)sub_1D0E2FA70(v19);
+  v23 = (void *)sub_1D15886D8(v22, MEMORY[0x221AC4080] + 8LL);
+  swift_bridgeObjectRelease(v22);
+  objc_msgSend(v21, "setFilters:", v23);
+  objc_release(v21);
+  objc_release(v23);
+  v24 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "layer"));
+  v25 = (const Swift::ClassMetadata *)objc_opt_self(MEMORY[0x221979AA0]);
+  v26 = (void *)swift_dynamicCastObjCClass(v24, v25);
+  if ( v26 != nullptr )
+  {
+    v27 = v26;
+    sub_1D15881F8();
+    objc_msgSend(v27, "setScale:");
+  }
+  objc_release(v24);
+  objc_release(v17);
+  (*(void (__fastcall **)(char *, __int64))(v30 + 8))(v3, v31);
+  (*(void (__fastcall **)(char *, __int64))(v4 + 8))(v5, v29);
+  swift_bridgeObjectRelease((void *)v19);
+}
+
+=== 0x1d119e6fc sub_1D119E6FC ===
+void *__swiftcall sub_1D119E6FC(void *__swiftself self)
+{
+  void *v1; // x0
+  void *v2; // x21
+  void *v3; // x19
+  void *v4; // x21
+  void *v5; // x20
+  void *v6; // x20
+
+  v1 = objc_retainAutoreleasedReturnValue(objc_msgSend((id)objc_opt_self(&OBJC_CLASS_$_CKUIBehavior), "sharedBehaviors"));
+  if ( v1 == nullptr )
+    __break(1u);
+  v2 = v1;
+  v3 = objc_retainAutoreleasedReturnValue(objc_msgSend(v1, "theme"));
+  objc_release(v2);
+  if ( v3 != nullptr )
+  {
+    v4 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "traitCollection"));
+    v5 = objc_msgSend(v4, "userInterfaceStyle");
+    objc_release(v4);
+    if ( v5 == (void *)2 )
+      goto LABEL_6;
+    if ( v5 == (void *)1 )
+    {
+      v6 = objc_retainAutoreleasedReturnValue(objc_msgSend(v3, "lightBalloonOutlineVibrancyFilter"));
+      objc_release(v3);
+      if ( v6 == nullptr )
+        __break(1u);
+      return v6;
+    }
+    if ( v5 == nullptr )
+    {
+LABEL_6:
+      v6 = objc_retainAutoreleasedReturnValue(objc_msgSend(v3, "darkBalloonOutlineVibrancyFilter"));
+      objc_release(v3);
+      if ( v6 == nullptr )
+        __break(1u);
+      return v6;
+    }
+    objc_release(v3);
+  }
+  return nullptr;
+}
+
+=== 0x1d119e860 sub_1D119E860 ===
+id __swiftcall sub_1D119E860(void *__swiftself self, char a2, double a3, double a4, double a5, double a6)
+{
+  const Swift::Metadata *ObjectType; // x19
+  id v12; // x20
+  void *v13; // x22
+  id v14; // x20
+  void *v15; // x22
+  void *v16; // x21
+  void *v17; // x21
+  void *v18; // x0
+  void *v19; // x21
+  Swift::Metadata *v20; // x0
+  _OWORD *v21; // x21
+  __int64 v22; // x0
+  __int64 v23; // x8
+  char *v24; // x22
+  _QWORD *v25; // x23
+  void *v26; // x19
+  objc_super v28; // [xsp+0h] [xbp-60h] BYREF
+
+  ObjectType = swift_getObjectType(self);
+  v28.receiver = self;
+  v28.super_class = (Class)`type metadata accessor for VibrancyBackgroundLayerView`((Swift::MetadataRequest)ObjectType).value;
+  v12 = objc_msgSendSuper2(&v28, (SEL)0x23819C55FLL, a3, a4, a5, a6);
+  v13 = (void *)objc_opt_self(MEMORY[0x221A98CC8]);
+  v14 = objc_retain(v12);
+  v15 = objc_retainAutoreleasedReturnValue(objc_msgSend(v13, "blackColor"));
+  objc_msgSend(v14, "setBackgroundColor:", v15);
+  objc_release(v14);
+  objc_release(v15);
+  if ( (a2 & 1) != 0 )
+  {
+    v16 = objc_msgSend(objc_allocWithZone(MEMORY[0x221979B10]), "initWithType:", *MEMORY[0x22197A090]);
+    sub_1D0FF2FF0();
+    objc_release(v16);
+  }
+  v17 = objc_msgSend(objc_allocWithZone(MEMORY[0x221979B10]), "initWithType:", *MEMORY[0x22197A600]);
+  sub_1D0FF331C();
+  objc_release(v17);
+  v18 = sub_1D119E6FC(v14);
+  if ( v18 != nullptr )
+  {
+    v19 = v18;
+    sub_1D0FF2FF0();
+    objc_release(v19);
+  }
+  v20 = __swift_instantiateConcreteTypeFromMangledNameV2((void **)&unk_22EABDB60, &unk_1D131F3A0);
+  v21 = swift_allocObject(v20, 0x30u, 7u);
+  v21[1] = xmmword_1D1317700;
+  v22 = sub_1D15856CC(0);
+  v23 = MEMORY[0x221A96DF0];
+  *((_QWORD *)v21 + 4) = v22;
+  *((_QWORD *)v21 + 5) = v23;
+  v24 = (char *)swift_allocObject((const Swift::Metadata *)&unk_2239BEAA8, 0x18u, 7u);
+  swift_unknownObjectWeakInit(v24 + 16, v14);
+  v25 = swift_allocObject((const Swift::Metadata *)&unk_2239BEAD0, 0x20u, 7u);
+  v25[2] = v24;
+  v25[3] = ObjectType;
+  v26 = (void *)sub_1D1588FFC(v21, sub_1D119ECD4, v25, ObjectType);
+  swift_release_x21(v21);
+  swift_release_x23(v25);
+  swift_unknownObjectRelease(v26);
+  return v14;
+}
+
+=== 0x1d119ea4c sub_1D119EA4C ===
+void __swiftcall sub_1D119EA4C(__int64 a1, __int64 a2, __int64 a3)
+{
+  void *Strong; // x0
+  void *v5; // x20
+  void *v6; // x19
+  void *v7; // x0
+  void *v8; // x19
+  _BYTE buffer[24]; // [xsp+8h] [xbp-28h] BYREF
+
+  swift_beginAccess((void *)(a3 + 16), buffer, Read, nullptr);
+  Strong = swift_unknownObjectWeakLoadStrong((void *)(a3 + 16));
+  if ( Strong != nullptr )
+  {
+    v5 = Strong;
+    v6 = objc_msgSend(objc_allocWithZone(MEMORY[0x221979B10]), "initWithType:", *MEMORY[0x22197A600]);
+    sub_1D0FF331C();
+    objc_release(v6);
+    v7 = sub_1D119E6FC(v5);
+    if ( v7 != nullptr )
+    {
+      v8 = v7;
+      sub_1D0FF2FF0();
+      objc_release(v8);
+    }
+    objc_release(v5);
+  }
+}
+

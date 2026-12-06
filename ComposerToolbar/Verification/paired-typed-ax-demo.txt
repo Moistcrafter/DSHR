@@ -1,0 +1,34 @@
+Other, 0x102fd2a80, {{0.0, 489.0}, {402.0, 57.0}}, identifier: 'MessageEntryView'
+  Other, 0x102fd26c0, {{0.0, 489.0}, {402.0, 57.0}}
+    Button, 0x102fd2800, {{16.0, 490.0}, {40.0, 40.0}}, label: 'add'
+  Other, 0x102fd1180, {{0.0, 489.0}, {402.0, 57.0}}
+    Other, 0x102fd12c0, {{0.0, 489.0}, {402.0, 57.0}}
+      Other, 0x102fd1400, {{0.0, 489.0}, {402.0, 57.0}}
+        Other, 0x102fd1540, {{0.0, 489.0}, {402.0, 57.0}}
+          Other, 0x102fd3340, {{0.0, 489.0}, {402.0, 57.0}}
+            Other, 0x102fd0500, {{0.0, 489.0}, {402.0, 69.0}}
+        Other, 0x102fd17c0, {{0.0, 489.0}, {402.0, 57.0}}
+          Other, 0x102fd08c0, {{0.0, 489.0}, {402.0, 69.0}}
+  Other, 0x102fd0c80, {{68.0, 489.7}, {318.0, 40.3}}
+    ScrollView, 0x102fd0f00, {{68.0, 489.7}, {318.0, 40.3}}
+      TextField, 0x102fd2bc0, {{79.0, 489.7}, {262.7, 40.3}}, identifier: 'messageBodyField', label: 'Message', placeholderValue: 'iMessage', value: hello from reference, Keyboard Focused
+        Other, 0x102fd2e40, {{79.0, 489.7}, {0.0, 0.0}}, identifier: '_UITextSelectionRangeAdjustmentContainerView'
+          Other, 0x102fd2f80, {{79.0, 489.7}, {0.0, 0.0}}, identifier: 'com.apple.text.grabber.leading'
+            Other, 0x102fd2d00, {{71.8, 476.2}, {16.5, 16.5}}
+            Other, 0x102fd30c0, {{79.0, 489.7}, {2.0, 0.0}}
+          Other, 0x102e27700, {{79.0, 489.7}, {0.0, 0.0}}, identifier: 'com.apple.text.grabber.leading'
+            Other, 0x102e27480, {{71.8, 476.2}, {16.5, 16.5}}
+            Other, 0x102e24c80, {{79.0, 489.7}, {2.0, 0.0}}
+        Other, 0x102e24b40, {{308.7, 489.7}, {30.0, 40.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+          Other, 0x102e266c0, {{335.7, 491.0}, {3.0, 36.0}}
+        Other, 0x102e26940, {{79.0, 506.8}, {262.7, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+          Other, 0x102e26a80, {{82.0, 524.0}, {232.7, 3.0}}
+      Other, 0x102e26d00, {{68.0, 489.8}, {313.0, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+        Other, 0x102e26bc0, {{71.0, 507.0}, {283.0, 3.0}}
+      Other, 0x102e26e40, {{348.0, 506.7}, {30.0, 6.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+        Other, 0x102e270c0, {{375.0, 474.0}, {3.0, 36.0}}
+      Other, 0x102e27200, {{348.0, 506.7}, {30.0, 6.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+        Other, 0x102e27340, {{375.0, 474.0}, {3.0, 36.0}}
+      Other, 0x102e275c0, {{68.0, 489.8}, {313.0, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+        Other, 0x1066a4000, {{71.0, 507.0}, {283.0, 3.0}}
+    Button, 0x1066a4140, {{341.7, 496.0}, {38.0, 28.0}}, identifier: 'sendButton', label: 'Send'

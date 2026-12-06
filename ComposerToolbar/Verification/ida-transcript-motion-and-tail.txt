@@ -1,0 +1,192 @@
+
+=== 0x1d0bb4510 -[CKTranscriptCompositionalLayout _kickDynamicsIfNeeded] ===
+void *__fastcall -[CKTranscriptCompositionalLayout _kickDynamicsIfNeeded](void *a1)
+{
+  if ( (unsigned int)objc_msgSend(a1, "isInBackground") != 0 )
+    return objc_msgSend(a1, "invalidateDisplayDrivenDynamics");
+  else
+    return objc_msgSend(a1, "_configureUpdateSequenceItem");
+}
+
+
+=== 0x1d0bb6748 -[CKTranscriptCompositionalLayout applyDynamicScrollResistanceToItemsForScrollDeltaY:] ===
+void __fastcall -[CKTranscriptCompositionalLayout applyDynamicScrollResistanceToItemsForScrollDeltaY:](
+        void *a1,
+        double a2)
+{
+  void *v3; // x19
+  void *v4; // x20
+  __int64 *v5; // x21
+  __int64 v6; // t1
+  _QWORD v7[2]; // [xsp+0h] [xbp-40h] BYREF
+
+  v7[1] = *MEMORY[0x221ACACE8];
+  v3 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "layoutAttributes"));
+  v4 = objc_msgSend(v3, "count");
+  v5 = (_QWORD *)((char *)v7 - ((8LL * (_QWORD)v4 + 15) & 0xFFFFFFFFFFFFFFF0LL));
+  bzero(v5, 8LL * (_QWORD)v4);
+  objc_msgSend(v3, "getObjects:range:", v5, 0, v4);
+  for ( ; v4 != nullptr; v4 = (char *)v4 - 1 )
+  {
+    v6 = *v5++;
+    *(double *)(v6 + 400) = a2 + *(double *)(v6 + 400);
+  }
+  objc_release(v3);
+}
+
+
+=== 0x1d0bb69d4 -[CKTranscriptCompositionalLayout _dynamicsAreEnabled] ===
+bool __fastcall -[CKTranscriptCompositionalLayout _dynamicsAreEnabled](void *a1)
+{
+  void *v2; // x20
+  unsigned int v3; // w21
+  _BOOL8 v4; // x19
+  void *v5; // x20
+
+  v2 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKUIBehavior, "sharedBehaviors"));
+  v3 = (unsigned int)objc_msgSend(v2, "shouldUseDynamicScrolling");
+  objc_release(v2);
+  if ( v3 == 0 || ((unsigned int)objc_msgSend(a1, "isInBackground") & 1) != 0 )
+    return false;
+  v5 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "collectionView"));
+  v4 = ((unsigned int)objc_msgSend(v5, "dynamicsDisabled") & 1) == 0
+    && ((unsigned int)objc_msgSend(a1, "disableDynamicsWhileScrolling") == 0
+     || ((unsigned int)objc_msgSend(a1, "isResting") & 1) == 0);
+  objc_release(v5);
+  return v4;
+}
+
+
+=== 0x1d091ab08 -[CKChatController messageEntryViewSendButtonHit:] ===
+void __fastcall -[CKChatController messageEntryViewSendButtonHit:](void *a1, __int64 a2, void *a3)
+{
+  id v4; // x19
+  os_activity_s *v5; // x20
+  void *v6; // x22
+  __int64 v7; // x0
+  os_log_s *v8; // x21
+  void *v9; // x22
+  void *v10; // x22
+  _QWORD v11[5]; // [xsp+8h] [xbp-68h] BYREF
+  uint8_t buf[16]; // [xsp+30h] [xbp-40h] BYREF
+  os_activity_scope_state_s state; // [xsp+40h] [xbp-30h] BYREF
+
+  v4 = objc_retain(a3);
+  v5 = _os_activity_create(
+         (void *)&_mh_dylib_header,
+         "Message Entry View Send Button Hit - Chat Controller",
+         MEMORY[0x221ACE2E8],
+         OS_ACTIVITY_FLAG_DEFAULT);
+  state.opaque[0] = 0;
+  state.opaque[1] = 0;
+  os_activity_scope_enter(v5, &state);
+  v6 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "effectPickerWindow"));
+  objc_release(v6);
+  if ( v6 != nullptr )
+  {
+    if ( (unsigned int)IMOSLoggingEnabled(v7) != 0 )
+    {
+      v8 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)OSLogHandleForIMFoundationCategory("CKChatController"));
+      if ( os_log_type_enabled(v8, OS_LOG_TYPE_INFO) )
+      {
+        *(_WORD *)buf = 0;
+        _os_log_impl(
+          (void *)&_mh_dylib_header,
+          v8,
+          OS_LOG_TYPE_INFO,
+          "Effect window exists. Drop send button press.",
+          buf,
+          2u);
+      }
+      objc_release(v8);
+    }
+  }
+  else
+  {
+    if ( (unsigned int)CKIsRunningInMacCatalyst(v7) != 0 )
+    {
+      v9 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "viewControllerForChatInputModalPresentation"));
+      objc_msgSend(v9, "dismissViewControllerAnimated:completion:", 1, 0);
+      objc_release(v9);
+    }
+    v10 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKAdaptivePresentationController, "sharedInstance"));
+    objc_msgSend(v10, "dismissViewControllerAnimated:completion:", 1, 0);
+    objc_release(v10);
+    v11[0] = MEMORY[0x221ACAC10];
+    v11[1] = 3221225472LL;
+    v11[2] = __50-[CKChatController messageEntryViewSendButtonHit:]_block_invoke;
+    v11[3] = &unk_223977288;
+    v11[4] = a1;
+    objc_msgSend(v4, "compositionWithAcceptedAutocorrection:", v11);
+    os_activity_scope_leave(&state);
+  }
+  objc_release(v5);
+  objc_release(v4);
+}
+
+
+=== 0x1d0cffdbc +[CKThrowAnimationManager glassThrowSendAnimationManager] ===
+id __fastcall +[CKThrowAnimationManager glassThrowSendAnimationManager](objc_class *a1)
+{
+  return objc_autoreleaseReturnValue(objc_alloc_init(a1));
+}
+
+
+=== 0x1d08fcc64 -[CKChatController outgoingComposeViewForSendAnimation] ===
+__int64 -[CKChatController outgoingComposeViewForSendAnimation]()
+{
+  return 0;
+}
+
+
+=== 0x1d08c2274 -[CKBalloonView tailInsetsForPillSize:] ===
+double __fastcall -[CKBalloonView tailInsetsForPillSize:](void *a1, double a2, double a3)
+{
+  void *v6; // x19
+  double v7; // d0
+  double v8; // d8
+  double v9; // d0
+
+  if ( ((unsigned int)objc_msgSend(a1, "hasBalloonShape") & 1) == 0 )
+    return *MEMORY[0x221A9A4F0];
+  v6 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "bubblePath"));
+  objc_msgSend(v6, "cornerRadius");
+  if ( fabs(v7) >= 0.01 )
+  {
+    objc_msgSend(v6, "tailInsetsForPillSize:", a2, a3);
+    v8 = v9;
+  }
+  else
+  {
+    v8 = *MEMORY[0x221A9A4F0];
+  }
+  objc_release(v6);
+  return v8;
+}
+
+
+=== 0x1d08c2334 -[CKBalloonView tailInsetsForViewSize:] ===
+double __fastcall -[CKBalloonView tailInsetsForViewSize:](void *a1, double a2, double a3)
+{
+  void *v6; // x19
+  double v7; // d0
+  double v8; // d8
+  double v9; // d0
+
+  if ( ((unsigned int)objc_msgSend(a1, "hasBalloonShape") & 1) == 0 )
+    return *MEMORY[0x221A9A4F0];
+  v6 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "bubblePath"));
+  objc_msgSend(v6, "cornerRadius");
+  if ( fabs(v7) >= 0.01 )
+  {
+    objc_msgSend(v6, "tailInsetsForBubbleSize:", a2, a3);
+    v8 = v9;
+  }
+  else
+  {
+    v8 = *MEMORY[0x221A9A4F0];
+  }
+  objc_release(v6);
+  return v8;
+}
+

@@ -1,0 +1,14 @@
+com.apple.MobileSMS
+CKMessageEntryRichTextView offset:{0, 0} inset:{0, 0, 0, 0} adjusted:{0, 0, 0, 0} vertical:{0, 0, 0, 0} horizontal:{0, 0, 0, 0} size:{238.66666666666666, 40.333333333333336} auto:1
+indicator {{232.66666666666666, 1.3333333333333357}, {3, 36}} alpha=0
+indicator {{3, 34.333333333333336}, {232.66666666666666, 3}} alpha=0
+CKMessageEntryContentView offset:{0, 0} inset:{0, 0, 0, 0} adjusted:{0, 0, 0, 0} vertical:{17, 0, 17, 5} horizontal:{17, 0, 17, 5} size:{294, 40.333333333333336} auto:1
+indicator {{283, -21.666666666666664}, {3, 36}} alpha=0
+indicator {{3.1666666666666572, 11.333333333333336}, {267.66666666666669, 3}} alpha=0
+local.recovery.ComposerToolbar
+CKMessageEntryRichTextView offset:{0, 0} inset:{0, 0, 0, 0} adjusted:{0, 0, 0, 0} vertical:{0, 0, 0, 0} horizontal:{0, 0, 0, 0} size:{238.66666666666666, 40.333333333333336} auto:1
+indicator {{232.66666666666666, 1.3333333333333357}, {3, 36}} alpha=0
+indicator {{3, 34.333333333333336}, {232.66666666666666, 3}} alpha=0
+CKMessageEntryContentView offset:{0, 0} inset:{0, 0, 0, 0} adjusted:{0, 0, 0, 0} vertical:{17, 0, 17, 5} horizontal:{17, 0, 17, 5} size:{294, 40.333333333333336} auto:1
+indicator {{283, -21.666666666666664}, {3, 36}} alpha=0
+indicator {{3.1666666666666572, 11.333333333333336}, {267.66666666666669, 3}} alpha=0

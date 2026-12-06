@@ -1,0 +1,56 @@
+name: ComposerToolbar
+options:
+  deploymentTarget:
+    iOS: "27.3"
+settings:
+  base:
+    CODE_SIGNING_ALLOWED: NO
+targets:
+  ComposerToolbar:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    preBuildScripts:
+      - name: Expose recovered UIKit material declarations
+        script: /bin/sh "$SRCROOT/Support/prepare-uikit-interface.sh"
+        inputFiles:
+          - $(SDKROOT)/System/Library/Frameworks/UIKit.framework/Modules/UIKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface
+          - $(SRCROOT)/Support/UIKitMaterial.declarations
+        outputFiles:
+          - $(DERIVED_FILE_DIR)/UIKitSPI/UIKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface
+    settings:
+      base:
+        SUPPORTED_PLATFORMS: iphonesimulator
+        ARCHS: arm64
+        SWIFT_VERSION: "5.0"
+        SWIFT_INCLUDE_PATHS: "$(DERIVED_FILE_DIR)/UIKitSPI"
+        SWIFT_OBJC_BRIDGING_HEADER: "$(SRCROOT)/Sources/ComposerUIKit.h"
+        SWIFT_ENABLE_EXPLICIT_MODULES: NO
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        PRODUCT_BUNDLE_IDENTIFIER: local.recovery.ComposerToolbar
+        GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        OTHER_LDFLAGS: ["$(inherited)", "$(SRCROOT)/Support/EmojiKit.tbd"]
+  ComposerToolbarUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: ComposerToolbar
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.recovery.ComposerToolbarUITests
+        GENERATE_INFOPLIST_FILE: YES
+        SUPPORTED_PLATFORMS: iphonesimulator
+        ARCHS: arm64
+        SWIFT_VERSION: "5.0"
+schemes:
+  ComposerToolbar:
+    build:
+      targets:
+        ComposerToolbar: all
+    test:
+      targets:
+        - ComposerToolbarUITests

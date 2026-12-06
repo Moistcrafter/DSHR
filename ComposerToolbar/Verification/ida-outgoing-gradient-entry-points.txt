@@ -1,0 +1,36 @@
+
+=== 0x1d0fd53a4 sub_1D0FD53A4 ===
+void __swiftcall __noreturn sub_1D0FD53A4()
+{
+  _swift_stdlib_reportUnimplementedInitializer("ChatKit.CKBalloonGradientContentLayer", 37, "init()", 6, nullptr);
+  __break(1u);
+}
+
+
+=== 0x1d0fd53dc sub_1D0FD53DC ===
+__int64 __fastcall sub_1D0FD53DC(__int64 a1, __int64 a2)
+{
+  return sub_1D0FD53F0(a1, a2, &qword_22EB217E0, &qword_22EB217E8);
+}
+
+
+=== 0x1d0fd4a08 sub_1D0FD4A08 ===
+void __fastcall __noreturn sub_1D0FD4A08(__int64 a1, __int64 a2, __int64 a3)
+{
+  sub_1D0FD4A18(a1, a2, a3, &qword_22EB217E8, 261);
+}
+
+
+=== 0x1d0fd4c04 sub_1D0FD4C04 ===
+__int64 __fastcall sub_1D0FD4C04(__int64 a1, __int64 a2)
+{
+  return sub_1D0FD4C18(a1, a2, `type metadata accessor for CKBalloonGradientContentLayer`, sub_1D0FD4C78);
+}
+
+
+=== 0x1d0fd4974 sub_1D0FD4974 ===
+__int64 __fastcall sub_1D0FD4974(int a1, int a2, void *a3)
+{
+  return sub_1D0FD4990(a1, a2, a3);
+}
+

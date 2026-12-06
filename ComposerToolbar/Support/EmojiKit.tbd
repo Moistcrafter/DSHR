@@ -1,0 +1,8 @@
+--- !tapi-tbd
+tbd-version: 4
+targets: [ arm64-ios-simulator ]
+install-name: '/System/Library/PrivateFrameworks/EmojiKit.framework/EmojiKit'
+exports:
+  - targets: [ arm64-ios-simulator ]
+    objc-classes: [ EMKTextView ]
+...

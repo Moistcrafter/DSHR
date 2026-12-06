@@ -1,0 +1,5 @@
+Incoming TraceProbe bubble at native height 47.120810302734377 pt, iOS 27.3 arm64.
+Both views were resized at runtime. The demo path was read from its shape layer. Declared tolerance: 1e-10 pt.
+100 pt: 21 elements, 116 coordinates, maximum delta 1.42e-14 pt
+150 pt: 21 elements, 116 coordinates, maximum delta 0 pt
+200 pt: 21 elements, 116 coordinates, maximum delta 0 pt

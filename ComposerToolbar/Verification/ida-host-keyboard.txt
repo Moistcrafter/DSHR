@@ -1,0 +1,533 @@
+=== 0x1d090a15c -[CKChatController _updateEntryViewFrameIfNeeded:] ===
+void __fastcall -[CKChatController _updateEntryViewFrameIfNeeded:](void *a1, __int64 a2, __int64 a3)
+{
+  void *v5; // x21
+  void *v6; // x21
+  double v7; // d2
+  double v8; // d10
+  double v9; // d0
+  double v10; // d8
+  void *v11; // x21
+  double v12; // d1
+  double v13; // d9
+  void *v14; // x22
+  double v15; // d1
+  double v16; // d11
+  void *v17; // x23
+  double v18; // d3
+  double v19; // d10
+  void *v20; // x21
+  double v21; // d2
+  double v22; // d12
+  double v23; // d3
+  double v24; // d11
+  unsigned int v25; // w21
+  void *v26; // x20
+  void *v27; // x21
+  unsigned int v28; // w22
+  id v29; // [xsp+8h] [xbp-68h]
+
+  v5 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "entryView"));
+  v29 = objc_claimAutoreleasedReturnValue(objc_msgSend(v5, "window"));
+  objc_release(v5);
+  if ( v29 != nullptr )
+  {
+    v6 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+    objc_msgSend(v6, "bounds");
+    v8 = v7;
+    objc_release(v6);
+    objc_msgSend(a1, "_maxEntryViewHeight");
+    v10 = v9;
+    v11 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+    objc_msgSend(v11, "safeAreaInsets");
+    v13 = v12;
+    v14 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+    objc_msgSend(v14, "safeAreaInsets");
+    v16 = v15;
+    v17 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+    objc_msgSend(v17, "safeAreaInsets");
+    v19 = v8 - (v16 + v18);
+    objc_release(v17);
+    objc_release(v14);
+    objc_release(v11);
+    v20 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "entryView"));
+    objc_msgSend(v20, "frame");
+    v22 = v21;
+    v24 = v23;
+    objc_release(v20);
+    if ( v22 != v19 || v24 != v10 )
+    {
+      objc_msgSend(a1, "_setAvoidanceInsetsNeedsUpdate");
+      objc_msgSend(a1, "setupScrollingForKeyboardInteraction");
+      v25 = (unsigned int)objc_msgSend(a1, "isKeyboardFloating");
+      objc_msgSend(a1, "_setEntryViewFrame:animated:", a3, v13, 0.0, v19, v10);
+      if ( v25 != 0 )
+        objc_msgSend(a1, "entryViewFrameUpdatedForFloatingKeyboard");
+      v26 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "entryView"));
+      v27 = objc_claimAutoreleasedReturnValue(objc_msgSend(v26, "composition"));
+      v28 = (unsigned int)objc_msgSend(v27, "hasContent");
+      objc_release(v27);
+      objc_release(v26);
+      if ( v28 != 0 )
+        objc_msgSend(a1, "dismissTipIfPresented");
+    }
+  }
+  objc_release(v29);
+}
+
+=== 0x1d090bc58 -[CKChatController _updateFauxKeyboardLayoutGuideIfNeededForKeyboardAppearanceNotification:] ===
+void __fastcall -[CKChatController _updateFauxKeyboardLayoutGuideIfNeededForKeyboardAppearanceNotification:](
+        void *a1,
+        __int64 a2,
+        void *a3)
+{
+  id v4; // x19
+  void *v5; // x20
+  unsigned int v6; // w22
+  void *v7; // x22
+  __int64 v8; // x25
+  void *v9; // x20
+  double v10; // d0
+  double v11; // d8
+  double v12; // d1
+  double v13; // d9
+  double v14; // d2
+  double v15; // d10
+  double v16; // d3
+  double v17; // d11
+  void *v18; // x22
+  void *v19; // x23
+  void *v20; // x24
+  double v21; // d0
+  double v22; // d8
+  double v23; // d1
+  double v24; // d10
+  double v25; // d2
+  double v26; // d11
+  double v27; // d3
+  double v28; // d12
+  void *v29; // x23
+  void *v30; // x22
+  double v31; // d0
+  double v32; // d9
+  void *v33; // x24
+  void *v34; // x23
+  void *v35; // x28
+  void *v36; // x26
+  unsigned int v37; // w27
+  void *v38; // x25
+  float v39; // s9
+  double v40; // d0
+  double v41; // d1
+  double v42; // d2
+  double v43; // d3
+  os_log_s *v44; // x21
+  void *v45; // x26
+  unsigned int v46; // w27
+  void *v47; // x27
+  void *v48; // x28
+  void *v49; // x24
+  double v50; // d0
+  double v51; // d8
+  double v52; // d1
+  double v53; // d9
+  double v54; // d2
+  double v55; // d10
+  double v56; // d3
+  double v57; // d11
+  void *v58; // x26
+  double v59; // d0
+  double v60; // d9
+  double v61; // d1
+  double v62; // d10
+  double v63; // d2
+  double v64; // d11
+  double v65; // d3
+  double v66; // d12
+  void *v67; // x26
+  void *v68; // x24
+  void *v69; // x27
+  void *v70; // x25
+  double v71; // d0
+  double v72; // d8
+  double v73; // d1
+  double v74; // d13
+  double v75; // d2
+  double v76; // d14
+  double v77; // d3
+  double v78; // d15
+  void *v79; // x28
+  double v80; // d0
+  double v81; // d8
+  double v82; // d1
+  double v83; // d13
+  double v84; // d2
+  double v85; // d14
+  double v86; // d3
+  double v87; // d15
+  float v88; // s0
+  void *v89; // x24
+  unsigned int v90; // w26
+  void *v91; // x27
+  void *v92; // x24
+  void *v93; // x28
+  double v94; // d0
+  double v95; // d8
+  double v96; // d1
+  double v97; // d9
+  double v98; // d2
+  double v99; // d10
+  double v100; // d3
+  double v101; // d11
+  void *v102; // x26
+  double v103; // d0
+  double v104; // d9
+  double v105; // d1
+  double v106; // d10
+  double v107; // d2
+  double v108; // d11
+  double v109; // d3
+  double v110; // d12
+  void *v111; // x26
+  void *v112; // x24
+  void *v113; // x27
+  void *v114; // x25
+  double v115; // d0
+  double v116; // d8
+  double v117; // d1
+  double v118; // d13
+  double v119; // d2
+  double v120; // d14
+  double v121; // d3
+  double v122; // d15
+  void *v123; // x28
+  double v124; // d0
+  double v125; // d8
+  double v126; // d1
+  double v127; // d13
+  double v128; // d2
+  double v129; // d14
+  double v130; // d3
+  double v131; // d15
+  float v132; // s0
+  __int64 v133; // [xsp+0h] [xbp-B0h]
+  void *obj; // [xsp+8h] [xbp-A8h]
+  void *obja; // [xsp+8h] [xbp-A8h]
+  double v136; // [xsp+10h] [xbp-A0h]
+  double v137; // [xsp+10h] [xbp-A0h]
+  void *v138; // [xsp+18h] [xbp-98h]
+  void *v139; // [xsp+18h] [xbp-98h]
+
+  v4 = objc_retain(a3);
+  v5 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKUIBehavior, "sharedBehaviors"));
+  v6 = (unsigned int)objc_msgSend(v5, "entryViewFollowsKeyboardLayoutGuide");
+  objc_release(v5);
+  if ( v6 != 0 && ((unsigned int)objc_msgSend(a1, "suppressEntryViewKeyboardNotifications") & 1) == 0 )
+  {
+    v7 = objc_claimAutoreleasedReturnValue(objc_msgSend(v4, "userInfo"));
+    v8 = *MEMORY[0x221A9A928];
+    v9 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "objectForKeyedSubscript:", *MEMORY[0x221A9A928]));
+    objc_release(v7);
+    if ( v9 == nullptr )
+    {
+      v44 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)IMLogHandleForCategory("CKChatController"));
+      if ( os_log_type_enabled(v44, OS_LOG_TYPE_ERROR) )
+        -[CKChatController _updateFauxKeyboardLayoutGuideIfNeededForKeyboardAppearanceNotification:].cold.1(v4, v44);
+      objc_release(v44);
+      goto LABEL_16;
+    }
+    objc_msgSend(v9, "CGRectValue");
+    v11 = v10;
+    v13 = v12;
+    v15 = v14;
+    v17 = v16;
+    v18 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+    v19 = objc_claimAutoreleasedReturnValue(objc_msgSend(v18, "window"));
+    v20 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+    objc_msgSend(v19, "convertRect:toView:", v20, v11, v13, v15, v17);
+    v22 = v21;
+    v24 = v23;
+    v26 = v25;
+    v28 = v27;
+    objc_release(v20);
+    objc_release(v19);
+    objc_release(v18);
+    v29 = objc_claimAutoreleasedReturnValue(objc_msgSend(v4, "userInfo"));
+    v30 = objc_claimAutoreleasedReturnValue(objc_msgSend(v29, "objectForKeyedSubscript:", *MEMORY[0x221A9A858]));
+    objc_release(v29);
+    objc_msgSend(v30, "doubleValue");
+    v32 = v31;
+    v33 = objc_claimAutoreleasedReturnValue(objc_msgSend(v4, "userInfo"));
+    v34 = objc_claimAutoreleasedReturnValue(objc_msgSend(v33, "objectForKeyedSubscript:", *MEMORY[0x221A9A850]));
+    objc_release(v33);
+    v35 = objc_msgSend(v34, "integerValue");
+    if ( (unsigned int)objc_msgSend((id)objc_opt_class(a1), "supportsTranscriptBackground") != 0 )
+    {
+      v36 = objc_claimAutoreleasedReturnValue(objc_msgSend(v4, "name"));
+      v37 = (unsigned int)objc_msgSend(v36, "isEqualToString:", *MEMORY[0x221A9A898]);
+      objc_release(v36);
+      if ( v37 != 0 )
+      {
+        v38 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "transcriptBackground"));
+        objc_msgSend(a1, "_keyboardFrameAccountingForSalientTranscriptBackgroundRect:", v22, v24, v26, v28);
+        v39 = v32;
+        *(float *)&v133 = v39;
+        objc_msgSend(
+          v38,
+          "keyboardFrameDidChange:accountingForSalientRectFrame:duration:curve:isVisible:",
+          v35,
+          objc_msgSend(a1, "isKeyboardVisible"),
+          v22,
+          v24,
+          v26,
+          v28,
+          v40,
+          v41,
+          v42,
+          v43,
+          v133);
+LABEL_14:
+        objc_release(v38);
+        goto LABEL_15;
+      }
+      v45 = objc_claimAutoreleasedReturnValue(objc_msgSend(v4, "name"));
+      v46 = (unsigned int)objc_msgSend(v45, "isEqualToString:", *MEMORY[0x221A9AB68]);
+      objc_release(v45);
+      if ( v46 != 0 )
+      {
+        obj = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+        v47 = objc_claimAutoreleasedReturnValue(objc_msgSend(obj, "window"));
+        v138 = v35;
+        v48 = objc_claimAutoreleasedReturnValue(objc_msgSend(v4, "userInfo"));
+        v49 = objc_claimAutoreleasedReturnValue(objc_msgSend(v48, "objectForKeyedSubscript:", *MEMORY[0x221A9A920]));
+        objc_msgSend(v49, "CGRectValue");
+        v51 = v50;
+        v136 = v32;
+        v53 = v52;
+        v55 = v54;
+        v57 = v56;
+        v58 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+        objc_msgSend(v47, "convertRect:toView:", v58, v51, v53, v55, v57);
+        v60 = v59;
+        v62 = v61;
+        v64 = v63;
+        v66 = v65;
+        objc_release(v58);
+        objc_release(v49);
+        objc_release(v48);
+        objc_release(v47);
+        objc_release(obj);
+        v67 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+        v68 = objc_claimAutoreleasedReturnValue(objc_msgSend(v67, "window"));
+        v69 = objc_claimAutoreleasedReturnValue(objc_msgSend(v4, "userInfo"));
+        v70 = objc_claimAutoreleasedReturnValue(objc_msgSend(v69, "objectForKeyedSubscript:", v8));
+        objc_msgSend(v70, "CGRectValue");
+        v72 = v71;
+        v74 = v73;
+        v76 = v75;
+        v78 = v77;
+        v79 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+        objc_msgSend(v68, "convertRect:toView:", v79, v72, v74, v76, v78);
+        v81 = v80;
+        v83 = v82;
+        v85 = v84;
+        v87 = v86;
+        objc_release(v79);
+        objc_release(v70);
+        objc_release(v69);
+        objc_release(v68);
+        objc_release(v67);
+        v38 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "transcriptBackground"));
+        v88 = v136;
+        *(float *)&v133 = v88;
+        objc_msgSend(
+          v38,
+          "keyboardWillShowFromFrame:toFrame:duration:curve:isVisible:",
+          v138,
+          1,
+          v60,
+          v62,
+          v64,
+          v66,
+          v81,
+          v83,
+          v85,
+          v87,
+          v133);
+        goto LABEL_14;
+      }
+      v89 = objc_claimAutoreleasedReturnValue(objc_msgSend(v4, "name"));
+      v90 = (unsigned int)objc_msgSend(v89, "isEqualToString:", *MEMORY[0x221A9AB60]);
+      objc_release(v89);
+      if ( v90 != 0 )
+      {
+        obja = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+        v91 = objc_claimAutoreleasedReturnValue(objc_msgSend(obja, "window"));
+        v92 = objc_claimAutoreleasedReturnValue(objc_msgSend(v4, "userInfo"));
+        v139 = v35;
+        v93 = objc_claimAutoreleasedReturnValue(objc_msgSend(v92, "objectForKeyedSubscript:", *MEMORY[0x221A9A920]));
+        objc_msgSend(v93, "CGRectValue");
+        v95 = v94;
+        v137 = v32;
+        v97 = v96;
+        v99 = v98;
+        v101 = v100;
+        v102 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+        objc_msgSend(v91, "convertRect:toView:", v102, v95, v97, v99, v101);
+        v104 = v103;
+        v106 = v105;
+        v108 = v107;
+        v110 = v109;
+        objc_release(v102);
+        objc_release(v93);
+        objc_release(v92);
+        objc_release(v91);
+        objc_release(obja);
+        v111 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+        v112 = objc_claimAutoreleasedReturnValue(objc_msgSend(v111, "window"));
+        v113 = objc_claimAutoreleasedReturnValue(objc_msgSend(v4, "userInfo"));
+        v114 = objc_claimAutoreleasedReturnValue(objc_msgSend(v113, "objectForKeyedSubscript:", v8));
+        objc_msgSend(v114, "CGRectValue");
+        v116 = v115;
+        v118 = v117;
+        v120 = v119;
+        v122 = v121;
+        v123 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+        objc_msgSend(v112, "convertRect:toView:", v123, v116, v118, v120, v122);
+        v125 = v124;
+        v127 = v126;
+        v129 = v128;
+        v131 = v130;
+        objc_release(v123);
+        objc_release(v114);
+        objc_release(v113);
+        objc_release(v112);
+        objc_release(v111);
+        v38 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "transcriptBackground"));
+        v132 = v137;
+        *(float *)&v133 = v132;
+        objc_msgSend(
+          v38,
+          "keyboardWillHideFromFrame:toFrame:duration:curve:isVisible:",
+          v139,
+          0,
+          v104,
+          v106,
+          v108,
+          v110,
+          v125,
+          v127,
+          v129,
+          v131,
+          v133);
+        goto LABEL_14;
+      }
+    }
+LABEL_15:
+    objc_release(v34);
+    objc_release(v30);
+LABEL_16:
+    objc_release(v9);
+  }
+  objc_release(v4);
+}
+
+=== 0x1d091c214 -[CKChatController updateEntryViewHeightAnimated:] ===
+void *__fastcall -[CKChatController updateEntryViewHeightAnimated:](void *a1, __int64 a2, __int64 a3)
+{
+  return objc_msgSend(a1, "updateEntryViewHeightWithContentChange:animated:", 1, a3);
+}
+
+=== 0x1d0914a8c -[CKChatController entryViewContainerViewDidLayoutSubviews:additionalLeadingInset:] ===
+void __fastcall -[CKChatController entryViewContainerViewDidLayoutSubviews:additionalLeadingInset:](
+        double *a1,
+        double a2)
+{
+  double v4; // d9
+  double v5; // d0
+  void *v6; // x20
+  void *v7; // x21
+  void *v8; // x20
+  double v9; // d10
+  void *v10; // x20
+  double MaxY; // d9
+  id v12; // [xsp+8h] [xbp-48h]
+  CGRect rect; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+
+  if ( (unsigned int)objc_msgSend(MEMORY[0x221A99030], "isInHardwareKeyboardMode") != 0 )
+  {
+    v4 = a1[195];
+    objc_msgSend(a1, "_keyboardHeightFromLayoutGuide");
+    if ( vabdd_f64(v4, v5) > 0.01 )
+    {
+      a1[195] = v5;
+      v6 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "collectionViewController"));
+      v7 = objc_claimAutoreleasedReturnValue(objc_msgSend(v6, "collectionView"));
+      objc_release(v6);
+      objc_msgSend(a1, "updateScrollGeometryWithoutAnimationForReason:", CFSTR("CandidateBarHeightChanged"));
+      v8 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKScrollViewAnimationProperties, "unanimated"));
+      objc_msgSend(v7, "enforceTranscriptScrollIntentWithAnimationProperties:", v8);
+      objc_release(v8);
+      objc_release(v7);
+    }
+  }
+  v9 = a1[196];
+  v10 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "entryView"));
+  objc_msgSend(v10, "frame");
+  MaxY = CGRectGetMaxY(rect);
+  objc_release(v10);
+  if ( vabdd_f64(v9, MaxY) > 0.01 )
+  {
+    a1[196] = MaxY;
+    objc_msgSend(a1, "updateEntryViewHeightAnimated:", 0);
+  }
+  objc_msgSend(a1, "setNeedsPosterSaliencyAndOcclusionRectUpdate");
+  v12 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "entryViewLeadingLayoutConstraint"));
+  objc_msgSend(v12, "setConstant:", a2);
+  objc_release(v12);
+}
+
+=== 0x1d0a66388 ___51-[CKUIBehavior entryViewFollowsKeyboardLayoutGuide]_block_invoke ===
+void __51-[CKUIBehavior entryViewFollowsKeyboardLayoutGuide]_block_invoke()
+{
+  entryViewFollowsKeyboardLayoutGuide.sBehavior = 1;
+}
+
+=== 0x1d09034ac -[CKChatController keyboardWillHide:] ===
+void __fastcall -[CKChatController keyboardWillHide:](void *a1, __int64 a2, void *a3)
+{
+  id v4; // x19
+  void *v5; // x21
+  void *v6; // x22
+  void *v7; // x23
+  void *v8; // x24
+  void *v9; // x21
+  void *v10; // x21
+  objc_super v11; // [xsp+0h] [xbp-40h] BYREF
+
+  v4 = objc_retain(a3);
+  v5 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+  v6 = objc_claimAutoreleasedReturnValue(objc_msgSend(v5, "window"));
+  v7 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221A98AB0], "sharedApplication"));
+  v8 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "keyWindow"));
+  objc_release(v8);
+  objc_release(v7);
+  objc_release(v6);
+  objc_release(v5);
+  if ( v6 == v8 )
+  {
+    v11.receiver = a1;
+    v11.super_class = (Class)&OBJC_CLASS_$_CKChatController;
+    objc_msgSendSuper2(&v11, (SEL)0x2381B6EE6LL, v4);
+    v9 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "entryView"));
+    objc_msgSend(v9, "setKeyboardVisible:", 0);
+    objc_release(v9);
+    objc_msgSend(a1, "_updateFauxKeyboardLayoutGuideIfNeededForKeyboardAppearanceNotification:", v4);
+    v10 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "inputController"));
+    objc_msgSend(v10, "chatControllerReceivedKeyboardWillHideNotification:", v4);
+    objc_msgSend(a1, "setSuppressEntryViewKeyboardNotifications:", 1);
+    objc_release(v10);
+  }
+  objc_release(v4);
+}
+

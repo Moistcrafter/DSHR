@@ -1,0 +1,138 @@
+
+=== 0x1d08c0534 -[CKBalloonView layoutSubviews] ===
+void *__fastcall -[CKBalloonView layoutSubviews](__int64 a1)
+{
+  void *result; // x0
+  double x; // d8
+  double y; // d9
+  double width; // d10
+  double height; // d11
+  double MidX; // d12
+  double MidY; // d13
+  void *v12; // x20
+  objc_super v13; // [xsp+0h] [xbp-50h] BYREF
+  CGRect rect; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v15; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+
+  v13.receiver = (id)a1;
+  v13.super_class = (Class)&OBJC_CLASS_$_CKBalloonView;
+  objc_msgSendSuper2(&v13, (SEL)off_223AA4798);
+  objc_msgSend((id)a1, "layoutDropDownMenuIfNeeded");
+  result = objc_msgSend((id)a1, "bounds");
+  if ( *(_QWORD *)(a1 + 632) != 0 )
+  {
+    x = rect.origin.x;
+    y = rect.origin.y;
+    width = rect.size.width;
+    height = rect.size.height;
+    MidX = CGRectGetMidX(rect);
+    v15.origin.x = x;
+    v15.origin.y = y;
+    v15.size.width = width;
+    v15.size.height = height;
+    MidY = CGRectGetMidY(v15);
+    objc_msgSend(*(id *)(a1 + 632), "setBounds:", x, y, width, height);
+    result = objc_msgSend(*(id *)(a1 + 632), "setPosition:", MidX, MidY);
+  }
+  v12 = *(void **)(a1 + 592);
+  if ( v12 != nullptr )
+  {
+    objc_msgSend((id)a1, "bounds");
+    return objc_msgSend(v12, "setFrame:");
+  }
+  return result;
+}
+
+
+=== 0x1d08c1f84 -[CKBalloonView balloonShape] ===
+__int64 __fastcall -[CKBalloonView balloonShape](__int64 a1)
+{
+  if ( *(_BYTE *)(a1 + 504) == 3 )
+    return 4;
+  else
+    return 1;
+}
+
+
+=== 0x1d08c26a8 -[CKBalloonView setColor:] ===
+__int64 __fastcall -[CKBalloonView setColor:](__int64 result, __int64 a2, char a3)
+{
+  *(_BYTE *)(result + 491) = a3;
+  return result;
+}
+
+
+=== 0x1d0beaee0 -[CKTextBalloonView layoutSubviews] ===
+void __fastcall -[CKTextBalloonView layoutSubviews](id *a1)
+{
+  id WeakRetained; // x20
+  id v3; // x20
+  void *v4; // x0
+  id v5; // x20
+  id v6; // x20
+  void *v7; // x20
+  void *v8; // x20
+  void *v9; // x20
+  void *v10; // x21
+  void *v11; // x22
+  void *v12; // x19
+  objc_super v13; // [xsp+0h] [xbp-30h] BYREF
+
+  WeakRetained = objc_loadWeakRetained(a1 + 104);
+  objc_release(WeakRetained);
+  if ( WeakRetained != nullptr )
+  {
+    v3 = objc_loadWeakRetained(a1 + 104);
+    objc_msgSend(v3, "textBalloonViewWillLayoutSubviews:", a1);
+    objc_release(v3);
+  }
+  v13.receiver = a1;
+  v13.super_class = (Class)&OBJC_CLASS_$_CKTextBalloonView;
+  objc_msgSendSuper2(&v13, (SEL)off_223AA4798);
+  v4 = objc_msgSend(a1, "_allowedTextViewLayoutAction");
+  if ( v4 == (void *)1 )
+  {
+    objc_msgSend(a1, "_updateTextViewOrigin");
+  }
+  else if ( v4 == nullptr )
+  {
+    objc_msgSend(a1, "_updateTextViewFrame");
+  }
+  objc_msgSend(a1, "_updateDividerViewFrame");
+  v5 = objc_loadWeakRetained(a1 + 104);
+  objc_release(v5);
+  if ( v5 != nullptr )
+  {
+    v6 = objc_loadWeakRetained(a1 + 104);
+    objc_msgSend(v6, "textBalloonViewDidLayoutSubviews:", a1);
+    objc_release(v6);
+  }
+  if ( (unsigned int)objc_msgSend(a1, "_shouldShowTranslationSecondaryTextView") != 0 )
+  {
+    v7 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "translationSecondaryTextView"));
+    objc_msgSend(v7, "setAlpha:", 1.0);
+    objc_release(v7);
+    v8 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "dividerLine"));
+    objc_msgSend(v8, "setAlpha:", 1.0);
+    objc_release(v8);
+    v9 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "dividerLine"));
+    v10 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKUIBehavior, "sharedBehaviors"));
+    v11 = objc_claimAutoreleasedReturnValue(objc_msgSend(v10, "theme"));
+    v12 = objc_claimAutoreleasedReturnValue(
+            objc_msgSend(
+              v11,
+              "balloonTranslationDividerLineColorInPrintingPathForColorType:",
+              objc_msgSend(a1, "color")));
+    objc_msgSend(v9, "setBackgroundColor:", v12);
+    objc_release(v12);
+    objc_release(v11);
+    objc_release(v10);
+    objc_release(v9);
+  }
+  else
+  {
+    objc_msgSend(a1[106], "setAlpha:", 0.0);
+    objc_msgSend(a1[109], "setAlpha:", 0.0);
+  }
+}
+

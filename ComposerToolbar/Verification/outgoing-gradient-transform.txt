@@ -1,0 +1,18 @@
+TraceProbe after local simulated send on iOS 27.3 (24C5049d), 402 × 874 pt at 3×.
+
+bubble window %@",NSStringFromCGRect([v convertRect:v.bounds toView:nil])]]; walkLayer(v.layer); } for (UIView *c in v.subviews) walkView(c); }; for (UIWindow *w in UIApplication.sharedApplication.windows) walkView(w); walkView=nil; walkLayer=nil; [out componentsJoinedByString:@"\n"]; })
+bubble window {{16, 272.66666666666669}, {176.66666666666666, 47.120810302734355}}
+bubble window {{224.33333333333337, 323}, {161.66666666666663, 47.120810302734355}}
+layer ChatKit.CKBalloonGradientLayer bounds={{0, 0}, {161.66666666666666, 61.585494052734376}} contents=<CABackingStore <address> (buffer [162 62] BGRA8888)> rect={{0, 0}, {1, 1}} gravity=resize filters=(null) transform={length = 128, bytes = <address> 0000f03f 00000000 00000000 ... 00000000 0000f03f }
+layer ChatKit.CKBalloonGradientPositionTrackingLayer bounds={{0, 0}, {0.4021558872305141, 0.075380041680213436}} contents=(null) rect={{0, 0}, {1, 1}} gravity=resize filters=(null) transform={length = 128, bytes = <address> 002079c0 00000000 00000000 ... 00000000 0000f03f }
+layer ChatKit.CKBalloonGradientContentLayer bounds={{0, 0}, {161.66666666666666, 61.585494052734376}} contents=<CGImage <address>> (DP)
+	<<CGColorSpace <address>> (kCGColorSpaceDeviceRGB)>
+		headroom = 1.000000  
+		width = 1, height = 2451, bpc = 8, bpp = 32, row bytes = 32, 
+		kCGImageAlphaPremultipliedFirst | kCGImageByteOrder32Little  | kCGImagePixelFormatPacked 
+		is mask? No, has masking color? No, has soft mask? No, has matte? No, should interpolate? Yes rect={{-0.4021558872305141, -0.075380041680213436}, {0.4021558872305141, 0.075380041680213436}} gravity=resize filters=(null) transform={length = 128, bytes = <address> cb60643f 00000000 00000000 ... 00000000 0000f03f }
+
+ChatKit.CKBalloonGradientLayer position {80.833333333333329, 20.1435546875} anchor {0.5, 0.5} affine 1 0 0 1 0 0
+ChatKit.CKBalloonGradientPositionTrackingLayer position {80.833333333333329, 30.792747026367188} anchor {0.5, 0.5} affine -402 0 0 -817 0 0
+ChatKit.CKBalloonGradientContentLayer position {0, 0} anchor {0, 0} affine 0.0024875621890547263 0 0 0.0012239902080783353 0 0
+exported 1

@@ -1,0 +1,81 @@
+
+## UIKit composer core and symbols
+Reference nodes = 10, app nodes = 10
+Matching entries = 10
+
+## Full UIKit composer subtree
+Reference nodes = 67, app nodes = 67
+Matching entries = 63
+--- reference
++++ composer
+@@ -33,17 +33,17 @@
+ (7, '_UIVisualEffectContentView', (0.0, 0.0, 0.0, 0.0))
+ (8, 'UIView', (0.0, 0.0, 0.0, 0.0))
+ (9, 'UIView', (0.0, 0.0, 0.0, 0.0))
+-(5, '_UIScrollViewScrollIndicator', (232.667, -4.667, 3.0, 36.0))
++(5, '_UIScrollViewScrollIndicator', (232.667, 1.333, 3.0, 36.0))
+ (6, 'UIView', (0.0, 0.0, 3.0, 36.0))
+-(5, '_UIScrollViewScrollIndicator', (3.0, 28.333, 229.667, 3.0))
+-(6, 'UIView', (0.0, 0.0, 229.667, 3.0))
++(5, '_UIScrollViewScrollIndicator', (3.0, 34.333, 232.667, 3.0))
++(6, 'UIView', (0.0, 0.0, 232.667, 3.0))
+ (5, 'UILabel', (5.0, 9.853, 228.667, 20.333))
+ (4, 'CKMaterialCloseButton', (-12.0, -12.0, 24.0, 24.0))
+ (5, 'VibrancyBackgroundLayerView', (0.0, 0.0, 20.0, 19.333))
+ (5, 'CKUnborderedBackdropMaterialView', (1.0, 1.0, 18.0, 17.333))
+ (5, 'UIImageView/xmark', (4.5, 4.5, 11.0, 10.333))
+ (4, 'UIView', (0.0, 0.0, 0.0, 0.0))
+-(4, '_UIScrollViewScrollIndicator', (283.0, -1.667, 3.0, 36.0))
++(4, '_UIScrollViewScrollIndicator', (283.0, -21.667, 3.0, 36.0))
+ (5, 'UIView', (0.0, 0.0, 3.0, 36.0))
+ (4, '_UIScrollViewScrollIndicator', (3.167, 11.333, 267.667, 3.0))
+ (5, 'UIView', (0.0, 0.0, 267.667, 3.0))
+
+## Settled empty UIKit composer subtree
+Reference nodes = 67, app nodes = 67
+Matching entries = 67
+
+## Settled typed UIKit composer subtree
+Reference nodes = 67, app nodes = 67
+Matching entries = 67
+
+## Multiline UIKit composer subtree after layout
+Reference nodes = 69, app nodes = 69
+Matching entries = 69
+
+## Typed composer accessibility
+Reference nodes = 32, app nodes = 34
+Matching entries = 29
+--- reference
++++ composer
+@@ -6,7 +6,9 @@
+ (3, 'Other', (0.0, 489.0, 402.0, 57.0), '')
+ (4, 'Other', (0.0, 489.0, 402.0, 57.0), '')
+ (5, 'Other', (0.0, 489.0, 402.0, 57.0), '')
++(6, 'Other', (0.0, 489.0, 402.0, 69.0), '')
+ (4, 'Other', (0.0, 489.0, 402.0, 57.0), '')
++(5, 'Other', (0.0, 489.0, 402.0, 69.0), '')
+ (1, 'Other', (68.0, 489.7, 318.0, 40.3), '')
+ (2, 'ScrollView', (68.0, 489.7, 318.0, 40.3), '')
+ (3, 'TextField', (79.0, 489.7, 262.7, 40.3), "identifier: 'messageBodyField', label: 'Message', placeholderValue: 'iMessage'")
+@@ -20,13 +22,13 @@
+ (4, 'Other', (308.7, 489.7, 30.0, 40.3), "label: 'Vertical scroll bar, 1 page'")
+ (5, 'Other', (335.7, 491.0, 3.0, 36.0), '')
+ (4, 'Other', (79.0, 506.8, 262.7, 20.2), "label: 'Horizontal scroll bar, 1 page'")
+-(5, 'Other', (82.0, 524.0, 256.7, 3.0), '')
++(5, 'Other', (82.0, 524.0, 232.7, 3.0), '')
+ (3, 'Other', (68.0, 489.8, 313.0, 20.2), "label: 'Horizontal scroll bar, 1 page'")
+-(4, 'Other', (71.0, 507.0, 307.0, 3.0), '')
++(4, 'Other', (71.0, 507.0, 283.0, 3.0), '')
+ (3, 'Other', (348.0, 506.7, 30.0, 6.3), "label: 'Vertical scroll bar, 1 page'")
+ (4, 'Other', (375.0, 474.0, 3.0, 36.0), '')
+ (3, 'Other', (348.0, 506.7, 30.0, 6.3), "label: 'Vertical scroll bar, 1 page'")
+ (4, 'Other', (375.0, 474.0, 3.0, 36.0), '')
+ (3, 'Other', (68.0, 489.8, 313.0, 20.2), "label: 'Horizontal scroll bar, 1 page'")
+-(4, 'Other', (71.0, 507.0, 307.0, 3.0), '')
++(4, 'Other', (71.0, 507.0, 283.0, 3.0), '')
+ (2, 'Button', (341.7, 496.0, 38.0, 28.0), "identifier: 'sendButton', label: 'Send'")
+
+## Balloon menu accessibility
+Reference nodes = 56, app nodes = 56
+Matching entries = 56

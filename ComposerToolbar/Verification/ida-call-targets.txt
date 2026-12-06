@@ -1,0 +1,225 @@
+/tmp/sloplang-composer/group.asm
+0x1d0f0bd04 type metadata accessor for UIKit._GlassGroup
+0x1d0f0bd18 ___swift_allocate_boxed_opaque_existential_1
+0x1d0f0bd24 UIKit._GlassGroup.init(foreground: Swift.Bool) -> UIKit._GlassGroup
+0x1d0f0bd2c (extension in UIKit):__C.UIView._background.setter : (extension in UIKit):__C.UIView.Material?
+0x1d0f0bd54 type metadata accessor for UIKit._GlassGroup
+0x1d0f0bd68 ___swift_allocate_boxed_opaque_existential_1
+0x1d0f0bd70 0x1c00764dc
+0x1d0f0bd80 UIKit._GlassGroup.init(foreground: Swift.Bool) -> UIKit._GlassGroup
+0x1d0f0bd8c (extension in UIKit):__C.UIView._background.setter : (extension in UIKit):__C.UIView.Material?
+0x1d0f0bd90 0x1c0077088
+0x1d0f0bdcc 0x1c15ee814
+0x1d0f0bdd4 0x1c163fb18
+0x1d0f0bde8 0x1c15ef524
+0x1d0f0bdf0 0x1c163fb44
+0x1d0f0be04 0x1c007f6ec
+0x1d0f0be14 0x1c16410f0
+0x1d0f0be28 0x1c15f04a8
+0x1d0f0be90 0x1d0dabcd4
+0x1d0f0bec0 0x1c175d62c
+0x1d0f0bec8 0x1c1640f08
+0x1d0f0bed8 0x1c007f6ec
+0x1d0f0bee4 0x1d0dc4c10
+/tmp/sloplang-composer/glass-material.asm
+0x1d121d4e0 type metadata accessor for UIKit._Glass
+0x1d121d518 type metadata accessor for UIKit._Glass._GlassVariant
+0x1d121d570 0x1c007f2dc
+0x1d121d574 _objc_msgSend$redColor
+0x1d121d57c 0x1c007f97c
+0x1d121d588 0x1d0e25610
+0x1d121d59c 0x1d121d7f8
+0x1d121d5e4 ___swift_project_value_buffer
+0x1d121d624 UIKit._Glass._GlassVariant.adaptive(Swift.Bool) -> UIKit._Glass._GlassVariant
+0x1d121d66c UIKit._Glass._GlassVariant.subvariant(Swift.String) -> UIKit._Glass._GlassVariant
+0x1d121d6d0 UIKit._Glass.init(_: UIKit._Glass._GlassVariant, smoothness: CoreGraphics.CGFloat) -> UIKit._Glass
+0x1d121d6f0 UIKit._Glass.tint(__C.UIColor) -> UIKit._Glass
+0x1d121d734 ___swift_allocate_boxed_opaque_existential_1
+0x1d121d758 0x1d121d76c
+0x1d121d768 UIKit._Glass.flexible(Swift.Bool) -> UIKit._Glass
+/tmp/sloplang-composer/glass-config.asm
+0x1d121d9d4 0x1d121e1bc
+0x1d121d9e4 0x1d121d9f0
+0x1d121d9ec 0x1d121d9f0
+0x1d121da1c ___swift_instantiateConcreteTypeFromMangledNameV2
+0x1d121da50 type metadata accessor for UIKit._Glass._GlassVariant
+0x1d121da60 ___swift_project_value_buffer
+0x1d121da9c type metadata accessor for ChatKit.CKGlassConfiguration
+0x1d121daa4 0x1c007f218
+0x1d121dabc 0x1d121e530
+0x1d121db30 0x1c00939e0
+0x1d121db3c 0x1d121e374
+0x1d121db6c 0x1c1631090
+0x1d121db70 0x1d121da4c
+/tmp/sloplang-composer/text-config.asm
+0x1d0b69dc8 0x1c0076194
+0x1d0b69dd4 _objc_msgSend$setShowsHorizontalScrollIndicator:
+0x1d0b69dd8 _CKFrameworkBundle
+0x1d0b69ddc 0x1c007fa34
+0x1d0b69dfc _objc_msgSend$localizedStringForKey:value:table:
+0x1d0b69e00 0x1c007fa34
+0x1d0b69e10 _objc_msgSend$setPlaceholderText:
+0x1d0b69e14 0x1c0077244
+0x1d0b69e18 0x1c00771b0
+0x1d0b69e24 _objc_msgSend$sharedBehaviors
+0x1d0b69e28 0x1c007fa34
+0x1d0b69e30 _objc_msgSend$balloonTextFont
+0x1d0b69e34 0x1c007fa34
+0x1d0b69e44 _objc_msgSend$setFont:
+0x1d0b69e48 0x1c0077244
+0x1d0b69e4c 0x1c00771b0
+0x1d0b69e58 _objc_msgSend$setSupportsBigEmojiTextStyles:
+0x1d0b69e64 _objc_msgSend$setBackgroundColor:
+0x1d0b69e6c _objc_msgSend$sharedBehaviors
+0x1d0b69e70 0x1c007fa34
+0x1d0b69e78 _objc_msgSend$theme
+0x1d0b69e7c 0x1c007fa34
+0x1d0b69e84 _objc_msgSend$entryFieldTextColor
+0x1d0b69e88 0x1c007fa34
+0x1d0b69e98 _objc_msgSend$setTextColor:
+0x1d0b69e9c 0x1c00772d8
+0x1d0b69ea0 0x1c0077244
+0x1d0b69ea4 0x1c00771b0
+0x1d0b69eac _objc_msgSend$sharedBehaviors
+0x1d0b69eb0 0x1c007fa34
+0x1d0b69eb8 _objc_msgSend$theme
+0x1d0b69ebc 0x1c007fa34
+0x1d0b69ec4 _objc_msgSend$keyboardAppearance
+0x1d0b69ed0 _objc_msgSend$setKeyboardAppearance:
+0x1d0b69ed4 0x1c0077244
+0x1d0b69ed8 0x1c00771b0
+0x1d0b69edc _CKIsRunningInMessagesNotificationExtension
+0x1d0b69f00 _objc_msgSend$setKeyboardType:
+0x1d0b69f0c _objc_msgSend$setOpaque:
+0x1d0b69f28 0x1c0076748
+0x1d0b69f48 0x1c007f1f0
+0x1d0b69f5c _objc_msgSend$initUsingTextLayoutManagerWithFrame:
+0x1d0b69f68 _objc_msgSend$setShowsHorizontalScrollIndicator:
+0x1d0b69f6c _CKFrameworkBundle
+0x1d0b69f70 0x1c007fa34
+/tmp/sloplang-composer/placeholder.asm
+0x1d0c7abdc 0x1c00939e0
+0x1d0c7abe0 _CKIsRunningInMacCatalyst
+0x1d0c7abec _objc_msgSend$bounds
+0x1d0c7abf4 _objc_msgSend$placeHolderWidth
+0x1d0c7ac00 _objc_msgSend$_placeholderLabel
+0x1d0c7ac04 0x1c007fa34
+0x1d0c7ac10 _objc_msgSend$bounds
+0x1d0c7ac20 _objc_msgSend$sizeThatFits:
+0x1d0c7ac28 0x1c007711c
+0x1d0c7ac30 _objc_msgSend$textContainer
+0x1d0c7ac34 0x1c007fa34
+0x1d0c7ac3c _objc_msgSend$lineFragmentPadding
+0x1d0c7ac44 0x1c007711c
+0x1d0c7ac4c _objc_msgSend$effectiveUserInterfaceLayoutDirection
+0x1d0c7ac58 _objc_msgSend$textContainerInset
+0x1d0c7ac70 _objc_msgSend$sharedBehaviors
+0x1d0c7ac74 0x1c007fa34
+0x1d0c7ac7c _objc_msgSend$audioButtonSize
+0x1d0c7ac84 0x1c007711c
+0x1d0c7ac94 _objc_msgSend$_placeholderLabel
+0x1d0c7ac98 0x1c007fa34
+0x1d0c7acb0 _objc_msgSend$setFrame:
+0x1d0c7acb4 0x1c0077088
+0x1d0c7ad00 _CKFloatApproximatelyEqualToFloatWithTolerance
+0x1d0c7ad2c _objc_msgSend$setNeedsLayout
+/tmp/sloplang-composer/plus-config.asm
+0x1d1272288 0x1c007f2dc
+0x1d127229c _objc_msgSend$configurationWithPointSize:weight:scale:
+0x1d12722a4 0x1c007f97c
+0x1d12722b0 0x1d11fa8dc
+0x1d12722b4 0x1d12722bc
+0x1d12722b8 0x1d1272144
+0x1d12722c8 _objc_msgSend$configurationWithHierarchicalColor:
+0x1d12722d0 0x1c007f97c
+0x1d12722d8 0x1c0077244
+0x1d12722e4 _objc_msgSend$configurationByApplyingConfiguration:
+0x1d12722ec 0x1c007f97c
+0x1d12722f0 0x1c007611c
+0x1d1272304 0x1c0df820c
+0x1d1272314 0x1c007f2dc
+0x1d1272320 _objc_msgSend$systemImageNamed:withConfiguration:
+0x1d1272328 0x1c007f97c
+0x1d1272330 0x1c00771b0
+0x1d1272334 0x1c00772d8
+0x1d1272340 0x1c007f218
+/tmp/sloplang-composer/send-config.asm
+0x1d0e89b64 type metadata accessor for (extension in UIKit):__C.UIButton.Configuration.CornerStyle
+0x1d0e89b8c static (extension in UIKit):__C.UIButton.Configuration.filled() -> (extension in UIKit):__C.UIButton.Configuration
+0x1d0e89b98 0x1c007f2dc
+0x1d0e89ba8 _objc_msgSend$defaultFontForTextStyle:
+0x1d0e89bb0 0x1c007f97c
+0x1d0e89bbc _objc_msgSend$pointSize
+0x1d0e89bc4 0x1c0077244
+0x1d0e89bd0 0x1c007f2dc
+0x1d0e89be0 _objc_msgSend$configurationWithPointSize:weight:scale:
+0x1d0e89be8 0x1c007f97c
+0x1d0e89bec 0x1c007611c
+0x1d0e89c08 0x1c0df820c
+0x1d0e89c18 0x1c007f2dc
+0x1d0e89c24 _objc_msgSend$systemImageNamed:withConfiguration:
+0x1d0e89c2c 0x1c007f97c
+0x1d0e89c34 0x1c0077244
+0x1d0e89c38 0x1c00772d8
+0x1d0e89c3c 0x1c0076608
+0x1d0e89c48 (extension in UIKit):__C.UIButton.Configuration.image.setter : __C.UIImage?
+0x1d0e89c6c (extension in UIKit):__C.UIButton.Configuration.cornerStyle.setter : (extension in UIKit):__C.UIButton.Configuration.CornerStyle
+0x1d0e89c78 0x1c007f2dc
+0x1d0e89c80 _objc_msgSend$whiteColor
+0x1d0e89c88 0x1c007f97c
+0x1d0e89c8c (extension in UIKit):__C.UIButton.Configuration.baseForegroundColor.setter : __C.UIColor?
+0x1d0e89c94 _objc_msgSend$blueColor
+0x1d0e89c9c 0x1c007f97c
+0x1d0e89ca0 (extension in UIKit):__C.UIButton.Configuration.baseBackgroundColor.setter : __C.UIColor?
+0x1d0e89ca4 0x1c00772d8
+0x1d0e89ca8 0x1c0077244
+0x1d0e89cf4 0x1c007f218
+/tmp/sloplang-composer/send.asm
+0x1d0e89d54 ___swift_instantiateConcreteTypeFromMangledNameV2
+0x1d0e89d90 type metadata accessor for ChatKit.GlassSendButton
+0x1d0e89dc0 0x1c00939e0
+0x1d0e89dc8 0x1c007f97c
+0x1d0e89dd4 0x1d0e89b40
+0x1d0e89ddc type metadata accessor for (extension in UIKit):__C.UIButton.Configuration
+0x1d0e89e00 (extension in UIKit):__C.UIButton.configuration.setter : (extension in UIKit):__C.UIButton.Configuration?
+0x1d0e89e14 0x1c15ed384
+0x1d0e89e24 0x1c1640c48
+0x1d0e89e64 0x25a66f87c
+0x1d0e89e70 0x1c15ef138
+0x1d0e89e7c _objc_msgSend$setConfigurationUpdateHandler:
+0x1d0e89e84 0x25a66fa1c
+0x1d0e89e88 0x1c007711c
+/tmp/sloplang-composer/plus.asm
+0x1d12723f0 type metadata accessor for (extension in UIKit):__C.UIButton.Configuration.CornerStyle
+0x1d1272424 ___swift_instantiateConcreteTypeFromMangledNameV2
+0x1d1272454 type metadata accessor for ChatKit.CKGlassSendMenuButton
+0x1d1272478 0x1c00939e0
+0x1d1272480 0x1c007f97c
+0x1d1272484 0x1c007611c
+0x1d127248c _objc_msgSend$ck_applyGlassBackground
+0x1d12724cc 0x25a66f87c
+0x1d12724dc _objc_msgSend$setConfigurationUpdateHandler:
+0x1d12724e4 0x25a66fa1c
+0x1d12724ec static (extension in UIKit):__C.UIButton.Configuration.plain() -> (extension in UIKit):__C.UIButton.Configuration
+0x1d12724f8 0x1c007f2dc
+0x1d12724fc _objc_msgSend$clearColor
+0x1d1272504 0x1c007f97c
+0x1d1272514 (extension in UIKit):__C.UIButton.Configuration.background.modify : UIKit.UIBackgroundConfiguration
+0x1d1272524 UIKit.UIBackgroundConfiguration.backgroundColor.setter : __C.UIColor?
+0x1d1272558 (extension in UIKit):__C.UIButton.Configuration.cornerStyle.setter : (extension in UIKit):__C.UIButton.Configuration.CornerStyle
+0x1d1272564 0x1d1272268
+0x1d127256c (extension in UIKit):__C.UIButton.Configuration.image.setter : __C.UIImage?
+0x1d1272574 type metadata accessor for (extension in UIKit):__C.UIButton.Configuration
+0x1d127259c (extension in UIKit):__C.UIButton.configuration.setter : (extension in UIKit):__C.UIButton.Configuration?
+0x1d12725a0 0x1c0077088
+0x1d12725bc 0x1c007f218
+0x1d12725c4 _objc_msgSend$initWithType:
+0x1d12725d0 0x1c0fe1bd4
+0x1d12725ec _objc_msgSend$setValue:forKey:
+0x1d12725f0 0x1c0077244
+0x1d12725f8 _objc_msgSend$layer
+0x1d1272600 0x1c007f97c
+0x1d1272618 ___swift_instantiateConcreteTypeFromMangledNameV2
+0x1d1272624 0x1c15ed384
+0x1d1272648 0x1d0d8ddc4
+0x1d1272654 0x1c0076554

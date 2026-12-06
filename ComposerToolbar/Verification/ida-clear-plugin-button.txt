@@ -1,0 +1,1276 @@
+=== 0x1d0a680d8 -[CKUIBehavior clearPluginButtonSize] ===
+double __fastcall -[CKUIBehavior clearPluginButtonSize](__int64 a1, __int64 a2)
+{
+  if ( clearPluginButtonSize.once != -1 )
+    -[CKUIBehavior clearPluginButtonSize].cold.1(a1, a2);
+  return *(double *)&clearPluginButtonSize.sBehavior.0;
+}
+
+=== 0x1d0a68110 ___37-[CKUIBehavior clearPluginButtonSize]_block_invoke ===
+void __37-[CKUIBehavior clearPluginButtonSize]_block_invoke()
+{
+  clearPluginButtonSize.sBehavior.0 = 0x4038000000000000LL;
+  clearPluginButtonSize.sBehavior.1 = 0x4038000000000000LL;
+}
+
+=== 0x1d12377e8 j__$sSo21CKMaterialCloseButtonC7ChatKitE5closeAByFZ ===
+// attributes: thunk
+void *__swiftcall j__$sSo21CKMaterialCloseButtonC7ChatKitE5closeAByFZ(void *__swiftself self)
+{
+  return `static CKMaterialCloseButton.close()`(self);
+}
+
+=== 0x1d12377ec sub_1D12377EC ===
+void *__swiftcall sub_1D12377EC(void *__swiftself self)
+{
+  return objc_autoreleaseReturnValue(`static CKMaterialCloseButton.close()`(self));
+}
+
+=== 0x1d1237800 sub_1D1237800 ===
+id __fastcall sub_1D1237800(void *a1)
+{
+  id v1; // x20
+  void *v2; // x19
+
+  v1 = objc_retain(a1);
+  v2 = (void *)sub_1D1237830();
+  objc_release(v1);
+  return objc_autoreleaseReturnValue(v2);
+}
+
+=== 0x1d1237830 sub_1D1237830 ===
+id __swiftcall sub_1D1237830(void *__swiftself self)
+{
+  __int64 v1; // x19
+  void *v2; // x8
+  id v3; // x19
+  void *v4; // x0
+  void *v5; // x21
+
+  v1 = qword_22EADC460;
+  v2 = *(void **)(self + qword_22EADC460);
+  if ( v2 != nullptr )
+  {
+    v3 = *(id *)(self + qword_22EADC460);
+  }
+  else
+  {
+    v4 = (void *)sub_1D12378C4(self);
+    v5 = *(void **)(self + v1);
+    *(_QWORD *)(self + v1) = v4;
+    v3 = objc_retain(v4);
+    objc_release(v5);
+    v2 = nullptr;
+  }
+  objc_retain(v2);
+  return v3;
+}
+
+=== 0x1d1237890 sub_1D1237890 ===
+void __fastcall sub_1D1237890(__int64 a1, __int64 a2, void *a3)
+{
+  id v3; // [xsp+8h] [xbp-8h]
+
+  v3 = *(id *)(a1 + qword_22EADC460);
+  *(_QWORD *)(a1 + qword_22EADC460) = a3;
+  objc_retain(a3);
+  objc_release(v3);
+}
+
+=== 0x1d12378c4 sub_1D12378C4 ===
+char *__swiftcall sub_1D12378C4(void *a1)
+{
+  Swift::Metadata *value; // kr00_8
+  char *v3; // x19
+  void *v4; // x20
+  void *v5; // x21
+  id v6; // x22
+
+  value = `type metadata accessor for CKUnborderedBackdropMaterialView`(MetadataRequest_Complete).value;
+  v3 = (char *)objc_msgSend(objc_allocWithZone((Class)swift_getObjCClassFromMetadata(value)), "init");
+  v4 = objc_retainAutoreleasedReturnValue(objc_msgSend(a1, "materialColor"));
+  v5 = *(void **)&v3[qword_22EADC4C0];
+  *(_QWORD *)&v3[qword_22EADC4C0] = v4;
+  sub_1D0D8DDC4(0, &qword_22EAC0890, 0x221A98CC8uLL);
+  v6 = objc_retain(v4);
+  if ( (sub_1D158908C() & 1) == 0 )
+    sub_1D1239EC0();
+  objc_release(v6);
+  objc_release(v5);
+  return v3;
+}
+
+=== 0x1d1237978 sub_1D1237978 ===
+id __fastcall sub_1D1237978(__int64 a1)
+{
+  return objc_retainAutoreleaseReturnValue(*(id *)(a1 + qword_22EADC468));
+}
+
+=== 0x1d1237988 sub_1D1237988 ===
+id __fastcall sub_1D1237988(__int64 a1)
+{
+  return objc_retainAutoreleaseReturnValue(*(id *)(a1 + qword_22EADC470));
+}
+
+=== 0x1d1237998 sub_1D1237998 ===
+id __swiftcall sub_1D1237998(__int64 a1)
+{
+  __int64 v2; // x20
+  _BYTE buffer[24]; // [xsp+8h] [xbp-28h] BYREF
+
+  v2 = `direct field offset for CKMaterialCloseButton.symbolImage`;
+  swift_beginAccess((void *)(a1 + `direct field offset for CKMaterialCloseButton.symbolImage`), buffer, Read, nullptr);
+  return objc_retainAutoreleaseReturnValue(*(id *)(a1 + v2));
+}
+
+=== 0x1d12379e0 _$sSo21CKMaterialCloseButtonC7ChatKitE11symbolImageSo7UIImageCSgvg ===
+void *__swiftcall CKMaterialCloseButton.symbolImage.getter(void *__swiftself self)
+{
+  __int64 v1; // x19
+  void *v2; // x19
+  _BYTE buffer[24]; // [xsp+8h] [xbp-28h] BYREF
+
+  v1 = `direct field offset for CKMaterialCloseButton.symbolImage`;
+  swift_beginAccess((void *)(self + `direct field offset for CKMaterialCloseButton.symbolImage`), buffer, Read, nullptr);
+  v2 = *(void **)(self + v1);
+  objc_retain(v2);
+  return v2;
+}
+
+=== 0x1d1237a28 sub_1D1237A28 ===
+void __swiftcall sub_1D1237A28(char *a1, __int64 a2, void *a3)
+{
+  __int64 v5; // x22
+  void *v6; // x21
+  id v7; // x19
+  char *v8; // x20
+  char buffer[24]; // [xsp+8h] [xbp-38h] BYREF
+
+  v5 = `direct field offset for CKMaterialCloseButton.symbolImage`;
+  swift_beginAccess(&a1[`direct field offset for CKMaterialCloseButton.symbolImage`], buffer, Modify, nullptr);
+  v6 = *(void **)&a1[v5];
+  *(_QWORD *)&a1[v5] = a3;
+  v7 = objc_retain(objc_retain(a3));
+  v8 = objc_retain(a1);
+  sub_1D1237B0C(v6);
+  objc_release(v7);
+  objc_release(v8);
+  objc_release(v6);
+}
+
+=== 0x1d1237aa4 _$sSo21CKMaterialCloseButtonC7ChatKitE11symbolImageSo7UIImageCSgvs ===
+void __swiftcall CKMaterialCloseButton.symbolImage.setter(void *__swiftself self, void *a2)
+{
+  __int64 v3; // x22
+  void *v4; // x21
+  id v5; // x19
+  _BYTE buffer[24]; // [xsp+8h] [xbp-38h] BYREF
+
+  v3 = `direct field offset for CKMaterialCloseButton.symbolImage`;
+  swift_beginAccess(
+    (void *)(self + `direct field offset for CKMaterialCloseButton.symbolImage`),
+    buffer,
+    Modify,
+    nullptr);
+  v4 = *(void **)(self + v3);
+  *(_QWORD *)(self + v3) = a2;
+  v5 = objc_retain(a2);
+  sub_1D1237B0C(v4);
+  objc_release(v5);
+  objc_release(v4);
+}
+
+=== 0x1d1237b0c sub_1D1237B0C ===
+void __swiftcall sub_1D1237B0C(void *__swiftself self, __int64 a2)
+{
+  __int64 v4; // x23
+  void *v5; // x22
+  id v6; // x22
+  char v7; // w20
+  void *v8; // x20
+  void *v9; // x0
+  void *v10; // x21
+  void *v11; // x20
+  void *v12; // x21
+  _BYTE buffer[24]; // [xsp+8h] [xbp-48h] BYREF
+
+  v4 = `direct field offset for CKMaterialCloseButton.symbolImage`;
+  swift_beginAccess(&self[`direct field offset for CKMaterialCloseButton.symbolImage`], buffer, Read, nullptr);
+  v5 = *(void **)&self[v4];
+  if ( v5 != nullptr )
+  {
+    if ( a2 != 0 )
+    {
+      sub_1D0D8DDC4(0, &qword_22EAB9CB0, 0x221A98F10uLL);
+      v6 = objc_retain(v5);
+      v7 = sub_1D158908C();
+      objc_release(v6);
+      if ( (v7 & 1) != 0 )
+        return;
+    }
+  }
+  else if ( a2 == 0 )
+  {
+    return;
+  }
+  v8 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "buttonImageView"));
+  v9 = *(void **)&self[v4];
+  if ( v9 != nullptr )
+    v10 = objc_retainAutoreleasedReturnValue(objc_msgSend(v9, "imageWithRenderingMode:", 2));
+  else
+    v10 = nullptr;
+  objc_msgSend(v8, "setImage:", v10);
+  objc_release(v8);
+  objc_release(v10);
+  v11 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "buttonImageView"));
+  v12 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "symbolColor"));
+  objc_msgSend(v11, "setTintColor:", v12);
+  objc_release(v11);
+  objc_release(v12);
+  objc_msgSend(self, "setNeedsLayout");
+}
+
+=== 0x1d1237c40 sub_1D1237C40 ===
+id __swiftcall sub_1D1237C40(__int64 a1)
+{
+  __int64 v2; // x20
+  _BYTE buffer[24]; // [xsp+8h] [xbp-28h] BYREF
+
+  v2 = `direct field offset for CKMaterialCloseButton.symbolColor`;
+  swift_beginAccess((void *)(a1 + `direct field offset for CKMaterialCloseButton.symbolColor`), buffer, Read, nullptr);
+  return objc_retainAutoreleaseReturnValue(*(id *)(a1 + v2));
+}
+
+=== 0x1d1237c88 _$sSo21CKMaterialCloseButtonC7ChatKitE11symbolColorSo7UIColorCvg ===
+id __swiftcall CKMaterialCloseButton.symbolColor.getter(void *__swiftself self)
+{
+  __int64 v1; // x19
+  _BYTE buffer[24]; // [xsp+8h] [xbp-28h] BYREF
+
+  v1 = `direct field offset for CKMaterialCloseButton.symbolColor`;
+  swift_beginAccess((void *)(self + `direct field offset for CKMaterialCloseButton.symbolColor`), buffer, Read, nullptr);
+  return objc_retain(*(id *)(self + v1));
+}
+
+=== 0x1d1237cc8 sub_1D1237CC8 ===
+void __fastcall sub_1D1237CC8(void *a1, __int64 a2, void *a3)
+{
+  id v4; // x20
+  id v5; // [xsp+8h] [xbp-18h]
+
+  v5 = objc_retain(a3);
+  v4 = objc_retain(a1);
+  sub_1D1239880(v5);
+  objc_release(v4);
+  objc_release(v5);
+}
+
+=== 0x1d1237d0c _$sSo21CKMaterialCloseButtonC7ChatKitE11symbolColorSo7UIColorCvs ===
+void __swiftcall CKMaterialCloseButton.symbolColor.setter(void *a1)
+{
+  sub_1D1239880(a1);
+  objc_release(a1);
+}
+
+=== 0x1d1237d30 sub_1D1237D30 ===
+double __swiftcall sub_1D1237D30(__int64 a1)
+{
+  __int64 v2; // x20
+  _BYTE buffer[24]; // [xsp+8h] [xbp-28h] BYREF
+
+  v2 = `direct field offset for CKMaterialCloseButton.cornerRadius`;
+  swift_beginAccess((void *)(a1 + `direct field offset for CKMaterialCloseButton.cornerRadius`), buffer, Read, nullptr);
+  return *(double *)(a1 + v2);
+}
+
+=== 0x1d1237d74 _$sSo21CKMaterialCloseButtonC7ChatKitE12cornerRadius12CoreGraphics7CGFloatVvg ===
+double __swiftcall CKMaterialCloseButton.cornerRadius.getter(void *__swiftself self)
+{
+  __int64 v1; // x19
+  _BYTE buffer[24]; // [xsp+8h] [xbp-28h] BYREF
+
+  v1 = `direct field offset for CKMaterialCloseButton.cornerRadius`;
+  swift_beginAccess(
+    (void *)(self + `direct field offset for CKMaterialCloseButton.cornerRadius`),
+    buffer,
+    Read,
+    nullptr);
+  return *(double *)(self + v1);
+}
+
+=== 0x1d1237db4 sub_1D1237DB4 ===
+void __fastcall sub_1D1237DB4(void *a1)
+{
+  __n128 *v1; // [xsp+8h] [xbp-28h]
+
+  v1 = objc_retain(a1);
+  ((void (__swiftcall *)(__n128 *__struct_ptr))CKMaterialCloseButton.cornerRadius.setter)(v1);
+  objc_release(v1);
+}
+
+=== 0x1d1237df8 _$sSo21CKMaterialCloseButtonC7ChatKitE12cornerRadius12CoreGraphics7CGFloatVvs ===
+void __swiftcall CKMaterialCloseButton.cornerRadius.setter(void *__swiftself self, double a2)
+{
+  __int64 v3; // x22
+  double v4; // d0
+  void *v5; // x19
+  void *v6; // x21
+  void *v7; // x19
+  double v8; // d0
+  double v9; // d8
+  void *v10; // x0
+  void *v11; // x19
+  double v12; // d0
+  double v13; // d8
+  void *v14; // x19
+  void *v15; // x21
+  _BYTE buffer[24]; // [xsp+8h] [xbp-48h] BYREF
+
+  v3 = `direct field offset for CKMaterialCloseButton.cornerRadius`;
+  swift_beginAccess(&self[`direct field offset for CKMaterialCloseButton.cornerRadius`], buffer, Modify, nullptr);
+  v4 = *(double *)&self[v3];
+  *(double *)&self[v3] = a2;
+  if ( a2 != v4 )
+  {
+    v5 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "vibrancyBorderView"));
+    v6 = objc_retainAutoreleasedReturnValue(objc_msgSend(v5, "layer"));
+    objc_release(v5);
+    objc_msgSend(v6, "setCornerRadius:", *(double *)&self[v3]);
+    objc_release(v6);
+    v7 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "traitCollection"));
+    objc_msgSend(v7, "displayScale");
+    v9 = v8;
+    objc_release(v7);
+    v10 = objc_retainAutoreleasedReturnValue(objc_msgSend((id)objc_opt_self(&OBJC_CLASS_$_CKUIBehavior), "sharedBehaviors"));
+    if ( v10 == nullptr )
+      __break(1u);
+    v11 = v10;
+    objc_msgSend(v10, "balloonOutlineWidthForScreenScale:", v9);
+    v13 = v12;
+    objc_release(v11);
+    v14 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "materialBackgroundView"));
+    v15 = objc_retainAutoreleasedReturnValue(objc_msgSend(v14, "layer"));
+    objc_release(v14);
+    objc_msgSend(v15, "setCornerRadius:", *(double *)&self[v3] - v13);
+    objc_release(v15);
+    objc_msgSend(self, "setNeedsLayout");
+  }
+}
+
+=== 0x1d1237f28 sub_1D1237F28 ===
+id __swiftcall sub_1D1237F28(__int64 a1)
+{
+  __int64 v2; // x20
+  _BYTE buffer[24]; // [xsp+8h] [xbp-28h] BYREF
+
+  v2 = `direct field offset for CKMaterialCloseButton.materialColor`;
+  swift_beginAccess((void *)(a1 + `direct field offset for CKMaterialCloseButton.materialColor`), buffer, Read, nullptr);
+  return objc_retainAutoreleaseReturnValue(*(id *)(a1 + v2));
+}
+
+=== 0x1d1237f70 _$sSo21CKMaterialCloseButtonC7ChatKitE13materialColorSo7UIColorCvg ===
+id __swiftcall CKMaterialCloseButton.materialColor.getter(void *__swiftself self)
+{
+  __int64 v1; // x19
+  _BYTE buffer[24]; // [xsp+8h] [xbp-28h] BYREF
+
+  v1 = `direct field offset for CKMaterialCloseButton.materialColor`;
+  swift_beginAccess(
+    (void *)(self + `direct field offset for CKMaterialCloseButton.materialColor`),
+    buffer,
+    Read,
+    nullptr);
+  return objc_retain(*(id *)(self + v1));
+}
+
+=== 0x1d1237fb0 sub_1D1237FB0 ===
+void __swiftcall sub_1D1237FB0(char *a1, __int64 a2, void *a3)
+{
+  __int64 v5; // x22
+  void *v6; // x21
+  id v7; // x19
+  char *v8; // x20
+  char buffer[24]; // [xsp+8h] [xbp-38h] BYREF
+
+  v5 = `direct field offset for CKMaterialCloseButton.materialColor`;
+  swift_beginAccess(&a1[`direct field offset for CKMaterialCloseButton.materialColor`], buffer, Modify, nullptr);
+  v6 = *(void **)&a1[v5];
+  *(_QWORD *)&a1[v5] = a3;
+  v7 = objc_retain(objc_retain(a3));
+  v8 = objc_retain(a1);
+  sub_1D1238094(v6);
+  objc_release(v7);
+  objc_release(v6);
+  objc_release(v8);
+}
+
+=== 0x1d123802c _$sSo21CKMaterialCloseButtonC7ChatKitE13materialColorSo7UIColorCvs ===
+void __swiftcall CKMaterialCloseButton.materialColor.setter(void *__swiftself self, void *a2)
+{
+  __int64 v3; // x22
+  void *v4; // x21
+  id v5; // x19
+  _BYTE buffer[24]; // [xsp+8h] [xbp-38h] BYREF
+
+  v3 = `direct field offset for CKMaterialCloseButton.materialColor`;
+  swift_beginAccess(
+    (void *)(self + `direct field offset for CKMaterialCloseButton.materialColor`),
+    buffer,
+    Modify,
+    nullptr);
+  v4 = *(void **)(self + v3);
+  *(_QWORD *)(self + v3) = a2;
+  v5 = objc_retain(a2);
+  sub_1D1238094(v4);
+  objc_release(v5);
+  objc_release(v4);
+}
+
+=== 0x1d1238094 sub_1D1238094 ===
+void __swiftcall sub_1D1238094(void *__swiftself self)
+{
+  __int64 v2; // x23
+  id v3; // x22
+  char v4; // w20
+  char *v5; // x21
+  void *v6; // x22
+  void *v7; // x19
+  id v8; // x22
+  _BYTE buffer[24]; // [xsp+8h] [xbp-48h] BYREF
+
+  sub_1D0D8DDC4(0, &qword_22EADD2F0, 0x221ABBDD8uLL);
+  v2 = `direct field offset for CKMaterialCloseButton.materialColor`;
+  swift_beginAccess(&self[`direct field offset for CKMaterialCloseButton.materialColor`], buffer, Read, nullptr);
+  v3 = objc_retain(*(id *)&self[v2]);
+  v4 = sub_1D158908C();
+  objc_release(v3);
+  if ( (v4 & 1) == 0 )
+  {
+    v5 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "materialBackgroundView"));
+    v6 = *(void **)&self[v2];
+    v7 = *(void **)&v5[qword_22EADC4C0];
+    *(_QWORD *)&v5[qword_22EADC4C0] = v6;
+    sub_1D0D8DDC4(0, &qword_22EAC0890, 0x221A98CC8uLL);
+    v8 = objc_retain(objc_retain(v6));
+    if ( (sub_1D158908C() & 1) == 0 )
+      sub_1D1239EC0();
+    objc_release(v8);
+    objc_release(v7);
+    objc_release(v5);
+  }
+}
+
+=== 0x1d123819c sub_1D123819C ===
+double __swiftcall sub_1D123819C(__int64 a1)
+{
+  __int64 v2; // x20
+  _BYTE buffer[24]; // [xsp+8h] [xbp-28h] BYREF
+
+  v2 = `direct field offset for CKMaterialCloseButton.padding`;
+  swift_beginAccess((void *)(a1 + `direct field offset for CKMaterialCloseButton.padding`), buffer, Read, nullptr);
+  return *(double *)(a1 + v2);
+}
+
+=== 0x1d12381e0 _$sSo21CKMaterialCloseButtonC7ChatKitE7padding12CoreGraphics7CGFloatVvg ===
+double __swiftcall CKMaterialCloseButton.padding.getter(void *__swiftself self)
+{
+  __int64 v1; // x19
+  _BYTE buffer[24]; // [xsp+8h] [xbp-28h] BYREF
+
+  v1 = `direct field offset for CKMaterialCloseButton.padding`;
+  swift_beginAccess((void *)(self + `direct field offset for CKMaterialCloseButton.padding`), buffer, Read, nullptr);
+  return *(double *)(self + v1);
+}
+
+=== 0x1d1238220 sub_1D1238220 ===
+void __swiftcall sub_1D1238220(char *a1, double a2)
+{
+  __int64 v4; // x20
+  double v5; // d0
+  _BYTE buffer[24]; // [xsp+8h] [xbp-38h] BYREF
+
+  v4 = `direct field offset for CKMaterialCloseButton.padding`;
+  swift_beginAccess(&a1[`direct field offset for CKMaterialCloseButton.padding`], buffer, Modify, nullptr);
+  v5 = *(double *)&a1[v4];
+  *(double *)&a1[v4] = a2;
+  if ( a2 != v5 )
+    objc_msgSend(a1, "setNeedsLayout");
+}
+
+=== 0x1d1238284 _$sSo21CKMaterialCloseButtonC7ChatKitE7padding12CoreGraphics7CGFloatVvs ===
+void __swiftcall CKMaterialCloseButton.padding.setter(void *__swiftself self, double a2)
+{
+  __int64 v3; // x19
+  double v4; // d0
+  _BYTE buffer[24]; // [xsp+8h] [xbp-38h] BYREF
+
+  v3 = `direct field offset for CKMaterialCloseButton.padding`;
+  swift_beginAccess(&self[`direct field offset for CKMaterialCloseButton.padding`], buffer, Modify, nullptr);
+  v4 = *(double *)&self[v3];
+  *(double *)&self[v3] = a2;
+  if ( a2 != v4 )
+    objc_msgSend(self, "setNeedsLayout");
+}
+
+=== 0x1d12382e4 sub_1D12382E4 ===
+id __fastcall sub_1D12382E4(void *a1)
+{
+  objc_super v2; // [xsp+0h] [xbp-10h] BYREF
+
+  v2.receiver = a1;
+  v2.super_class = (Class)&OBJC_CLASS_$_CKMaterialCloseButton;
+  return objc_autoreleaseReturnValue(objc_retainAutoreleasedReturnValue(objc_msgSendSuper2(&v2, (SEL)0x238035CEALL)));
+}
+
+=== 0x1d1238320 _$sSo21CKMaterialCloseButtonC7ChatKitE15__configurationSo21UIButtonConfigurationCSgvg ===
+id __swiftcall CKMaterialCloseButton.__configuration.getter()
+{
+  objc_super v1; // [xsp+0h] [xbp-10h] BYREF
+
+  v1.super_class = (Class)&OBJC_CLASS_$_CKMaterialCloseButton;
+  return objc_retainAutoreleasedReturnValue(objc_msgSendSuper2(&v1, (SEL)0x238035CEALL));
+}
+
+=== 0x1d1238358 sub_1D1238358 ===
+void __fastcall sub_1D1238358(void *a1, __int64 a2, void *a3)
+{
+  id v4; // x21
+  id v5; // x19
+  id v6; // x0
+  objc_super v7; // [xsp+0h] [xbp-30h] BYREF
+
+  v7.receiver = a1;
+  v7.super_class = (Class)&OBJC_CLASS_$_CKMaterialCloseButton;
+  v4 = objc_retain(a3);
+  v5 = objc_retain(a1);
+  v6 = objc_msgSendSuper2(&v7, (SEL)0x2381FECE8LL, v4);
+  sub_1D1238414(v6);
+  objc_release(v4);
+  objc_release(v5);
+}
+
+=== 0x1d12383c8 _$sSo21CKMaterialCloseButtonC7ChatKitE15__configurationSo21UIButtonConfigurationCSgvs ===
+void __swiftcall CKMaterialCloseButton.__configuration.setter(void *a1)
+{
+  id v2; // x0
+  objc_super v3; // [xsp+0h] [xbp-20h] BYREF
+
+  v3.super_class = (Class)&OBJC_CLASS_$_CKMaterialCloseButton;
+  v2 = objc_msgSendSuper2(&v3, (SEL)0x2381FECE8LL, a1);
+  sub_1D1238414(v2);
+  objc_release(a1);
+}
+
+=== 0x1d1238414 sub_1D1238414 ===
+void *__swiftcall sub_1D1238414(void *__swiftself self)
+{
+  __int64 v2; // x22
+  __int64 v3; // x28
+  char *v4; // x23
+  Swift::Metadata *v5; // x27
+  char *v6; // x21
+  _QWORD *v7; // x26
+  __int64 kind_low; // x27
+  unsigned int (__fastcall *v9)(char *, __int64, __int64); // x24
+  void *v10; // x20
+  void *v11; // x20
+  void *v12; // x20
+  char *v13; // x20
+  __int64 v14; // x0
+  __int64 v15; // x0
+  char *v16; // x27
+  void (__fastcall *v17)(char *, __int64); // x24
+  void *v18; // x20
+  void *v19; // x20
+  __int64 v21; // [xsp+0h] [xbp-60h] BYREF
+  char *v22; // [xsp+8h] [xbp-58h]
+
+  v2 = sub_1D1589230(0);
+  v3 = *(_QWORD *)(v2 - 8);
+  v4 = (char *)&v21 - ((*(_QWORD *)(v3 + 64) + 15LL) & 0xFFFFFFFFFFFFFFF0LL);
+  v22 = v4;
+  v5 = __swift_instantiateConcreteTypeFromMangledNameV2(&qword_22EADC478, &unk_1D134BC60);
+  v6 = (char *)&v21 - ((*(_QWORD *)(v5[-1].kind + 64) + 15LL) & 0xFFFFFFFFFFFFFFF0LL);
+  v7 = (__int64 *)((char *)&v21
+                 - ((*(_QWORD *)(__swift_instantiateConcreteTypeFromMangledNameV2(
+                                   (void **)&unk_22EABF4E0,
+                                   &unk_1D131F780)[-1].kind
+                               + 64)
+                   + 15LL)
+                  & 0xFFFFFFFFFFFFFFF0LL));
+  sub_1D1589248(v7);
+  (*(void (__fastcall **)(_QWORD *, __int64, __int64, __int64))(v3 + 56))(v7, 1, 1, v2);
+  kind_low = SLODWORD(v5[6].kind);
+  sub_1D0E6FB24(v7, v6);
+  sub_1D0E6FB24(v7, &v6[kind_low]);
+  v9 = *(unsigned int (__fastcall **)(char *, __int64, __int64))(v3 + 48);
+  if ( v9(v6, 1, v2) == 1 )
+  {
+    sub_1D0D8BE44((int)v7, (void **)&unk_22EABF4E0, &unk_1D131F780);
+    sub_1D0D8BE44((int)v7, (void **)&unk_22EABF4E0, &unk_1D131F780);
+    if ( v9(&v6[kind_low], 1, v2) == 1 )
+    {
+      sub_1D0D8BE44((int)v6, (void **)&unk_22EABF4E0, &unk_1D131F780);
+LABEL_9:
+      v18 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "vibrancyBorderView"));
+      objc_msgSend(self, "addSubview:", v18);
+      objc_release(v18);
+      v19 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "materialBackgroundView"));
+      objc_msgSend(self, "addSubview:", v19);
+      objc_release(v19);
+      v12 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "buttonImageView"));
+      objc_msgSend(self, "addSubview:", v12);
+      goto LABEL_10;
+    }
+    goto LABEL_6;
+  }
+  if ( v9(&v6[kind_low], 1, v2) == 1 )
+  {
+    sub_1D0D8BE44((int)v7, (void **)&unk_22EABF4E0, &unk_1D131F780);
+    sub_1D0D8BE44((int)v7, (void **)&unk_22EABF4E0, &unk_1D131F780);
+LABEL_6:
+    sub_1D0D8BE44((int)v6, &qword_22EADC478, &unk_1D134BC60);
+    goto LABEL_7;
+  }
+  v13 = v22;
+  (*(void (**)(void))(v3 + 16))();
+  v14 = (*(__int64 (__fastcall **)(char *, char *, __int64))(v3 + 32))(v4, &v6[kind_low], v2);
+  v15 = sub_1D1239A74(v14);
+  v16 = v13;
+  LOBYTE(v13) = sub_1D1588450(v13, v4, v2, v15);
+  v17 = *(void (__fastcall **)(char *, __int64))(v3 + 8);
+  v17(v4, v2);
+  v17(v16, v2);
+  sub_1D0D8BE44((int)v7, (void **)&unk_22EABF4E0, &unk_1D131F780);
+  sub_1D0D8BE44((int)v7, (void **)&unk_22EABF4E0, &unk_1D131F780);
+  sub_1D0D8BE44((int)v6, (void **)&unk_22EABF4E0, &unk_1D131F780);
+  if ( ((unsigned __int8)v13 & 1) != 0 )
+    goto LABEL_9;
+LABEL_7:
+  v10 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "vibrancyBorderView"));
+  objc_msgSend(v10, "removeFromSuperview");
+  objc_release(v10);
+  v11 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "materialBackgroundView"));
+  objc_msgSend(v11, "removeFromSuperview");
+  objc_release(v11);
+  v12 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "buttonImageView"));
+  objc_msgSend(v12, "removeFromSuperview");
+LABEL_10:
+  objc_release(v12);
+  return objc_msgSend(self, "setNeedsLayout");
+}
+
+=== 0x1d1238794 _$sSo21CKMaterialCloseButtonC7ChatKitE5frameABSo6CGRectV_tcfC ===
+void *__swiftcall `CKMaterialCloseButton.init(frame:)`(void *__swiftself self, __C::CGRect frame)
+{
+  return objc_msgSend(
+           objc_allocWithZone((Class)swift_getObjCClassFromMetadata((const Swift::Metadata *)self)),
+           "initWithFrame:",
+           frame.origin.x,
+           frame.origin.y,
+           frame.size.width,
+           frame.size.height);
+}
+
+=== 0x1d12387e0 _$sSo21CKMaterialCloseButtonC7ChatKitE5frameABSo6CGRectV_tcfc ===
+char *__swiftcall `CKMaterialCloseButton.init(frame:)`(
+        void *__swiftself self,
+        double a2,
+        double a3,
+        double a4,
+        double a5)
+{
+  __int64 v9; // x19
+  Swift::Metadata *value; // kr00_8
+  __int64 v11; // x19
+  __int64 v12; // x19
+  void *v13; // x0
+  void *v14; // x19
+  void *v15; // x21
+  char *v16; // x19
+  __int64 v17; // x21
+  void *v18; // x20
+  void *v19; // x20
+  objc_super v21; // [xsp+0h] [xbp-60h] BYREF
+
+  *(_QWORD *)&self[qword_22EADC460] = 0;
+  v9 = qword_22EADC468;
+  value = `type metadata accessor for VibrancyBackgroundLayerView`(MetadataRequest_Complete).value;
+  *(_QWORD *)&self[v9] = objc_msgSend(objc_allocWithZone((Class)swift_getObjCClassFromMetadata(value)), "init");
+  v11 = qword_22EADC470;
+  *(_QWORD *)&self[v11] = objc_msgSend(objc_allocWithZone(MEMORY[0x221A98F38]), "init");
+  *(_QWORD *)&self[`direct field offset for CKMaterialCloseButton.symbolImage`] = 0;
+  v12 = `direct field offset for CKMaterialCloseButton.symbolColor`;
+  *(_QWORD *)&self[v12] = objc_retainAutoreleasedReturnValue(objc_msgSend((id)objc_opt_self(MEMORY[0x221A98CC8]), "whiteColor"));
+  *(_QWORD *)&self[`direct field offset for CKMaterialCloseButton.cornerRadius`] = 0;
+  v13 = objc_retainAutoreleasedReturnValue(objc_msgSend((id)objc_opt_self(&OBJC_CLASS_$_CKUIBehavior), "sharedBehaviors"));
+  if ( v13 == nullptr )
+    __break(1u);
+  v14 = v13;
+  v15 = objc_retainAutoreleasedReturnValue(objc_msgSend(v13, "materialButtonBackgroundMaterialColor"));
+  objc_release(v14);
+  if ( v15 == nullptr )
+    __break(1u);
+  *(_QWORD *)&self[`direct field offset for CKMaterialCloseButton.materialColor`] = v15;
+  *(_QWORD *)&self[`direct field offset for CKMaterialCloseButton.padding`] = 0;
+  v21.receiver = self;
+  v21.super_class = (Class)&OBJC_CLASS_$_CKMaterialCloseButton;
+  v16 = (char *)objc_msgSendSuper2(&v21, (SEL)0x23819C55FLL, a2, a3, a4, a5);
+  v17 = qword_22EADC468;
+  objc_msgSend(*(id *)&v16[qword_22EADC468], "setUserInteractionEnabled:", 0);
+  v18 = objc_retainAutoreleasedReturnValue(objc_msgSend(v16, "materialBackgroundView"));
+  objc_msgSend(v18, "setUserInteractionEnabled:", 0);
+  objc_release(v18);
+  objc_msgSend(v16, "addSubview:", *(_QWORD *)&v16[v17]);
+  v19 = objc_retainAutoreleasedReturnValue(objc_msgSend(v16, "materialBackgroundView"));
+  objc_msgSend(v16, "addSubview:", v19);
+  objc_release(v19);
+  objc_msgSend(v16, "addSubview:", *(_QWORD *)&v16[qword_22EADC470]);
+  return v16;
+}
+
+=== 0x1d12389b0 sub_1D12389B0 ===
+char *__fastcall sub_1D12389B0(void *a1, double a2, double a3, double a4, double a5)
+{
+  return `CKMaterialCloseButton.init(frame:)`(a1, a2, a3, a4, a5);
+}
+
+=== 0x1d12389d0 _$sSo21CKMaterialCloseButtonC7ChatKitE5coderABSgSo7NSCoderC_tcfC ===
+void *__swiftcall `CKMaterialCloseButton.init(coder:)`(void *__swiftself self, void *a2)
+{
+  void *v3; // x20
+
+  v3 = objc_msgSend(objc_allocWithZone((Class)swift_getObjCClassFromMetadata(self)), "initWithCoder:", a2);
+  objc_release(a2);
+  return v3;
+}
+
+=== 0x1d1238a0c j__$sSo21CKMaterialCloseButtonC7ChatKitE5coderABSgSo7NSCoderC_tcfc ===
+// attributes: thunk
+void __swiftcall __noreturn j__$sSo21CKMaterialCloseButtonC7ChatKitE5coderABSgSo7NSCoderC_tcfc()
+{
+  ((void (__swiftcall __noreturn *)())`CKMaterialCloseButton.init(coder:)`)();
+}
+
+=== 0x1d1238a10 sub_1D1238A10 ===
+void __fastcall __noreturn sub_1D1238A10(void *a1, __int64 a2, void *a3)
+{
+  objc_retain(a3);
+  `CKMaterialCloseButton.init(coder:)`(a1);
+}
+
+=== 0x1d1238a28 sub_1D1238A28 ===
+// positive sp value has been detected, the output may be wrong!
+void sub_1D1238A28()
+{
+  ;
+}
+
+=== 0x1d1238a34 _$sSo21CKMaterialCloseButtonC7ChatKitE14layoutSubviewsyyF ===
+Swift::Void __swiftcall CKMaterialCloseButton.layoutSubviews()(void *__swiftself self)
+{
+  __int64 v1; // x22
+  __int64 v2; // x28
+  char *v3; // x23
+  Swift::Metadata *v4; // x27
+  char *v5; // x21
+  _QWORD *v6; // x26
+  __int64 kind_low; // x27
+  unsigned int (__fastcall *v8)(char *, __int64, __int64); // x19
+  __int64 v9; // x0
+  __int64 v10; // x0
+  char v11; // w20
+  void (__fastcall *v12)(char *, __int64); // x19
+  id v13; // x19
+  void *v14; // x20
+  double v15; // d0
+  double v16; // d8
+  void *v17; // x0
+  void *v18; // x20
+  double v19; // d0
+  double v20; // d10
+  void *v21; // x20
+  double v22; // d2
+  double v23; // d3
+  double v24; // d0
+  double v25; // d8
+  double v26; // d1
+  double v27; // d9
+  double v28; // d0
+  CGFloat v29; // d11
+  double v30; // d0
+  CGFloat v31; // d12
+  void *v32; // x20
+  CGFloat v33; // d13
+  CGFloat v34; // d10
+  void *v35; // x20
+  CGFloat v36; // d11
+  CGFloat v37; // d10
+  void *v38; // x19
+  __int64 v39; // [xsp+0h] [xbp-B0h] BYREF
+  id v40; // [xsp+8h] [xbp-A8h]
+  objc_super v41; // [xsp+10h] [xbp-A0h] BYREF
+  CGRect rect; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v43; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v44; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v45; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+
+  v1 = sub_1D1589230(0);
+  v2 = *(_QWORD *)(v1 - 8);
+  v3 = (char *)&v39 - ((*(_QWORD *)(v2 + 64) + 15LL) & 0xFFFFFFFFFFFFFFF0LL);
+  v4 = __swift_instantiateConcreteTypeFromMangledNameV2(&qword_22EADC478, &unk_1D134BC60);
+  v5 = (char *)&v39 - ((*(_QWORD *)(v4[-1].kind + 64) + 15LL) & 0xFFFFFFFFFFFFFFF0LL);
+  v6 = (__int64 *)((char *)&v39
+                 - ((*(_QWORD *)(__swift_instantiateConcreteTypeFromMangledNameV2(
+                                   (void **)&unk_22EABF4E0,
+                                   &unk_1D131F780)[-1].kind
+                               + 64)
+                   + 15LL)
+                  & 0xFFFFFFFFFFFFFFF0LL));
+  v41.receiver = self;
+  v41.super_class = (Class)&OBJC_CLASS_$_CKMaterialCloseButton;
+  objc_msgSendSuper2(&v41, (SEL)off_223AA4798);
+  v40 = self;
+  sub_1D1589248(v6);
+  (*(void (__fastcall **)(_QWORD *, __int64, __int64, __int64))(v2 + 56))(v6, 1, 1, v1);
+  kind_low = SLODWORD(v4[6].kind);
+  sub_1D0E6FB24(v6, v5);
+  sub_1D0E6FB24(v6, &v5[kind_low]);
+  v8 = *(unsigned int (__fastcall **)(char *, __int64, __int64))(v2 + 48);
+  if ( v8(v5, 1, v1) != 1 )
+  {
+    if ( v8(&v5[kind_low], 1, v1) != 1 )
+    {
+      (*(void (__fastcall **)(char *, char *, __int64))(v2 + 16))(v3, v5, v1);
+      v9 = (*(__int64 (__fastcall **)(char *, char *, __int64))(v2 + 32))(v3, &v5[kind_low], v1);
+      v10 = sub_1D1239A74(v9);
+      v11 = sub_1D1588450(v3, v3, v1, v10);
+      v12 = *(void (__fastcall **)(char *, __int64))(v2 + 8);
+      v12(v3, v1);
+      v12(v3, v1);
+      sub_1D0D8BE44((int)v6, (void **)&unk_22EABF4E0, &unk_1D131F780);
+      sub_1D0D8BE44((int)v6, (void **)&unk_22EABF4E0, &unk_1D131F780);
+      sub_1D0D8BE44((int)v5, (void **)&unk_22EABF4E0, &unk_1D131F780);
+      if ( (v11 & 1) == 0 )
+        return;
+      goto LABEL_8;
+    }
+    sub_1D0D8BE44((int)v6, (void **)&unk_22EABF4E0, &unk_1D131F780);
+    sub_1D0D8BE44((int)v6, (void **)&unk_22EABF4E0, &unk_1D131F780);
+LABEL_6:
+    sub_1D0D8BE44((int)v5, &qword_22EADC478, &unk_1D134BC60);
+    return;
+  }
+  sub_1D0D8BE44((int)v6, (void **)&unk_22EABF4E0, &unk_1D131F780);
+  sub_1D0D8BE44((int)v6, (void **)&unk_22EABF4E0, &unk_1D131F780);
+  if ( v8(&v5[kind_low], 1, v1) != 1 )
+    goto LABEL_6;
+  sub_1D0D8BE44((int)v5, (void **)&unk_22EABF4E0, &unk_1D131F780);
+LABEL_8:
+  v13 = v40;
+  v14 = objc_retainAutoreleasedReturnValue(objc_msgSend(v40, "traitCollection"));
+  objc_msgSend(v14, "displayScale");
+  v16 = v15;
+  objc_release(v14);
+  v17 = objc_retainAutoreleasedReturnValue(objc_msgSend((id)objc_opt_self(&OBJC_CLASS_$_CKUIBehavior), "sharedBehaviors"));
+  if ( v17 == nullptr )
+    __break(1u);
+  v18 = v17;
+  objc_msgSend(v17, "balloonOutlineWidthForScreenScale:", v16);
+  v20 = v19;
+  objc_release(v18);
+  v21 = objc_retainAutoreleasedReturnValue(objc_msgSend(v13, "buttonImageView"));
+  objc_msgSend(v13, "bounds");
+  objc_msgSend(v21, "sizeThatFits:", v22, v23);
+  v25 = v24;
+  v27 = v26;
+  objc_release(v21);
+  objc_msgSend(v13, "padding");
+  v29 = v28 + v28 + v25;
+  objc_msgSend(v13, "padding");
+  v31 = v30 + v30 + v27;
+  v32 = objc_retainAutoreleasedReturnValue(objc_msgSend(v13, "materialBackgroundView"));
+  objc_msgSend(v32, "setFrame:", v20, v20, v29, v31);
+  objc_release(v32);
+  rect.origin.x = v20;
+  rect.origin.y = v20;
+  rect.size.width = v29;
+  rect.size.height = v31;
+  v33 = v20 + v20 + CGRectGetWidth(rect);
+  v43.origin.x = v20;
+  v43.origin.y = v20;
+  v43.size.width = v29;
+  v43.size.height = v31;
+  v34 = v20 + v20 + CGRectGetHeight(v43);
+  v35 = objc_retainAutoreleasedReturnValue(objc_msgSend(v13, "vibrancyBorderView"));
+  objc_msgSend(v35, "setFrame:", 0.0, 0.0, v33, v34);
+  objc_release(v35);
+  v44.origin.x = 0.0;
+  v44.origin.y = 0.0;
+  v44.size.width = v33;
+  v44.size.height = v34;
+  v36 = (CGRectGetWidth(v44) - v25) * 0.5;
+  v45.origin.x = 0.0;
+  v45.origin.y = 0.0;
+  v45.size.width = v33;
+  v45.size.height = v34;
+  v37 = (CGRectGetHeight(v45) - v27) * 0.5;
+  v38 = objc_retainAutoreleasedReturnValue(objc_msgSend(v13, "buttonImageView"));
+  objc_msgSend(v38, "setFrame:", v36, v37, v25, v27);
+  objc_release(v38);
+}
+
+=== 0x1d1238ec4 sub_1D1238EC4 ===
+void __fastcall sub_1D1238EC4(void *a1)
+{
+  id v1; // [xsp+8h] [xbp-18h]
+
+  v1 = objc_retain(a1);
+  CKMaterialCloseButton.layoutSubviews()(v1);
+  objc_release(v1);
+}
+
+=== 0x1d1238ef8 _$sSo21CKMaterialCloseButtonC7ChatKitE12sizeThatFitsySo6CGSizeVAFF ===
+CGSize __swiftcall `CKMaterialCloseButton.sizeThatFits(_:)`(void *__swiftself self, CGSize a2)
+{
+  double height; // d8
+  double width; // d9
+  __int64 v4; // x22
+  __int64 v5; // x28
+  char *v6; // x23
+  Swift::Metadata *v7; // x27
+  char *v8; // x21
+  _QWORD *v9; // x26
+  __int64 kind_low; // x27
+  unsigned int (__fastcall *v11)(char *, __int64, __int64); // x19
+  unsigned int v12; // w0
+  void *v13; // x19
+  __int64 v16; // x0
+  __int64 v17; // x0
+  char v18; // w20
+  void (__fastcall *v19)(char *, __int64); // x19
+  void *v20; // x20
+  double v21; // d0
+  double v22; // d10
+  void *v23; // x0
+  void *v24; // x20
+  double v25; // d0
+  double v26; // d10
+  void *v27; // x20
+  double v28; // d0
+  double v29; // d8
+  double v30; // d1
+  double v31; // d9
+  double v32; // d0
+  double v33; // d0
+  double v34; // d8
+  CGFloat v35; // d10
+  double v36; // d0
+  double v37; // d1
+  CGSize result; // d1:d0
+  __int64 v39; // [xsp+0h] [xbp-90h] BYREF
+  void *v40; // [xsp+8h] [xbp-88h]
+  objc_super v41; // [xsp+10h] [xbp-80h] BYREF
+
+  height = a2.height;
+  width = a2.width;
+  v4 = sub_1D1589230(0);
+  v5 = *(_QWORD *)(v4 - 8);
+  v6 = (char *)&v39 - ((*(_QWORD *)(v5 + 64) + 15LL) & 0xFFFFFFFFFFFFFFF0LL);
+  v7 = __swift_instantiateConcreteTypeFromMangledNameV2(&qword_22EADC478, &unk_1D134BC60);
+  v8 = (char *)&v39 - ((*(_QWORD *)(v7[-1].kind + 64) + 15LL) & 0xFFFFFFFFFFFFFFF0LL);
+  v9 = (__int64 *)((char *)&v39
+                 - ((*(_QWORD *)(__swift_instantiateConcreteTypeFromMangledNameV2(
+                                   (void **)&unk_22EABF4E0,
+                                   &unk_1D131F780)[-1].kind
+                               + 64)
+                   + 15LL)
+                  & 0xFFFFFFFFFFFFFFF0LL));
+  v40 = self;
+  sub_1D1589248(v9);
+  (*(void (__fastcall **)(_QWORD *, __int64, __int64, __int64))(v5 + 56))(v9, 1, 1, v4);
+  kind_low = SLODWORD(v7[6].kind);
+  sub_1D0E6FB24(v9, v8);
+  sub_1D0E6FB24(v9, &v8[kind_low]);
+  v11 = *(unsigned int (__fastcall **)(char *, __int64, __int64))(v5 + 48);
+  if ( v11(v8, 1, v4) != 1 )
+  {
+    if ( v11(&v8[kind_low], 1, v4) != 1 )
+    {
+      (*(void (__fastcall **)(char *, char *, __int64))(v5 + 16))(v6, v8, v4);
+      v16 = (*(__int64 (__fastcall **)(char *, char *, __int64))(v5 + 32))(v6, &v8[kind_low], v4);
+      v17 = sub_1D1239A74(v16);
+      v18 = sub_1D1588450(v6, v6, v4, v17);
+      v19 = *(void (__fastcall **)(char *, __int64))(v5 + 8);
+      v19(v6, v4);
+      v19(v6, v4);
+      sub_1D0D8BE44((int)v9, (void **)&unk_22EABF4E0, &unk_1D131F780);
+      sub_1D0D8BE44((int)v9, (void **)&unk_22EABF4E0, &unk_1D131F780);
+      sub_1D0D8BE44((int)v8, (void **)&unk_22EABF4E0, &unk_1D131F780);
+      v13 = v40;
+      if ( (v18 & 1) != 0 )
+        goto LABEL_9;
+LABEL_7:
+      v41.receiver = v13;
+      v41.super_class = (Class)&OBJC_CLASS_$_CKMaterialCloseButton;
+      objc_msgSendSuper2(&v41, (SEL)0x238240699LL, width, height);
+      return result;
+    }
+    sub_1D0D8BE44((int)v9, (void **)&unk_22EABF4E0, &unk_1D131F780);
+    sub_1D0D8BE44((int)v9, (void **)&unk_22EABF4E0, &unk_1D131F780);
+    v13 = v40;
+LABEL_6:
+    sub_1D0D8BE44((int)v8, &qword_22EADC478, &unk_1D134BC60);
+    goto LABEL_7;
+  }
+  sub_1D0D8BE44((int)v9, (void **)&unk_22EABF4E0, &unk_1D131F780);
+  sub_1D0D8BE44((int)v9, (void **)&unk_22EABF4E0, &unk_1D131F780);
+  v12 = v11(&v8[kind_low], 1, v4);
+  v13 = v40;
+  if ( v12 != 1 )
+    goto LABEL_6;
+  sub_1D0D8BE44((int)v8, (void **)&unk_22EABF4E0, &unk_1D131F780);
+LABEL_9:
+  v20 = objc_retainAutoreleasedReturnValue(objc_msgSend(v13, "traitCollection"));
+  objc_msgSend(v20, "displayScale");
+  v22 = v21;
+  objc_release(v20);
+  v23 = objc_retainAutoreleasedReturnValue(objc_msgSend((id)objc_opt_self(&OBJC_CLASS_$_CKUIBehavior), "sharedBehaviors"));
+  if ( v23 == nullptr )
+    __break(1u);
+  v24 = v23;
+  objc_msgSend(v23, "balloonOutlineWidthForScreenScale:", v22);
+  v26 = v25;
+  objc_release(v24);
+  v27 = objc_retainAutoreleasedReturnValue(objc_msgSend(v13, "buttonImageView"));
+  objc_msgSend(v27, "sizeThatFits:", width, height);
+  v29 = v28;
+  v31 = v30;
+  objc_release(v27);
+  objc_msgSend(v13, "padding");
+  v33 = v32 + v32 + v29;
+  v34 = v26 + v26;
+  v35 = v26 + v26 + v33;
+  objc_msgSend(v13, "padding");
+  v37 = v36;
+  result.width = v35;
+  result.height = v37 + v37 + v31 + v34;
+  return result;
+}
+
+=== 0x1d12392a4 sub_1D12392A4 ===
+double __fastcall sub_1D12392A4(void *a1, double a2, double a3)
+{
+  id v5; // x20
+  double v6; // d8
+
+  v5 = objc_retain(a1);
+  *(_QWORD *)&v6 = COERCE_UNSIGNED_INT64(`CKMaterialCloseButton.sizeThatFits(_:)`(
+                                           v5,
+                                           (CGSize)__PAIR128__(*(unsigned __int64 *)&a3, *(unsigned __int64 *)&a2)).width);
+  objc_release(v5);
+  return v6;
+}
+
+=== 0x1d12392f4 sub_1D12392F4 ===
+id __fastcall sub_1D12392F4(void *a1)
+{
+  objc_super v2; // [xsp+0h] [xbp-10h] BYREF
+
+  v2.receiver = a1;
+  v2.super_class = (Class)&OBJC_CLASS_$_CKMaterialCloseButton;
+  return objc_msgSendSuper2(&v2, (SEL)off_223AA2D40);
+}
+
+=== 0x1d1239328 _$sSo21CKMaterialCloseButtonC7ChatKitE9isEnabledSbvg ===
+id __swiftcall CKMaterialCloseButton.isEnabled.getter()
+{
+  objc_super v1; // [xsp+0h] [xbp-10h] BYREF
+
+  v1.super_class = (Class)&OBJC_CLASS_$_CKMaterialCloseButton;
+  return objc_msgSendSuper2(&v1, (SEL)off_223AA2D40);
+}
+
+=== 0x1d123935c sub_1D123935C ===
+void __fastcall sub_1D123935C(void *a1, __int64 a2, __int64 a3)
+{
+  id v4; // x21
+  id v5; // x0
+  objc_super v6; // [xsp+0h] [xbp-30h] BYREF
+
+  v6.receiver = a1;
+  v6.super_class = (Class)&OBJC_CLASS_$_CKMaterialCloseButton;
+  v4 = objc_retain(a1);
+  v5 = objc_msgSendSuper2(&v6, (SEL)off_223AAE8C0, a3);
+  sub_1D1239400(v5);
+  objc_release(v4);
+}
+
+=== 0x1d12393c0 _$sSo21CKMaterialCloseButtonC7ChatKitE9isEnabledSbvs ===
+__int64 __swiftcall CKMaterialCloseButton.isEnabled.setter(char a1)
+{
+  id v1; // x0
+  objc_super v3; // [xsp+0h] [xbp-10h] BYREF
+
+  v3.super_class = (Class)&OBJC_CLASS_$_CKMaterialCloseButton;
+  v1 = objc_msgSendSuper2(&v3, (SEL)off_223AAE8C0, a1 & 1);
+  return sub_1D1239400(v1);
+}
+
+=== 0x1d1239400 sub_1D1239400 ===
+void *__swiftcall sub_1D1239400(void *__swiftself self)
+{
+  __int64 v1; // x22
+  __int64 v2; // x28
+  char *v3; // x23
+  Swift::Metadata *v4; // x27
+  char *v5; // x21
+  _QWORD *v6; // x26
+  __int64 kind_low; // x27
+  unsigned int (__fastcall *v8)(char *, __int64, __int64); // x19
+  void *result; // x0
+  __int64 v10; // x0
+  __int64 v11; // x0
+  char v12; // w20
+  void (__fastcall *v13)(char *, __int64); // x19
+  id v14; // x19
+  double v15; // d0
+  __int64 v16; // [xsp+0h] [xbp-60h] BYREF
+  id v17; // [xsp+8h] [xbp-58h]
+
+  v1 = sub_1D1589230(0);
+  v2 = *(_QWORD *)(v1 - 8);
+  v3 = (char *)&v16 - ((*(_QWORD *)(v2 + 64) + 15LL) & 0xFFFFFFFFFFFFFFF0LL);
+  v4 = __swift_instantiateConcreteTypeFromMangledNameV2(&qword_22EADC478, &unk_1D134BC60);
+  v5 = (char *)&v16 - ((*(_QWORD *)(v4[-1].kind + 64) + 15LL) & 0xFFFFFFFFFFFFFFF0LL);
+  v6 = (__int64 *)((char *)&v16
+                 - ((*(_QWORD *)(__swift_instantiateConcreteTypeFromMangledNameV2(
+                                   (void **)&unk_22EABF4E0,
+                                   &unk_1D131F780)[-1].kind
+                               + 64)
+                   + 15LL)
+                  & 0xFFFFFFFFFFFFFFF0LL));
+  v17 = self;
+  sub_1D1589248(v6);
+  (*(void (__fastcall **)(_QWORD *, __int64, __int64, __int64))(v2 + 56))(v6, 1, 1, v1);
+  kind_low = SLODWORD(v4[6].kind);
+  sub_1D0E6FB24(v6, v5);
+  sub_1D0E6FB24(v6, &v5[kind_low]);
+  v8 = *(unsigned int (__fastcall **)(char *, __int64, __int64))(v2 + 48);
+  if ( v8(v5, 1, v1) != 1 )
+  {
+    if ( v8(&v5[kind_low], 1, v1) != 1 )
+    {
+      (*(void (__fastcall **)(char *, char *, __int64))(v2 + 16))(v3, v5, v1);
+      v10 = (*(__int64 (__fastcall **)(char *, char *, __int64))(v2 + 32))(v3, &v5[kind_low], v1);
+      v11 = sub_1D1239A74(v10);
+      v12 = sub_1D1588450(v3, v3, v1, v11);
+      v13 = *(void (__fastcall **)(char *, __int64))(v2 + 8);
+      v13(v3, v1);
+      v13(v3, v1);
+      sub_1D0D8BE44((int)v6, (void **)&unk_22EABF4E0, &unk_1D131F780);
+      sub_1D0D8BE44((int)v6, (void **)&unk_22EABF4E0, &unk_1D131F780);
+      result = (void *)sub_1D0D8BE44((int)v5, (void **)&unk_22EABF4E0, &unk_1D131F780);
+      if ( (v12 & 1) == 0 )
+        return result;
+      goto LABEL_8;
+    }
+    sub_1D0D8BE44((int)v6, (void **)&unk_22EABF4E0, &unk_1D131F780);
+    sub_1D0D8BE44((int)v6, (void **)&unk_22EABF4E0, &unk_1D131F780);
+    return (void *)sub_1D0D8BE44((int)v5, &qword_22EADC478, &unk_1D134BC60);
+  }
+  sub_1D0D8BE44((int)v6, (void **)&unk_22EABF4E0, &unk_1D131F780);
+  sub_1D0D8BE44((int)v6, (void **)&unk_22EABF4E0, &unk_1D131F780);
+  if ( v8(&v5[kind_low], 1, v1) != 1 )
+    return (void *)sub_1D0D8BE44((int)v5, &qword_22EADC478, &unk_1D134BC60);
+  sub_1D0D8BE44((int)v5, (void **)&unk_22EABF4E0, &unk_1D131F780);
+LABEL_8:
+  v14 = v17;
+  if ( (unsigned int)objc_msgSend(v17, "isEnabled") != 0 )
+    v15 = 1.0;
+  else
+    v15 = 0.5;
+  return objc_msgSend(v14, "setAlpha:", v15);
+}
+
+=== 0x1d12396d4 _$sSo21CKMaterialCloseButtonC7ChatKitE8setImage_3forySo7UIImageCSg_So14UIControlStateVtF ===
+Swift::Void __swiftcall `CKMaterialCloseButton.setImage(_:for:)`(
+        void *__swiftself self,
+        UIImage_optional a2,
+        UIControlState a3)
+{
+  ;
+}
+
+=== 0x1d12396d8 nullsub_84 ===
+void nullsub_84()
+{
+  ;
+}
+
+=== 0x1d12396dc _$sSo21CKMaterialCloseButtonC7ChatKitE8setImage_9forStatesySo7UIImageCSg_So14UIControlStateVtF ===
+Swift::Void __swiftcall `CKMaterialCloseButton.setImage(_:forStates:)`(
+        void *__swiftself self,
+        UIImage_optional a2,
+        UIControlState forStates)
+{
+  ;
+}
+
+=== 0x1d12396e0 nullsub_85 ===
+void nullsub_85()
+{
+  ;
+}
+
+=== 0x1d12396e4 _$sSo21CKMaterialCloseButtonC7ChatKitE5closeAByFZ ===
+void *__swiftcall `static CKMaterialCloseButton.close()`(void *__swiftself self)
+{
+  void *v1; // x21
+  void *v2; // x19
+  void *v3; // x22
+  void *v4; // x20
+  id v5; // x21
+  id v6; // x0
+  void *v7; // x22
+  void *v8; // x24
+  void *v9; // x25
+  void *v10; // x23
+  __int64 v11; // x0
+  void *v12; // x1
+  void *v13; // x22
+
+  v1 = objc_msgSend(objc_allocWithZone((Class)&OBJC_CLASS_$_CKMaterialCloseButton), "init");
+  v2 = objc_retain(objc_retainAutoreleasedReturnValue(objc_msgSend((id)objc_opt_self(MEMORY[0x221A98F30]), "configurationWithPointSize:weight:scale:", 7, 2, 10.0)));
+  v3 = (void *)sub_1D15884C8(0x6B72616D78LL, isImmortal|isASCII|isSmall|smallCount5);
+  v4 = objc_retainAutoreleasedReturnValue(objc_msgSend((id)objc_opt_self(MEMORY[0x221A98F10]), "systemImageNamed:withConfiguration:", v3, v2));
+  objc_release(v2);
+  objc_release(v3);
+  v5 = objc_retain(v1);
+  v6 = objc_retainAutoreleasedReturnValue((id)CKFrameworkBundle(v5));
+  if ( v6 == nullptr )
+    __break(1u);
+  v7 = v6;
+  v8 = (void *)sub_1D15884C8(0x425F4C45434E4143LL, 0xED00004E4F545455LL);
+  v9 = (void *)sub_1D15884C8(0x74694B74616843LL, isImmortal|isASCII|isSmall|smallCount7);
+  v10 = objc_retainAutoreleasedReturnValue(objc_msgSend(v7, "localizedStringForKey:value:table:", v8, 0, v9));
+  objc_release(v7);
+  objc_release(v8);
+  objc_release(v9);
+  if ( v10 == nullptr )
+  {
+    v11 = sub_1D15884F8(0);
+    v13 = v12;
+    v10 = (void *)sub_1D15884C8(v11, v12);
+    swift_bridgeObjectRelease(v13);
+  }
+  objc_msgSend(v5, "setAccessibilityLabel:", v10);
+  objc_release(v5);
+  objc_release(v10);
+  objc_msgSend(v5, "setSymbolImage:", v4);
+  objc_msgSend(v5, "setPadding:", 3.5);
+  objc_release(v2);
+  objc_release(v4);
+  return v5;
+}
+

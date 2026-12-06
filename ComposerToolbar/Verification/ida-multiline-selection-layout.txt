@@ -1,0 +1,111 @@
+=== 0x1d0b69420 -[CKMessageEntryContentView ensureSelectionVisibleIfNeeded] [decompiled] ===
+void __fastcall -[CKMessageEntryContentView ensureSelectionVisibleIfNeeded](void *a1)
+{
+  unsigned __int64 v2; // x1
+  void *v3; // x20
+  __int64 v4; // x3
+  double v5; // d0
+  double x; // d11
+  double v7; // d1
+  double y; // d10
+  double v9; // d2
+  double width; // d9
+  double v11; // d3
+  double height; // d8
+  void *v13; // x21
+  void *v14; // x22
+  CGPoint *v15; // x24
+  double v16; // d12
+  double v17; // d13
+  void *v18; // x21
+  void *v19; // x20
+  void *v20; // x21
+  void *v21; // x22
+  void *v22; // x23
+  double v23; // d0
+  double v24; // d14
+  void *v25; // x21
+  void *v26; // x21
+  id v27; // [xsp+8h] [xbp-78h]
+  CGRect v28; // 0:kr00_32.32
+  CGRect r1; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect r2; // 0:d4.8,8:d5.8,16:d6.8,24:d7.8
+
+  if ( (unsigned int)objc_msgSend(a1, "needsEnsureSelectionVisible") != 0 )
+  {
+    v27 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "activeView"));
+    if ( v27 != nullptr )
+    {
+      v3 = objc_msgSend(v27, "selectedRange");
+      if ( v2 <= 1 )
+        v4 = 1;
+      else
+        v4 = v2;
+      objc_msgSend(v27, "_rectForScrollToVisible:", v3, v4);
+      x = v5;
+      y = v7;
+      width = v9;
+      height = v11;
+      v13 = objc_claimAutoreleasedReturnValue(objc_msgSend(v27, "textStorage"));
+      v14 = objc_msgSend(v13, "length");
+      objc_release(v13);
+      if ( v3 == v14 )
+      {
+        v15 = (CGPoint *)MEMORY[0x22193BFA8];
+        v16 = *(double *)(MEMORY[0x22193BFA8] + 16LL);
+        v17 = *(double *)(MEMORY[0x22193BFA8] + 24LL);
+        v18 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "textView"));
+        v19 = objc_claimAutoreleasedReturnValue(objc_msgSend(v18, "textLayoutManager"));
+        objc_release(v18);
+        v20 = objc_claimAutoreleasedReturnValue(objc_msgSend(v19, "textViewportLayoutController"));
+        v21 = objc_claimAutoreleasedReturnValue(objc_msgSend(v19, "documentRange"));
+        v22 = objc_claimAutoreleasedReturnValue(objc_msgSend(v21, "endLocation"));
+        objc_msgSend(v20, "relocateViewportToTextLocation:", v22);
+        v24 = v23;
+        objc_release(v22);
+        objc_release(v21);
+        objc_release(v20);
+        v25 = objc_claimAutoreleasedReturnValue(objc_msgSend(v19, "textViewportLayoutController"));
+        objc_msgSend(v25, "adjustViewportByVerticalOffset:", v24);
+        objc_release(v25);
+        v26 = objc_claimAutoreleasedReturnValue(objc_msgSend(v19, "textViewportLayoutController"));
+        objc_msgSend(v26, "layoutViewport");
+        objc_release(v26);
+        if ( v16 != *MEMORY[0x22193C128] || v17 != *(double *)(MEMORY[0x22193C128] + 8LL) )
+        {
+          r2.origin = *v15;
+          r1.origin.x = x;
+          r1.origin.y = y;
+          r1.size.width = width;
+          r1.size.height = height;
+          r2.size.width = v16;
+          r2.size.height = v17;
+          v28 = CGRectUnion(r1, r2);
+          x = v28.origin.x;
+          y = v28.origin.y;
+          width = v28.size.width;
+          height = v28.size.height;
+        }
+        objc_release(v19);
+      }
+      objc_msgSend(a1, "convertRect:fromView:", v27, x, y, width, height);
+      objc_msgSend(a1, "scrollRectToVisible:animated:", 0);
+    }
+    objc_msgSend(a1, "setNeedsEnsureSelectionVisible:", 0);
+    objc_release(v27);
+  }
+}
+
+=== 0x1d0b69640 -[CKMessageEntryContentView ensureTextViewVisibleIfNeeded] [decompiled] ===
+void *__fastcall -[CKMessageEntryContentView ensureTextViewVisibleIfNeeded](void *a1)
+{
+  void *result; // x0
+
+  if ( ((unsigned int)objc_msgSend(a1, "needsEnsureTextViewVisible") & 1) != 0
+    || (_DWORD)(result = objc_msgSend(a1, "forceEnsureTextViewVisble")) != 0 )
+  {
+    objc_msgSend(a1, "__ck_scrollToBottom:", 0);
+    return objc_msgSend(a1, "setNeedsEnsureTextViewVisible:", 0);
+  }
+  return result;
+}

@@ -1,0 +1,1066 @@
+
+=== 0x1d0cc53ec ___132-[CKChatControllerDummyAnimator __beginThrowAnimationWithThrowBalloonViewAttributesCollection:framesOfAddedChatItems:entryViewSize:]_block_invoke ===
+void __fastcall __132-[CKChatControllerDummyAnimator __beginThrowAnimationWithThrowBalloonViewAttributesCollection:framesOfAddedChatItems:entryViewSize:]_block_invoke(
+        __int64 a1,
+        void *a2,
+        __int64 a3)
+{
+  id v5; // x19
+  __int64 v6; // x0
+  void *v7; // x20
+  void *v8; // x22
+  double v9; // d0
+  double v10; // d1
+  double v11; // d2
+  double v12; // d14
+  double v13; // d3
+  CGFloat v14; // d15
+  void *v15; // x22
+  double v16; // d0
+  double v17; // d12
+  __int64 v18; // x0
+  char isKindOfClass; // w22
+  __int64 v20; // x0
+  void *v21; // x22
+  double v22; // d0
+  void *v23; // x22
+  void *v24; // x25
+  void *v25; // x23
+  void *v26; // x26
+  double v27; // d0
+  CGFloat v28; // d10
+  double v29; // d1
+  CGFloat v30; // d14
+  double v31; // d2
+  CGFloat v32; // d11
+  double v33; // d3
+  CGFloat v34; // d13
+  double v35; // d0
+  double v36; // d1
+  double Width; // d8
+  double v38; // d9
+  double v39; // d8
+  double v40; // d9
+  void *v41; // x22
+  double v42; // d0
+  double v43; // d8
+  double v44; // d1
+  double v45; // d9
+  double v46; // d2
+  double v47; // d10
+  double v48; // d3
+  double v49; // d12
+  void *v50; // x22
+  double v51; // d0
+  double v52; // d8
+  double v53; // d1
+  double v54; // d9
+  double v55; // d2
+  double v56; // d10
+  double v57; // d3
+  double v58; // d12
+  void *v59; // x22
+  CGFloat v60; // d13
+  double v61; // d0
+  double v62; // d14
+  double v63; // d1
+  double v64; // d15
+  void *v65; // x23
+  double v66; // d0
+  double v67; // d8
+  double v68; // d1
+  double v69; // d9
+  double v70; // d2
+  double v71; // d10
+  double v72; // d3
+  double v73; // d12
+  void *v74; // x22
+  double v75; // d0
+  double v76; // d14
+  double v77; // d1
+  double v78; // d15
+  void *v79; // x23
+  void *v80; // x22
+  double v81; // d0
+  void *v82; // x23
+  double v83; // d1
+  void *v84; // x22
+  double v85; // d0
+  double v86; // d11
+  double MinY; // d13
+  void *v88; // x23
+  double v89; // d1
+  double v90; // d15
+  double v91; // d10
+  void *v92; // x22
+  void *v93; // x23
+  void *v94; // x28
+  double v95; // d0
+  void *v96; // x22
+  void *v97; // x22
+  __int64 v98; // x27
+  void *v99; // x22
+  void *v100; // x22
+  __int64 v101; // x0
+  char v102; // w25
+  char IsReduceMotionEnabled; // w22
+  void *v104; // x25
+  void *v105; // x26
+  __int64 v106; // x24
+  unsigned __int8 v107; // w27
+  void *v108; // x22
+  void *v109; // x25
+  void *v110; // x26
+  void *v111; // x26
+  void *v112; // x22
+  double v113; // d0
+  double v114; // d2
+  double v115; // d3
+  void *v116; // x25
+  double v117; // d3
+  double v118; // d0
+  double v119; // d2
+  void *v120; // x23
+  id v121; // x0
+  double v122; // d2
+  void *v123; // x25
+  __int64 v124; // x0
+  id v125; // x23
+  void *v126; // x23
+  void *v127; // x23
+  void *v128; // x25
+  void *v129; // x25
+  void *v130; // x25
+  void *v131; // x25
+  void *v132; // x25
+  void *v133; // x25
+  __int64 v134; // x0
+  void *v135; // x24
+  void *v136; // x25
+  void *v137; // x27
+  unsigned int v138; // w26
+  void *v139; // x27
+  void *v140; // x25
+  void *v141; // x26
+  double v142; // d0
+  CGFloat v143; // d8
+  double v144; // d1
+  CGFloat v145; // d9
+  double v146; // d2
+  CGFloat v147; // d10
+  double v148; // d3
+  CGFloat v149; // d11
+  double v150; // d8
+  double v151; // d8
+  void *v152; // x25
+  double v153; // d0
+  void *v154; // x26
+  double v155; // d3
+  double v156; // d0
+  double v157; // d2
+  void *v158; // x26
+  void *v159; // x22
+  __int64 v160; // x0
+  __int64 v161; // x0
+  double v162; // d0
+  double v163; // d8
+  double v164; // d1
+  double v165; // d9
+  double v166; // d2
+  double v167; // d10
+  double v168; // d3
+  double v169; // d11
+  void *v170; // x22
+  CGFloat x; // d8
+  CGFloat y; // d9
+  double v173; // d14
+  double v174; // d13
+  double v175; // d10
+  void *v176; // x22
+  double v177; // d0
+  double v178; // d11
+  double v179; // d10
+  void *v180; // x23
+  double v181; // d1
+  double v182; // d12
+  double v183; // d12
+  void *v184; // x22
+  double v185; // d0
+  double v186; // d15
+  double v187; // d8
+  double v188; // d9
+  void *v189; // x23
+  double v190; // d1
+  double v191; // d12
+  double v192; // d9
+  void *v193; // x22
+  void *v194; // x23
+  void *v195; // x24
+  double v196; // d0
+  double v197; // d8
+  double v198; // d0
+  double v199; // d2
+  double v200; // d3
+  void *v201; // x24
+  id v202; // x0
+  __int64 v203; // x27
+  double v204; // d2
+  void *v205; // x25
+  void *v206; // x26
+  double v207; // d0
+  void *v208; // x19
+  void *v209; // x19
+  __int64 v210; // x0
+  char v211; // w8
+  void *v212; // x0
+  void *v213; // x19
+  void *v214; // x27
+  __int64 v215; // [xsp+8h] [xbp-2A8h]
+  double v216; // [xsp+18h] [xbp-298h]
+  double MaxX; // [xsp+20h] [xbp-290h]
+  double Height; // [xsp+28h] [xbp-288h]
+  double v219; // [xsp+30h] [xbp-280h]
+  double obj; // [xsp+38h] [xbp-278h]
+  void *obja; // [xsp+38h] [xbp-278h]
+  double v222; // [xsp+40h] [xbp-270h]
+  void *v223; // [xsp+40h] [xbp-270h]
+  double v224; // [xsp+48h] [xbp-268h]
+  char v225; // [xsp+54h] [xbp-25Ch]
+  double v226; // [xsp+58h] [xbp-258h]
+  __int64 v227; // [xsp+58h] [xbp-258h]
+  double v228; // [xsp+60h] [xbp-250h]
+  double MinX; // [xsp+68h] [xbp-248h]
+  CGFloat v230; // [xsp+70h] [xbp-240h]
+  void *v231; // [xsp+70h] [xbp-240h]
+  void *v232; // [xsp+78h] [xbp-238h]
+  void *v233; // [xsp+80h] [xbp-230h]
+  void *v234; // [xsp+88h] [xbp-228h]
+  id v235; // [xsp+90h] [xbp-220h]
+  double recta; // [xsp+98h] [xbp-218h]
+  void *rectb; // [xsp+98h] [xbp-218h]
+  double rectc; // [xsp+98h] [xbp-218h]
+  void *v239; // [xsp+A0h] [xbp-210h]
+  double v240; // [xsp+A0h] [xbp-210h]
+  double v241; // [xsp+A8h] [xbp-208h]
+  CGFloat v242; // [xsp+B0h] [xbp-200h]
+  CGFloat v243; // [xsp+B8h] [xbp-1F8h]
+  double v244; // [xsp+C0h] [xbp-1F0h]
+  double v245; // [xsp+C8h] [xbp-1E8h]
+  _QWORD v246[4]; // [xsp+D0h] [xbp-1E0h] BYREF
+  void *v247; // [xsp+F0h] [xbp-1C0h]
+  CGFloat v248; // [xsp+F8h] [xbp-1B8h]
+  CGFloat v249; // [xsp+100h] [xbp-1B0h]
+  double v250; // [xsp+108h] [xbp-1A8h]
+  CGFloat v251; // [xsp+110h] [xbp-1A0h]
+  CATransform3D v252; // [xsp+118h] [xbp-198h] BYREF
+  CATransform3D v253; // [xsp+198h] [xbp-118h] BYREF
+  CAFrameRateRange v254; // 0:kr00_12.12
+  CAFrameRateRange v255; // 0:kr14_12.12
+  CGRect rect; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v257; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v258; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v259; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v260; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v261; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v262; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v263; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v264; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v265; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v266; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v267; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v268; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v269; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v270; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v271; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v272; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v273; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v274; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v275; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v276; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v277; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+
+  v5 = objc_retain(a2);
+  v6 = objc_opt_class(MEMORY[0x221937D98]);
+  if ( (objc_opt_isKindOfClass(v5, v6) & 1) == 0 )
+  {
+    v7 = objc_claimAutoreleasedReturnValue(objc_msgSend(v5, "throwBalloonView"));
+    v8 = objc_claimAutoreleasedReturnValue(objc_msgSend(*(id *)(a1 + 32), "objectAtIndex:", a3));
+    objc_msgSend(v8, "CGRectValue");
+    v242 = v10;
+    v243 = v9;
+    v12 = v11;
+    v14 = v13;
+    objc_release(v8);
+    v15 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "layer"));
+    objc_msgSend(v15, "convertTime:fromLayer:", 0, CACurrentMediaTime());
+    v17 = v16;
+    objc_release(v15);
+    v18 = objc_opt_class(&OBJC_CLASS_$__TtC7ChatKit25CKAudioMessageBalloonView);
+    isKindOfClass = objc_opt_isKindOfClass(v7, v18);
+    v20 = objc_opt_class(&OBJC_CLASS_$_CKTextBalloonView);
+    v244 = v14;
+    v245 = v12;
+    v241 = v17;
+    if ( (objc_opt_isKindOfClass(v7, v20) & 1) != 0 || (isKindOfClass & 1) != 0 )
+    {
+      v225 = isKindOfClass;
+      v21 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKUIBehavior, "sharedBehaviors"));
+      objc_msgSend(v21, "sendAnimationDuration");
+      v224 = v22;
+      objc_release(v21);
+      v23 = objc_claimAutoreleasedReturnValue(objc_msgSend(v5, "supplementaryViews"));
+      v24 = objc_claimAutoreleasedReturnValue(objc_msgSend(v23, "textViewContainerView"));
+      v25 = objc_claimAutoreleasedReturnValue(objc_msgSend(v23, "sendButtonSnapshot"));
+      v239 = objc_claimAutoreleasedReturnValue(objc_msgSend(v23, "whiteTextFadeView"));
+      v232 = v23;
+      v26 = objc_claimAutoreleasedReturnValue(objc_msgSend(v23, "audioMessagePillViewSnapshot"));
+      objc_msgSend(v24, "setHidden:", 0);
+      objc_msgSend(v24, "frame");
+      v28 = v27;
+      v30 = v29;
+      v32 = v31;
+      v34 = v33;
+      objc_msgSend(v25, "position");
+      v234 = v25;
+      if ( v25 != nullptr )
+      {
+        Width = v35;
+        v38 = v36;
+      }
+      else
+      {
+        rect.origin.x = v28;
+        rect.origin.y = v30;
+        rect.size.width = v32;
+        rect.size.height = v34;
+        Width = CGRectGetWidth(rect);
+        v257.origin.x = v28;
+        v257.origin.y = v30;
+        v257.size.width = v32;
+        v257.size.height = v34;
+        v38 = CGRectGetHeight(v257) * 0.5;
+      }
+      v258.origin.x = v28;
+      v258.origin.y = v30;
+      v258.size.width = v32;
+      v258.size.height = v34;
+      v39 = Width / CGRectGetWidth(v258);
+      v259.origin.x = v28;
+      v259.origin.y = v30;
+      v259.size.width = v32;
+      v259.size.height = v34;
+      v40 = v38 / CGRectGetHeight(v259);
+      v41 = objc_claimAutoreleasedReturnValue(objc_msgSend(v24, "layer"));
+      objc_msgSend(v41, "setAnchorPoint:", v39, v40);
+      objc_release(v41);
+      objc_msgSend(v7, "frame");
+      v43 = v42;
+      v45 = v44;
+      recta = v34;
+      v230 = v28;
+      v47 = v46;
+      v49 = v48;
+      v50 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "layer"));
+      objc_msgSend(v50, "setAnchorPoint:", 1.0, 0.5);
+      objc_release(v50);
+      objc_msgSend(v7, "setFrame:", v43, v45, v47, v49);
+      objc_msgSend(v239, "frame");
+      v52 = v51;
+      v54 = v53;
+      v56 = v55;
+      v58 = v57;
+      v59 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "layer"));
+      objc_msgSend(v59, "anchorPoint");
+      v60 = v30;
+      v62 = v61;
+      v64 = v63;
+      v65 = objc_claimAutoreleasedReturnValue(objc_msgSend(v239, "layer"));
+      objc_msgSend(v65, "setAnchorPoint:", v62, v64);
+      objc_release(v65);
+      objc_release(v59);
+      objc_msgSend(v239, "setFrame:", v52, v54, v56, v58);
+      objc_msgSend(v26, "frame");
+      v67 = v66;
+      v69 = v68;
+      v71 = v70;
+      v73 = v72;
+      v74 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "layer"));
+      objc_msgSend(v74, "anchorPoint");
+      v76 = v75;
+      v78 = v77;
+      v79 = objc_claimAutoreleasedReturnValue(objc_msgSend(v26, "layer"));
+      objc_msgSend(v79, "setAnchorPoint:", v76, v78);
+      objc_release(v79);
+      objc_release(v74);
+      v233 = v26;
+      objc_msgSend(v26, "setFrame:", v67, v69, v71, v73);
+      v260.origin.x = v230;
+      v260.origin.y = v60;
+      v260.size.width = v32;
+      v260.size.height = recta;
+      MinX = CGRectGetMinX(v260);
+      v80 = objc_claimAutoreleasedReturnValue(objc_msgSend(v24, "layer"));
+      objc_msgSend(v80, "anchorPoint");
+      v228 = v81;
+      v261.origin.x = v230;
+      v261.origin.y = v60;
+      v261.size.width = v32;
+      v261.size.height = recta;
+      v226 = CGRectGetWidth(v261);
+      v262.origin.x = v230;
+      v262.origin.y = v60;
+      v262.size.width = v32;
+      v262.size.height = recta;
+      obj = CGRectGetMinY(v262);
+      v82 = objc_claimAutoreleasedReturnValue(objc_msgSend(v24, "layer"));
+      objc_msgSend(v82, "anchorPoint");
+      v219 = v83;
+      v263.origin.x = v230;
+      v263.origin.y = v60;
+      v263.size.width = v32;
+      v263.size.height = recta;
+      Height = CGRectGetHeight(v263);
+      objc_release(v82);
+      objc_release(v80);
+      v264.origin.x = v243;
+      v264.origin.y = v242;
+      v264.size.width = v245;
+      v264.size.height = v244;
+      MaxX = CGRectGetMaxX(v264);
+      v84 = objc_claimAutoreleasedReturnValue(objc_msgSend(v24, "layer"));
+      objc_msgSend(v84, "anchorPoint");
+      v216 = v85;
+      v265.origin.x = v230;
+      v265.origin.y = v60;
+      v222 = v32;
+      v265.size.width = v32;
+      v265.size.height = recta;
+      v86 = CGRectGetWidth(v265);
+      v266.origin.x = v243;
+      v266.origin.y = v242;
+      v266.size.width = v245;
+      v266.size.height = v244;
+      MinY = CGRectGetMinY(v266);
+      v88 = objc_claimAutoreleasedReturnValue(objc_msgSend(v24, "layer"));
+      objc_msgSend(v88, "anchorPoint");
+      v90 = v89;
+      v267.origin.x = v243;
+      v267.origin.y = v242;
+      v267.size.width = v245;
+      v267.size.height = v244;
+      v91 = CGRectGetHeight(v267);
+      objc_release(v88);
+      objc_release(v84);
+      if ( v24 != nullptr )
+      {
+        v92 = objc_claimAutoreleasedReturnValue(
+                objc_msgSend(
+                  MEMORY[0x221979AA8],
+                  "ck_positionYAnimationWithBeginTime:initialPositionY:finalPositionY:delegate:",
+                  *(_QWORD *)(a1 + 40),
+                  v241,
+                  obj + v219 * Height,
+                  MinY + v90 * v91));
+        v93 = objc_claimAutoreleasedReturnValue(
+                objc_msgSend(
+                  MEMORY[0x221979AA8],
+                  "ck_positionXAnimationWithBeginTime:initialPositionX:finalPositionX:delegate:",
+                  *(_QWORD *)(a1 + 40),
+                  v241,
+                  MinX + v228 * v226,
+                  MaxX - (1.0 - v216) * v86));
+        objc_msgSend(v24, "addAnimation:forKey:", v93, CFSTR("position.x"));
+        dispatch_group_enter(*(dispatch_group_t *)(a1 + 48));
+        objc_msgSend(v24, "addAnimation:forKey:", v92, CFSTR("position.y"));
+        dispatch_group_enter(*(dispatch_group_t *)(a1 + 48));
+        objc_release(v93);
+        objc_release(v92);
+      }
+      v231 = v24;
+      v94 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221979AA8], "animationWithKeyPath:", CFSTR("bounds.size")));
+      objc_msgSend(v94, "setDuration:", v224);
+      objc_msgSend(v94, "setBeginTime:", v241);
+      objc_msgSend(v94, "setRemovedOnCompletion:", 0);
+      LODWORD(v95) = 2.0;
+      objc_msgSend(v94, "setSpeed:", v95);
+      v96 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221954DE0], "valueWithCGSize:", v222, recta));
+      objc_msgSend(v94, "setFromValue:", v96);
+      objc_release(v96);
+      v14 = v244;
+      v12 = v245;
+      v97 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221954DE0], "valueWithCGSize:", v245, v244));
+      objc_msgSend(v94, "setToValue:", v97);
+      objc_release(v97);
+      v98 = *MEMORY[0x221979F48];
+      objc_msgSend(v94, "setFillMode:", *MEMORY[0x221979F48]);
+      v99 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221979B60], "functionWithControlPoints::::"));
+      objc_msgSend(v94, "setTimingFunction:", v99);
+      objc_release(v99);
+      objc_msgSend(v94, "setDelegate:", *(_QWORD *)(a1 + 40));
+      objc_msgSend(v94, "ck_requestHighFrameRate");
+      v100 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "layer"));
+      objc_msgSend(v100, "addAnimation:forKey:", v94, CFSTR("bounds.width"));
+      objc_release(v100);
+      dispatch_group_enter(*(dispatch_group_t *)(a1 + 48));
+      v101 = objc_opt_class(&OBJC_CLASS_$_CKTextBalloonView);
+      v102 = objc_opt_isKindOfClass(v7, v101);
+      IsReduceMotionEnabled = UIAccessibilityIsReduceMotionEnabled();
+      if ( (v102 & 1) != 0 )
+      {
+        v104 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "textView"));
+        v105 = objc_claimAutoreleasedReturnValue(objc_msgSend(v104, "text"));
+        v106 = v98;
+        v107 = (unsigned __int8)objc_msgSend(v105, "_isNaturallyRTL");
+        objc_release(v105);
+        IsReduceMotionEnabled |= v107;
+        v98 = v106;
+        objc_release(v104);
+      }
+      if ( (IsReduceMotionEnabled & 1) == 0 )
+      {
+        v108 = objc_claimAutoreleasedReturnValue(
+                 objc_msgSend(
+                   MEMORY[0x221979C28],
+                   "ck_glassScaleDownAnimationWithBeginTime:entryViewSize:delegate:",
+                   *(_QWORD *)(a1 + 40),
+                   v241,
+                   *(double *)(a1 + 56),
+                   *(double *)(a1 + 64)));
+        v109 = objc_claimAutoreleasedReturnValue(
+                 objc_msgSend(
+                   MEMORY[0x221979C28],
+                   "ck_glassScaleUpAnimationWithBeginTime:entryViewSize:delegate:",
+                   *(_QWORD *)(a1 + 40),
+                   v241,
+                   *(double *)(a1 + 56),
+                   *(double *)(a1 + 64)));
+        v110 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "layer"));
+        objc_msgSend(v110, "addAnimation:forKey:", v108, CFSTR("scaleDown"));
+        objc_release(v110);
+        dispatch_group_enter(*(dispatch_group_t *)(a1 + 48));
+        v111 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "layer"));
+        objc_msgSend(v111, "addAnimation:forKey:", v109, CFSTR("scaleUp"));
+        objc_release(v111);
+        dispatch_group_enter(*(dispatch_group_t *)(a1 + 48));
+        objc_release(v109);
+        objc_release(v108);
+      }
+      v112 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221979AA8], "animationWithKeyPath:", CFSTR("opacity")));
+      objc_msgSend(v112, "setBeginTime:", v241);
+      objc_msgSend(v112, "setDuration:", 0.3);
+      objc_msgSend(v112, "setFromValue:", &unk_223AC88E8);
+      objc_msgSend(v112, "setToValue:", &unk_223AC88F8);
+      v227 = *MEMORY[0x221979F50];
+      objc_msgSend(v112, "setFillMode:");
+      objc_msgSend(v112, "setRemovedOnCompletion:", 0);
+      LODWORD(v113) = 0.5;
+      LODWORD(v114) = 0.5;
+      LODWORD(v115) = 1.0;
+      v116 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221979B60], "functionWithControlPoints::::", v113, 0.0, v114, v115));
+      objc_msgSend(v112, "setTimingFunction:", v116);
+      objc_release(v116);
+      objc_msgSend(v112, "setDelegate:", *(_QWORD *)(a1 + 40));
+      objc_msgSend(v112, "ck_requestHighFrameRate");
+      v254 = CAFrameRateRangeMake(80.0, 120.0, 120.0);
+      LODWORD(v117) = 1.0;
+      LODWORD(v118) = 1057668432;
+      LODWORD(v119) = 1058306785;
+      v120 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221979B60], "functionWithControlPoints::::", v118, 0.0, v119, v117));
+      v121 = objc_alloc((Class)&OBJC_CLASS_$__TtC7ChatKit33CKThrowSendAnimationConfiguration);
+      *(float *)&v215 = v254.preferred;
+      LODWORD(v122) = 2.0;
+      obja = v120;
+      v123 = objc_msgSend(
+               v121,
+               "initWithDuration:beginTime:speed:animationDelegate:timingFunction:fillMode:animationGroup:initialSize:fin"
+               "alSize:preferredFrameRateRange:highFrameRateReason:",
+               *(_QWORD *)(a1 + 40),
+               v120,
+               v98,
+               *(_QWORD *)(a1 + 48),
+               1310722,
+               v224,
+               v241,
+               v122,
+               v222,
+               recta,
+               v245,
+               v244,
+               *(_QWORD *)&v254.minimum,
+               v215);
+      v124 = objc_opt_class(&OBJC_CLASS_$_CKColoredBalloonView);
+      if ( (objc_opt_isKindOfClass(v7, v124) & 1) != 0 )
+      {
+        v125 = objc_retain(v7);
+        if ( (unsigned int)objc_msgSend(v125, "hasBalloonShape") != 0 )
+          objc_msgSend(*(id *)(a1 + 40), "addAnimationsForColoredBalloonView:sendAnimationConfiguration:", v125, v123);
+        objc_release(v125);
+      }
+      rectb = v123;
+      v126 = v239;
+      if ( v239 != nullptr || (v126 = v233, v233 != nullptr) )
+      {
+        objc_msgSend(v126, "addAnimation:forKey:", v112, CFSTR("opacity"));
+        dispatch_group_enter(*(dispatch_group_t *)(a1 + 48));
+        objc_msgSend(v126, "addAnimation:forKey:", v94, CFSTR("bounds.size"));
+        dispatch_group_enter(*(dispatch_group_t *)(a1 + 48));
+      }
+      v127 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221979AA8], "animationWithKeyPath:", CFSTR("transform")));
+      objc_msgSend(v127, "setBeginTime:", v241);
+      objc_msgSend(v127, "setDuration:", 0.25);
+      v128 = (void *)MEMORY[0x221954DE0];
+      CATransform3DMakeScale(&v253, 1.0, 1.0, 1.0);
+      v129 = objc_claimAutoreleasedReturnValue(objc_msgSend(v128, "valueWithBytes:objCType:", &v253, "{CATransform3D=dddddddddddddddd}"));
+      objc_msgSend(v127, "setFromValue:", v129);
+      objc_release(v129);
+      v130 = (void *)MEMORY[0x221954DE0];
+      CATransform3DMakeScale(&v252, 0.0, 0.0, 1.0);
+      v131 = objc_claimAutoreleasedReturnValue(objc_msgSend(v130, "valueWithBytes:objCType:", &v252, "{CATransform3D=dddddddddddddddd}"));
+      objc_msgSend(v127, "setToValue:", v131);
+      objc_release(v131);
+      v132 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221979B60], "functionWithName:", *MEMORY[0x22197A750]));
+      objc_msgSend(v127, "setTimingFunction:", v132);
+      objc_release(v132);
+      objc_msgSend(v127, "setRemovedOnCompletion:", 0);
+      objc_msgSend(v127, "setFillMode:", v227);
+      objc_msgSend(v127, "setDelegate:", *(_QWORD *)(a1 + 40));
+      v133 = v234;
+      if ( v234 != nullptr )
+      {
+        objc_msgSend(v234, "addAnimation:forKey:", v127, CFSTR("transform"));
+        dispatch_group_enter(*(dispatch_group_t *)(a1 + 48));
+      }
+      v134 = objc_opt_class(&OBJC_CLASS_$_CKTextBalloonView);
+      if ( (objc_opt_isKindOfClass(v7, v134) & 1) != 0 )
+      {
+        v135 = objc_claimAutoreleasedReturnValue(objc_msgSend(v5, "throwBalloonView"));
+        v136 = objc_claimAutoreleasedReturnValue(objc_msgSend(v135, "textView"));
+        v137 = objc_claimAutoreleasedReturnValue(objc_msgSend(v136, "text"));
+        v138 = (unsigned int)objc_msgSend(v137, "_isNaturallyRTL");
+        objc_release(v137);
+        objc_release(v136);
+        if ( v138 != 0 )
+        {
+          v223 = objc_claimAutoreleasedReturnValue(objc_msgSend(v232, "whiteTextFadeViewRTL"));
+          v139 = objc_claimAutoreleasedReturnValue(objc_msgSend(v232, "blueTextFadeViewRTL"));
+          v140 = objc_claimAutoreleasedReturnValue(objc_msgSend(v135, "textView"));
+          v141 = objc_claimAutoreleasedReturnValue(objc_msgSend(v135, "textView"));
+          objc_msgSend(v141, "bounds");
+          objc_msgSend(v140, "convertRect:toView:", v231);
+          v143 = v142;
+          v145 = v144;
+          v147 = v146;
+          v149 = v148;
+          objc_release(v141);
+          objc_release(v140);
+          v268.origin.x = v143;
+          v268.origin.y = v145;
+          v268.size.width = v147;
+          v268.size.height = v149;
+          v150 = CGRectGetMaxX(v268);
+          objc_msgSend(v139, "frame");
+          v151 = v150 - CGRectGetMaxX(v269);
+          v152 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221979AA8], "animationWithKeyPath:", CFSTR("position.x")));
+          objc_msgSend(v152, "setDuration:", v224);
+          LODWORD(v153) = 2.0;
+          objc_msgSend(v152, "setSpeed:", v153);
+          objc_msgSend(v152, "setBeginTime:", v241);
+          objc_msgSend(v152, "setRemovedOnCompletion:", 0);
+          v154 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221954AB0], "numberWithDouble:", v151));
+          objc_msgSend(v152, "setByValue:", v154);
+          objc_release(v154);
+          objc_msgSend(v152, "setFillMode:", v227);
+          LODWORD(v155) = 1.0;
+          LODWORD(v156) = 1057668432;
+          LODWORD(v157) = 1058306785;
+          v158 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221979B60], "functionWithControlPoints::::", v156, 0.0, v157, v155));
+          objc_msgSend(v152, "setTimingFunction:", v158);
+          objc_release(v158);
+          objc_msgSend(v152, "setDelegate:", *(_QWORD *)(a1 + 40));
+          objc_msgSend(v152, "ck_requestHighFrameRate");
+          if ( v139 != nullptr )
+          {
+            objc_msgSend(v139, "addAnimation:forKey:", v152, CFSTR("position.x"));
+            dispatch_group_enter(*(dispatch_group_t *)(a1 + 48));
+          }
+          if ( v223 != nullptr )
+          {
+            objc_msgSend(v223, "addAnimation:forKey:", v152, CFSTR("position.x"));
+            dispatch_group_enter(*(dispatch_group_t *)(a1 + 48));
+            objc_msgSend(v223, "addAnimation:forKey:", v112, CFSTR("opacity"));
+            dispatch_group_enter(*(dispatch_group_t *)(a1 + 48));
+          }
+          objc_release(v152);
+          objc_release(v139);
+          objc_release(v223);
+        }
+        objc_release(v135);
+        v133 = v234;
+      }
+      objc_release(v127);
+      objc_release(rectb);
+      objc_release(obja);
+      objc_release(v112);
+      objc_release(v94);
+      objc_release(v233);
+      objc_release(v239);
+      objc_release(v133);
+      objc_release(v231);
+      objc_release(v232);
+      isKindOfClass = v225;
+    }
+    if ( (isKindOfClass & 1 | (((unsigned int)objc_msgSend(v7, "isAudioMessage") & 1) == 0)) == 0 )
+    {
+      v159 = (void *)MEMORY[0x221A997B0];
+      v246[0] = MEMORY[0x221ACAC10];
+      v246[1] = 3221225472LL;
+      v246[2] = __132-[CKChatControllerDummyAnimator __beginThrowAnimationWithThrowBalloonViewAttributesCollection:framesOfAddedChatItems:entryViewSize:]_block_invoke.448;
+      v246[3] = &unk_223975B20;
+      v247 = objc_retain(v7);
+      v248 = v243;
+      v249 = v242;
+      v250 = v12;
+      v251 = v14;
+      objc_msgSend(
+        v159,
+        "_animateUsingSpringWithDuration:delay:options:mass:stiffness:damping:initialVelocity:animations:completion:",
+        0,
+        v246,
+        0,
+        0.3,
+        0.0,
+        3.0,
+        500.0,
+        400.0,
+        1.0);
+      objc_release(v247);
+    }
+    v160 = objc_opt_class(&OBJC_CLASS_$_CKImageBalloonView);
+    if ( (objc_opt_isKindOfClass(v7, v160) & 1) != 0
+      || (v161 = objc_opt_class(&OBJC_CLASS_$_CKTranscriptPluginBalloonView), (objc_opt_isKindOfClass(v7, v161) & 1) != 0) )
+    {
+      objc_msgSend(v7, "frame");
+      v163 = v162;
+      v165 = v164;
+      v167 = v166;
+      v169 = v168;
+      v170 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "layer"));
+      objc_msgSend(v170, "setAnchorPoint:", 1.0, 0.5);
+      objc_release(v170);
+      objc_msgSend(v7, "setFrame:", v163, v165, v167, v169);
+      objc_msgSend(v7, "frame");
+      x = v270.origin.x;
+      y = v270.origin.y;
+      v173 = v270.size.width;
+      v174 = v270.size.height;
+      v175 = CGRectGetMinX(v270);
+      v176 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "layer"));
+      objc_msgSend(v176, "anchorPoint");
+      v178 = v177;
+      v271.origin.x = x;
+      v271.origin.y = y;
+      v271.size.width = v173;
+      v271.size.height = v174;
+      v240 = v175 + v178 * CGRectGetWidth(v271);
+      v272.origin.x = x;
+      v272.origin.y = y;
+      v272.size.width = v173;
+      v272.size.height = v174;
+      v179 = CGRectGetMinY(v272);
+      v180 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "layer"));
+      objc_msgSend(v180, "anchorPoint");
+      v182 = v181;
+      v273.origin.x = x;
+      v273.origin.y = y;
+      v273.size.width = v173;
+      v273.size.height = v174;
+      rectc = v179 + v182 * CGRectGetHeight(v273);
+      objc_release(v180);
+      objc_release(v176);
+      v274.origin.x = v243;
+      v274.origin.y = v242;
+      v274.size.width = v245;
+      v274.size.height = v14;
+      v183 = CGRectGetMaxX(v274);
+      v184 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "layer"));
+      objc_msgSend(v184, "anchorPoint");
+      v186 = 1.0 - v185;
+      v275.origin.x = x;
+      v275.origin.y = y;
+      v275.size.width = v173;
+      v275.size.height = v174;
+      v187 = v183 - v186 * CGRectGetWidth(v275);
+      v276.origin.x = v243;
+      v276.origin.y = v242;
+      v276.size.width = v245;
+      v276.size.height = v244;
+      v188 = CGRectGetMinY(v276);
+      v189 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "layer"));
+      objc_msgSend(v189, "anchorPoint");
+      v191 = v190;
+      v277.origin.x = v243;
+      v277.origin.y = v242;
+      v277.size.width = v245;
+      v277.size.height = v244;
+      v192 = v188 + v191 * CGRectGetHeight(v277);
+      objc_release(v189);
+      objc_release(v184);
+      v193 = objc_claimAutoreleasedReturnValue(
+               objc_msgSend(
+                 MEMORY[0x221979AA8],
+                 "ck_positionYAnimationWithBeginTime:initialPositionY:finalPositionY:delegate:",
+                 *(_QWORD *)(a1 + 40),
+                 v241,
+                 rectc,
+                 v192));
+      v194 = objc_claimAutoreleasedReturnValue(
+               objc_msgSend(
+                 MEMORY[0x221979AA8],
+                 "ck_positionXAnimationWithBeginTime:initialPositionX:finalPositionX:delegate:",
+                 *(_QWORD *)(a1 + 40),
+                 v241,
+                 v240,
+                 v187));
+      objc_msgSend(v7, "addAnimation:forKey:", v194, CFSTR("position.x"));
+      dispatch_group_enter(*(dispatch_group_t *)(a1 + 48));
+      objc_msgSend(v7, "addAnimation:forKey:", v193, CFSTR("position.y"));
+      dispatch_group_enter(*(dispatch_group_t *)(a1 + 48));
+      if ( !UIAccessibilityIsReduceMotionEnabled() )
+      {
+        v235 = v5;
+        v195 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKUIBehavior, "sharedBehaviors"));
+        objc_msgSend(v195, "sendAnimationDuration");
+        v197 = v196;
+        objc_release(v195);
+        LODWORD(v198) = 1057668432;
+        LODWORD(v199) = 1058306785;
+        LODWORD(v200) = 1.0;
+        v201 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221979B60], "functionWithControlPoints::::", v198, 0.0, v199, v200));
+        v255 = CAFrameRateRangeMake(80.0, 120.0, 120.0);
+        v202 = objc_alloc((Class)&OBJC_CLASS_$__TtC7ChatKit33CKThrowSendAnimationConfiguration);
+        v203 = *MEMORY[0x221979F48];
+        *(float *)&v215 = v255.preferred;
+        LODWORD(v204) = 2.0;
+        v205 = objc_msgSend(
+                 v202,
+                 "initWithDuration:beginTime:speed:animationDelegate:timingFunction:fillMode:animationGroup:initialSize:f"
+                 "inalSize:preferredFrameRateRange:highFrameRateReason:",
+                 *(_QWORD *)(a1 + 40),
+                 v201,
+                 *MEMORY[0x221979F48],
+                 *(_QWORD *)(a1 + 48),
+                 1310722,
+                 v197,
+                 v241,
+                 v204,
+                 v173,
+                 v174,
+                 v245,
+                 v244,
+                 *(_QWORD *)&v255.minimum,
+                 v215);
+        v206 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221979AA8], "animationWithKeyPath:", CFSTR("bounds.size")));
+        objc_msgSend(v206, "setBeginTime:", v241);
+        objc_msgSend(v206, "setDuration:", v197);
+        LODWORD(v207) = 2.0;
+        objc_msgSend(v206, "setSpeed:", v207);
+        v208 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221954DE0], "valueWithCGSize:", v173, v174));
+        objc_msgSend(v206, "setFromValue:", v208);
+        objc_release(v208);
+        v209 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221954DE0], "valueWithCGSize:", v245, v244));
+        objc_msgSend(v206, "setToValue:", v209);
+        objc_release(v209);
+        objc_msgSend(v206, "setTimingFunction:", v201);
+        objc_msgSend(v206, "setFillMode:", v203);
+        objc_msgSend(v206, "setRemovedOnCompletion:", 0);
+        objc_msgSend(v206, "setDelegate:", *(_QWORD *)(a1 + 40));
+        objc_msgSend(v206, "ck_requestHighFrameRate");
+        objc_msgSend(v7, "addAnimation:forKey:", v206, CFSTR("bounds.size"));
+        dispatch_group_enter(*(dispatch_group_t *)(a1 + 48));
+        v210 = objc_opt_class(&OBJC_CLASS_$_CKImageBalloonView);
+        v211 = objc_opt_isKindOfClass(v7, v210);
+        v212 = *(void **)(a1 + 40);
+        if ( (v211 & 1) != 0 )
+          objc_msgSend(v212, "addAnimationsForImageBalloonView:sendAnimationConfiguration:", v7, v205);
+        else
+          objc_msgSend(v212, "addAnimationsForPluginBalloonView:sendAnimationConfiguration:", v7, v205);
+        v213 = objc_claimAutoreleasedReturnValue(
+                 objc_msgSend(
+                   MEMORY[0x221979C28],
+                   "ck_glassScaleDownAnimationWithBeginTime:entryViewSize:delegate:",
+                   *(_QWORD *)(a1 + 40),
+                   v241,
+                   *(double *)(a1 + 56),
+                   *(double *)(a1 + 64)));
+        v214 = objc_claimAutoreleasedReturnValue(
+                 objc_msgSend(
+                   MEMORY[0x221979C28],
+                   "ck_glassScaleUpAnimationWithBeginTime:entryViewSize:delegate:",
+                   *(_QWORD *)(a1 + 40),
+                   v241,
+                   *(double *)(a1 + 56),
+                   *(double *)(a1 + 64)));
+        objc_msgSend(v7, "addAnimation:forKey:", v213, CFSTR("scaleDown"));
+        dispatch_group_enter(*(dispatch_group_t *)(a1 + 48));
+        objc_msgSend(v7, "addAnimation:forKey:", v214, CFSTR("scaleUp"));
+        dispatch_group_enter(*(dispatch_group_t *)(a1 + 48));
+        objc_release(v214);
+        objc_release(v213);
+        objc_release(v206);
+        objc_release(v205);
+        objc_release(v201);
+        v5 = v235;
+      }
+      objc_release(v194);
+      objc_release(v193);
+    }
+    objc_release(v7);
+  }
+  objc_release(v5);
+}
+
+
+=== 0x1d0cc6704 ___132-[CKChatControllerDummyAnimator __beginThrowAnimationWithThrowBalloonViewAttributesCollection:framesOfAddedChatItems:entryViewSize:]_block_invoke.448 ===
+void *__fastcall __132-[CKChatControllerDummyAnimator __beginThrowAnimationWithThrowBalloonViewAttributesCollection:framesOfAddedChatItems:entryViewSize:]_block_invoke.448(
+        __int64 a1)
+{
+  objc_msgSend(
+    *(id *)(a1 + 32),
+    "setFrame:",
+    *(double *)(a1 + 40),
+    *(double *)(a1 + 48),
+    *(double *)(a1 + 56),
+    *(double *)(a1 + 64));
+  return objc_msgSend(*(id *)(a1 + 32), "layoutIfNeeded");
+}
+
+
+=== 0x1d0c33fcc -[CKColoredBalloonView setGradientReferenceView:] ===
+void __fastcall -[CKColoredBalloonView setGradientReferenceView:](id *a1, __int64 a2, void *a3)
+{
+  id WeakRetained; // x20
+  void *v5; // x1
+  void *v6; // x20
+  __int64 v7; // x0
+  char isKindOfClass; // w21
+  void *v9; // x20
+  id v10; // x21
+  void *v11; // x20
+  id obj; // [xsp+8h] [xbp-28h]
+
+  obj = objc_retain(a3);
+  WeakRetained = objc_loadWeakRetained(a1 + 96);
+  objc_release(WeakRetained);
+  v5 = obj;
+  if ( WeakRetained != obj )
+  {
+    objc_storeWeak(a1 + 96, obj);
+    v6 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "balloonLayer"));
+    v7 = objc_opt_class(&OBJC_CLASS_$__TtC7ChatKit14CKBalloonLayer);
+    isKindOfClass = objc_opt_isKindOfClass(v6, v7);
+    objc_release(v6);
+    if ( (isKindOfClass & 1) != 0 )
+    {
+      v9 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "balloonLayer"));
+      v10 = objc_loadWeakRetained(a1 + 96);
+      objc_msgSend(v9, "setGradientReferenceView:", v10);
+      objc_release(v10);
+      objc_release(v9);
+    }
+    v11 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "gradientView"));
+    objc_msgSend(v11, "setReferenceView:", obj);
+    objc_release(v11);
+    objc_msgSend(a1, "updateWantsGradient");
+    objc_msgSend(a1, "setNeedsPrepareForDisplay");
+    v5 = obj;
+  }
+  objc_release(v5);
+}
+
+
+=== 0x1d0c340c8 -[CKColoredBalloonView updateWantsGradient] ===
+void __fastcall -[CKColoredBalloonView updateWantsGradient](void *a1)
+{
+  void *v2; // x20
+  unsigned int v3; // w21
+  void *v4; // x20
+  void *v5; // x21
+  void *v6; // x20
+  id v7; // [xsp+8h] [xbp-28h]
+
+  v2 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKUIBehavior, "sharedBehaviors"));
+  v3 = (unsigned int)objc_msgSend(v2, "shouldUseDynamicGradient");
+  objc_release(v2);
+  if ( v3 != 0 )
+  {
+    v4 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKUIBehavior, "sharedBehaviors"));
+    v5 = objc_claimAutoreleasedReturnValue(objc_msgSend(v4, "theme"));
+    v7 = objc_claimAutoreleasedReturnValue(objc_msgSend(v5, "balloonColorsForColorType:", objc_msgSend(a1, "color")));
+    objc_release(v5);
+    objc_release(v4);
+    if ( (unsigned __int64)objc_msgSend(v7, "count") <= 1 )
+    {
+      objc_msgSend(a1, "setWantsGradient:", 0);
+    }
+    else
+    {
+      v6 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "gradientReferenceView"));
+      objc_msgSend(a1, "setWantsGradient:", v6 != nullptr);
+      objc_release(v6);
+    }
+    objc_release(v7);
+  }
+}
+
+
+=== 0x1d0c34268 -[CKColoredBalloonView balloonDescriptor] ===
+void __usercall -[CKColoredBalloonView balloonDescriptor](void *a1@<X0>, __int64 a2@<X8>)
+{
+  void *v4; // x21
+  __int64 v5; // d0
+  __int64 v6; // d1
+  __int64 v7; // d2
+  __int64 v8; // d3
+  __int128 v9; // q1
+  void *v10; // x20
+  void *v11; // x21
+  objc_super v12; // [xsp+0h] [xbp-30h] BYREF
+
+  *(_OWORD *)(a2 + 96) = 0u;
+  *(_OWORD *)(a2 + 112) = 0u;
+  *(_OWORD *)(a2 + 64) = 0u;
+  *(_OWORD *)(a2 + 80) = 0u;
+  *(_OWORD *)(a2 + 32) = 0u;
+  *(_OWORD *)(a2 + 48) = 0u;
+  *(_OWORD *)a2 = 0u;
+  *(_OWORD *)(a2 + 16) = 0u;
+  v12.receiver = a1;
+  v12.super_class = (Class)&OBJC_CLASS_$_CKColoredBalloonView;
+  objc_msgSendSuper2(&v12, (SEL)0x238522D2ELL);
+  if ( *(_QWORD *)(a2 + 104) == 0 )
+  {
+    v4 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "traitCollection"));
+    *(_QWORD *)(a2 + 104) = objc_msgSend(v4, "userInterfaceStyle");
+    objc_release(v4);
+  }
+  *(_BYTE *)(a2 + 2) = (unsigned __int8)objc_msgSend(a1, "balloonStyle");
+  objc_msgSend(a1, "strokeColor");
+  *(_QWORD *)(a2 + 64) = v5;
+  *(_QWORD *)(a2 + 72) = v6;
+  *(_QWORD *)(a2 + 80) = v7;
+  *(_QWORD *)(a2 + 88) = v8;
+  *(_BYTE *)(a2 + 24) = (unsigned __int8)objc_msgSend(a1, "color");
+  if ( (unsigned int)objc_msgSend(a1, "isBeingShownAsPreview") != 0
+    && ((unsigned int)objc_msgSend(a1, "balloonStyle") == 3 || (unsigned int)objc_msgSend(a1, "balloonStyle") == 4) )
+  {
+    v9 = *(_OWORD *)(MEMORY[0x221A105D8] + 16LL);
+    *(_OWORD *)(a2 + 64) = *MEMORY[0x221A105D8];
+    *(_OWORD *)(a2 + 80) = v9;
+    v10 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221A996D0], "currentTraitCollection"));
+    v11 = objc_msgSend(v10, "userInterfaceStyle");
+    objc_release(v10);
+    if ( v11 == (void *)2 )
+      *(_BYTE *)(a2 + 24) = -1;
+  }
+}
+

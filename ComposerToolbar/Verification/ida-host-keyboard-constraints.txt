@@ -1,0 +1,720 @@
+=== 0x1d090ae30 -[CKChatController setUpEntryViewLayoutConstraintsIfNecessary] ===
+void __fastcall -[CKChatController setUpEntryViewLayoutConstraintsIfNecessary](__int64 a1)
+{
+  os_log_s *v2; // x20
+  void *v3; // x20
+  unsigned __int8 v4; // w21
+  __int64 v5; // x0
+  void *v6; // x20
+  void *v7; // x0
+  void *v8; // x21
+  void *v9; // x22
+  void *v10; // x23
+  void *v11; // x22
+  id v12; // x0
+  void *v13; // x8
+  void *v14; // x22
+  void *v15; // x23
+  void *v16; // x22
+  id v17; // x0
+  void *v18; // x8
+  void *v19; // x22
+  void *v20; // x23
+  void *v21; // x23
+  void *v22; // x0
+  void *v23; // x23
+  void *v24; // x24
+  id v25; // x0
+  void *v26; // x8
+  __int64 v27; // x0
+  void *v28; // x23
+  void *v29; // x24
+  void *v30; // x25
+  os_log_s *v31; // x23
+  double v32; // d2
+  double v33; // d1
+  double v34; // d8
+  void *v35; // x23
+  void *v36; // x23
+  os_log_s *v37; // x19
+  os_log_s *v38; // x19
+  void *v39; // x24
+  __int64 v40; // x0
+  os_log_s *v41; // x23
+  void *v42; // x25
+  void *v43; // x24
+  void *v44; // x25
+  void *v45; // x23
+  int v46; // [xsp+0h] [xbp-60h] BYREF
+  void *v47; // [xsp+4h] [xbp-5Ch]
+
+  if ( (unsigned int)IMOSLoggingEnabled(a1) != 0 )
+  {
+    v2 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)OSLogHandleForIMFoundationCategory("CKChatController"));
+    if ( os_log_type_enabled(v2, OS_LOG_TYPE_INFO) )
+    {
+      LOWORD(v46) = 0;
+      _os_log_impl(
+        (void *)&_mh_dylib_header,
+        v2,
+        OS_LOG_TYPE_INFO,
+        "setUpEntryViewLayoutConstraintsIfNecessary",
+        (uint8_t *)&v46,
+        2u);
+    }
+    objc_release(v2);
+  }
+  v3 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKUIBehavior, "sharedBehaviors"));
+  v4 = (unsigned __int8)objc_msgSend(v3, "entryViewFollowsKeyboardLayoutGuide");
+  objc_release(v3);
+  if ( (v4 & 1) != 0 )
+  {
+    v6 = objc_claimAutoreleasedReturnValue(objc_msgSend((id)a1, "entryView"));
+    v7 = objc_claimAutoreleasedReturnValue(objc_msgSend(v6, "superview"));
+    v8 = v7;
+    if ( v7 != nullptr )
+    {
+      if ( *(_QWORD *)(a1 + 1848) == 0 )
+      {
+        v9 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "safeAreaLayoutGuide"));
+        v10 = objc_claimAutoreleasedReturnValue(objc_msgSend(v9, "leadingAnchor"));
+        objc_release(v9);
+        v11 = objc_claimAutoreleasedReturnValue(objc_msgSend(v6, "leadingAnchor"));
+        v12 = objc_claimAutoreleasedReturnValue(objc_msgSend(v11, "constraintEqualToAnchor:", v10));
+        v13 = *(void **)(a1 + 1848);
+        *(_QWORD *)(a1 + 1848) = v12;
+        objc_release(v13);
+        objc_release(v11);
+        objc_msgSend(*(id *)(a1 + 1848), "setActive:", 1);
+        objc_release(v10);
+      }
+      if ( *(_QWORD *)(a1 + 1856) == 0 )
+      {
+        v14 = objc_claimAutoreleasedReturnValue(objc_msgSend(v8, "safeAreaLayoutGuide"));
+        v15 = objc_claimAutoreleasedReturnValue(objc_msgSend(v14, "trailingAnchor"));
+        objc_release(v14);
+        v16 = objc_claimAutoreleasedReturnValue(objc_msgSend(v6, "trailingAnchor"));
+        v17 = objc_claimAutoreleasedReturnValue(objc_msgSend(v16, "constraintEqualToAnchor:", v15));
+        v18 = *(void **)(a1 + 1856);
+        *(_QWORD *)(a1 + 1856) = v17;
+        objc_release(v18);
+        objc_release(v16);
+        objc_msgSend(*(id *)(a1 + 1856), "setActive:", 1);
+        objc_release(v15);
+      }
+      v19 = objc_claimAutoreleasedReturnValue(objc_msgSend(v8, "keyboardLayoutGuide"));
+      objc_msgSend(v19, "setFollowsUndockedKeyboard:", 0);
+      objc_msgSend(v19, "followUndockedKeyboardOfTypes:", 28);
+      v20 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKUIBehavior, "sharedBehaviors"));
+      objc_msgSend(v19, "setIgnoresSafeArea:", objc_msgSend(v20, "entryFieldShouldUseBackdropView"));
+      objc_release(v20);
+      v21 = objc_claimAutoreleasedReturnValue(objc_msgSend((id)a1, "entryView"));
+      objc_msgSend(v21, "setEntryViewKeyboardLayoutGuide:", v19);
+      objc_release(v21);
+      v22 = *(void **)(a1 + 1816);
+      if ( v22 != nullptr )
+        objc_msgSend(v22, "setActive:", 0);
+      v23 = objc_claimAutoreleasedReturnValue(objc_msgSend(v6, "bottomAnchor"));
+      v24 = objc_claimAutoreleasedReturnValue(objc_msgSend(v19, "topAnchor"));
+      v25 = objc_claimAutoreleasedReturnValue(objc_msgSend(v23, "constraintEqualToAnchor:", v24));
+      v26 = *(void **)(a1 + 1816);
+      *(_QWORD *)(a1 + 1816) = v25;
+      objc_release(v26);
+      objc_release(v24);
+      objc_release(v23);
+      if ( *(_QWORD *)(a1 + 1584) != 0 )
+      {
+        v28 = objc_claimAutoreleasedReturnValue(objc_msgSend(v6, "bottomAnchor"));
+        v29 = objc_claimAutoreleasedReturnValue(objc_msgSend(*(id *)(a1 + 1584), "bottomAnchor"));
+        v30 = objc_claimAutoreleasedReturnValue(objc_msgSend(v28, "constraintEqualToAnchor:", v29));
+        objc_msgSend(*(id *)(a1 + 1584), "setEntryViewStuckToChatControllerBottomLayoutConstraint:", v30);
+        objc_release(v30);
+        objc_release(v29);
+        objc_release(v28);
+      }
+      if ( (unsigned int)IMOSLoggingEnabled(v27) != 0 )
+      {
+        v31 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)OSLogHandleForIMFoundationCategory("CKChatController"));
+        if ( os_log_type_enabled(v31, OS_LOG_TYPE_INFO) )
+        {
+          v46 = 138412290;
+          v47 = v19;
+          _os_log_impl(
+            (void *)&_mh_dylib_header,
+            v31,
+            OS_LOG_TYPE_INFO,
+            "entryView: set entry view to keyboard top anchor: %@",
+            (uint8_t *)&v46,
+            0xCu);
+        }
+        objc_release(v31);
+      }
+      objc_msgSend(v8, "bounds");
+      objc_msgSend(v6, "sizeThatFits:", v32, 1.7976931348623157e308);
+      v34 = v33;
+      v35 = objc_claimAutoreleasedReturnValue(objc_msgSend(v6, "heightConstraint"));
+      objc_release(v35);
+      if ( v35 != nullptr )
+      {
+        v36 = objc_claimAutoreleasedReturnValue(objc_msgSend(v6, "heightConstraint"));
+        objc_msgSend(v36, "setConstant:", v34);
+      }
+      else
+      {
+        v36 = objc_claimAutoreleasedReturnValue(objc_msgSend(v6, "heightAnchor"));
+        v39 = objc_claimAutoreleasedReturnValue(objc_msgSend(v36, "constraintEqualToConstant:", v34));
+        objc_msgSend(v6, "setHeightConstraint:", v39);
+        objc_release(v39);
+      }
+      objc_release(v36);
+      if ( (unsigned int)IMOSLoggingEnabled(v40) != 0 )
+      {
+        v41 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)OSLogHandleForIMFoundationCategory("CKChatController"));
+        if ( os_log_type_enabled(v41, OS_LOG_TYPE_INFO) )
+        {
+          v42 = (void *)MEMORY[0x221954AB0];
+          v43 = objc_claimAutoreleasedReturnValue(objc_msgSend(v6, "heightConstraint"));
+          objc_msgSend(v43, "constant");
+          v44 = objc_claimAutoreleasedReturnValue(objc_msgSend(v42, "numberWithDouble:"));
+          v46 = 138412290;
+          v47 = v44;
+          _os_log_impl(
+            (void *)&_mh_dylib_header,
+            v41,
+            OS_LOG_TYPE_INFO,
+            "entryView: heightConstraint.constant: %@",
+            (uint8_t *)&v46,
+            0xCu);
+          objc_release(v44);
+          objc_release(v43);
+        }
+        objc_release(v41);
+      }
+      v45 = objc_claimAutoreleasedReturnValue(objc_msgSend(v6, "heightConstraint"));
+      objc_msgSend(v45, "setActive:", 1);
+      objc_release(v45);
+      objc_msgSend((id)a1, "_setUpEntryViewChatFooterViewLayoutConstraint");
+      objc_msgSend((id)a1, "updateActiveEntryViewPositioningGuide");
+      objc_msgSend(v8, "layoutIfNeeded");
+      objc_msgSend((id)a1, "updateScrollGeometryWithoutAnimationForReason:", CFSTR("EntryViewCreated"));
+      objc_release(v19);
+    }
+    else if ( (unsigned int)IMOSLoggingEnabled(0) != 0 )
+    {
+      v38 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)OSLogHandleForIMFoundationCategory("CKChatController"));
+      if ( os_log_type_enabled(v38, OS_LOG_TYPE_INFO) )
+      {
+        LOWORD(v46) = 0;
+        _os_log_impl(
+          (void *)&_mh_dylib_header,
+          v38,
+          OS_LOG_TYPE_INFO,
+          "entryView: not in view hierarchy",
+          (uint8_t *)&v46,
+          2u);
+      }
+      objc_release(v38);
+    }
+    objc_release(v8);
+    objc_release(v6);
+  }
+  else if ( (unsigned int)IMOSLoggingEnabled(v5) != 0 )
+  {
+    v37 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)OSLogHandleForIMFoundationCategory("CKChatController"));
+    if ( os_log_type_enabled(v37, OS_LOG_TYPE_INFO) )
+    {
+      LOWORD(v46) = 0;
+      _os_log_impl(
+        (void *)&_mh_dylib_header,
+        v37,
+        OS_LOG_TYPE_INFO,
+        "entryView: not using layout constraints",
+        (uint8_t *)&v46,
+        2u);
+    }
+    objc_release(v37);
+  }
+}
+
+=== 0x1d090cf44 -[CKChatController updateActiveEntryViewPositioningGuide] ===
+void __fastcall -[CKChatController updateActiveEntryViewPositioningGuide](id *a1)
+{
+  void *v2; // x20
+  void *v3; // x21
+  __int64 v4; // x20
+  __int64 v5; // x0
+  os_log_s *v6; // x21
+  os_log_s *v7; // x21
+  void *v8; // x22
+  unsigned int v9; // w21
+  void *v10; // x22
+  int v11; // w21
+  os_log_s *v12; // x21
+  void *v13; // x22
+  unsigned int v14; // w21
+  void *v15; // x22
+  __int64 v16; // x22
+  os_log_s *v17; // x21
+  void *v18; // x22
+  void *v19; // x22
+  os_log_s *v20; // x21
+  void *v21; // x22
+  void *v22; // x22
+  os_log_s *v23; // x21
+  void *v24; // x22
+  void *v25; // x22
+  char v26; // w21
+  void *v27; // x0
+  os_log_s *v28; // x21
+  double v29; // d8
+  __int64 v30; // x20
+  void *v31; // x20
+  void *v32; // x19
+  void *v33; // x21
+  id *v34; // x22
+  _QWORD v35[5]; // [xsp+8h] [xbp-78h] BYREF
+  uint8_t buf[4]; // [xsp+30h] [xbp-50h] BYREF
+  __int64 v37; // [xsp+34h] [xbp-4Ch]
+
+  v2 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "entryView"));
+  v3 = objc_claimAutoreleasedReturnValue(objc_msgSend(v2, "window"));
+  objc_release(v3);
+  objc_release(v2);
+  if ( v3 == nullptr )
+    return;
+  v4 = (__int64)objc_msgSend(a1, "_determineEntryViewPositioningGuideToActivate");
+  v5 = IMOSLoggingEnabled(v4);
+  if ( (_DWORD)v5 != 0 )
+  {
+    v6 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)OSLogHandleForIMFoundationCategory("CKChatControllerEntryView"));
+    if ( os_log_type_enabled(v6, OS_LOG_TYPE_INFO) )
+    {
+      *(_DWORD *)buf = 134217984;
+      v37 = v4;
+      _os_log_impl((void *)&_mh_dylib_header, v6, OS_LOG_TYPE_INFO, "positioningGuideToActivate: %lu", buf, 0xCu);
+    }
+    objc_release(v6);
+  }
+  if ( v4 <= 1 )
+  {
+    if ( v4 != 0 )
+    {
+      if ( v4 != 1 )
+        return;
+      if ( (unsigned int)IMOSLoggingEnabled(v5) != 0 )
+      {
+        v12 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)OSLogHandleForIMFoundationCategory("CKChatControllerEntryView"));
+        if ( os_log_type_enabled(v12, OS_LOG_TYPE_INFO) )
+        {
+          *(_WORD *)buf = 0;
+          _os_log_impl(
+            (void *)&_mh_dylib_header,
+            v12,
+            OS_LOG_TYPE_INFO,
+            "Updating entry view positioning guide to follow Keyboard Snapshot",
+            buf,
+            2u);
+        }
+        objc_release(v12);
+      }
+      objc_msgSend(a1, "_setUpEntryViewKeyboardSnapshotLayoutConstraintIfNeeded");
+      objc_msgSend(a1[227], "setActive:", 0);
+      objc_msgSend(a1[229], "setActive:", 0);
+      objc_msgSend(a1[230], "setActive:", 0);
+      v13 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1[198], "entryViewStuckToChatControllerBottomLayoutConstraint"));
+      v14 = (unsigned int)objc_msgSend(v13, "isActive");
+      objc_release(v13);
+      if ( v14 != 0 )
+      {
+        v15 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1[198], "entryViewStuckToChatControllerBottomLayoutConstraint"));
+        objc_msgSend(v15, "setActive:", 0);
+        objc_release(v15);
+      }
+      v16 = 228;
+    }
+    else
+    {
+      if ( (unsigned int)IMOSLoggingEnabled(v5) != 0 )
+      {
+        v23 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)OSLogHandleForIMFoundationCategory("CKChatControllerEntryView"));
+        if ( os_log_type_enabled(v23, OS_LOG_TYPE_INFO) )
+        {
+          *(_WORD *)buf = 0;
+          _os_log_impl(
+            (void *)&_mh_dylib_header,
+            v23,
+            OS_LOG_TYPE_INFO,
+            "Updating entry view positioning guide to follow Keyboard",
+            buf,
+            2u);
+        }
+        objc_release(v23);
+      }
+      objc_msgSend(a1[228], "setActive:", 0);
+      objc_msgSend(a1[229], "setActive:", 0);
+      objc_msgSend(a1[230], "setActive:", 0);
+      v24 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1[198], "entryViewStuckToChatControllerBottomLayoutConstraint"));
+      v14 = (unsigned int)objc_msgSend(v24, "isActive");
+      objc_release(v24);
+      if ( v14 != 0 )
+      {
+        v25 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1[198], "entryViewStuckToChatControllerBottomLayoutConstraint"));
+        objc_msgSend(v25, "setActive:", 0);
+        objc_release(v25);
+      }
+      v16 = 227;
+    }
+LABEL_48:
+    v26 = v14 | ~(unsigned __int8)objc_msgSend(a1[v16], "isActive");
+    v27 = objc_msgSend(a1[v16], "setActive:", 1);
+    if ( (v26 & 1) == 0 )
+      return;
+    goto LABEL_49;
+  }
+  switch ( v4 )
+  {
+    case 2LL:
+      if ( (unsigned int)IMOSLoggingEnabled(v5) != 0 )
+      {
+        v17 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)OSLogHandleForIMFoundationCategory("CKChatControllerEntryView"));
+        if ( os_log_type_enabled(v17, OS_LOG_TYPE_INFO) )
+        {
+          *(_WORD *)buf = 0;
+          _os_log_impl(
+            (void *)&_mh_dylib_header,
+            v17,
+            OS_LOG_TYPE_INFO,
+            "Updating entry view positioning guide to follow App Card",
+            buf,
+            2u);
+        }
+        objc_release(v17);
+      }
+      objc_msgSend(a1, "_setUpEntryViewAppCardLayoutConstraint");
+      objc_msgSend(a1[227], "setActive:", 0);
+      objc_msgSend(a1[228], "setActive:", 0);
+      objc_msgSend(a1[230], "setActive:", 0);
+      v18 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1[198], "entryViewStuckToChatControllerBottomLayoutConstraint"));
+      v14 = (unsigned int)objc_msgSend(v18, "isActive");
+      objc_release(v18);
+      if ( v14 != 0 )
+      {
+        v19 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1[198], "entryViewStuckToChatControllerBottomLayoutConstraint"));
+        objc_msgSend(v19, "setActive:", 0);
+        objc_release(v19);
+      }
+      v16 = 229;
+      goto LABEL_48;
+    case 3LL:
+      if ( (unsigned int)IMOSLoggingEnabled(v5) != 0 )
+      {
+        v7 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)OSLogHandleForIMFoundationCategory("CKChatControllerEntryView"));
+        if ( os_log_type_enabled(v7, OS_LOG_TYPE_INFO) )
+        {
+          *(_WORD *)buf = 0;
+          _os_log_impl(
+            (void *)&_mh_dylib_header,
+            v7,
+            OS_LOG_TYPE_INFO,
+            "Updating entry view positioning guide to align to the bottom of the entry view container",
+            buf,
+            2u);
+        }
+        objc_release(v7);
+      }
+      v8 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1[198], "entryViewStuckToChatControllerBottomLayoutConstraint"));
+      v9 = (unsigned int)objc_msgSend(v8, "isActive");
+      objc_release(v8);
+      if ( (v9 & 1) == 0 )
+      {
+        v10 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1[198], "entryViewStuckToChatControllerBottomLayoutConstraint"));
+        objc_msgSend(v10, "setActive:", 1);
+        objc_release(v10);
+      }
+      if ( (unsigned int)objc_msgSend(a1[228], "isActive") != 0 )
+      {
+        objc_msgSend(a1[228], "setActive:", 0);
+        v11 = 1;
+      }
+      else
+      {
+        v11 = v9 ^ 1;
+      }
+      if ( (unsigned int)objc_msgSend(a1[229], "isActive") != 0 )
+      {
+        objc_msgSend(a1[229], "setActive:", 0);
+        v11 = 1;
+      }
+      if ( ((unsigned int)objc_msgSend(a1[227], "isActive") & 1) == 0 )
+      {
+        v34 = a1 + 230;
+        v27 = objc_msgSend(a1[230], "isActive");
+        if ( ((unsigned __int8)v27 & 1) == 0 )
+        {
+          if ( v11 == 0 )
+            return;
+          goto LABEL_49;
+        }
+        goto LABEL_64;
+      }
+      objc_msgSend(a1[227], "setActive:", 0);
+      v34 = a1 + 230;
+      v27 = objc_msgSend(a1[230], "isActive");
+      if ( (_DWORD)v27 != 0 )
+LABEL_64:
+        v27 = objc_msgSend(*v34, "setActive:", 0);
+LABEL_49:
+      if ( (unsigned int)IMOSLoggingEnabled(v27) != 0 )
+      {
+        v28 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)OSLogHandleForIMFoundationCategory("CKChatControllerEntryView"));
+        if ( os_log_type_enabled(v28, OS_LOG_TYPE_INFO) )
+        {
+          *(_WORD *)buf = 0;
+          _os_log_impl(
+            (void *)&_mh_dylib_header,
+            v28,
+            OS_LOG_TYPE_INFO,
+            "Active entry view positioning guide did change",
+            buf,
+            2u);
+        }
+        objc_release(v28);
+      }
+      if ( v4 == 2 )
+      {
+        v29 = *MEMORY[0x221A9AA70];
+        v30 = UIViewAnimationCurveForCKAnimationCurve(103);
+        objc_msgSend(
+          a1,
+          "updateScrollGeometryForReason:withDuration:animationCurve:",
+          CFSTR("AppCardChangedHeight"),
+          v30,
+          v29);
+        v35[0] = MEMORY[0x221ACAC10];
+        v35[1] = 3221225472LL;
+        v35[2] = __57-[CKChatController updateActiveEntryViewPositioningGuide]_block_invoke;
+        v35[3] = &unk_2239713E0;
+        v35[4] = a1;
+        objc_msgSend(a1, "scrollWithDuration:animationCurve:scrollBlock:", v30, v35, v29);
+        v31 = objc_claimAutoreleasedReturnValue(
+                objc_msgSend(
+                  &OBJC_CLASS_$_CKScrollViewAnimationProperties,
+                  "animatedWithDuration:animationCurve:",
+                  v30,
+                  v29));
+        v32 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "collectionViewController"));
+        v33 = objc_claimAutoreleasedReturnValue(objc_msgSend(v32, "collectionView"));
+        objc_msgSend(v33, "enforceTranscriptScrollIntentWithAnimationProperties:", v31);
+        objc_release(v33);
+        objc_release(v32);
+        objc_release(v31);
+      }
+      else
+      {
+        objc_msgSend(a1, "_layoutEntryViewSuperview");
+      }
+      break;
+    case 4LL:
+      if ( (unsigned int)IMOSLoggingEnabled(v5) != 0 )
+      {
+        v20 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)OSLogHandleForIMFoundationCategory("CKChatControllerEntryView"));
+        if ( os_log_type_enabled(v20, OS_LOG_TYPE_INFO) )
+        {
+          *(_WORD *)buf = 0;
+          _os_log_impl(
+            (void *)&_mh_dylib_header,
+            v20,
+            OS_LOG_TYPE_INFO,
+            "Updating entry view positioning guide to stick to chat footer view",
+            buf,
+            2u);
+        }
+        objc_release(v20);
+      }
+      objc_msgSend(a1[227], "setActive:", 0);
+      objc_msgSend(a1[228], "setActive:", 0);
+      objc_msgSend(a1[229], "setActive:", 0);
+      v21 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1[198], "entryViewStuckToChatControllerBottomLayoutConstraint"));
+      v14 = (unsigned int)objc_msgSend(v21, "isActive");
+      objc_release(v21);
+      if ( v14 != 0 )
+      {
+        v22 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1[198], "entryViewStuckToChatControllerBottomLayoutConstraint"));
+        objc_msgSend(v22, "setActive:", 0);
+        objc_release(v22);
+      }
+      v16 = 230;
+      goto LABEL_48;
+    default:
+      return;
+  }
+}
+
+=== 0x1d090cce0 -[CKChatController _determineEntryViewPositioningGuideToActivate] ===
+void *__fastcall -[CKChatController _determineEntryViewPositioningGuideToActivate](id *a1)
+{
+  void *result; // x0
+  void *v3; // x20
+  void *v4; // x21
+  id v5; // x22
+  unsigned int v6; // w23
+  __int64 v7; // x24
+  void *v8; // x25
+  void *v9; // x25
+  __int64 v10; // x2
+  void *v11; // x19
+
+  result = objc_msgSend(a1, "__determineProposedEntryViewPositioningGuideToActivate");
+  v3 = result;
+  if ( a1[191] != nullptr )
+  {
+    v4 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "inputController"));
+    v5 = objc_alloc_init((Class)&OBJC_CLASS_$_CKEntryViewPositioningGuideProviderRequest);
+    v6 = (unsigned int)objc_msgSend(v4, "isAppCardPresented");
+    if ( ((unsigned int)objc_msgSend(a1, "isKeyboardVisible") & 1) != 0 )
+      v7 = 1;
+    else
+      v7 = (__int64)objc_msgSend(a1, "isKeyboardSnapshotVisible");
+    objc_msgSend(v5, "setAppCardPresented:", objc_msgSend(v4, "isAppCardPresented"));
+    objc_msgSend(v5, "setAppCardAppearing:", objc_msgSend(v4, "isAppCardAppearing"));
+    objc_msgSend(v5, "setAppCardDismissing:", objc_msgSend(v4, "isAppCardDismissing"));
+    objc_msgSend(v5, "setAppCardUsingSheetPresentation:", objc_msgSend(v4, "isAppCardUsingSheetPresentation"));
+    objc_msgSend(v5, "setKeyboardOrSnapshotIsVisible:", v7);
+    v8 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "traitCollection"));
+    objc_msgSend(v5, "setTraitCollection:", v8);
+    objc_release(v8);
+    objc_msgSend(v5, "setAppCardUsingPopoverPresentation:", objc_msgSend(v4, "isAppCardUsingPopoverPresentation"));
+    objc_msgSend(v5, "setStickerReactionSessionAvailable:", objc_msgSend(v4, "hasStickerReactionSession"));
+    objc_msgSend(v5, "setFullScreenBalloonViewOnScreen:", objc_msgSend(a1, "isFullScreenBalloonViewOnScreen"));
+    v9 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "chatFooterView"));
+    if ( v9 != nullptr )
+    {
+      if ( (((unsigned int)v7 | v6) & 1) != 0 )
+        v10 = (__int64)objc_msgSend(v4, "keyboardIsHiding");
+      else
+        v10 = 1;
+    }
+    else
+    {
+      v10 = 0;
+    }
+    objc_msgSend(v5, "setShouldPinToChatFooterView:", v10);
+    objc_release(v9);
+    v11 = objc_msgSend(a1[191], "entryViewPositioningGuideToActivateForProposedGuide:request:", v3, v5);
+    objc_release(v5);
+    objc_release(v4);
+    return v11;
+  }
+  return result;
+}
+
+=== 0x1d090cafc -[CKChatController __determineProposedEntryViewPositioningGuideToActivate] ===
+void *__fastcall -[CKChatController __determineProposedEntryViewPositioningGuideToActivate](void *a1)
+{
+  void *v2; // x19
+  id v3; // x20
+  void *v4; // x22
+  void *v5; // x22
+  void *v6; // x22
+  void *v7; // x21
+  void *v8; // x22
+
+  v2 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "inputController"));
+  v3 = objc_alloc_init((Class)&OBJC_CLASS_$_CKPositioningGuideInputs);
+  objc_msgSend(v3, "setIsAppCardPresented:", objc_msgSend(v2, "isAppCardPresented"));
+  objc_msgSend(v3, "setIsAppCardAppearing:", objc_msgSend(v2, "isAppCardAppearing"));
+  objc_msgSend(v3, "setIsAppCardDismissing:", objc_msgSend(v2, "isAppCardDismissing"));
+  objc_msgSend(v3, "setIsAppCardUsingSheetPresentation:", objc_msgSend(v2, "isAppCardUsingSheetPresentation"));
+  objc_msgSend(v3, "setIsKeyboardVisible:", objc_msgSend(a1, "isKeyboardVisible"));
+  objc_msgSend(v3, "setIsKeyboardSnapshotted:", objc_msgSend(a1, "isKeyboardSnapshotted"));
+  objc_msgSend(v3, "setIsKeyboardSnapshotVisible:", objc_msgSend(a1, "isKeyboardSnapshotVisible"));
+  v4 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "traitCollection"));
+  objc_msgSend(v3, "setIsVerticalSizeClassCompact:", objc_msgSend(v4, "verticalSizeClass") == (void *)1);
+  objc_release(v4);
+  v5 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "traitCollection"));
+  objc_msgSend(v3, "setIsHorizontalSizeClassCompact:", objc_msgSend(v5, "horizontalSizeClass") == (void *)1);
+  objc_release(v5);
+  objc_msgSend(v3, "setIsAppCardUsingPopoverPresentation:", objc_msgSend(v2, "isAppCardUsingPopoverPresentation"));
+  objc_msgSend(v3, "setIsStickerReactionSessionAvailable:", objc_msgSend(v2, "hasStickerReactionSession"));
+  objc_msgSend(v3, "setIsFullScreenBalloonViewOnScreen:", objc_msgSend(a1, "isFullScreenBalloonViewOnScreen"));
+  v6 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "chatFooterView"));
+  objc_msgSend(v3, "setHasChatFooterView:", v6 != nullptr);
+  objc_release(v6);
+  objc_msgSend(v3, "setIsKeyboardHiding:", objc_msgSend(v2, "keyboardIsHiding"));
+  objc_msgSend(
+    v3,
+    "setFullScreenBalloonGuide:",
+    objc_msgSend(a1, "entryViewPositioningGuideForCurrentTapbackPickerPresentation"));
+  objc_msgSend(v3, "setIgnoresSizeClassForAppCardFollow:", objc_msgSend(v2, "isPresentingKeyboardHeightAppCard"));
+  v7 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "entryViewLayoutCalculator"));
+  v8 = objc_msgSend(v7, "proposedPositioningGuideWithInputs:", v3);
+  objc_release(v7);
+  objc_release(v3);
+  objc_release(v2);
+  return v8;
+}
+
+=== 0x1d090a988 -[CKChatController _setEntryViewFrame:animated:] ===
+void *__fastcall -[CKChatController _setEntryViewFrame:animated:](void *a1, __int64 a2, __int64 a3)
+{
+  return objc_msgSend(a1, "_setEntryViewFrame:isContentChange:animated:", 1, a3);
+}
+
+=== 0x1d091c0d4 -[CKChatController updateEntryViewHeightWithContentChange:animated:completionHandler:] ===
+void __fastcall -[CKChatController updateEntryViewHeightWithContentChange:animated:completionHandler:](
+        void *a1,
+        __int64 a2,
+        __int64 a3,
+        __int64 a4,
+        void *a5)
+{
+  void *v8; // x22
+  double v9; // d2
+  double v10; // d10
+  double v11; // d0
+  double v12; // d8
+  void *v13; // x22
+  double v14; // d1
+  double v15; // d9
+  void *v16; // x23
+  double v17; // d1
+  double v18; // d11
+  void *v19; // x24
+  double v20; // d3
+  double v21; // d10
+  void *v22; // x22
+  double v23; // d2
+  double v24; // d11
+  double v25; // d3
+  double v26; // d12
+  id v28; // [xsp+8h] [xbp-68h]
+
+  v28 = objc_retain(a5);
+  v8 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+  objc_msgSend(v8, "bounds");
+  v10 = v9;
+  objc_release(v8);
+  objc_msgSend(a1, "_maxEntryViewHeight");
+  v12 = v11;
+  v13 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+  objc_msgSend(v13, "safeAreaInsets");
+  v15 = v14;
+  v16 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+  objc_msgSend(v16, "safeAreaInsets");
+  v18 = v17;
+  v19 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "view"));
+  objc_msgSend(v19, "safeAreaInsets");
+  v21 = v10 - (v18 + v20);
+  objc_release(v19);
+  objc_release(v16);
+  objc_release(v13);
+  v22 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "entryView"));
+  objc_msgSend(v22, "frame");
+  v24 = v23;
+  v26 = v25;
+  objc_release(v22);
+  if ( v24 != v21 || v26 != v12 )
+    objc_msgSend(a1, "_setEntryViewFrame:isContentChange:animated:completionHandler:", a3, a4, v28, v15, 0.0, v21, v12);
+  objc_release(v28);
+}
+

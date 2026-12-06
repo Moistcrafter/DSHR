@@ -1,0 +1,9 @@
+Simulated TraceProbe conversation after sending Trace probe reply on iOS 27.3 arm64.
+bubble window {{16, 272.66666666666669}, {176.66666666666666, 47.120810302734355}}
+layer ChatKit.CKBalloonLayer frame={{16, 0}, {176.66666666666666, 47.120810302734377}} color=(null) mask=(null)
+layer ChatKit.CKBalloonShapeLayer frame={{0, 0}, {176.66666666666666, 47.120810302734377}} color=(null) mask=(null)
+bubble window {{224.33333333333337, 323}, {161.66666666666663, 47.120810302734355}}
+layer ChatKit.CKBalloonLayer frame={{224.33333333333337, 0}, {161.66666666666666, 47.120810302734377}} color=(null) mask=(null)
+layer ChatKit.CKBalloonGradientLayer frame={{0, -10.649192338867188}, {161.66666666666666, 61.585494052734376}} color=(null) mask=(null)
+layer ChatKit.CKBalloonGradientPositionTrackingLayer frame={{-9.9920072216264089e-15, -1.4849232954361469e-15}, {161.66666666666666, 61.585494052734376}} color=(null) mask=(null)
+layer ChatKit.CKBalloonGradientContentLayer frame={{0, 0}, {0.40215588723051404, 0.075380041680213422}} color=(null) mask=(null)

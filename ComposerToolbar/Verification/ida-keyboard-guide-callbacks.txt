@@ -1,0 +1,77 @@
+=== 0x1d0a66100 ___47-[CKUIBehavior entryFieldShouldUseBackdropView]_block_invoke ===
+void __47-[CKUIBehavior entryFieldShouldUseBackdropView]_block_invoke()
+{
+  entryFieldShouldUseBackdropView.sBehavior = 1;
+}
+
+=== 0x1d0c1eb34 -[CKChatInputController chatControllerReceivedKeyboardWillHideNotification:] ===
+void __fastcall -[CKChatInputController chatControllerReceivedKeyboardWillHideNotification:](void *a1)
+{
+  id v2; // [xsp+8h] [xbp-18h]
+
+  objc_msgSend(a1, "setKeyboardIsHiding:", 1);
+  objc_msgSend(a1, "stickerPickerWasHidden");
+  v2 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "delegate"));
+  objc_msgSend(v2, "updateActiveEntryViewPositioningGuide");
+  objc_release(v2);
+}
+
+=== 0x1d0c1eed0 -[CKChatInputController chatControllerReceivedKeyboardWillShowNotification:] ===
+void __fastcall -[CKChatInputController chatControllerReceivedKeyboardWillShowNotification:](
+        void *a1,
+        __int64 a2,
+        void *a3)
+{
+  id v4; // x19
+  void *v5; // x21
+  void *v6; // x21
+  void *v7; // x20
+  void *v8; // x21
+  void *v9; // x0
+  void *v10; // x22
+  void *v11; // x8
+  id v12; // x20
+  id v13; // x21
+  double v14; // d0
+  double v15; // d8
+  _QWORD v16[4]; // [xsp+0h] [xbp-60h] BYREF
+  id v17; // [xsp+20h] [xbp-40h] BYREF
+  id location; // [xsp+28h] [xbp-38h] BYREF
+
+  v4 = objc_retain(a3);
+  v5 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "orientationManager"));
+  objc_msgSend(v5, "beginListeningForOrientationEventsWithKey:", CFSTR("KeyboardVisible"));
+  objc_release(v5);
+  v6 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "delegate"));
+  objc_msgSend(v6, "updateActiveEntryViewPositioningGuide");
+  objc_release(v6);
+  if ( (unsigned int)objc_msgSend(a1, "shouldDismissCardOnKeyboardAppearance") != 0 )
+  {
+    v7 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "appCardPresentationOverseer"));
+    objc_initWeak(&location, v7);
+    objc_release(v7);
+    v8 = objc_claimAutoreleasedReturnValue(objc_msgSend(v4, "userInfo"));
+    v9 = objc_claimAutoreleasedReturnValue(objc_msgSend(v8, "objectForKeyedSubscript:", *MEMORY[0x221A9A858]));
+    v10 = v9;
+    v11 = &unk_223AC8688;
+    if ( v9 != nullptr )
+      v11 = v9;
+    v12 = objc_retain(v11);
+    objc_release(v10);
+    objc_release(v8);
+    v13 = objc_loadWeakRetained(&location);
+    objc_msgSend(v12, "doubleValue");
+    v15 = v14;
+    v16[0] = MEMORY[0x221ACAC10];
+    v16[1] = 3221225472LL;
+    v16[2] = __76-[CKChatInputController chatControllerReceivedKeyboardWillShowNotification:]_block_invoke;
+    v16[3] = &unk_223976F70;
+    objc_copyWeak(&v17, &location);
+    objc_msgSend(v13, "fadeOutCardWithDuration:completion:", v16, v15);
+    objc_release(v13);
+    objc_destroyWeak(&v17);
+    objc_release(v12);
+    objc_destroyWeak(&location);
+  }
+  objc_release(v4);
+}

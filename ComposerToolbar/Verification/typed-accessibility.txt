@@ -1,0 +1,118 @@
+Attributes: Application, 0x10b3f1cc0, pid: 9118, label: 'ComposerToolbar'
+Element subtree:
+ →Application, 0x10b3f1cc0, pid: 9118, label: 'ComposerToolbar'
+    Window (Main), 0x10b3f1f40, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10b3f2080, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10b3f21c0, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x10b3f2300, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x10b3f2440, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x10b3f2580, {{0.0, 805.0}, {402.0, 69.0}}, identifier: 'MessageEntryView'
+                Other, 0x10b3f26c0, {{0.0, 805.0}, {402.0, 69.0}}
+                  Button, 0x10b3f2800, {{28.0, 806.0}, {40.0, 40.0}}, label: 'add'
+                Other, 0x10b3f2940, {{0.0, 805.0}, {402.0, 69.0}}
+                  Other, 0x10b3f2a80, {{0.0, 805.0}, {402.0, 69.0}}
+                    Other, 0x10b3f2bc0, {{0.0, 805.0}, {402.0, 69.0}}
+                      Other, 0x10b3f2d00, {{0.0, 805.0}, {402.0, 69.0}}
+                        Other, 0x10b3f2e40, {{0.0, 805.0}, {402.0, 69.0}}
+                          Other, 0x10b3f2f80, {{0.0, 805.0}, {402.0, 69.0}}
+                      Other, 0x10b3f30c0, {{0.0, 805.0}, {402.0, 69.0}}
+                        Other, 0x10b3f3200, {{0.0, 805.0}, {402.0, 69.0}}
+                Other, 0x10b3f1a40, {{80.0, 805.7}, {294.0, 40.3}}
+                  ScrollView, 0x10b3f0f00, {{80.0, 805.7}, {294.0, 40.3}}
+                    TextView, 0x10b3f1040, {{91.0, 805.7}, {238.7, 40.3}}, identifier: 'messageBodyField', label: 'Message', value: hello from reference, Keyboard Focused
+                      Other, 0x10b3f1180, {{91.0, 805.7}, {0.0, 0.0}}, identifier: '_UITextSelectionRangeAdjustmentContainerView'
+                        Other, 0x10b3f12c0, {{91.0, 805.7}, {0.0, 0.0}}, identifier: 'com.apple.text.grabber.leading'
+                          Other, 0x10b3f1400, {{83.7, 792.2}, {16.5, 16.5}}
+                          Other, 0x10b3f1540, {{91.0, 805.7}, {2.0, 0.0}}
+                        Other, 0x10b3f1680, {{91.0, 805.7}, {0.0, 0.0}}, identifier: 'com.apple.text.grabber.leading'
+                          Other, 0x107a37340, {{83.7, 792.2}, {16.5, 16.5}}
+                          Other, 0x10a891400, {{91.0, 805.7}, {2.0, 0.0}}
+                      Other, 0x10a892800, {{296.7, 805.7}, {30.0, 40.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                        Other, 0x10a890b40, {{323.7, 807.0}, {3.0, 36.0}}
+                      Other, 0x10a8917c0, {{91.0, 822.8}, {238.7, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                        Other, 0x10a890dc0, {{94.0, 840.0}, {232.7, 3.0}}
+                    Other, 0x10a891040, {{80.0, 799.8}, {273.8, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                      Other, 0x10a8921c0, {{83.2, 817.0}, {267.7, 3.0}}
+                    Other, 0x10a892300, {{336.0, 822.7}, {30.0, 0.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                      Other, 0x10a892080, {{363.0, 784.0}, {3.0, 36.0}}
+                    Other, 0x10a892440, {{336.0, 822.7}, {30.0, 0.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                      Other, 0x10a8926c0, {{363.0, 784.0}, {3.0, 36.0}}
+                    Other, 0x10a892580, {{80.0, 799.8}, {273.8, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                      Other, 0x10a892940, {{83.2, 817.0}, {267.7, 3.0}}
+                  Button, 0x10a892bc0, {{329.7, 812.0}, {38.0, 28.0}}, identifier: 'sendButton', label: 'Send'
+    Window, 0x10a892d00, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10a892a80, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10a892e40, {{0.0, 0.0}, {402.0, 874.0}}
+    Window, 0x10a8930c0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10a893e80, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10a8903c0, {{0.0, 874.0}, {402.0, 270.0}}
+          Other, 0x10a890280, {{0.0, 874.0}, {402.0, 44.0}}, identifier: 'SystemInputAssistantView'
+            Other, 0x10a893340, {{0.0, 874.0}, {402.0, 44.0}}
+              Other, 0x10a8935c0, {{0.0, 874.0}, {402.0, 10.0}}, identifier: 'CenterPageView'
+                Other, 0x10a893700, {{0.0, 274.0}, {402.0, 1210.0}}
+                  ScrollView, 0x10a893c00, {{0.0, 874.0}, {402.0, 10.0}}
+                Other, 0x10a893980, {{0.0, 874.0}, {402.0, 10.0}}
+                  Other, 0x10a893480, {{0.0, 874.0}, {402.0, 10.0}}
+                    Other, 0x10a893840, {{0.0, 874.0}, {402.0, 10.0}}
+                      Other, 0x10a893ac0, {{0.0, 874.0}, {402.0, 10.0}}
+                        Other, 0x10a893200, {{0.0, 0.0}, {134.0, 3.3}}
+                          Other, 0x10a892f80, {{0.0, 0.0}, {134.0, 3.3}}
+                            Other, 0x10b828000, {{0.0, 0.0}, {134.0, 3.3}}
+                              Other, 0x10b828140, {{0.0, 0.0}, {134.0, 3.3}}
+                                Other, 0x10b828280, {{0.0, 0.0}, {134.0, 3.3}}, label: 'Typing Predictions'
+                                  Other, 0x10b8283c0, {{0.0, 0.0}, {134.0, 3.3}}
+                                    Other, 0x10b828500, {{10.0, 0.0}, {114.0, 3.3}}
+                                      Button, 0x10b828640, {{10.0, 0.0}, {114.0, 3.3}}, identifier: 'RecentPaste'
+          Other, 0x10b828780, {{0.0, 874.0}, {402.0, 271.0}}
+            Other, 0x10b8288c0, {{0.0, 874.0}, {402.0, 271.0}}
+              Other, 0x10b828a00, {{0.0, 874.0}, {402.0, 271.0}}
+          Other, 0x10b828b40, {{0.0, 918.0}, {402.0, 226.0}}
+            Keyboard, 0x10b828c80, {{0.0, 918.0}, {402.0, 226.0}}
+              Other, 0x10b828dc0, {{0.0, 918.0}, {402.0, 226.0}}
+                Other, 0x10b828f00, {{0.0, 918.0}, {402.0, 226.0}}, identifier: 'UIKeyboardLayoutStar Preview'
+                  Key, 0x10b829040, {{0.0, 918.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                  Key, 0x10b829180, {{4.7, 925.0}, {39.3, 54.0}}, label: 'Q'
+                  Key, 0x10b8292c0, {{44.0, 925.0}, {39.7, 54.0}}, label: 'W'
+                  Key, 0x10b829400, {{83.7, 925.0}, {39.3, 54.0}}, label: 'E'
+                  Key, 0x10b829540, {{123.0, 925.0}, {39.7, 54.0}}, label: 'R'
+                  Key, 0x10b829680, {{162.7, 925.0}, {39.3, 54.0}}, label: 'T'
+                  Key, 0x10b8297c0, {{202.0, 925.0}, {39.7, 54.0}}, label: 'Y'
+                  Key, 0x10b829900, {{241.7, 925.0}, {39.3, 54.0}}, label: 'U'
+                  Key, 0x10b829a40, {{281.0, 925.0}, {39.7, 54.0}}, label: 'I'
+                  Key, 0x10b829b80, {{320.7, 925.0}, {39.3, 54.0}}, label: 'O'
+                  Key, 0x10b829cc0, {{360.0, 925.0}, {39.7, 54.0}}, label: 'P'
+                  Key, 0x10b829e00, {{0.0, 918.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                  Key, 0x10b829f40, {{0.0, 918.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                  Key, 0x10b82a080, {{24.3, 979.0}, {39.3, 54.0}}, label: 'A'
+                  Key, 0x10b82a1c0, {{63.7, 979.0}, {39.7, 54.0}}, label: 'S'
+                  Key, 0x10b82a300, {{103.3, 979.0}, {39.3, 54.0}}, label: 'D'
+                  Key, 0x10b82a440, {{142.7, 979.0}, {39.7, 54.0}}, label: 'F'
+                  Key, 0x10b82a580, {{182.3, 979.0}, {39.3, 54.0}}, label: 'G'
+                  Key, 0x10b82a6c0, {{221.7, 979.0}, {39.7, 54.0}}, label: 'H'
+                  Key, 0x10b82a800, {{261.3, 979.0}, {39.3, 54.0}}, label: 'J'
+                  Key, 0x10b82a940, {{300.7, 979.0}, {39.7, 54.0}}, label: 'K'
+                  Key, 0x10b82aa80, {{340.3, 979.0}, {39.3, 54.0}}, label: 'L'
+                  Key, 0x10b82abc0, {{0.0, 918.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                  Button, 0x10b82ad00, {{4.7, 1033.0}, {51.3, 54.0}}, identifier: 'shift', label: 'shift', Selected
+                  Key, 0x10b82ae40, {{0.0, 918.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                  Key, 0x10b82af80, {{63.7, 1033.0}, {39.7, 54.0}}, label: 'Z'
+                  Key, 0x10b82b0c0, {{103.3, 1033.0}, {39.3, 54.0}}, label: 'X'
+                  Key, 0x10b82b200, {{142.7, 1033.0}, {39.7, 54.0}}, label: 'C'
+                  Key, 0x10b82b340, {{182.3, 1033.0}, {39.3, 54.0}}, label: 'V'
+                  Key, 0x10b82b480, {{221.7, 1033.0}, {39.7, 54.0}}, label: 'B'
+                  Key, 0x10b82b5c0, {{261.3, 1033.0}, {39.3, 54.0}}, label: 'N'
+                  Key, 0x10b82b700, {{300.7, 1033.0}, {39.7, 54.0}}, label: 'M'
+                  Key, 0x10b82b840, {{0.0, 918.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                  Key, 0x10b82b980, {{348.0, 1033.0}, {51.7, 54.0}}, identifier: 'delete', label: 'delete'
+                  Key, 0x10b82bac0, {{4.7, 1087.0}, {98.7, 54.0}}, identifier: 'more', label: 'numbers'
+                  Key, 0x10b82bc00, {{103.3, 1087.0}, {197.3, 54.0}}, identifier: 'space', label: 'space'
+                  Button, 0x10b82bd40, {{300.7, 1087.0}, {99.0, 54.0}}, identifier: 'Return', label: 'return'
+    Window, 0x10b82be80, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10b82c000, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x10b3f1cc0, pid: 9118, label: 'ComposerToolbar'
+Query chain:
+ →Find: Target Application 'local.recovery.ComposerToolbar'
+  Output: {
+    Application, 0x10b82c140, pid: 9118, label: 'ComposerToolbar'
+  }

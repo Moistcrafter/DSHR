@@ -1,0 +1,508 @@
+
+=== 0x1d0cfffb4 -[CKThrowAnimationManager _prepareToAnimateMessages:] ===
+void __fastcall -[CKThrowAnimationManager _prepareToAnimateMessages:](void *a1, __int64 a2, void *a3)
+{
+  id v4; // x21
+  void *v5; // x20
+  void *v6; // x20
+  void *v7; // x20
+  double v8; // d2
+  double v9; // d3
+  void *v10; // x20
+  void *v11; // x20
+  void *v12; // x21
+  id v13; // [xsp+8h] [xbp-28h]
+
+  v4 = objc_retain(a3);
+  v13 = objc_alloc_init((Class)&OBJC_CLASS_$_CKSendAnimationContext);
+  v5 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "quickReplySnapshot"));
+  objc_msgSend(v13, "setQuickReplySnapshotView:", v5);
+  objc_release(v5);
+  objc_msgSend(v13, "setMessages:", v4);
+  objc_release(v4);
+  objc_msgSend(a1, "audioMessageSourceRect");
+  objc_msgSend(v13, "setAudioMessageSourceRect:");
+  objc_msgSend(a1, "sourceRect");
+  objc_msgSend(v13, "setThrowAnimationSourceRect:");
+  v6 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "audioRecordingPillViewSnapshot"));
+  objc_msgSend(v13, "setAudioRecordingPillViewSnapshot:", v6);
+  objc_release(v6);
+  v7 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "_entryView"));
+  objc_msgSend(v7, "frame");
+  objc_msgSend(v13, "setEntryViewSize:", v8, v9);
+  objc_release(v7);
+  v10 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "behindGlassContainerView"));
+  objc_msgSend(v13, "setBehindGlassContainerView:", v10);
+  objc_release(v10);
+  objc_msgSend(a1, "sourceRect");
+  objc_msgSend(v13, "setQuickReplySourceRect:");
+  objc_msgSend(a1, "setCurrentContext:", v13);
+  v11 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "throwManagerDelegate"));
+  objc_msgSend(v11, "throwAnimationManagerPrepareForThrowAnimation:context:", a1, v13);
+  objc_msgSend(a1, "_snapshotLiveBubbleIfNecessary");
+  objc_msgSend(a1, "_sendMessageAndCalculateDesiredTranscriptOffset");
+  objc_msgSend(a1, "_removeFakeTypingIndicatorIfNecessary");
+  objc_msgSend(a1, "_setupThrowBalloonViews");
+  objc_msgSend(a1, "_setupThrowFrames");
+  v12 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "_entryView"));
+  objc_msgSend(v12, "clearAudioRecordingUI");
+  objc_release(v12);
+  objc_msgSend(a1, "_hideAddedChatItems");
+  objc_release(v11);
+  objc_release(v13);
+}
+
+
+=== 0x1d0d0013c -[CKThrowAnimationManager animateMessages:] ===
+void __fastcall -[CKThrowAnimationManager animateMessages:](void *a1, __int64 a2, void *a3)
+{
+  id v4; // x20
+  void *v5; // x21
+  void *v6; // x20
+  void *v7; // x19
+  id v8; // [xsp+8h] [xbp-28h]
+
+  v4 = objc_retain(a3);
+  v5 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "_collectionViewController"));
+  v8 = objc_claimAutoreleasedReturnValue(objc_msgSend(v5, "collectionView"));
+  objc_release(v5);
+  objc_msgSend(v8, "setTranscriptScrollIntent:", 3);
+  objc_msgSend(a1, "_prepareToAnimateMessages:", v4);
+  objc_release(v4);
+  v6 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "animator"));
+  v7 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "currentContext"));
+  objc_msgSend(v6, "beginAnimationWithSendAnimationContext:", v7);
+  objc_release(v7);
+  objc_release(v6);
+  objc_release(v8);
+}
+
+
+=== 0x1d0d0051c -[CKThrowAnimationManager _snapshotLiveBubbleIfNecessary] ===
+void __fastcall -[CKThrowAnimationManager _snapshotLiveBubbleIfNecessary](void *a1)
+{
+  void *v2; // x19
+  void *v3; // x21
+  void *v4; // x22
+  void *v5; // x23
+  void *v6; // x20
+  os_log_s *v7; // x21
+  uint8_t buf[16]; // [xsp+10h] [xbp-40h] BYREF
+
+  v2 = objc_claimAutoreleasedReturnValue(
+         objc_msgSend(
+           MEMORY[0x221954BF8],
+           "stringWithFormat:",
+           CFSTR("%@-LiveBubbleSendAnimation"),
+           CFSTR("ShelfIdentifier")));
+  v3 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "_entryView"));
+  v4 = objc_claimAutoreleasedReturnValue(objc_msgSend(v3, "contentView"));
+  v5 = objc_claimAutoreleasedReturnValue(objc_msgSend(v4, "pluginView"));
+  v6 = objc_claimAutoreleasedReturnValue(objc_msgSend(v5, "snapshotViewAfterScreenUpdates:", 0));
+  objc_release(v5);
+  objc_release(v4);
+  objc_release(v3);
+  objc_msgSend(&OBJC_CLASS_$_CKSnapshotUtilities, "_cacheSnapshotView:forGUID:", v6, v2);
+  v7 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)IMLogHandleForCategory("CKThrowAnimationManager"));
+  if ( os_log_type_enabled(v7, OS_LOG_TYPE_INFO) )
+  {
+    *(_WORD *)buf = 0;
+    _os_log_impl((void *)&_mh_dylib_header, v7, OS_LOG_TYPE_INFO, "Taking snapshot of the balloonView", buf, 2u);
+  }
+  objc_release(v7);
+  objc_release(v6);
+  objc_release(v2);
+}
+
+
+=== 0x1d0d00624 -[CKThrowAnimationManager _sendMessageAndCalculateDesiredTranscriptOffset] ===
+double __fastcall -[CKThrowAnimationManager _sendMessageAndCalculateDesiredTranscriptOffset](void *a1)
+{
+  void *v2; // x19
+  void *v3; // x20
+  void *v4; // x22
+  __int64 v5; // x2
+  void *v6; // x22
+  void *v7; // x23
+  double v8; // d0
+  double v9; // d8
+  void *v10; // x22
+  void *v11; // x23
+  void *v12; // x24
+  void *v13; // x21
+  void *v14; // x0
+  void *v15; // x9
+  __int64 v16; // x2
+  void *v17; // x22
+  void *v18; // x23
+  _QWORD v20[6]; // [xsp+0h] [xbp-D0h] BYREF
+  __int64 v21; // [xsp+30h] [xbp-A0h] BYREF
+  __int64 *v22; // [xsp+38h] [xbp-98h]
+  __int64 v23; // [xsp+40h] [xbp-90h]
+  __int64 v24; // [xsp+48h] [xbp-88h]
+  __int64 v25; // [xsp+50h] [xbp-80h] BYREF
+  __int64 *v26; // [xsp+58h] [xbp-78h]
+  __int64 v27; // [xsp+60h] [xbp-70h]
+  __int64 (__fastcall *v28)(); // [xsp+68h] [xbp-68h]
+  __int64 (__fastcall *v29)(); // [xsp+70h] [xbp-60h]
+  void *obj; // [xsp+78h] [xbp-58h]
+
+  v2 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "_collectionViewController"));
+  v3 = objc_claimAutoreleasedReturnValue(objc_msgSend(v2, "collectionView"));
+  v4 = objc_claimAutoreleasedReturnValue(objc_msgSend(v2, "chatItems"));
+  v25 = 0;
+  v26 = &v25;
+  v27 = 0x3032000000LL;
+  v28 = __Block_byref_object_copy__74;
+  v29 = __Block_byref_object_dispose__74;
+  obj = nullptr;
+  v21 = 0;
+  v22 = &v21;
+  v23 = 0x2020000000LL;
+  v24 = 0x7FFFFFFFFFFFFFFFLL;
+  v20[0] = MEMORY[0x221ACAC10];
+  v20[1] = 3221225472LL;
+  v20[2] = __74-[CKThrowAnimationManager _sendMessageAndCalculateDesiredTranscriptOffset]_block_invoke;
+  v20[3] = &unk_223984798;
+  v20[4] = &v25;
+  v20[5] = &v21;
+  objc_msgSend(v4, "enumerateObjectsWithOptions:usingBlock:", 2, v20);
+  objc_release(v4);
+  v5 = v22[3];
+  if ( v5 != 0x7FFFFFFFFFFFFFFFLL )
+  {
+    v6 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221954988], "indexPathForItem:inSection:", v5, 0));
+    v7 = objc_claimAutoreleasedReturnValue(objc_msgSend(v3, "layoutAttributesForItemAtIndexPath:", v6));
+    objc_msgSend(v7, "frame");
+    objc_release(v7);
+    objc_release(v6);
+  }
+  objc_msgSend(v3, "contentOffset");
+  v9 = v8;
+  v10 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "throwManagerDelegate"));
+  v11 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "currentContext"));
+  v12 = objc_claimAutoreleasedReturnValue(objc_msgSend(v11, "messages"));
+  objc_msgSend(v10, "throwAnimationManager:canNowSendMessages:", a1, v12);
+  objc_release(v12);
+  objc_release(v11);
+  objc_release(v10);
+  v13 = objc_claimAutoreleasedReturnValue(objc_msgSend(v2, "chatItems"));
+  v14 = objc_msgSend(v13, "indexOfObject:", v26[5]);
+  v22[3] = (__int64)v14;
+  v15 = (void *)v26[5];
+  v26[5] = 0;
+  objc_release(v15);
+  v16 = v22[3];
+  if ( v16 != 0x7FFFFFFFFFFFFFFFLL )
+  {
+    v17 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221954988], "indexPathForItem:inSection:", v16, 0));
+    v18 = objc_claimAutoreleasedReturnValue(objc_msgSend(v3, "layoutAttributesForItemAtIndexPath:", v17));
+    objc_msgSend(v18, "frame");
+    objc_release(v18);
+    objc_release(v17);
+  }
+  objc_release(v13);
+  _Block_object_dispose(&v21, 8);
+  _Block_object_dispose(&v25, 8);
+  objc_release(obj);
+  objc_release(v3);
+  objc_release(v2);
+  return v9;
+}
+
+
+=== 0x1d0d009a8 -[CKThrowAnimationManager __setupThrowFramesUsingSendAnimationContainerView:] ===
+void __fastcall -[CKThrowAnimationManager __setupThrowFramesUsingSendAnimationContainerView:](
+        void *a1,
+        __int64 a2,
+        void *a3)
+{
+  void *v4; // x19
+  void *v5; // x25
+  void *v6; // x27
+  __int64 v7; // d0
+  __int64 v8; // d1
+  __int64 v9; // d2
+  __int64 v10; // d3
+  __int64 v11; // d11
+  void *v12; // x19
+  void *v13; // x21
+  void *v14; // x22
+  void *v15; // x23
+  char *v16; // x19
+  char *v17; // x20
+  void *v18; // x24
+  void *v19; // x28
+  void *v20; // x22
+  char *v21; // x2
+  double v22; // d0
+  double v23; // d13
+  double v24; // d0
+  double v25; // d14
+  void *v26; // x19
+  double v27; // d0
+  double v28; // d15
+  double MinY; // d8
+  double v30; // d0
+  double v31; // d9
+  __int64 v32; // d0
+  __int64 v33; // d12
+  unsigned int v34; // w22
+  double v35; // d0
+  __int64 v36; // d0
+  __int64 v37; // d13
+  __int64 v38; // d1
+  __int64 v39; // d14
+  __int64 v40; // d2
+  __int64 v41; // d15
+  __int64 v42; // d3
+  __int64 v43; // d8
+  id v44; // x20
+  id v45; // x27
+  id v46; // x25
+  id v47; // x26
+  id v48; // x20
+  id v49; // x28
+  void *v50; // [xsp+8h] [xbp-1F8h]
+  __int64 v51; // [xsp+10h] [xbp-1F0h]
+  __int64 v52; // [xsp+18h] [xbp-1E8h]
+  __int64 v53; // [xsp+20h] [xbp-1E0h]
+  id v54; // [xsp+28h] [xbp-1D8h]
+  unsigned int v55; // [xsp+34h] [xbp-1CCh]
+  void *v56; // [xsp+38h] [xbp-1C8h]
+  void *v57; // [xsp+40h] [xbp-1C0h]
+  void *obj; // [xsp+48h] [xbp-1B8h]
+  _QWORD v59[4]; // [xsp+50h] [xbp-1B0h] BYREF
+  void *v60; // [xsp+70h] [xbp-190h]
+  void *v61; // [xsp+78h] [xbp-188h]
+  void *v62; // [xsp+80h] [xbp-180h]
+  void *v63; // [xsp+88h] [xbp-178h]
+  void *v64; // [xsp+90h] [xbp-170h]
+  void *v65; // [xsp+98h] [xbp-168h]
+  _QWORD *v66; // [xsp+A0h] [xbp-160h]
+  __int64 *v67; // [xsp+A8h] [xbp-158h]
+  _QWORD *v68; // [xsp+B0h] [xbp-150h]
+  __int64 v69; // [xsp+B8h] [xbp-148h]
+  __int64 v70; // [xsp+C0h] [xbp-140h]
+  __int64 v71; // [xsp+C8h] [xbp-138h]
+  __int64 v72; // [xsp+D0h] [xbp-130h]
+  __int64 v73; // [xsp+D8h] [xbp-128h]
+  __int64 v74; // [xsp+E0h] [xbp-120h]
+  __int64 v75; // [xsp+E8h] [xbp-118h]
+  __int64 v76; // [xsp+F0h] [xbp-110h]
+  __int64 v77; // [xsp+F8h] [xbp-108h]
+  char v78; // [xsp+100h] [xbp-100h]
+  char v79; // [xsp+101h] [xbp-FFh]
+  _QWORD v80[4]; // [xsp+108h] [xbp-F8h] BYREF
+  _QWORD v81[3]; // [xsp+128h] [xbp-D8h] BYREF
+  char v82; // [xsp+140h] [xbp-C0h]
+  __int64 v83; // [xsp+148h] [xbp-B8h] BYREF
+  double *v84; // [xsp+150h] [xbp-B0h]
+  __int64 v85; // [xsp+158h] [xbp-A8h]
+  __int64 v86; // [xsp+160h] [xbp-A0h]
+  CGRect rect; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+
+  v54 = objc_retain(a3);
+  v4 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "currentContext"));
+  v55 = (unsigned int)objc_msgSend(v4, "shouldUseQuickReplySourceRect");
+  objc_release(v4);
+  v5 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "_collectionViewController"));
+  v6 = objc_claimAutoreleasedReturnValue(objc_msgSend(v5, "collectionView"));
+  obj = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "_entryView"));
+  v57 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "throwManagerDelegate"));
+  objc_msgSend(v6, "marginInsets");
+  v52 = v8;
+  v53 = v7;
+  v51 = v9;
+  v11 = v10;
+  v12 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "currentContext"));
+  v13 = objc_claimAutoreleasedReturnValue(objc_msgSend(v5, "chatItems"));
+  v56 = v12;
+  v14 = objc_claimAutoreleasedReturnValue(objc_msgSend(v12, "messages"));
+  v15 = objc_claimAutoreleasedReturnValue(objc_msgSend(v13, "__ck_indexesOfPartsOfMessages:", v14));
+  v16 = (char *)objc_msgSend(v15, "lastIndex");
+  v17 = (char *)objc_msgSend(v13, "count");
+  v18 = objc_claimAutoreleasedReturnValue(objc_msgSend(v5, "latestScheduledMessageIndexPath"));
+  v50 = v14;
+  v19 = objc_claimAutoreleasedReturnValue(objc_msgSend(v14, "firstObject"));
+  v20 = objc_msgSend(v19, "scheduleType");
+  objc_release(v19);
+  if ( v20 == (void *)2 || v18 == nullptr )
+  {
+    if ( v16 >= v17 - 1 )
+      v16 = v17 - 1;
+    v21 = (char *)objc_msgSend(v13, "count") - 1;
+  }
+  else
+  {
+    v21 = (char *)objc_msgSend(v18, "indexAtPosition:", (char *)objc_msgSend(v18, "length") - 1);
+    v16 = v21;
+  }
+  objc_msgSend(a1, "scrollViewOffsetForBottomAligningChatItemAtIndex:", v21);
+  v23 = v22;
+  objc_msgSend(a1, "scrollViewOffsetForBottomAligningChatItemAtIndex:", v16);
+  v25 = v24;
+  v26 = objc_claimAutoreleasedReturnValue(objc_msgSend(v13, "lastObject"));
+  objc_msgSend(&OBJC_CLASS_$_CKTranscriptCompositionalLayout, "bottomTranscriptSpaceWithLastChatItem:", v26);
+  v28 = v27;
+  objc_msgSend(obj, "frame");
+  MinY = CGRectGetMinY(rect);
+  objc_msgSend(v57, "throwAnimationManagerTopHeaderHeight:", a1);
+  v31 = v30;
+  objc_msgSend(v57, "throwAnimationFinalFrameOffset:", a1);
+  v33 = v32;
+  v83 = 0;
+  v84 = (double *)&v83;
+  v85 = 0x2020000000LL;
+  v86 = 0;
+  v34 = (unsigned int)objc_msgSend(a1, "_transcriptWillShiftDueToThrowAnimation") & (v55 ^ 1);
+  v35 = MinY - (v25 + v31);
+  if ( v34 == 1 )
+    v35 = v23 - v25 + v28 + MinY;
+  v84[3] = v35;
+  v81[0] = 0;
+  v81[1] = v81;
+  v81[2] = 0x2020000000LL;
+  v82 = 0;
+  v80[0] = 0;
+  v80[1] = v80;
+  v80[2] = 0x2020000000LL;
+  v80[3] = 0;
+  objc_msgSend(v6, "safeAreaInsets");
+  v37 = v36;
+  v39 = v38;
+  v41 = v40;
+  v43 = v42;
+  v44 = objc_alloc_init(MEMORY[0x221937D70]);
+  v59[0] = MEMORY[0x221ACAC10];
+  v59[1] = 3221225472LL;
+  v59[2] = __77-[CKThrowAnimationManager __setupThrowFramesUsingSendAnimationContainerView:]_block_invoke;
+  v59[3] = &unk_22398DED0;
+  v45 = objc_retain(v6);
+  v60 = v45;
+  v46 = objc_retain(v5);
+  v69 = v53;
+  v70 = v52;
+  v71 = v51;
+  v72 = v11;
+  v73 = v37;
+  v74 = v39;
+  v75 = v41;
+  v76 = v43;
+  v61 = v46;
+  v62 = a1;
+  v78 = v34;
+  v47 = objc_retain(obj);
+  v63 = v47;
+  v79 = v55;
+  v48 = objc_retain(v44);
+  v64 = v48;
+  v66 = v81;
+  v67 = &v83;
+  v68 = v80;
+  v77 = v33;
+  v49 = objc_retain(v54);
+  v65 = v49;
+  objc_msgSend(v13, "enumerateObjectsAtIndexes:options:usingBlock:", v15, 2, v59);
+  objc_msgSend(v56, "setFramesOfAddedChatItems:", v48);
+  objc_release(v65);
+  objc_release(v64);
+  objc_release(v63);
+  objc_release(v61);
+  objc_release(v60);
+  objc_release(v48);
+  _Block_object_dispose(v80, 8);
+  _Block_object_dispose(v81, 8);
+  _Block_object_dispose(&v83, 8);
+  objc_release(v26);
+  objc_release(v18);
+  objc_release(v15);
+  objc_release(v50);
+  objc_release(v13);
+  objc_release(v56);
+  objc_release(v57);
+  objc_release(v47);
+  objc_release(v45);
+  objc_release(v46);
+  objc_release(v49);
+}
+
+
+=== 0x1d0d01954 -[CKThrowAnimationManager _hideAddedChatItems] ===
+void __fastcall -[CKThrowAnimationManager _hideAddedChatItems](void *a1)
+{
+  void *v2; // x19
+  void *v3; // x20
+  void *v4; // x21
+  void *v5; // x22
+  void *v6; // x23
+  void *v7; // x24
+  void *v8; // x25
+  _QWORD v9[5]; // [xsp+8h] [xbp-98h] BYREF
+  __int64 v10; // [xsp+30h] [xbp-70h] BYREF
+  __int64 *v11; // [xsp+38h] [xbp-68h]
+  __int64 v12; // [xsp+40h] [xbp-60h]
+  __int64 (__fastcall *v13)(); // [xsp+48h] [xbp-58h]
+  __int64 (__fastcall *v14)(); // [xsp+50h] [xbp-50h]
+  void *obj; // [xsp+58h] [xbp-48h]
+
+  v2 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "currentContext"));
+  v3 = objc_claimAutoreleasedReturnValue(objc_msgSend(v2, "throwBalloonViewAttributesCollection"));
+  v4 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "_collectionViewController"));
+  v5 = objc_claimAutoreleasedReturnValue(objc_msgSend(v4, "chatItems"));
+  v10 = 0;
+  v11 = &v10;
+  v12 = 0x3032000000LL;
+  v13 = __Block_byref_object_copy__74;
+  v14 = __Block_byref_object_dispose__74;
+  v6 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "currentContext"));
+  v7 = objc_claimAutoreleasedReturnValue(objc_msgSend(v6, "messages"));
+  v8 = objc_claimAutoreleasedReturnValue(objc_msgSend(v5, "__ck_indexesOfPartsOfMessages:", v7));
+  obj = objc_msgSend(v8, "mutableCopy");
+  objc_release(v8);
+  objc_release(v7);
+  objc_release(v6);
+  v9[0] = MEMORY[0x221ACAC10];
+  v9[1] = 3221225472LL;
+  v9[2] = __46-[CKThrowAnimationManager _hideAddedChatItems]_block_invoke;
+  v9[3] = &unk_22398DEF8;
+  v9[4] = &v10;
+  objc_msgSend(v3, "enumerateObjectsUsingBlock:", v9);
+  objc_msgSend(v4, "setHiddenItems:", v11[5]);
+  _Block_object_dispose(&v10, 8);
+  objc_release(obj);
+  objc_release(v5);
+  objc_release(v4);
+  objc_release(v3);
+  objc_release(v2);
+}
+
+
+=== 0x1d08c2190 -[CKBalloonView bubblePath] ===
+void *__fastcall -[CKBalloonView bubblePath](void *a1)
+{
+  double v2; // d0
+  double v3; // d8
+  double v4; // d1
+  double v5; // d9
+  double v6; // d2
+  double v7; // d10
+  double v8; // d3
+  double v9; // d11
+  const char *v10; // x1
+  id v11; // x0
+  _QWORD v13[16]; // [xsp+0h] [xbp-130h] BYREF
+  _QWORD v14[16]; // [xsp+80h] [xbp-B0h] BYREF
+
+  objc_msgSend(a1, "bounds");
+  v3 = v2;
+  v5 = v4;
+  v7 = v6;
+  v9 = v8;
+  memset(v14, 0, sizeof(v14));
+  objc_msgSend$balloonDescriptor(v14, a1, v10);
+  v11 = objc_alloc((Class)&OBJC_CLASS_$__TtC7ChatKit12CKBubblePath);
+  qmemcpy(v13, v14, sizeof(v13));
+  return objc_autoreleaseReturnValue(objc_msgSend(v11, "initWithFrame:balloonDescriptor:", v13, v3, v5, v7, v9));
+}
+

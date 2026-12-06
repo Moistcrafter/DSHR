@@ -1,0 +1,24 @@
+extension UIView {
+  public protocol Material {
+    func resolved(using traits: UITraitCollection, size: CGSize) -> (any UIView.Material)?
+    func _isEqualToMaterial<Other: UIView.Material>(_ other: Other) -> Bool
+  }
+  @_Concurrency.MainActor public var _background: (any UIView.Material)? { get set }
+}
+public struct _GlassGroup: UIView.Material {
+  public init(foreground: Bool)
+  public func resolved(using traits: UITraitCollection, size: CGSize) -> (any UIView.Material)?
+  public func _isEqualToMaterial<Other: UIView.Material>(_ other: Other) -> Bool
+}
+public struct _Glass: UIView.Material {
+  public struct _GlassVariant {
+    public static var regular: UIKit._Glass._GlassVariant { get }
+    public func adaptive(_ enabled: Bool) -> UIKit._Glass._GlassVariant
+    public func subvariant(_ name: String) -> UIKit._Glass._GlassVariant
+  }
+  public init(_ variant: UIKit._Glass._GlassVariant, smoothness: CGFloat)
+  public func tint(_ color: UIColor) -> UIKit._Glass
+  public func flexible(_ enabled: Bool) -> UIKit._Glass
+  public func resolved(using traits: UITraitCollection, size: CGSize) -> (any UIView.Material)?
+  public func _isEqualToMaterial<Other: UIView.Material>(_ other: Other) -> Bool
+}

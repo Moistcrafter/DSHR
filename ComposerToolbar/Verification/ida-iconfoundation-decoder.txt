@@ -1,0 +1,221 @@
+_OBJC_CLASS_$_IFImage
+=== 0x22063ca60 +[IFImage(ISImagePriv) createCGImageWithBitmapData:] ===
+void *+[IFImage(ISImagePriv) createCGImageWithBitmapData:]()
+{
+  return objc_msgSend(&OBJC_CLASS_$_IFImage, "createCGImageWithIFImageData:");
+}
+
+=== 0x22063b450 +[IFImage createCGImageWithIFImageData:] ===
+CGImageRef __fastcall +[IFImage createCGImageWithIFImageData:](__int64 a1, __int64 a2, void *a3)
+{
+  id v3; // x19
+  double v4; // d10
+  double v5; // d11
+  float *v6; // x0
+  unsigned __int64 v7; // d2
+  float *v8; // x21
+  double v9; // d2
+  double v10; // d8
+  double v11; // d9
+  size_t v12; // x20
+  __int64 v13; // x27
+  bool v14; // zf
+  CGColorSpace *v15; // x0
+  CGColorSpace *v16; // x23
+  id v17; // x22
+  CGDataProviderRef v18; // x0
+  CGDataProviderRef v19; // x24
+  size_t v20; // x25
+  unsigned int v21; // w9
+  unsigned int v22; // w8
+  __int64 v23; // x26
+  os_log_s *v24; // x22
+  CGImageRef v25; // x23
+  void *v27; // x0
+  float v28; // w8
+  os_log_s *v29; // x20
+  bool v30; // w0
+  __n128 v31; // q0
+  char v32; // w10
+  CGImageRef v33; // x0
+  unsigned int v34; // w10
+  unsigned int v35; // w9
+  char v36; // w11
+  char v37; // w8
+  unsigned int shouldInterpolate; // [xsp+8h] [xbp-C8h]
+  uint8_t buf[4]; // [xsp+10h] [xbp-C0h] BYREF
+  void *v40; // [xsp+14h] [xbp-BCh]
+  __int16 v41; // [xsp+1Ch] [xbp-B4h]
+  __int64 v42; // [xsp+1Eh] [xbp-B2h]
+  __int16 v43; // [xsp+26h] [xbp-AAh]
+  int v44; // [xsp+28h] [xbp-A8h]
+  __int16 v45; // [xsp+2Ch] [xbp-A4h]
+  int v46; // [xsp+2Eh] [xbp-A2h]
+  __int16 v47; // [xsp+32h] [xbp-9Eh]
+  float v48; // [xsp+34h] [xbp-9Ch]
+  __int16 v49; // [xsp+38h] [xbp-98h]
+  int v50; // [xsp+3Ah] [xbp-96h]
+  __int16 v51; // [xsp+3Eh] [xbp-92h]
+  double v52; // [xsp+40h] [xbp-90h]
+  __int16 v53; // [xsp+48h] [xbp-88h]
+  double v54; // [xsp+4Ah] [xbp-86h]
+
+  v3 = objc_retain(a3);
+  v4 = *MEMORY[0x22193C128];
+  v5 = *(double *)(MEMORY[0x22193C128] + 8LL);
+  v6 = (float *)objc_msgSend(v3, "__IS_imageHeader");
+  v8 = v6;
+  if ( v6 != nullptr )
+  {
+    *(float *)&v7 = v6[3];
+    v9 = (double)v7;
+    v10 = v6[9] * v9;
+    v11 = v6[8] * v9;
+    v12 = *((unsigned int *)v6 + 1);
+    v13 = *((unsigned int *)v6 + 2);
+    if ( *(_DWORD *)v6 == 9 )
+    {
+      v14 = v11 == v4 && v10 == v5;
+      if ( !v14 && v12 + v13 + 48 <= (unsigned __int64)objc_msgSend(v3, "length") )
+      {
+        v15 = (CGColorSpace *)objc_msgSend(
+                                &OBJC_CLASS_$_IFGraphicsContext,
+                                "colorSpaceFromPixelFormat:",
+                                *((unsigned int *)v8 + 10));
+        if ( v15 == nullptr )
+        {
+          v29 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)IFDefaultLog());
+          if ( os_log_type_enabled(v29, OS_LOG_TYPE_ERROR) )
+            +[IFImage createCGImageWithIFImageData:].cold.1(v29);
+          objc_release(v29);
+          goto LABEL_15;
+        }
+        v16 = v15;
+        v17 = objc_retain(v3);
+        v18 = CGDataProviderCreateWithData(
+                v17,
+                (char *)objc_msgSend(objc_retainAutorelease(v17), "bytes") + 48,
+                v12,
+                MEMORY[0x221936C80]);
+        if ( v18 != nullptr )
+        {
+          v19 = v18;
+          v20 = (unsigned __int64)(v11 * (double)(*((unsigned __int8 *)v8 + 42) >> 3));
+          v21 = *((_DWORD *)v8 + 10);
+          v22 = (unsigned __int8)v21;
+          if ( (unsigned __int8)v21 > 7u )
+            v23 = 0;
+          else
+            v23 = dword_2206775E0[v21 & 7];
+          if ( v8[11] <= 0.0 )
+          {
+            v34 = HIWORD(v21);
+          }
+          else
+          {
+            v30 = CGColorSpaceUsesExtendedRange(v16);
+            v21 = *((_DWORD *)v8 + 10);
+            if ( v30 )
+            {
+              v32 = __clz(__rbit32(0x401010404040404uLL >> (8 * (unsigned __int8)v21)));
+              if ( (v21 & 0xF8) != 0 )
+                v32 = 0;
+              LOBYTE(shouldInterpolate) = 1;
+              v31.n128_f32[0] = v8[11];
+              v33 = (CGImageRef)CGImageCreateWithContentHeadroom(
+                                  (unsigned __int64)v11,
+                                  (unsigned __int64)v10,
+                                  BYTE2(v21) >> v32,
+                                  BYTE2(v21),
+                                  v20,
+                                  v16,
+                                  v23,
+                                  v19,
+                                  v31,
+                                  0,
+                                  shouldInterpolate);
+LABEL_36:
+              v25 = v33;
+              CFRelease(v19);
+              if ( v25 != nullptr )
+              {
+                CGImageSetProperty(v25, CFSTR("com.apple.iconservices.bitmap"), v17);
+                goto LABEL_16;
+              }
+              goto LABEL_13;
+            }
+            v34 = HIWORD(v21);
+            v22 = (unsigned __int8)*((_DWORD *)v8 + 10);
+          }
+          v35 = BYTE2(v21);
+          v36 = __clz(__rbit32(0x401010404040404uLL >> (8 * (unsigned __int8)v22)));
+          if ( v22 >= 8 )
+            v37 = 0;
+          else
+            v37 = v36;
+          v33 = CGImageCreate(
+                  (unsigned __int64)v11,
+                  (unsigned __int64)v10,
+                  v35 >> v37,
+                  (unsigned __int8)v34,
+                  v20,
+                  v16,
+                  v23,
+                  v19,
+                  nullptr,
+                  true,
+                  kCGRenderingIntentDefault);
+          goto LABEL_36;
+        }
+      }
+    }
+  }
+  else
+  {
+    LODWORD(v13) = 0;
+    LODWORD(v12) = 0;
+    v10 = v5;
+    v11 = v4;
+  }
+LABEL_13:
+  v24 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)IFDefaultLog());
+  if ( os_log_type_enabled(v24, OS_LOG_TYPE_ERROR) )
+  {
+    v27 = objc_msgSend(v3, "length");
+    if ( v8 != nullptr )
+      v28 = *v8;
+    else
+      v28 = 0.0;
+    *(_DWORD *)buf = 134219776;
+    v40 = v27;
+    v41 = 2048;
+    v42 = 48;
+    v43 = 1024;
+    v44 = v12;
+    v45 = 1024;
+    v46 = v13;
+    v47 = 1024;
+    v48 = v28;
+    v49 = 1024;
+    v50 = 9;
+    v51 = 2048;
+    v52 = v11;
+    v53 = 2048;
+    v54 = v10;
+    _os_log_error_impl(
+      (void *)&_mh_dylib_header,
+      v24,
+      OS_LOG_TYPE_ERROR,
+      "Failed to create cgImage from bitmap data. Data size: %lu, header size: %zu, expected bitmap size: %u, expected la"
+      "yer size: %u, store version: %u (expected %u), pixel size: %.0fx%.0f",
+      buf,
+      0x42u);
+  }
+  objc_release(v24);
+LABEL_15:
+  v25 = nullptr;
+LABEL_16:
+  objc_release(v3);
+  return v25;
+}
+

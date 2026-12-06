@@ -1,0 +1,25 @@
+native-send-guard-trace.log
+NATIVE GUARD
+shouldDismissAfterSend true success
+isSendAnimated true success
+showsSendAnimation true success
+
+native-send-forced-trace.log
+PROBE ONLY: bypassing dismissal gate to sample native throw
+probe return success
+NATIVE THRW -[CKChatController beginThrowAnimationForComposition:] 0x1d08f9618
+PROBE ONLY: bypassing dismissal gate to sample native throw
+probe return success
+NATIVE THRW -[CKThrowAnimationManager animateMessages:] 0x1d0d0013c
+NATIVE THRW -[CKChatControllerDummyAnimator beginAnimationWithSendAnimationContext:] 0x1d0cc5108
+NATIVE THRW -[CKChatControllerDummyAnimator __beginThrowAnimationWithThrowBalloonViewAttributesCollection:framesOfAddedChatItems:entryViewSize:] 0x1d0cc5320
+NATIVE SPRING +[CABasicAnimation(SendAnimation) ck_positionYAnimationWithBeginTime:initialPositionY:finalPositionY:delegate:] [6349.137367333335, 513.2270718180339, 395.8937384847006]
+NATIVE SPRING +[CABasicAnimation(SendAnimation) ck_positionXAnimationWithBeginTime:initialPositionX:finalPositionX:delegate:] [6349.137367333335, 386.0, 386.0]
+PROBE ONLY: bypassing dismissal gate to sample native throw
+probe return success
+NATIVE THRW -[CKChatController beginThrowAnimationForComposition:] 0x1d08f9618
+NATIVE THRW -[CKThrowAnimationManager animateMessages:] 0x1d0d0013c
+NATIVE THRW -[CKChatControllerDummyAnimator beginAnimationWithSendAnimationContext:] 0x1d0cc5108
+NATIVE THRW -[CKChatControllerDummyAnimator __beginThrowAnimationWithThrowBalloonViewAttributesCollection:framesOfAddedChatItems:entryViewSize:] 0x1d0cc5320
+NATIVE SPRING +[CABasicAnimation(SendAnimation) ck_positionYAnimationWithBeginTime:initialPositionY:finalPositionY:delegate:] [6349.698672125001, 513.2270718180339, 440.2270718180339]
+NATIVE SPRING +[CABasicAnimation(SendAnimation) ck_positionXAnimationWithBeginTime:initialPositionX:finalPositionX:delegate:] [6349.698672125001, 386.0, 386.0]

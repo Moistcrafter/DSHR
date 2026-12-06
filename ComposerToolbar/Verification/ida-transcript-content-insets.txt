@@ -1,0 +1,64 @@
+
+=== 0x1d092f6c4 -[CKChatController transcriptCollectionViewControllerComputedInsets:] ===
+// attributes: thunk
+void *__fastcall -[CKChatController transcriptCollectionViewControllerComputedInsets:](void *a1)
+{
+  return objc_msgSend(a1, "computedInsets");
+}
+
+
+=== 0x1d0ac1384 -[CKTranscriptCollectionViewController _computedContentInsets] ===
+double __fastcall -[CKTranscriptCollectionViewController _computedContentInsets](void *a1)
+{
+  void *v2; // x20
+  double v3; // d0
+  double v4; // d8
+  void *v5; // x20
+  char v6; // w21
+  void *v7; // x20
+  double v8; // d0
+
+  v2 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "collectionView"));
+  objc_msgSend(v2, "contentInset");
+  v4 = v3;
+  objc_release(v2);
+  v5 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "delegate"));
+  v6 = objc_opt_respondsToSelector(v5, 0x23859F4FCuLL);
+  objc_release(v5);
+  if ( (v6 & 1) != 0 )
+  {
+    v7 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "delegate"));
+    objc_msgSend(v7, "transcriptCollectionViewControllerComputedInsets:", a1);
+    v4 = v8;
+    objc_release(v7);
+  }
+  return v4;
+}
+
+
+=== 0x1d08fb4cc -[CKChatController primeTranscriptWithInitialOffset:inset:] ===
+void *__fastcall -[CKChatController primeTranscriptWithInitialOffset:inset:](
+        void *a1,
+        double a2,
+        double a3,
+        double a4,
+        double a5,
+        double a6,
+        double a7)
+{
+  objc_msgSend(a1, "setPrimeTranscriptWithInitialScrollGeometries:", 1);
+  objc_msgSend(a1, "setInitialContentOffset:", a2, a3);
+  return objc_msgSend(a1, "setInitialContentInset:", a4, a5, a6, a7);
+}
+
+
+=== 0x1d0a87b18 -[CKTranscriptCollectionViewController setScrollAnchor:] ===
+void __fastcall -[CKTranscriptCollectionViewController setScrollAnchor:](void *a1, double a2)
+{
+  id v3; // [xsp+8h] [xbp-18h]
+
+  v3 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "collectionViewLayout"));
+  objc_msgSend(v3, "setAnchorYPosition:", a2);
+  objc_release(v3);
+}
+

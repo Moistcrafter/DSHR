@@ -1,0 +1,1208 @@
+0x22eb22448 [('0x1d121d5d8', 'sub_1D121D4B0'), ('0x1d121d9a0', 'sub_1D121D988'), ('0x1d121da58', 'sub_1D121D9F0'), ('0x1d121dbdc', 'sub_1D121DB74'), ('0x1d121dd60', 'sub_1D121DCF8'), ('0x1d121df1c', 'sub_1D121DE80'), ('0x1d121e09c', 'sub_1D121E03C'), ('0x1d121e224', 'sub_1D121E1BC')]
+0x22eadb6e0 [('0x1d121d5c8', 'sub_1D121D4B0'), ('0x1d121d5cc', 'sub_1D121D4B0'), ('0x1d121d834', 'sub_1D121D4B0'), ('0x1d121da3c', 'sub_1D121D9F0'), ('0x1d121da40', 'sub_1D121D9F0'), ('0x1d121db5c', 'sub_1D121D9F0'), ('0x1d121dbc0', 'sub_1D121DB74'), ('0x1d121dbc4', 'sub_1D121DB74'), ('0x1d121dce0', 'sub_1D121DB74'), ('0x1d121dd44', 'sub_1D121DCF8'), ('0x1d121dd48', 'sub_1D121DCF8'), ('0x1d121de68', 'sub_1D121DCF8'), ('0x1d121df00', 'sub_1D121DE80'), ('0x1d121df04', 'sub_1D121DE80'), ('0x1d121e020', 'sub_1D121DE80'), ('0x1d121e080', 'sub_1D121E03C'), ('0x1d121e084', 'sub_1D121E03C'), ('0x1d121e1a4', 'sub_1D121E03C'), ('0x1d121e208', 'sub_1D121E1BC'), ('0x1d121e20c', 'sub_1D121E1BC'), ('0x1d121e324', 'sub_1D121E1BC')]
+0x1d0b70d40 -[CKMessageEntryView didMoveToWindow]
+void __fastcall -[CKMessageEntryView didMoveToWindow](id *a1)
+{
+  void *v2; // x20
+  id WeakRetained; // x21
+  objc_super v4; // [xsp+0h] [xbp-30h] BYREF
+
+  v4.receiver = a1;
+  v4.super_class = (Class)&OBJC_CLASS_$_CKMessageEntryView;
+  objc_msgSendSuper2(&v4, (SEL)off_223A8CF70);
+  v2 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "window"));
+  WeakRetained = objc_loadWeakRetained(a1 + 63);
+  objc_msgSend(WeakRetained, "messageEntryView:didMoveToWindow:", a1, v2);
+  objc_release(WeakRetained);
+  objc_release(v2);
+}
+
+0x1d0b71158 -[CKMessageEntryView configurePlusButtonFrameWithOneLinePlaceHolderCenterY:]
+void __fastcall -[CKMessageEntryView configurePlusButtonFrameWithOneLinePlaceHolderCenterY:](void *a1, double a2)
+{
+  double v4; // d0
+  double v5; // d9
+  double v6; // d1
+  double v7; // d10
+  double v8; // d0
+  double v9; // d11
+  void *v10; // x20
+  double v11; // d0
+  double v12; // d11
+  void *v13; // x19
+  id v14; // [xsp+8h] [xbp-38h]
+
+  v14 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "plusButton"));
+  if ( (unsigned int)objc_msgSend(a1, "shouldShowPluginButtons") != 0
+    && v14 != nullptr
+    && ((unsigned int)objc_msgSend(v14, "isHidden") & 1) == 0 )
+  {
+    objc_msgSend(&OBJC_CLASS_$__TtC7ChatKit21CKGlassSendMenuButton, "buttonSize");
+    v5 = v4;
+    v7 = v6;
+    objc_msgSend(a1, "_leftInsets");
+    v9 = v8 + v5 * 0.5;
+    v10 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "traitCollection"));
+    objc_msgSend(v10, "displayScale");
+    v12 = round(v9 * v11) / v11;
+    objc_release(v10);
+    objc_msgSend(v14, "setCenter:", v12, a2);
+    objc_msgSend(v14, "setBounds:", 0.0, 0.0, v5, v7);
+    v13 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "cancelAudioRecordingButton"));
+    objc_msgSend(v14, "frame");
+    objc_msgSend(v13, "setFrame:");
+    objc_release(v13);
+  }
+  objc_release(v14);
+}
+
+0x1d0b712c8 -[CKMessageEntryView _layoutSendButtonAndCharacterCountWithCoverFrame:oneLinePlaceHolderCenterY:]
+void __fastcall -[CKMessageEntryView _layoutSendButtonAndCharacterCountWithCoverFrame:oneLinePlaceHolderCenterY:](
+        void *a1,
+        CGFloat a2,
+        CGFloat a3,
+        CGFloat a4,
+        CGFloat a5,
+        double a6)
+{
+  CGFloat v11; // d14
+  double v12; // d15
+  double v13; // d9
+  CGFloat v14; // d10
+  void *v15; // x20
+  double v16; // d0
+  double v17; // d8
+  void *v18; // x21
+  double v19; // d0
+  double v20; // d1
+  double v21; // d14
+  void *v22; // x20
+  double v23; // d0
+  double v24; // d11
+  CGFloat v25; // d12
+  void *v26; // x20
+  double v27; // d0
+  double v28; // d12
+  void *v29; // x20
+  unsigned int v30; // w21
+  double v31; // d0
+  double v32; // d11
+  void *v33; // x20
+  void *v34; // x20
+  double v35; // d0
+  void *v36; // x20
+  double v37; // d0
+  double v38; // d8
+  double v39; // d1
+  double v40; // d11
+  double v41; // d2
+  double v42; // d12
+  double v43; // d10
+  double v44; // d3
+  double v45; // d13
+  double v46; // d1
+  double v47; // d2
+  double v48; // d3
+  double v49; // d0
+  double v50; // d8
+  double v51; // d1
+  double v52; // d12
+  void *v53; // x20
+  double MinY; // d9
+  double v55; // d9
+  void *v56; // x21
+  double v57; // d0
+  double v58; // d9
+  double v59; // [xsp+8h] [xbp-88h]
+  double v60; // [xsp+10h] [xbp-80h]
+  double v61; // [xsp+18h] [xbp-78h]
+  double v62; // [xsp+18h] [xbp-78h]
+  void *rect_8; // [xsp+28h] [xbp-68h]
+  CGRect rect; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v66; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v67; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v68; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+  CGRect v69; // 0:d0.8,8:d1.8,16:d2.8,24:d3.8
+
+  rect_8 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "glassSendButton"));
+  v11 = *MEMORY[0x22193BFA8];
+  v12 = *(double *)(MEMORY[0x22193BFA8] + 8LL);
+  v13 = *(double *)(MEMORY[0x22193BFA8] + 16LL);
+  v14 = *(double *)(MEMORY[0x22193BFA8] + 24LL);
+  if ( (unsigned int)CKIsRunningInMacCatalyst(rect_8) != 0 )
+  {
+    v15 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKUIBehavior, "sharedBehaviors"));
+    objc_msgSend(v15, "entryViewSendButtonCoverSpace");
+    v17 = v16;
+    v18 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "contentView"));
+    objc_msgSend(v18, "setSendButtonTextInsetWidth:", v17);
+    objc_release(v18);
+    objc_release(v15);
+  }
+  else if ( (unsigned int)objc_msgSend(a1, "shouldShowSendButton") != 0 )
+  {
+    objc_msgSend(&OBJC_CLASS_$_CKGlassSendButton, "buttonSize");
+    v13 = v19;
+    v21 = v20;
+    v22 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKUIBehavior, "sharedBehaviors"));
+    objc_msgSend(v22, "entryViewSendButtonCoverSpace");
+    v61 = a4;
+    v24 = v13 + v23;
+    objc_release(v22);
+    rect.size.width = v61;
+    rect.origin.x = a2;
+    rect.origin.y = a3;
+    rect.size.height = a5;
+    v60 = a5;
+    v25 = CGRectGetMaxX(rect) - v24;
+    v26 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "traitCollection"));
+    objc_msgSend(v26, "displayScale");
+    v28 = round(v25 * v27) / v27;
+    v59 = v28;
+    objc_release(v26);
+    v29 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "conversation"));
+    v30 = (unsigned int)objc_msgSend(v29, "isStewieConversation");
+    objc_release(v29);
+    v31 = 0.0;
+    if ( v30 != 0 )
+      v31 = 10.0;
+    v32 = v24 + v31;
+    v33 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "contentView"));
+    objc_msgSend(v33, "setSendButtonTextInsetWidth:", v32);
+    objc_release(v33);
+    v34 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "traitCollection"));
+    objc_msgSend(v34, "displayScale");
+    v12 = round((a6 + v21 * -0.5) * v35) / v35;
+    objc_release(v34);
+    v36 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "contentClipView"));
+    objc_msgSend(a1, "convertRect:toView:", v36, v28, v12, v13, v21);
+    v38 = v37;
+    v40 = v39;
+    v42 = v41;
+    v43 = a3;
+    v45 = v44;
+    objc_release(v36);
+    v46 = v40;
+    v47 = v42;
+    a5 = v60;
+    a4 = v61;
+    v48 = v45;
+    a3 = v43;
+    v14 = v21;
+    v11 = v59;
+    objc_msgSend(rect_8, "setFrame:", v38, v46, v47, v48);
+  }
+  if ( (unsigned int)objc_msgSend(a1, "shouldShowCharacterCount") != 0
+    && (unsigned int)objc_msgSend(a1, "shouldShowSendButton") != 0 )
+  {
+    objc_msgSend(a1, "characterCountSize");
+    v50 = v49;
+    v62 = v51;
+    if ( ((unsigned int)objc_msgSend(a1, "shouldCenterCharacterCount") & 1) != 0 )
+    {
+      v66.origin.x = a2;
+      v66.origin.y = a3;
+      v66.size.width = a4;
+      v66.size.height = a5;
+      v52 = CGRectGetMaxX(v66) + 3.5;
+    }
+    else
+    {
+      v67.origin.x = v11;
+      v67.origin.y = v12;
+      v67.size.width = v13;
+      v67.size.height = v14;
+      v52 = CGRectGetMaxX(v67) - v50;
+    }
+    v53 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "characterCountLabel"));
+    v68.origin.x = v11;
+    v68.origin.y = v12;
+    v68.size.width = v13;
+    v68.size.height = v14;
+    MinY = CGRectGetMinY(v68);
+    v69.origin.x = v52;
+    v69.origin.y = a3;
+    v69.size.width = v50;
+    v69.size.height = v62;
+    v55 = MinY - CGRectGetHeight(v69);
+    v56 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKUIBehavior, "sharedBehaviors"));
+    objc_msgSend(v56, "entryViewSendButtonCoverSpace");
+    v58 = v55 - v57;
+    objc_release(v56);
+    objc_msgSend(v53, "setFrame:", v52, v58, v50, v62);
+    objc_msgSend(a1, "updateCharacterCountVisibilityAndContent");
+    objc_release(v53);
+  }
+  objc_release(rect_8);
+}
+
+0x1d0b7395c -[CKMessageEntryView coverFrameThatFitsInSize:]
+double __fastcall -[CKMessageEntryView coverFrameThatFitsInSize:](void *a1, double a2, double a3)
+{
+  double v6; // d1
+  double v7; // d3
+  double v8; // d9
+  double v9; // d0
+  double v10; // d2
+  double v11; // d10
+  void *v12; // x20
+  double v13; // d0
+  double v14; // d8
+  void *v15; // x20
+  double v16; // d0
+  double v17; // d8
+
+  objc_msgSend(a1, "adjustedCoverInsets");
+  v8 = a2 - (v6 + v7);
+  v11 = a3 - (v9 + v10);
+  v12 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKUIBehavior, "sharedBehaviors"));
+  objc_msgSend(v12, "entryViewCoverMinHeight");
+  v14 = v13;
+  objc_release(v12);
+  if ( v14 < v11 )
+    v14 = v11;
+  v15 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "contentView"));
+  objc_msgSend(v15, "sizeThatFits:", v8, v14);
+  objc_msgSend(a1, "_computedFinalCoverFrameRectForContentSize:");
+  v17 = v16;
+  objc_release(v15);
+  return v17;
+}
+
+0x1d0b79848 -[CKMessageEntryView didSelectPlusButton:]
+void __fastcall -[CKMessageEntryView didSelectPlusButton:](__int64 a1, __int64 a2, void *a3)
+{
+  id v4; // x19
+  os_log_s *v5; // x21
+  id WeakRetained; // x21
+  char v7; // w22
+  id v8; // x21
+
+  v4 = objc_retain(a3);
+  v5 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)IMLogHandleForCategory("EntryView"));
+  if ( os_log_type_enabled(v5, OS_LOG_TYPE_DEBUG) )
+    -[CKMessageEntryView didSelectPlusButton:].cold.1(v5);
+  objc_release(v5);
+  WeakRetained = objc_loadWeakRetained((id *)(a1 + 520));
+  v7 = objc_opt_respondsToSelector(WeakRetained, 0x23855F340uLL);
+  objc_release(WeakRetained);
+  if ( (v7 & 1) != 0 )
+  {
+    v8 = objc_loadWeakRetained((id *)(a1 + 520));
+    objc_msgSend(v8, "messageEntryView:didSelectPlusButton:", a1, v4);
+    objc_release(v8);
+  }
+  if ( *(_BYTE *)(a1 + 461) == 1 )
+  {
+    *(_BYTE *)(a1 + 461) = 0;
+    objc_msgSend(*(id *)(a1 + 624), "userInteractionEnded");
+  }
+  objc_release(v4);
+}
+
+0x1d0b79920 -[CKMessageEntryView plusButtonLongPressed:]
+void __fastcall -[CKMessageEntryView plusButtonLongPressed:](__int64 a1, __int64 a2, void *a3)
+{
+  id v4; // x19
+  os_log_s *v5; // x21
+  void *v6; // x0
+  id WeakRetained; // x21
+  char v8; // w22
+  id v9; // x21
+  unsigned int v10; // w22
+  os_log_s *v11; // x21
+  id v12; // x22
+  char v13; // w23
+  id v14; // x22
+  void *v15; // x22
+
+  v4 = objc_retain(a3);
+  v5 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)IMLogHandleForCategory("EntryView"));
+  if ( os_log_type_enabled(v5, OS_LOG_TYPE_DEBUG) )
+    -[CKMessageEntryView plusButtonLongPressed:].cold.1(v5);
+  objc_release(v5);
+  v6 = objc_msgSend(v4, "state");
+  if ( v6 == (void *)1 )
+  {
+    WeakRetained = objc_loadWeakRetained((id *)(a1 + 520));
+    v8 = objc_opt_respondsToSelector(WeakRetained, 0x238590233uLL);
+    objc_release(WeakRetained);
+    if ( (v8 & 1) != 0
+      && (v9 = objc_loadWeakRetained((id *)(a1 + 520)),
+          v10 = (unsigned int)objc_msgSend(v9, "shouldLaunchPhotosAppForPlusButtonLongPressInMessageEntryView:", a1),
+          objc_release(v9),
+          v10 == 0) )
+    {
+      v11 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)IMLogHandleForCategory("EntryView"));
+      if ( os_log_type_enabled(v11, OS_LOG_TYPE_DEBUG) )
+        -[CKMessageEntryView plusButtonLongPressed:].cold.3(v11);
+    }
+    else
+    {
+      v11 = objc_claimAutoreleasedReturnValue(objc_msgSend(v4, "view"));
+      v12 = objc_loadWeakRetained((id *)(a1 + 520));
+      v13 = objc_opt_respondsToSelector(v12, 0x23855F2A0uLL);
+      objc_release(v12);
+      if ( (v13 & 1) != 0 )
+      {
+        v14 = objc_loadWeakRetained((id *)(a1 + 520));
+        objc_msgSend(v14, "messageEntryView:didLongPressPlusButton:", a1, v11);
+        objc_release(v14);
+      }
+      if ( *(_BYTE *)(a1 + 461) == 1 )
+      {
+        objc_msgSend(*(id *)(a1 + 624), "selectionChanged");
+        *(_BYTE *)(a1 + 461) = 0;
+        objc_msgSend(*(id *)(a1 + 624), "userInteractionEnded");
+      }
+    }
+  }
+  else
+  {
+    v15 = v6;
+    v11 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)IMLogHandleForCategory("EntryView"));
+    if ( os_log_type_enabled(v11, OS_LOG_TYPE_DEBUG) )
+      -[CKMessageEntryView plusButtonLongPressed:].cold.2(v15, v11);
+  }
+  objc_release(v11);
+  objc_release(v4);
+}
+
+0x1d0b69da8 +[CKMessageEntryContentView configureMessageBodyEntryTextView:shouldUseNonEmojiKeyboard:shouldUseNonHandwritingKeyboard:]
+void __fastcall +[CKMessageEntryContentView configureMessageBodyEntryTextView:shouldUseNonEmojiKeyboard:shouldUseNonHandwritingKeyboard:](
+        __int64 a1,
+        __int64 a2,
+        void *a3,
+        int a4,
+        int a5)
+{
+  id v7; // x21
+  void *v8; // x22
+  void *v9; // x21
+  void *v10; // x22
+  void *v11; // x21
+  void *v12; // x22
+  void *v13; // x23
+  void *v14; // x21
+  void *v15; // x22
+  __int64 v16; // x8
+  __int64 v17; // x2
+  id v18; // [xsp+8h] [xbp-38h]
+
+  v18 = objc_retain(a3);
+  v7 = objc_claimAutoreleasedReturnValue((id)CKFrameworkBundle(objc_msgSend(v18, "setShowsHorizontalScrollIndicator:", 1)));
+  v8 = objc_claimAutoreleasedReturnValue(objc_msgSend(v7, "localizedStringForKey:value:table:", CFSTR("MADRID"), &stru_2239C9530, CFSTR("ChatKit")));
+  objc_msgSend(v18, "setPlaceholderText:", v8);
+  objc_release(v8);
+  objc_release(v7);
+  v9 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKUIBehavior, "sharedBehaviors"));
+  v10 = objc_claimAutoreleasedReturnValue(objc_msgSend(v9, "balloonTextFont"));
+  objc_msgSend(v18, "setFont:", v10);
+  objc_release(v10);
+  objc_release(v9);
+  objc_msgSend(v18, "setSupportsBigEmojiTextStyles:", 1);
+  objc_msgSend(v18, "setBackgroundColor:", 0);
+  v11 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKUIBehavior, "sharedBehaviors"));
+  v12 = objc_claimAutoreleasedReturnValue(objc_msgSend(v11, "theme"));
+  v13 = objc_claimAutoreleasedReturnValue(objc_msgSend(v12, "entryFieldTextColor"));
+  objc_msgSend(v18, "setTextColor:", v13);
+  objc_release(v13);
+  objc_release(v12);
+  objc_release(v11);
+  v14 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKUIBehavior, "sharedBehaviors"));
+  v15 = objc_claimAutoreleasedReturnValue(objc_msgSend(v14, "theme"));
+  objc_msgSend(v18, "setKeyboardAppearance:", objc_msgSend(v15, "keyboardAppearance"));
+  objc_release(v15);
+  objc_release(v14);
+  if ( (unsigned int)CKIsRunningInMessagesNotificationExtension() == 0 )
+  {
+    v16 = 126;
+    if ( a5 != 0 )
+      v16 = 0;
+    if ( a4 != 0 )
+      v17 = 13;
+    else
+      v17 = v16;
+    objc_msgSend(v18, "setKeyboardType:", v17);
+  }
+  objc_msgSend(v18, "setOpaque:", 0);
+  objc_release(v18);
+}
+
+0x1d0c7aba8 -[CKMessageEntryTextView _layoutPlaceholder]
+void __fastcall -[CKMessageEntryTextView _layoutPlaceholder](void *a1)
+{
+  id v2; // x0
+  double v3; // d0
+  double v4; // d8
+  void *v5; // x20
+  double v6; // d2
+  double v7; // d3
+  double v8; // d1
+  double v9; // d9
+  void *v10; // x20
+  double v11; // d0
+  double v12; // d10
+  void *v13; // x20
+  double v14; // d0
+  double v15; // d11
+  void *v16; // x20
+  double v17; // d0
+  void *v18; // x19
+  objc_super v19; // [xsp+0h] [xbp-40h] BYREF
+
+  v19.receiver = a1;
+  v19.super_class = (Class)&OBJC_CLASS_$_CKMessageEntryTextView;
+  v2 = objc_msgSendSuper2(&v19, (SEL)0x2380C339FLL);
+  if ( (unsigned int)CKIsRunningInMacCatalyst(v2) != 0 )
+  {
+    objc_msgSend(a1, "bounds");
+    objc_msgSend(a1, "placeHolderWidth");
+    v4 = v3;
+    v5 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "_placeholderLabel"));
+    objc_msgSend(a1, "bounds");
+    objc_msgSend(v5, "sizeThatFits:", v6, v7);
+    v9 = v8;
+    objc_release(v5);
+    v10 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "textContainer"));
+    objc_msgSend(v10, "lineFragmentPadding");
+    v12 = v11;
+    objc_release(v10);
+    v13 = objc_msgSend(a1, "effectiveUserInterfaceLayoutDirection");
+    objc_msgSend(a1, "textContainerInset");
+    v15 = v14;
+    if ( v13 == (void *)1 )
+    {
+      v16 = objc_claimAutoreleasedReturnValue(objc_msgSend(&OBJC_CLASS_$_CKUIBehavior, "sharedBehaviors"));
+      objc_msgSend(v16, "audioButtonSize");
+      v4 = v4 - v17;
+      objc_release(v16);
+      v12 = -2.0 - v12;
+    }
+    v18 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "_placeholderLabel"));
+    objc_msgSend(v18, "setFrame:", v12, v15, v4, v9);
+    objc_release(v18);
+  }
+}
+
+0x1d0af809c -[CKSendMenuPresentation _beginPopoverPresentationWithCompletion:]
+void __fastcall -[CKSendMenuPresentation _beginPopoverPresentationWithCompletion:](__int64 a1, __int64 a2, void *a3)
+{
+  void *v4; // x20
+  unsigned int v5; // w21
+  id WeakRetained; // x20
+  void *v7; // x8
+  id v8; // x20
+  double v9; // d0
+  double v10; // d8
+  double v11; // d1
+  double v12; // d9
+  void *v13; // x20
+  void *v14; // x21
+  void *v15; // x20
+  void *v16; // x21
+  void *v17; // x20
+  void *v18; // x21
+  void *v19; // x20
+  void *v20; // x21
+  __int64 v21; // x2
+  void *v22; // x22
+  void *v23; // x0
+  void *v24; // x23
+  void *v25; // x23
+  void *v26; // x0
+  void *v27; // x19
+  id v28; // [xsp+8h] [xbp-48h]
+
+  v28 = objc_retain(a3);
+  v4 = objc_claimAutoreleasedReturnValue(objc_msgSend((id)a1, "delegate"));
+  v5 = (unsigned int)objc_msgSend(v4, "sendMenuPresentationShouldUseKeyboardSnapshot:", a1);
+  objc_release(v4);
+  if ( v5 != 0 )
+  {
+    WeakRetained = objc_loadWeakRetained((id *)(a1 + 72));
+    objc_msgSend(WeakRetained, "requestShowKeyboardSnapshotForSendMenu");
+    objc_release(WeakRetained);
+    *(_BYTE *)(a1 + 8) = 1;
+  }
+  v7 = *(void **)(a1 + 32);
+  if ( v7 != nullptr )
+  {
+    v8 = objc_retain(v7);
+    objc_msgSend(v8, "updatePreferredContentSize");
+    objc_msgSend(v8, "preferredContentSize");
+    v10 = v9;
+    v12 = v11;
+    objc_release(v8);
+    v13 = objc_claimAutoreleasedReturnValue(objc_msgSend((id)a1, "sendMenuViewController"));
+    v14 = objc_claimAutoreleasedReturnValue(objc_msgSend(v13, "view"));
+    objc_msgSend(v14, "setTranslatesAutoresizingMaskIntoConstraints:", 1);
+    objc_release(v14);
+    objc_release(v13);
+    v15 = objc_claimAutoreleasedReturnValue(objc_msgSend((id)a1, "sendMenuViewController"));
+    v16 = objc_claimAutoreleasedReturnValue(objc_msgSend(v15, "view"));
+    objc_msgSend(v16, "setAutoresizingMask:", 0);
+    objc_release(v16);
+    objc_release(v15);
+    v17 = objc_claimAutoreleasedReturnValue(objc_msgSend((id)a1, "sendMenuViewController"));
+    v18 = objc_claimAutoreleasedReturnValue(objc_msgSend(v17, "view"));
+    objc_msgSend(v18, "setFrame:", 0.0, 0.0, v10, v12);
+    objc_release(v18);
+    objc_release(v17);
+  }
+  else
+  {
+    objc_msgSend(*(id *)(a1 + 40), "willPresentAppCard");
+  }
+  v19 = objc_claimAutoreleasedReturnValue(objc_msgSend(*(id *)(a1 + 40), "anchorView"));
+  v20 = objc_claimAutoreleasedReturnValue(objc_msgSend((id)a1, "popoverContainerViewController"));
+  objc_msgSend(v20, "setDelegate:", a1);
+  v21 = *(_QWORD *)(a1 + 32);
+  if ( v21 == 0 )
+    v21 = *(_QWORD *)(a1 + 56);
+  objc_msgSend(
+    v20,
+    "updateChildViewController:style:completion:",
+    v21,
+    *(_QWORD *)(a1 + 64),
+    &__block_literal_global.453_1);
+  v22 = objc_claimAutoreleasedReturnValue(objc_msgSend(v20, "presentationController"));
+  objc_msgSend((id)a1, "_applyPopoverChromeToController:", v22);
+  v23 = *(void **)(a1 + 32);
+  if ( v23 != nullptr )
+  {
+    objc_msgSend(v23, "preferredContentSize");
+    objc_msgSend(v20, "setPreferredContentSize:");
+  }
+  objc_msgSend(v22, "setDelegate:", a1);
+  objc_msgSend(v22, "setSourceView:", v19);
+  v24 = objc_claimAutoreleasedReturnValue(objc_msgSend((id)a1, "delegate"));
+  objc_msgSend(
+    v22,
+    "_setIgnoresKeyboardNotifications:",
+    objc_msgSend(v24, "sendMenuPresentationShouldIgnoreKeyboardNotifications:", a1));
+  objc_release(v24);
+  v25 = objc_claimAutoreleasedReturnValue(objc_msgSend((id)a1, "_popoverZoomTransitionIfEnabled"));
+  objc_msgSend(v20, "setPreferredTransition:", v25);
+  objc_release(v25);
+  v26 = *(void **)(a1 + 56);
+  if ( v26 != nullptr && *(_QWORD *)(a1 + 32) != 0 )
+  {
+    objc_msgSend(v26, "presentViewController:animated:completion:", v20, 1, v28);
+  }
+  else
+  {
+    v27 = objc_claimAutoreleasedReturnValue(objc_msgSend((id)a1, "presentingViewController"));
+    objc_msgSend(v27, "presentViewController:animated:completion:", v20, 1, v28);
+    objc_release(v27);
+  }
+  objc_release(v22);
+  objc_release(v20);
+  objc_release(v19);
+  objc_release(v28);
+}
+
+0x1d0af85e4 -[CKSendMenuPresentation dismissAnimated:completion:]
+void __fastcall -[CKSendMenuPresentation dismissAnimated:completion:](_QWORD *a1, __int64 a2, __int64 a3, void *a4)
+{
+  id v6; // x19
+  _QWORD *v7; // x22
+  os_log_s *v8; // x21
+  void *v9; // x8
+  __int64 v10; // [xsp+0h] [xbp-70h] BYREF
+  __int64 v11; // [xsp+8h] [xbp-68h]
+  __int64 (__fastcall *v12)(); // [xsp+10h] [xbp-60h]
+  void *v13; // [xsp+18h] [xbp-58h]
+  void *obj; // [xsp+20h] [xbp-50h]
+  id v15; // [xsp+28h] [xbp-48h] BYREF
+  id location[2]; // [xsp+30h] [xbp-40h] BYREF
+
+  v6 = objc_retain(a4);
+  if ( a1[5] != 0 )
+  {
+    if ( (unsigned __int64)(a1[10] - 1LL) >= 2 )
+    {
+      if ( (unsigned int)IMOSLoggingEnabled() != 0 )
+      {
+        v8 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)OSLogHandleForIMFoundationCategory("CKSendMenuPresentation"));
+        if ( os_log_type_enabled(v8, OS_LOG_TYPE_INFO) )
+        {
+          v9 = (void *)a1[10];
+          LODWORD(location[0]) = 134217984;
+          *(id *)((char *)location + 4) = v9;
+          _os_log_impl(
+            (void *)&_mh_dylib_header,
+            v8,
+            OS_LOG_TYPE_INFO,
+            "Ignoring request to dismiss the send menu because the presentation state currently is: %li.",
+            (uint8_t *)location,
+            0xCu);
+        }
+        objc_release(v8);
+      }
+    }
+    else
+    {
+      a1[10] = 3;
+      objc_initWeak(location, a1);
+      v10 = MEMORY[0x221ACAC10];
+      v11 = 3221225472LL;
+      v12 = __53-[CKSendMenuPresentation dismissAnimated:completion:]_block_invoke;
+      v13 = &unk_223985E60;
+      objc_copyWeak(&v15, location);
+      obj = objc_retain(v6);
+      v7 = objc_retainBlock(&v10);
+      objc_msgSend(a1, "_dismissPopoverPresentationAnimated:completion:", a3, v7, v10, v11, v12, v13);
+      objc_release(v7);
+      objc_release(obj);
+      objc_destroyWeak(&v15);
+      objc_destroyWeak(location);
+    }
+  }
+  objc_release(v6);
+}
+
+0x1d0f01cac sub_1D0F01CAC
+void __swiftcall sub_1D0F01CAC(void *__swiftself self)
+{
+  Swift::Metadata *value; // x19
+  id v2; // x0
+  void *v3; // x21
+  void *v4; // x0
+  void *v5; // x21
+  __int64 v6; // x27
+  void *v7; // x22
+  void *v8; // x21
+  id v9; // x22
+  void *v10; // x21
+  void *v11; // x21
+  void *v12; // x0
+  void *v13; // x22
+  void *v14; // x23
+  void *v15; // x22
+  __int64 v16; // x24
+  void *v17; // x8
+  void *v18; // x21
+  void *v19; // x0
+  void *v20; // x22
+  void *v21; // x23
+  void *v22; // x22
+  void *v23; // x21
+  id v24; // x22
+  Swift::Metadata *v25; // x0
+  _OWORD *v26; // x0
+  _QWORD *v27; // x21
+  void *v28; // x8
+  void *v29; // x22
+  void *v30; // x22
+  void *v31; // x0
+  void *v32; // x23
+  void *v33; // x24
+  void *v34; // x23
+  void *v35; // x22
+  void *v36; // x0
+  void *v37; // x23
+  void *v38; // x25
+  void *v39; // x26
+  void *v40; // x23
+  __int64 v41; // x0
+  void *v42; // x22
+  void *v43; // x24
+  Swift::Metadata *v44; // kr00_8
+  const Swift::ClassMetadata *ObjCClassFromMetadata; // x21
+  __int64 v46; // x22
+  __int64 v47; // x23
+  id v48; // x24
+  void *v49; // x22
+  id v50; // x21
+  void *v51; // x22
+  void *v52; // x21
+  void *v53; // x21
+  Swift::Metadata *v54; // x0
+  _OWORD *v55; // x21
+  __int64 v56; // x0
+  __int64 v57; // x8
+  void *v58; // x19
+  objc_super v59; // [xsp+0h] [xbp-60h] BYREF
+
+  value = `type metadata accessor for SendMenuViewController`(MetadataRequest_Complete).value;
+  v59.receiver = self;
+  v59.super_class = (Class)value;
+  v2 = objc_msgSendSuper2(&v59, (SEL)0x238268409LL);
+  v3 = (void *)sub_1D0F014E4(v2);
+  objc_msgSend(v3, "setTranslatesAutoresizingMaskIntoConstraints:", 0);
+  objc_release(v3);
+  v4 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "view"));
+  if ( v4 == nullptr )
+    __break(1u);
+  v5 = v4;
+  v6 = qword_22EAC09E8;
+  objc_msgSend(v4, "addSubview:", *(_QWORD *)&self[qword_22EAC09E8]);
+  objc_release(v5);
+  v7 = *(void **)&self[v6];
+  v8 = (void *)objc_opt_self(MEMORY[0x221A98CC8]);
+  v9 = objc_retain(v7);
+  v10 = objc_retainAutoreleasedReturnValue(objc_msgSend(v8, "clearColor"));
+  objc_msgSend(v9, "setBackgroundColor:", v10);
+  objc_release(v9);
+  objc_release(v10);
+  objc_msgSend(*(id *)&self[v6], "setShowsVerticalScrollIndicator:", 0);
+  objc_msgSend(*(id *)&self[v6], "setShowsHorizontalScrollIndicator:", 0);
+  objc_msgSend(*(id *)&self[v6], "setDelaysContentTouches:", 0);
+  v11 = objc_retainAutoreleasedReturnValue(objc_msgSend(*(id *)&self[v6], "topAnchor"));
+  v12 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "view"));
+  if ( v12 == nullptr )
+    __break(1u);
+  v13 = v12;
+  v14 = objc_retainAutoreleasedReturnValue(objc_msgSend(v12, "topAnchor"));
+  objc_release(v13);
+  v15 = objc_retainAutoreleasedReturnValue(objc_msgSend(v11, "constraintEqualToAnchor:", v14));
+  objc_release(v11);
+  objc_release(v14);
+  v16 = qword_22EAC0A20;
+  v17 = *(void **)&self[qword_22EAC0A20];
+  *(_QWORD *)&self[qword_22EAC0A20] = v15;
+  objc_release(v17);
+  v18 = objc_retainAutoreleasedReturnValue(objc_msgSend(*(id *)&self[v6], "bottomAnchor"));
+  v19 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "view"));
+  if ( v19 == nullptr )
+    __break(1u);
+  v20 = v19;
+  v21 = objc_retainAutoreleasedReturnValue(objc_msgSend(v19, "bottomAnchor"));
+  objc_release(v20);
+  v22 = objc_retainAutoreleasedReturnValue(objc_msgSend(v18, "constraintEqualToAnchor:", v21));
+  objc_release(v18);
+  objc_release(v21);
+  v23 = *(void **)&self[qword_22EAC0A28];
+  *(_QWORD *)&self[qword_22EAC0A28] = v22;
+  v24 = objc_retain(v22);
+  objc_release(v23);
+  v25 = __swift_instantiateConcreteTypeFromMangledNameV2(&qword_22EAB5790, &unk_1D1318470);
+  v26 = swift_allocObject(v25, 0x40u, 7u);
+  v26[1] = xmmword_1D131C040;
+  if ( v24 == nullptr )
+    __break(1u);
+  v27 = v26;
+  *((_QWORD *)v26 + 4) = v24;
+  v28 = *(void **)&self[v16];
+  if ( v28 == nullptr )
+    __break(1u);
+  *((_QWORD *)v26 + 5) = v28;
+  v29 = *(void **)&self[v6];
+  objc_retain(v28);
+  v30 = objc_retainAutoreleasedReturnValue(objc_msgSend(v29, "leadingAnchor"));
+  v31 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "view"));
+  if ( v31 == nullptr )
+    __break(1u);
+  v32 = v31;
+  v33 = objc_retainAutoreleasedReturnValue(objc_msgSend(v31, "leadingAnchor"));
+  objc_release(v32);
+  v34 = objc_retainAutoreleasedReturnValue(objc_msgSend(v30, "constraintEqualToAnchor:", v33));
+  objc_release(v30);
+  objc_release(v33);
+  v27[6] = v34;
+  v35 = objc_retainAutoreleasedReturnValue(objc_msgSend(*(id *)&self[v6], "trailingAnchor"));
+  v36 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "view"));
+  if ( v36 == nullptr )
+    __break(1u);
+  v37 = v36;
+  v38 = (void *)objc_opt_self(MEMORY[0x2219549E0]);
+  v39 = objc_retainAutoreleasedReturnValue(objc_msgSend(v37, "trailingAnchor"));
+  objc_release(v37);
+  v40 = objc_retainAutoreleasedReturnValue(objc_msgSend(v35, "constraintEqualToAnchor:", v39));
+  objc_release(v35);
+  objc_release(v39);
+  v27[7] = v40;
+  v41 = sub_1D0D8DDC4(0, &qword_22EABA290, 0x2219549E0uLL);
+  v42 = (void *)sub_1D15886D8(v27, v41);
+  swift_release_x21(v27);
+  objc_msgSend(v38, "activateConstraints:", v42);
+  objc_release(v42);
+  v43 = *(void **)&self[v6];
+  v44 = `type metadata accessor for SendMenuCollectionViewCell`(MetadataRequest_Complete).value;
+  ObjCClassFromMetadata = swift_getObjCClassFromMetadata(v44);
+  v46 = *(_QWORD *)&self[qword_22EB21580];
+  v47 = *(_QWORD *)&self[qword_22EB21580 + 8];
+  v48 = objc_retain(v43);
+  v49 = (void *)sub_1D15884C8(v46, v47);
+  objc_msgSend(v48, "registerClass:forCellWithReuseIdentifier:", ObjCClassFromMetadata, v49);
+  objc_release(v48);
+  objc_release(v49);
+  v50 = objc_retain(*(id *)&self[v6]);
+  v51 = (void *)sub_1D0F016E4();
+  objc_msgSend(v50, "setDataSource:", v51);
+  objc_release(v50);
+  objc_release(v51);
+  sub_1D0F778C8();
+  v52 = objc_retainAutoreleasedReturnValue(objc_msgSend((id)objc_opt_self(MEMORY[0x221954A98]), "defaultCenter"));
+  objc_msgSend(v52, "addObserver:selector:name:object:", self, 0x238569344uLL, *MEMORY[0x221A0D9B8], 0);
+  objc_release(v52);
+  v53 = objc_msgSend(objc_allocWithZone(MEMORY[0x221A990C8]), "initWithTarget:action:", self, 0x2380AC3EEuLL);
+  objc_msgSend(*(id *)&self[v6], "addGestureRecognizer:", v53);
+  objc_release(v53);
+  v54 = __swift_instantiateConcreteTypeFromMangledNameV2((void **)&unk_22EABDB60, &unk_1D131F3A0);
+  v55 = swift_allocObject(v54, 0x30u, 7u);
+  v55[1] = xmmword_1D1317700;
+  v56 = sub_1D15856CC(0);
+  v57 = MEMORY[0x221A96DF0];
+  *((_QWORD *)v55 + 4) = v56;
+  *((_QWORD *)v55 + 5) = v57;
+  v58 = (void *)sub_1D1588C3C(v55, sub_1D0F02184, 0, value);
+  swift_release_x21(v55);
+  swift_unknownObjectRelease(v58);
+}
+
+0x1d0f022cc sub_1D0F022CC
+void __fastcall sub_1D0F022CC(void *a1, __int64 a2, __int64 a3)
+{
+  id v4; // [xsp+8h] [xbp-18h]
+
+  v4 = objc_retain(a1);
+  sub_1D0F021F0(a3);
+  objc_release(v4);
+}
+
+0x1d0f02444 sub_1D0F02444
+void __fastcall sub_1D0F02444(void *a1, __int64 a2, __int64 a3)
+{
+  id v4; // [xsp+8h] [xbp-18h]
+
+  v4 = objc_retain(a1);
+  sub_1D0F0230C(a3);
+  objc_release(v4);
+}
+
+0x1d106263c _$s7ChatKit40CKSendMenuPopoverContainerViewControllerCACycfc
+id __swiftcall CKSendMenuPopoverContainerViewController.init()(void *__swiftself self)
+{
+  void *v1; // x0
+  void *v2; // x19
+  void *v3; // x0
+  void *v4; // x21
+  __int64 v5; // x23
+  void *v6; // x22
+  Swift::MetadataRequest v7; // x0
+  id v8; // x19
+  objc_super v10; // [xsp+0h] [xbp-40h] BYREF
+
+  swift_unknownObjectWeakInit(&self[qword_22EACEB30], nullptr);
+  v1 = objc_retainAutoreleasedReturnValue(objc_msgSend((id)objc_opt_self(&OBJC_CLASS_$_CKUIBehavior), "sharedBehaviors"));
+  if ( v1 == nullptr )
+    __break(1u);
+  v2 = v1;
+  v3 = objc_msgSend(v1, "newSendMenuPopoverLayoutConfiguration");
+  if ( v3 == nullptr )
+    __break(1u);
+  v4 = v3;
+  v5 = qword_22EACEB38;
+  v6 = objc_msgSend(objc_allocWithZone((Class)&OBJC_CLASS_$_CKPopoverViewLayout), "initWithConfiguration:", v3);
+  objc_release(v2);
+  objc_release(v4);
+  *(_QWORD *)&self[v5] = v6;
+  v10.receiver = self;
+  v10.super_class = (Class)`type metadata accessor for CKSendMenuPopoverContainerViewController`(v7).value;
+  v8 = objc_msgSendSuper2(&v10, (SEL)0x2381A0180LL, 0, 0);
+  objc_msgSend(v8, "setModalPresentationStyle:", 7);
+  return v8;
+}
+
+0x1d121d4b0 sub_1D121D4B0
+__int64 __swiftcall sub_1D121D4B0(void *__swiftself self, _QWORD *a1)
+{
+  __int64 v4; // x19
+  __int64 v5; // x28
+  char *v6; // x25
+  void *v7; // x2
+  _QWORD *v8; // x22
+  __int64 v9; // x21
+  char *v10; // x27
+  char *v11; // x26
+  void *v12; // x19
+  __int64 result; // x0
+  __int64 v14; // x8
+  __int64 v15; // x20
+  void *v16; // x2
+  void (__fastcall *v17)(char *, __int64, _QWORD *); // x28
+  int v18; // w8
+  __n128 v19; // q8
+  __int64 v20; // x27
+  char *v21; // x28
+  int v22; // w20
+  __int64 v23; // x8
+  char *boxed_opaque_existential_1; // x0
+  char *v25; // x23
+  void (__fastcall *v26)(char *, __int64); // x20
+  __int64 v27; // [xsp+0h] [xbp-70h] BYREF
+  char *v28; // [xsp+8h] [xbp-68h]
+
+  v4 = sub_1D15858DC(0);
+  v5 = *(_QWORD *)(v4 - 8);
+  v28 = (char *)&v27 - ((*(_QWORD *)(v5 + 64) + 15LL) & 0xFFFFFFFFFFFFFFF0LL);
+  v6 = v28;
+  v8 = (_QWORD *)sub_1D15858AC(0);
+  v9 = *(v8 - 1);
+  v10 = (char *)&v27 - ((*(_QWORD *)(v9 + 64) + 15LL) & 0xFFFFFFFFFFFFFFF0LL);
+  v11 = v10;
+  if ( qword_22EADB640 != -1 )
+    swift_once(&qword_22EADB640, sub_1D121CFE4, v7);
+  if ( byte_22EADB648 == 1 )
+  {
+    v12 = objc_retainAutoreleasedReturnValue(objc_msgSend((id)objc_opt_self(MEMORY[0x221A98CC8]), "redColor"));
+    result = sub_1D0E25610(0);
+    v14 = MEMORY[0x221A98648];
+    a1[3] = result;
+    a1[4] = v14;
+    *a1 = v12;
+  }
+  else
+  {
+    v15 = self + qword_22EADB660;
+    if ( (*(unsigned int (__fastcall **)(__int64, __int64, _QWORD *))(v9 + 48))(self + qword_22EADB660, 1, v8) == 1 )
+    {
+      if ( qword_22EADB6E0 != -1 )
+        swift_once(&qword_22EADB6E0, sub_1D121D988, v16);
+      v15 = __swift_project_value_buffer(v8, &unk_22EB22448);
+    }
+    v27 = v5;
+    v17 = *(void (__fastcall **)(char *, __int64, _QWORD *))(v9 + 16);
+    v17(v10, v15, v8);
+    v18 = *(unsigned __int8 *)(self + qword_22EADB680);
+    if ( v18 != 2 )
+    {
+      sub_1D15858A0(v18 & 1);
+      (*(void (__fastcall **)(char *, _QWORD *))(v9 + 8))(v10, v8);
+      (*(void (__fastcall **)(char *, char *, _QWORD *))(v9 + 32))(v10, v10, v8);
+    }
+    if ( *(_QWORD *)(self + qword_22EADB670 + 8) != 0 )
+    {
+      sub_1D1585888(*(_QWORD *)(self + qword_22EADB670));
+      (*(void (__fastcall **)(char *, _QWORD *))(v9 + 8))(v10, v8);
+      (*(void (__fastcall **)(char *, char *, _QWORD *))(v9 + 32))(v10, v10, v8);
+    }
+    v19 = 0u;
+    if ( *(_BYTE *)(self + qword_22EADB690 + 8) != 1 )
+      v19.n128_u64[0] = *(_QWORD *)(self + qword_22EADB690);
+    v17(v10, (__int64)v10, v8);
+    sub_1D15858E8(v10, v19);
+    v20 = v27;
+    v21 = v28;
+    if ( *(_QWORD *)(self + qword_22EADB678) != 0 )
+    {
+      sub_1D15858C4();
+      (*(void (__fastcall **)(char *, __int64))(v20 + 8))(v6, v4);
+      (*(void (__fastcall **)(char *, char *, __int64))(v20 + 32))(v6, v21, v4);
+    }
+    v22 = *(unsigned __int8 *)(self + qword_22EADB688);
+    v23 = MEMORY[0x221A97D00];
+    a1[3] = v4;
+    a1[4] = v23;
+    boxed_opaque_existential_1 = (char *)__swift_allocate_boxed_opaque_existential_1(a1);
+    v25 = boxed_opaque_existential_1;
+    if ( v22 == 2 )
+      (*(void (__fastcall **)(char *, char *, __int64))(v20 + 16))(boxed_opaque_existential_1, v6, v4);
+    else
+      sub_1D15858D0(v22 & 1);
+    if ( *(_BYTE *)(self + qword_22EADB698 + 8) == 1 )
+    {
+      (*(void (__fastcall **)(char *, __int64))(v20 + 8))(v6, v4);
+      return (*(__int64 (__fastcall **)(char *, _QWORD *))(v9 + 8))(v11, v8);
+    }
+    else
+    {
+      sub_1D15858B8(*(_QWORD *)(self + qword_22EADB698));
+      v26 = *(void (__fastcall **)(char *, __int64))(v20 + 8);
+      v26(v6, v4);
+      (*(void (__fastcall **)(char *, _QWORD *))(v9 + 8))(v11, v8);
+      v26(v25, v4);
+      return (*(__int64 (__fastcall **)(char *, char *, __int64))(v20 + 32))(v25, v21, v4);
+    }
+  }
+  return result;
+}
+
+0x1d121e1bc sub_1D121E1BC
+id __swiftcall sub_1D121E1BC(__int64 a1)
+{
+  void *v2; // x2
+  char *v3; // x19
+  void *v4; // x21
+  __int64 v5; // x0
+  __int64 v6; // x22
+  Swift::Metadata *value; // x21
+  _BYTE *v8; // x22
+  _QWORD *v9; // x8
+  char *v10; // x8
+  char *v11; // x8
+  id v12; // x20
+  objc_super v14; // [xsp+0h] [xbp-40h] BYREF
+
+  v3 = (char *)&v14
+     - ((*(_QWORD *)(__swift_instantiateConcreteTypeFromMangledNameV2(&qword_22EADB668, &unk_1D134AD60)[-1].kind + 64)
+       + 15LL)
+      & 0xFFFFFFFFFFFFFFF0LL);
+  if ( qword_22EADB6E0 != -1 )
+    swift_once(&qword_22EADB6E0, sub_1D121D988, v2);
+  v4 = (void *)sub_1D15858AC(0);
+  v5 = __swift_project_value_buffer(v4, &unk_22EB22448);
+  v6 = *((_QWORD *)v4 - 1);
+  (*(void (__fastcall **)(char *, __int64, void *))(v6 + 16))(v3, v5, v4);
+  (*(void (__fastcall **)(char *, _QWORD, __int64, void *))(v6 + 56))(v3, 0, 1, v4);
+  value = `type metadata accessor for CKGlassConfiguration`(MetadataRequest_Complete).value;
+  v8 = objc_allocWithZone((Class)value);
+  sub_1D121E530(v3, &v8[qword_22EADB660]);
+  v9 = &v8[qword_22EADB670];
+  *v9 = 0;
+  v9[1] = 0;
+  v8[qword_22EADB680] = 1;
+  v8[qword_22EADB688] = 1;
+  v10 = &v8[qword_22EADB690];
+  *(_QWORD *)v10 = a1;
+  v10[8] = 0;
+  *(_QWORD *)&v8[qword_22EADB678] = 0;
+  v11 = &v8[qword_22EADB698];
+  *(_QWORD *)v11 = 0;
+  v11[8] = 1;
+  v14.receiver = v8;
+  v14.super_class = (Class)value;
+  v12 = objc_msgSendSuper2(&v14, (SEL)0x238003E92LL);
+  sub_1D121E374(v3);
+  return v12;
+}
+
+0x1d1272704 sub_1D1272704
+void *__swiftcall sub_1D1272704(const void *a1)
+{
+  char *v2; // x19
+  Swift::MetadataRequest v3; // x21
+  __int64 v4; // x25
+  char *v5; // x22
+  Swift::Metadata *value; // x0
+  void *result; // x0
+  void *v8; // x23
+  __int64 v9; // x0
+  _QWORD v10[2]; // [xsp+0h] [xbp-40h] BYREF
+
+  v2 = (char *)v10
+     - ((*(_QWORD *)(__swift_instantiateConcreteTypeFromMangledNameV2((void **)&unk_22EABF4E0, &unk_1D131F780)[-1].kind
+                   + 64)
+       + 15LL)
+      & 0xFFFFFFFFFFFFFFF0LL);
+  v3 = sub_1D1589230(0);
+  v4 = *(_QWORD *)(v3 - 8);
+  v5 = (char *)v10 - ((*(_QWORD *)(v4 + 64) + 15LL) & 0xFFFFFFFFFFFFFFF0LL);
+  value = `type metadata accessor for CKGlassSendMenuButton`(v3).value;
+  result = (void *)swift_dynamicCastClass(a1, (const Swift::ClassMetadata *)value);
+  if ( result != nullptr )
+  {
+    v8 = result;
+    sub_1D1589248();
+    if ( (*(unsigned int (__fastcall **)(char *, __int64, Swift::MetadataRequest))(v4 + 48))(v2, 1, v3) == 1 )
+    {
+      return (void *)sub_1D0D8BE44((int)v2, (void **)&unk_22EABF4E0, &unk_1D131F780);
+    }
+    else
+    {
+      (*(void (__fastcall **)(char *, char *, Swift::MetadataRequest))(v4 + 32))(v5, v2, v3);
+      v9 = sub_1D1272268(objc_msgSend(v8, "isEnabled"));
+      sub_1D15891F4(v9);
+      (*(void (__fastcall **)(char *, char *, Swift::MetadataRequest))(v4 + 16))(v2, v5, v3);
+      (*(void (__fastcall **)(char *, _QWORD, __int64, Swift::MetadataRequest))(v4 + 56))(v2, 0, 1, v3);
+      sub_1D1589254(v2);
+      return (void *)(*(__int64 (__fastcall **)(char *, Swift::MetadataRequest))(v4 + 8))(v5, v3);
+    }
+  }
+  return result;
+}
+
+0x1d1272144 sub_1D1272144
+void *__swiftcall sub_1D1272144(void *__swiftself self)
+{
+  void *v1; // x20
+  void *v2; // x21
+  void *v3; // x19
+  Swift::OpaqueValue dest; // [xsp+8h] [xbp-68h] BYREF
+  __int128 v6; // [xsp+10h] [xbp-60h] BYREF
+  __int128 v7; // [xsp+20h] [xbp-50h]
+  Swift::OpaqueValue src[4]; // [xsp+30h] [xbp-40h] BYREF
+
+  v1 = objc_retainAutoreleasedReturnValue(objc_msgSend(self, "layer"));
+  v2 = (void *)sub_1D15884C8(isASCIIMask|isNFCMask|isTailAllocatedMask|0x20LL, 0x80000001D13986B0LL);
+  v3 = objc_retainAutoreleasedReturnValue(objc_msgSend(v1, "valueForKeyPath:", v2));
+  objc_release(v1);
+  objc_release(v2);
+  if ( v3 != nullptr )
+  {
+    sub_1D1589374(&v6, v3);
+    swift_unknownObjectRelease(v3);
+  }
+  else
+  {
+    v6 = 0u;
+    v7 = 0u;
+  }
+  *(_OWORD *)&src[0].value_word = v6;
+  *(_OWORD *)&src[2].value_word = v7;
+  if ( *((_QWORD *)&v7 + 1) != 0 )
+  {
+    if ( swift_dynamicCast(
+           &dest,
+           src,
+           (const Swift::Metadata *)(MEMORY[0x221AC4080] + 8LL),
+           MEMORY[0x221AC49B0],
+           DestroyOnFailure|TakeOnSuccess)
+      && *(double *)&dest.value_word != 0.0 )
+    {
+      return objc_retainAutoreleasedReturnValue(objc_msgSend((id)objc_opt_self(MEMORY[0x221A98CC8]), "clearColor"));
+    }
+  }
+  else
+  {
+    sub_1D0D8BE44((int)src, &qword_22EAB4120, &unk_1D131B2E0);
+  }
+  return objc_retainAutoreleasedReturnValue(objc_msgSend((id)objc_opt_self(MEMORY[0x221A98CC8]), "quaternaryLabelColor"));
+}
+
+0x1d0e89b40 sub_1D0E89B40
+void sub_1D0E89B40()
+{
+  __int64 v0; // x19
+  __int64 v1; // x25
+  char *v2; // x21
+  void *v3; // x0
+  void *v4; // x22
+  double v5; // d0
+  double v6; // d8
+  void *v7; // x22
+  void *v8; // x23
+  void *v9; // x24
+  id v10; // x23
+  void *v11; // x19
+  __int64 v12; // [xsp+0h] [xbp-50h] BYREF
+
+  v0 = sub_1D15890EC(0);
+  v1 = *(_QWORD *)(v0 - 8);
+  v2 = (char *)&v12 - ((*(_QWORD *)(v1 + 64) + 15LL) & 0xFFFFFFFFFFFFFFF0LL);
+  sub_1D1589218();
+  v3 = objc_retainAutoreleasedReturnValue(objc_msgSend((id)objc_opt_self(MEMORY[0x221A944B8]), "defaultFontForTextStyle:", *MEMORY[0x221A94598]));
+  if ( v3 == nullptr )
+    __break(1u);
+  v4 = v3;
+  objc_msgSend(v3, "pointSize");
+  v6 = v5;
+  objc_release(v4);
+  v7 = objc_retain(objc_retainAutoreleasedReturnValue(objc_msgSend((id)objc_opt_self(MEMORY[0x221A98F30]), "configurationWithPointSize:weight:scale:", 7, 2, v6)));
+  v8 = (void *)sub_1D15884C8(0x70752E776F727261LL, isImmortal|isASCII|isSmall|smallCount8);
+  v9 = objc_retainAutoreleasedReturnValue(objc_msgSend((id)objc_opt_self(MEMORY[0x221A98F10]), "systemImageNamed:withConfiguration:", v8, v7));
+  objc_release(v7);
+  objc_release(v8);
+  v10 = objc_retain(v9);
+  sub_1D15891F4(v9);
+  (*(void (__fastcall **)(char *, _QWORD, __int64))(v1 + 104))(v2, (unsigned int)*MEMORY[0x221A986D8], v0);
+  sub_1D15890F8(v2);
+  v11 = (void *)objc_opt_self(MEMORY[0x221A98CC8]);
+  sub_1D1589194(objc_retainAutoreleasedReturnValue(objc_msgSend(v11, "whiteColor")));
+  sub_1D1589188(objc_retainAutoreleasedReturnValue(objc_msgSend(v11, "blueColor")));
+  objc_release(v10);
+  objc_release(v7);
+}
+

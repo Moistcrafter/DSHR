@@ -1,0 +1,104 @@
+
+=== 0x24f30878c _LICreateIconFromCachedBitmap ===
+void *__fastcall LICreateIconFromCachedBitmap(__int64 a1)
+{
+  void *result; // x0
+
+  result = objc_msgSend(MEMORY[0x25E56C5D8], "createCGImageWithBitmapData:", a1);
+  if ( result == nullptr )
+    return (void *)LICreateImageFromUncompressedBitmapData(a1);
+  return result;
+}
+
+=== 0x24f30d83c _LICreateImageFromUncompressedBitmapData ===
+CGImageRef __fastcall LICreateImageFromUncompressedBitmapData(const __CFData *a1)
+{
+  size_t Length; // x21
+  UInt8 *BytePtr; // x22
+  CGColorSpaceRef DeviceRGB; // x0
+  CGImageRef v5; // x20
+  CGColorSpace *v6; // x19
+  void *v7; // x0
+  CGDataProvider *v8; // x21
+  __int128 v10; // [xsp+10h] [xbp-40h] BYREF
+  __int128 v11; // [xsp+20h] [xbp-30h]
+
+  v10 = 0u;
+  v11 = 0u;
+  if ( (unsigned int)LIGetHeaderForUncompressedBitmapData(a1, &v10) != 0 )
+  {
+    Length = CFDataGetLength(a1);
+    BytePtr = (UInt8 *)CFDataGetBytePtr(a1);
+    madvise(BytePtr, Length, 3);
+    if ( DWORD1(v11) < 9 )
+      DeviceRGB = CGColorSpaceCreateDeviceRGB();
+    else
+      DeviceRGB = CGColorSpaceCreateWithName((CFStringRef)*MEMORY[0x25E51E920]);
+    v6 = DeviceRGB;
+    v7 = (void *)CFRetain(a1);
+    v8 = CGDataProviderCreateWithData(v7, &BytePtr[DWORD1(v10)], Length - DWORD1(v10), MEMORY[0x25E51C9C0]);
+    v5 = CGImageCreate(
+           DWORD2(v10),
+           HIDWORD(v10),
+           DWORD1(v11),
+           DWORD2(v11),
+           (unsigned int)v11,
+           v6,
+           HIDWORD(v11),
+           v8,
+           nullptr,
+           true,
+           kCGRenderingIntentDefault);
+    CFRelease(v8);
+    CGColorSpaceRelease(v6);
+  }
+  else
+  {
+    NSLog(
+      &CFSTR("%s ERROR: Bitmap data is of an invalid format. Ignoring.").isa,
+      "LICreateImageFromUncompressedBitmapData");
+    return nullptr;
+  }
+  return v5;
+}
+
+=== 0x24f30d79c _LIGetHeaderForUncompressedBitmapData ===
+bool __fastcall LIGetHeaderForUncompressedBitmapData(const __CFData *a1, _OWORD *a2)
+{
+  unsigned __int64 Length; // x0
+  signed __int64 v5; // x21
+  const UInt8 *BytePtr; // x0
+  signed __int64 v7; // x9
+  _BOOL8 v9; // x21
+  const UInt8 *v10; // x0
+  __int128 v11; // q0
+
+  Length = CFDataGetLength(a1);
+  if ( Length < 0x20 || (v5 = Length, (unsigned __int16)*(_DWORD *)(BytePtr = CFDataGetBytePtr(a1)) != 32) )
+  {
+    v9 = false;
+    if ( a2 == nullptr )
+      return v9;
+    goto LABEL_12;
+  }
+  v7 = *((unsigned int *)BytePtr + 1);
+  v9 = (unsigned int)v7 >= 0x20 && v5 >= v7 && (~*(_DWORD *)BytePtr & 0xA7AF0000) == 0;
+  if ( a2 != nullptr )
+  {
+LABEL_12:
+    if ( v9 )
+    {
+      v10 = CFDataGetBytePtr(a1);
+      v11 = *((_OWORD *)v10 + 1);
+      *a2 = *(_OWORD *)v10;
+      a2[1] = v11;
+    }
+    else
+    {
+      *a2 = 0u;
+      a2[1] = 0u;
+    }
+  }
+  return v9;
+}
+
