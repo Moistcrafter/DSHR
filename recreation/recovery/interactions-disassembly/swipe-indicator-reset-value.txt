@@ -1,0 +1,9 @@
+
+___52-[CKUIBehavior replyIndicatorResetAnimationDuration]_block_invoke:
+0x1d0a5b6bc:  e8 e7 01 b2   mov	x8, #0x9999999999999999
+0x1d0a5b6c0:  48 33 93 f2   movk	x8, #0x999a
+0x1d0a5b6c4:  28 fb e7 f2   movk	x8, #0x3fd9, lsl #0x30
+0x1d0a5b6c8:  49 04 2f b0   adrp	x9, 0x22eae4000
+0x1d0a5b6cc:  28 29 04 f9   str	x8, [x9, #0x850]
+0x1d0a5b6d0:  c0 03 5f d6   ret
+

@@ -1,0 +1,18 @@
+
+___76-[CKChatController(ClickyOrbConformance) _editAndRetractionMenuForChatItem:]_block_invoke:
+0x1d088ccb8:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1d088ccbc:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d088ccc0:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d088ccc4:  fd 83 00 91   add	fp, sp, #0x20
+0x1d088ccc8:  f3 03 00 aa   mov	x19, x0
+0x1d088cccc:  00 a0 00 91   add	x0, x0, #0x28
+0x1d088ccd0:  1d fc 33 94   bl	0x1d158bd44
+0x1d088ccd4:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d088ccd8:  62 12 40 f9   ldr	x2, [x19, #0x20]
+0x1d088ccdc:  e1 7d 31 94   bl	_objc_msgSend$actionEditIsTappedForChatItem:
+0x1d088cce0:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d088cce4:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d088cce8:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d088ccec:  ff c3 00 91   add	sp, sp, #0x30
+0x1d088ccf0:  30 fc 33 14   b	0x1d158bdb0
+

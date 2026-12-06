@@ -1,0 +1,215 @@
+
+-[CKChatController modalInlineReplyControllerForChatItem:]:
+0x1d092fb98:  ff 03 02 d1   sub	sp, sp, #0x80
+0x1d092fb9c:  fc 6f 02 a9   stp	x28, x27, [sp, #0x20]
+0x1d092fba0:  fa 67 03 a9   stp	x26, x25, [sp, #0x30]
+0x1d092fba4:  f8 5f 04 a9   stp	x24, x23, [sp, #0x40]
+0x1d092fba8:  f6 57 05 a9   stp	x22, x21, [sp, #0x50]
+0x1d092fbac:  f4 4f 06 a9   stp	x20, x19, [sp, #0x60]
+0x1d092fbb0:  fd 7b 07 a9   stp	fp, lr, [sp, #0x70]
+0x1d092fbb4:  fd c3 01 91   add	fp, sp, #0x70
+0x1d092fbb8:  f6 03 00 aa   mov	x22, x0
+0x1d092fbbc:  cb 70 31 94   bl	0x1d158bee8
+0x1d092fbc0:  f3 03 00 aa   mov	x19, x0
+0x1d092fbc4:  e0 03 16 aa   mov	x0, x22
+0x1d092fbc8:  0e c8 2f 94   bl	_objc_msgSend$inlineReplyController
+0x1d092fbcc:  3a 70 31 94   bl	0x1d158bcb4
+0x1d092fbd0:  60 00 00 b4   cbz	x0, loc_1d092fbdc ; ⤵ 0xc
+0x1d092fbd4:  77 70 31 94   bl	0x1d158bdb0
+0x1d092fbd8:  08 00 00 14   b	loc_1d092fbf8 ; ⤵ 0x20
+0x1d092fbdc:  ; loc_1d092fbdc
+0x1d092fbdc:  db 8c 29 f0   adrp	x27, 0x223aca000
+0x1d092fbe0:  60 af 45 f9   ldr	x0, [x27, #0xb58] ; __got._OBJC_CLASS_$_CKInlineReplyChatController
+0x1d092fbe4:  64 70 31 94   bl	0x1d158bd74
+0x1d092fbe8:  e1 03 00 aa   mov	x1, x0
+0x1d092fbec:  e0 03 16 aa   mov	x0, x22
+0x1d092fbf0:  64 70 31 94   bl	0x1d158bd80
+0x1d092fbf4:  20 04 00 36   tbz	w0, #0, loc_1d092fc78 ; ⤵ 0x84
+0x1d092fbf8:  ; loc_1d092fbf8
+0x1d092fbf8:  0f 6c 31 94   bl	0x1d158ac34
+0x1d092fbfc:  80 02 00 34   cbz	w0, loc_1d092fc4c ; ⤵ 0x50
+0x1d092fc00:  20 52 00 b0   adrp	x0, 0x1d1374000
+0x1d092fc04:  00 24 2c 91   add	x0, x0, #0xb09 ; "Replies"
+0x1d092fc08:  94 6d 31 94   bl	0x1d158b258
+0x1d092fc0c:  2a 70 31 94   bl	0x1d158bcb4
+0x1d092fc10:  f4 03 00 aa   mov	x20, x0
+0x1d092fc14:  21 00 80 52   mov	w1, #0x1
+0x1d092fc18:  14 71 31 94   bl	0x1d158c068
+0x1d092fc1c:  60 01 00 34   cbz	w0, loc_1d092fc48 ; ⤵ 0x2c
+0x1d092fc20:  ff 03 00 79   strh	wzr, [sp]
+0x1d092fc24:  20 f9 ff 90   adrp	x0, 0x1d0853000
+0x1d092fc28:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d092fc2c:  43 54 00 90   adrp	x3, 0x1d13b7000
+0x1d092fc30:  63 78 0b 91   add	x3, x3, #0x2de ; "Inline reply controller already presented/presenting, bailing!"
+0x1d092fc34:  ; loc_1d092fc34
+0x1d092fc34:  e4 03 00 91   mov	x4, sp
+0x1d092fc38:  e1 03 14 aa   mov	x1, x20
+0x1d092fc3c:  22 00 80 52   mov	w2, #0x1
+0x1d092fc40:  45 00 80 52   mov	w5, #0x2
+0x1d092fc44:  f3 6e 31 94   bl	0x1d158b810
+0x1d092fc48:  ; loc_1d092fc48
+0x1d092fc48:  69 70 31 94   bl	0x1d158bdec
+0x1d092fc4c:  ; loc_1d092fc4c
+0x1d092fc4c:  16 00 80 d2   mov	x22, #0
+0x1d092fc50:  ; loc_1d092fc50
+0x1d092fc50:  61 70 31 94   bl	0x1d158bdd4
+0x1d092fc54:  e0 03 16 aa   mov	x0, x22
+0x1d092fc58:  fd 7b 47 a9   ldp	fp, lr, [sp, #0x70]
+0x1d092fc5c:  f4 4f 46 a9   ldp	x20, x19, [sp, #0x60]
+0x1d092fc60:  f6 57 45 a9   ldp	x22, x21, [sp, #0x50]
+0x1d092fc64:  f8 5f 44 a9   ldp	x24, x23, [sp, #0x40]
+0x1d092fc68:  fa 67 43 a9   ldp	x26, x25, [sp, #0x30]
+0x1d092fc6c:  fc 6f 42 a9   ldp	x28, x27, [sp, #0x20]
+0x1d092fc70:  ff 03 02 91   add	sp, sp, #0x80
+0x1d092fc74:  0a 70 31 14   b	0x1d158bc9c
+0x1d092fc78:  ; loc_1d092fc78
+0x1d092fc78:  c8 8c 29 f0   adrp	x8, 0x223aca000
+0x1d092fc7c:  00 f5 46 f9   ldr	x0, [x8, #0xde8] ; __got._OBJC_CLASS_$_CKMessagePartChatItem
+0x1d092fc80:  3d 70 31 94   bl	0x1d158bd74
+0x1d092fc84:  e1 03 00 aa   mov	x1, x0
+0x1d092fc88:  e0 03 13 aa   mov	x0, x19
+0x1d092fc8c:  3d 70 31 94   bl	0x1d158bd80
+0x1d092fc90:  a0 0d 00 36   tbz	w0, #0, loc_1d092fe44 ; ⤵ 0x1b4
+0x1d092fc94:  92 70 31 94   bl	0x1d158bedc
+0x1d092fc98:  f4 03 00 aa   mov	x20, x0
+0x1d092fc9c:  f7 8c 29 90   adrp	x23, 0x223acb000
+0x1d092fca0:  e0 d2 43 f9   ldr	x0, [x23, #0x7a0] ; __got._OBJC_CLASS_$_CKUtilities
+0x1d092fca4:  e2 03 14 aa   mov	x2, x20
+0x1d092fca8:  2e 19 31 94   bl	_objc_msgSend$threadIdentifierForMessagePart:
+0x1d092fcac:  02 70 31 94   bl	0x1d158bcb4
+0x1d092fcb0:  f5 03 00 aa   mov	x21, x0
+0x1d092fcb4:  e0 d2 43 f9   ldr	x0, [x23, #0x7a0]
+0x1d092fcb8:  e2 03 14 aa   mov	x2, x20
+0x1d092fcbc:  41 19 31 94   bl	_objc_msgSend$threadOriginatorForMessagePart:
+0x1d092fcc0:  fd 6f 31 94   bl	0x1d158bcb4
+0x1d092fcc4:  f7 03 00 aa   mov	x23, x0
+0x1d092fcc8:  e8 86 28 d0   adrp	x8, 0x221a0d000
+0x1d092fccc:  00 85 47 f9   ldr	x0, [x8, #0xf08]
+0x1d092fcd0:  e2 03 14 aa   mov	x2, x20
+0x1d092fcd4:  33 4d 2f 94   bl	_objc_msgSend$configureMessageSummaryInfoForChatItem:
+0x1d092fcd8:  f7 6f 31 94   bl	0x1d158bcb4
+0x1d092fcdc:  f8 03 00 aa   mov	x24, x0
+0x1d092fce0:  e0 03 14 aa   mov	x0, x20
+0x1d092fce4:  27 02 30 94   bl	_objc_msgSend$message
+0x1d092fce8:  f3 6f 31 94   bl	0x1d158bcb4
+0x1d092fcec:  fa 03 00 aa   mov	x26, x0
+0x1d092fcf0:  94 a0 2f 94   bl	_objc_msgSend$guid
+0x1d092fcf4:  f0 6f 31 94   bl	0x1d158bcb4
+0x1d092fcf8:  f9 03 00 aa   mov	x25, x0
+0x1d092fcfc:  4e 70 31 94   bl	0x1d158be34
+0x1d092fd00:  cd 6b 31 94   bl	0x1d158ac34
+0x1d092fd04:  40 03 00 34   cbz	w0, loc_1d092fd6c ; ⤵ 0x68
+0x1d092fd08:  20 52 00 b0   adrp	x0, 0x1d1374000
+0x1d092fd0c:  00 24 2c 91   add	x0, x0, #0xb09 ; "Replies"
+0x1d092fd10:  52 6d 31 94   bl	0x1d158b258
+0x1d092fd14:  e8 6f 31 94   bl	0x1d158bcb4
+0x1d092fd18:  fa 03 00 aa   mov	x26, x0
+0x1d092fd1c:  21 00 80 52   mov	w1, #0x1
+0x1d092fd20:  d2 70 31 94   bl	0x1d158c068
+0x1d092fd24:  20 02 00 34   cbz	w0, loc_1d092fd68 ; ⤵ 0x44
+0x1d092fd28:  08 4f 00 d0   adrp	x8, 0x1d1311000
+0x1d092fd2c:  00 f9 44 fd   ldr	d0, [x8, #0x9f0]
+0x1d092fd30:  e0 03 00 bd   str	s0, [sp]
+0x1d092fd34:  f5 43 00 f8   stur	x21, [sp, #0x4]
+0x1d092fd38:  08 08 81 52   mov	w8, #0x840
+0x1d092fd3c:  e8 1b 00 79   strh	w8, [sp, #0xc]
+0x1d092fd40:  f7 e3 00 f8   stur	x23, [sp, #0xe]
+0x1d092fd44:  20 f9 ff 90   adrp	x0, 0x1d0853000
+0x1d092fd48:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d092fd4c:  43 54 00 90   adrp	x3, 0x1d13b7000
+0x1d092fd50:  63 48 0d 91   add	x3, x3, #0x352 ; "Creating reply modal for grid with thread identifier %@ originator %@"
+0x1d092fd54:  e4 03 00 91   mov	x4, sp
+0x1d092fd58:  e1 03 1a aa   mov	x1, x26
+0x1d092fd5c:  22 00 80 52   mov	w2, #0x1
+0x1d092fd60:  c5 02 80 52   mov	w5, #0x16
+0x1d092fd64:  ab 6e 31 94   bl	0x1d158b810
+0x1d092fd68:  ; loc_1d092fd68
+0x1d092fd68:  33 70 31 94   bl	0x1d158be34
+0x1d092fd6c:  ; loc_1d092fd6c
+0x1d092fd6c:  e0 03 16 aa   mov	x0, x22
+0x1d092fd70:  cc 2a 2f 94   bl	_objc_msgSend$chat
+0x1d092fd74:  d0 6f 31 94   bl	0x1d158bcb4
+0x1d092fd78:  fa 03 00 aa   mov	x26, x0
+0x1d092fd7c:  e2 03 15 aa   mov	x2, x21
+0x1d092fd80:  e3 03 17 aa   mov	x3, x23
+0x1d092fd84:  e4 03 19 aa   mov	x4, x25
+0x1d092fd88:  76 f3 2f 94   bl	_objc_msgSend$loadInlineRepliesForThreadIdentifier:threadOriginator:messageGuid:
+0x1d092fd8c:  2a 70 31 94   bl	0x1d158be34
+0x1d092fd90:  e0 03 16 aa   mov	x0, x22
+0x1d092fd94:  1b e5 2e 94   bl	_objc_msgSend$_transcriptOverlayTransitionContextForModalPresentation
+0x1d092fd98:  c7 6f 31 94   bl	0x1d158bcb4
+0x1d092fd9c:  fa 03 00 aa   mov	x26, x0
+0x1d092fda0:  60 af 45 f9   ldr	x0, [x27, #0xb58]
+0x1d092fda4:  ac 6f 31 94   bl	0x1d158bc54
+0x1d092fda8:  fb 03 00 aa   mov	x27, x0
+0x1d092fdac:  e0 03 16 aa   mov	x0, x22
+0x1d092fdb0:  7c 55 2f 94   bl	_objc_msgSend$conversation
+0x1d092fdb4:  c0 6f 31 94   bl	0x1d158bcb4
+0x1d092fdb8:  fc 03 00 aa   mov	x28, x0
+0x1d092fdbc:  e0 03 1b aa   mov	x0, x27
+0x1d092fdc0:  e2 03 1c aa   mov	x2, x28
+0x1d092fdc4:  e3 03 15 aa   mov	x3, x21
+0x1d092fdc8:  e4 03 17 aa   mov	x4, x23
+0x1d092fdcc:  e5 03 1a aa   mov	x5, x26
+0x1d092fdd0:  e6 03 18 aa   mov	x6, x24
+0x1d092fdd4:  e7 03 16 aa   mov	x7, x22
+0x1d092fdd8:  9a b7 2f 94   bl	_objc_msgSend$initWithConversation:threadIdentifier:threadOriginator:transitionContext:originatorMessageSummaryInfo:parentChatController:
+0x1d092fddc:  fb 03 00 aa   mov	x27, x0
+0x1d092fde0:  1b 70 31 94   bl	0x1d158be4c
+0x1d092fde4:  e0 03 1b aa   mov	x0, x27
+0x1d092fde8:  e2 03 16 aa   mov	x2, x22
+0x1d092fdec:  d5 c8 30 94   bl	_objc_msgSend$setSendMenuDelegate:
+0x1d092fdf0:  48 8b 28 d0   adrp	x8, 0x221a99000
+0x1d092fdf4:  00 b1 40 f9   ldr	x0, [x8, #0x160]
+0x1d092fdf8:  97 6f 31 94   bl	0x1d158bc54
+0x1d092fdfc:  e2 03 1b aa   mov	x2, x27
+0x1d092fe00:  58 c1 2f 94   bl	_objc_msgSend$initWithRootViewController:
+0x1d092fe04:  f6 03 00 aa   mov	x22, x0
+0x1d092fe08:  c2 00 80 52   mov	w2, #0x6
+0x1d092fe0c:  8d af 30 94   bl	_objc_msgSend$setModalPresentationStyle:
+0x1d092fe10:  b0 f9 00 94   bl	_CKIsRunningInMacCatalyst
+0x1d092fe14:  80 00 00 34   cbz	w0, loc_1d092fe24 ; ⤵ 0x10
+0x1d092fe18:  e0 03 16 aa   mov	x0, x22
+0x1d092fe1c:  22 00 80 52   mov	w2, #0x1
+0x1d092fe20:  88 b0 30 94   bl	_objc_msgSend$setNavigationBarHidden:
+0x1d092fe24:  ; loc_1d092fe24
+0x1d092fe24:  07 70 31 94   bl	0x1d158be40
+0x1d092fe28:  03 70 31 94   bl	0x1d158be34
+0x1d092fe2c:  ff 6f 31 94   bl	0x1d158be28
+0x1d092fe30:  fb 6f 31 94   bl	0x1d158be1c
+0x1d092fe34:  f7 6f 31 94   bl	0x1d158be10
+0x1d092fe38:  f0 6f 31 94   bl	0x1d158bdf8
+0x1d092fe3c:  ec 6f 31 94   bl	0x1d158bdec
+0x1d092fe40:  84 ff ff 17   b	loc_1d092fc50 ; ⤴ -0x1f0
+0x1d092fe44:  ; loc_1d092fe44
+0x1d092fe44:  7c 6b 31 94   bl	0x1d158ac34
+0x1d092fe48:  20 f0 ff 34   cbz	w0, loc_1d092fc4c ; ⤴ -0x1fc
+0x1d092fe4c:  20 52 00 b0   adrp	x0, 0x1d1374000
+0x1d092fe50:  00 24 2c 91   add	x0, x0, #0xb09 ; "Replies"
+0x1d092fe54:  01 6d 31 94   bl	0x1d158b258
+0x1d092fe58:  97 6f 31 94   bl	0x1d158bcb4
+0x1d092fe5c:  f4 03 00 aa   mov	x20, x0
+0x1d092fe60:  21 00 80 52   mov	w1, #0x1
+0x1d092fe64:  81 70 31 94   bl	0x1d158c068
+0x1d092fe68:  00 ef ff 34   cbz	w0, loc_1d092fc48 ; ⤴ -0x220
+0x1d092fe6c:  ff 03 00 79   strh	wzr, [sp]
+0x1d092fe70:  20 f9 ff 90   adrp	x0, 0x1d0853000
+0x1d092fe74:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d092fe78:  43 54 00 90   adrp	x3, 0x1d13b7000
+0x1d092fe7c:  63 74 0c 91   add	x3, x3, #0x31d ; "Grid asked to present non-message part item, bailing"
+0x1d092fe80:  6d ff ff 17   b	loc_1d092fc34 ; ⤴ -0x24c
+0x1d092fe84:  06 00 00 14   b	loc_1d092fe9c ; ⤵ 0x18
+0x1d092fe88:  3f 04 00 71   cmp	w1, #0x1
+0x1d092fe8c:  21 01 00 54   b.ne	loc_1d092feb0 ; ⤵ 0x24
+0x1d092fe90:  86 6f 31 94   bl	0x1d158bca8
+0x1d092fe94:  94 6f 31 94   bl	0x1d158bce4
+0x1d092fe98:  b5 ff ff 17   b	loc_1d092fd6c ; ⤴ -0x12c
+0x1d092fe9c:  ; loc_1d092fe9c
+0x1d092fe9c:  3f 04 00 71   cmp	w1, #0x1
+0x1d092fea0:  81 00 00 54   b.ne	loc_1d092feb0 ; ⤵ 0x10
+0x1d092fea4:  81 6f 31 94   bl	0x1d158bca8
+0x1d092fea8:  8f 6f 31 94   bl	0x1d158bce4
+0x1d092feac:  68 ff ff 17   b	loc_1d092fc4c ; ⤴ -0x260
+0x1d092feb0:  ; loc_1d092feb0
+0x1d092feb0:  25 6e 31 94   bl	0x1d158b744
+

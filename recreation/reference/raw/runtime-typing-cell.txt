@@ -1,0 +1,108 @@
+(lldb) process attach --pid 42925
+Process 42925 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000100870b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x100870b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x100870b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x100870b64 <+4>: svc    #0x80
+    0x100870b68 <+8>: ret    
+Target 0: (MessagesRecreation) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/74EDB80B-74C7-441C-92E2-BB118166CB8E/MessagesRecreation.app/MessagesRecreation".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/cell.lldb'
+Executing commands in '/tmp/cell.lldb'.
+(lldb) po (id)[(id)NSClassFromString(@"CKTranscriptTypingIndicatorCell") performSelector:(SEL)NSSelectorFromString(@"_shortMethodDescription")]
+<CKTranscriptTypingIndicatorCell: 0x22ea86b78>:
+in CKTranscriptTypingIndicatorCell:
+	Class Methods:
+		+ (Class) safeCategoryBaseClass; (0x1d083c250)
+	Properties:
+		@property (retain, nonatomic) CKTypingView* typingView;  (@synthesize typingView = _typingView;)
+		@property (retain, nonatomic) CALayer<CKTypingIndicatorLayerProtocol>* indicatorLayer;
+	Instance Methods:
+		- (id) accessibilityLabel; (0x1d083c264)
+		- (BOOL) isAccessibilityElement; (0x1d083c25c)
+		- (void) .cxx_destruct; (0x1d0ceb320)
+		- (void) setOrientation:(char)arg1; (0x1d0ceaaec)
+		- (void) prepareForReuse; (0x1d0ceaaa4)
+		- (BOOL) _disableRasterizeInAnimations; (0x1d0ceb2d8)
+		- (id) initWithFrame:(struct CGRect)arg1; (0x1d0cea880)
+		- (void) setTraitCollection:(id)arg1; (0x1d0ceb034)
+		- (void) traitCollectionDidChange:(id)arg1; (0x1d0ceb058)
+		- (void) resetTypingView; (0x1d0cea9d0)
+		- (void) performRemoval:(^block)arg1; (0x1d0ceae1c)
+		- (void) _applyTraitCollection:(id)arg1 toIndicatorLayer:(id)arg2; (0x1d0ceb10c)
+		- (void) _updateGroupOpacityOnCellLayer; (0x1d0ceaa44)
+		- (void) ckLayerDidBecomeVisible:(BOOL)arg1; (0x1d0ceae6c)
+		- (void) configureForChatItem:(id)arg1 context:(id)arg2 animated:(BOOL)arg3 animationDuration:(double)arg4 animationCurve:(long)arg5; (0x1d0b5f610)
+		- (id) indicatorLayer; (0x1d0ceb188)
+		- (void) layoutSubviewsForAlignmentContents; (0x1d0ceabd0)
+		- (void) performInsertion:(^block)arg1; (0x1d0cead7c)
+		- (void) setIndicatorLayer:(id)arg1; (0x1d0ceae78)
+		- (void) setTraitCollectionForIndicatorLayer:(id)arg1; (0x1d0ceb0b8)
+		- (void) setTypingView:(id)arg1; (0x1d0ceb30c)
+		- (void) startGrowAnimation; (0x1d0ceb1c0)
+		- (void) startPulseAnimation; (0x1d0ceb208)
+		- (void) startShrinkAnimation; (0x1d0ceb290)
+		- (void) stopPulseAnimation; (0x1d0ceb24c)
+		- (id) typingView; (0x1d0cea950)
+(CKTranscriptMessageCell ...)
+
+(lldb) po (id)[(id)NSClassFromString(@"CKTypingView") performSelector:(SEL)NSSelectorFromString(@"_shortMethodDescription")]
+<CKTypingView: 0x22ea86b28>:
+in CKTypingView:
+	Properties:
+		@property (retain, nonatomic) CALayer<CKTypingIndicatorLayerProtocol>* indicatorLayer;  (@synthesize indicatorLayer = _indicatorLayer;)
+		@property (retain, nonatomic) CKBaseLayer* baseLayer;  (@synthesize baseLayer = _baseLayer;)
+	Instance Methods:
+		- (void) .cxx_destruct; (0x1d0cea840)
+		- (id) initWithFrame:(struct CGRect)arg1; (0x1d0cea6dc)
+		- (id) baseLayer; (0x1d0cea81c)
+		- (id) indicatorLayer; (0x1d0cea80c)
+		- (void) setBaseLayer:(id)arg1; (0x1d0cea82c)
+		- (void) setIndicatorLayer:(id)arg1; (0x1d0cea78c)
+(UIView ...)
+
+(lldb) po (id)[(id)NSClassFromString(@"CKTranscriptTypingIndicatorCell") performSelector:(SEL)NSSelectorFromString(@"_shortMethodDescription")]
+<CKTranscriptTypingIndicatorCell: 0x22ea86b78>:
+in CKTranscriptTypingIndicatorCell:
+	Class Methods:
+		+ (Class) safeCategoryBaseClass; (0x1d083c250)
+	Properties:
+		@property (retain, nonatomic) CKTypingView* typingView;  (@synthesize typingView = _typingView;)
+		@property (retain, nonatomic) CALayer<CKTypingIndicatorLayerProtocol>* indicatorLayer;
+	Instance Methods:
+		- (id) accessibilityLabel; (0x1d083c264)
+		- (BOOL) isAccessibilityElement; (0x1d083c25c)
+		- (void) .cxx_destruct; (0x1d0ceb320)
+		- (void) setOrientation:(char)arg1; (0x1d0ceaaec)
+		- (void) prepareForReuse; (0x1d0ceaaa4)
+		- (BOOL) _disableRasterizeInAnimations; (0x1d0ceb2d8)
+		- (id) initWithFrame:(struct CGRect)arg1; (0x1d0cea880)
+		- (void) setTraitCollection:(id)arg1; (0x1d0ceb034)
+		- (void) traitCollectionDidChange:(id)arg1; (0x1d0ceb058)
+		- (void) resetTypingView; (0x1d0cea9d0)
+		- (void) performRemoval:(^block)arg1; (0x1d0ceae1c)
+		- (void) _applyTraitCollection:(id)arg1 toIndicatorLayer:(id)arg2; (0x1d0ceb10c)
+		- (void) _updateGroupOpacityOnCellLayer; (0x1d0ceaa44)
+		- (void) ckLayerDidBecomeVisible:(BOOL)arg1; (0x1d0ceae6c)
+		- (void) configureForChatItem:(id)arg1 context:(id)arg2 animated:(BOOL)arg3 animationDuration:(double)arg4 animationCurve:(long)arg5; (0x1d0b5f610)
+		- (id) indicatorLayer; (0x1d0ceb188)
+		- (void) layoutSubviewsForAlignmentContents; (0x1d0ceabd0)
+		- (void) performInsertion:(^block)arg1; (0x1d0cead7c)
+		- (void) setIndicatorLayer:(id)arg1; (0x1d0ceae78)
+		- (void) setTraitCollectionForIndicatorLayer:(id)arg1; (0x1d0ceb0b8)
+		- (void) setTypingView:(id)arg1; (0x1d0ceb30c)
+		- (void) startGrowAnimation; (0x1d0ceb1c0)
+		- (void) startPulseAnimation; (0x1d0ceb208)
+		- (void) startShrinkAnimation; (0x1d0ceb290)
+		- (void) stopPulseAnimation; (0x1d0ceb24c)
+		- (id) typingView; (0x1d0cea950)
+(CKTranscriptMessageCell ...)
+
+(lldb) detach
+Process 42925 detached
+(lldb) quit

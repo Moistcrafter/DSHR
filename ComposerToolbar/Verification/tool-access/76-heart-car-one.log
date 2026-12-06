@@ -1,0 +1,22 @@
+(lldb) process attach --pid 48650
+Process 48650 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000104624b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x104624b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x104624b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x104624b64 <+4>: svc    #0x80
+    0x104624b68 <+8>: ret    
+Target 0: (ComposerToolbar) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/1C66E921-D9C9-49C2-B79B-6F67C87516C7/ComposerToolbar.app/ComposerToolbar".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/sloplang-composer/heart-car-one2.lldb'
+Executing commands in '/tmp/sloplang-composer/heart-car-one2.lldb'.
+(lldb) expression -l objc++ -O -- @import UIKit; @import ObjectiveC; ({ NSError *pbE=nil; Class pbC=NSClassFromString(@"CUICatalog"); id pbA=((id(*)(id,SEL))objc_msgSend)(pbC, NSSelectorFromString(@"alloc")); NSString *pbPath=[NSSearchPathForDirectoriesInDomains(NSDocumentDirectory,NSUserDomainMask,YES)[0] stringByAppendingPathComponent:@"ChatKit.car"]; id pbCat=((id(*)(id,SEL,id,id*))objc_msgSend)(pbA, NSSelectorFromString(@"initWithURL:error:"), [NSURL fileURLWithPath:pbPath], &pbE); (id)[NSString stringWithFormat:@"cat=%@ err=%@",pbCat,pbE]; })
+cat=<CUICatalog: 0x105c8fc00> err=(null)
+
+(lldb) detach
+Process 48650 detached
+(lldb) quit

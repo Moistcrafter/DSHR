@@ -1,0 +1,283 @@
+diff --git a/ComposerToolbar/Sources/IncomingBubbleFixture.swift b/ComposerToolbar/Sources/IncomingBubbleFixture.swift
+index ae7990ff..991cb074 100644
+--- a/ComposerToolbar/Sources/IncomingBubbleFixture.swift
++++ b/ComposerToolbar/Sources/IncomingBubbleFixture.swift
+@@ -183,26 +183,123 @@ private final class CKTextBalloonView: UIView {
+     required init?(coder: NSCoder) { fatalError("Programmatic view") }
+ }
+ 
++@objc(CKTapbackBadgeView)
++final class CKTapbackBadgeView: UIView {
++    private let circle = UIView()
++    private let heart = UIImageView(image: UIImage(systemName: "heart.fill",
++                                                  withConfiguration: UIImage.SymbolConfiguration(pointSize: 15, weight: .semibold)))
++    private let leftTail = CAShapeLayer()
++    private let rightTail = CAShapeLayer()
++
++    override init(frame: CGRect) {
++        super.init(frame: frame)
++        isAccessibilityElement = true
++        accessibilityIdentifier = "Sticker"
++        accessibilityLabel = "Heart"
++        backgroundColor = .clear
++        circle.backgroundColor = .systemBlue
++        circle.layer.cornerRadius = 12
++        heart.tintColor = .white
++        heart.contentMode = .scaleAspectFit
++        circle.addSubview(heart)
++        addSubview(circle)
++        for tail in [leftTail, rightTail] {
++            tail.fillColor = UIColor.systemBlue.cgColor
++            layer.addSublayer(tail)
++        }
++    }
++
++    required init?(coder: NSCoder) { fatalError("Programmatic view") }
++
++    override func layoutSubviews() {
++        super.layoutSubviews()
++        circle.frame = CGRect(x: 6, y: 0, width: 24, height: 24)
++        heart.frame = circle.bounds.insetBy(dx: 3, dy: 3)
++        leftTail.path = UIBezierPath(ovalIn: CGRect(x: 3, y: 22, width: 7, height: 7)).cgPath
++        rightTail.path = UIBezierPath(ovalIn: CGRect(x: 12, y: 25, width: 5, height: 5)).cgPath
++    }
++}
++
+ @objc(CKTranscriptBalloonCell)
+ final class CKTranscriptBalloonCell: UICollectionViewCell {
+     static let fixtureHeight: CGFloat = 47.120810302734377
+     private var balloon: CKTextBalloonView?
++    private var badge: CKTapbackBadgeView?
+     private var outgoing = false
+     private var isFixture = false
++    private var messageText = ""
++    private var reaction: CKReaction?
++    var interactionHandler: ((CGRect, Bool, Bool) -> Void)?
++
++    override init(frame: CGRect) {
++        super.init(frame: frame)
++        let longPress = UILongPressGestureRecognizer(target: self, action: #selector(handleLongPress(_:)))
++        longPress.minimumPressDuration = 0.6
++        addGestureRecognizer(longPress)
++        let doubleTap = UITapGestureRecognizer(target: self, action: #selector(handleDoubleTap(_:)))
++        doubleTap.numberOfTapsRequired = 2
++        addGestureRecognizer(doubleTap)
++    }
+ 
+-    func configure(outgoing: Bool, text: String, isFixture: Bool, hasTail: Bool = true) {
++    required init?(coder: NSCoder) { fatalError("Programmatic view") }
++
++    func configure(outgoing: Bool, text: String, isFixture: Bool, hasTail: Bool = true,
++                   reaction: CKReaction? = nil) {
+         self.outgoing = outgoing
+         self.isFixture = isFixture
++        self.messageText = text
++        self.reaction = reaction
+         balloon?.removeFromSuperview()
++        badge?.removeFromSuperview()
++        badge = nil
+         let balloon = CKTextBalloonView(frame: .zero, outgoing: outgoing, text: text, hasTail: hasTail)
+         self.balloon = balloon
+         contentView.addSubview(balloon)
+         isAccessibilityElement = !isFixture
+         accessibilityIdentifier = isFixture ? nil : "transcriptMessage"
+-        accessibilityLabel = isFixture ? nil : text
++        accessibilityLabel = isFixture ? nil : Self.accessibilityText(text: text, reaction: reaction)
++        if !isFixture, let reaction {
++            let badge = CKTapbackBadgeView(frame: .zero)
++            badge.accessibilityLabel = reaction.label
++            contentView.addSubview(badge)
++            self.badge = badge
++        }
++        setNeedsLayout()
++    }
++
++    func setReaction(_ reaction: CKReaction?) {
++        guard self.reaction != reaction else { return }
++        self.reaction = reaction
++        accessibilityLabel = Self.accessibilityText(text: messageText, reaction: reaction)
++        badge?.removeFromSuperview()
++        badge = nil
++        if let reaction {
++            let badge = CKTapbackBadgeView(frame: .zero)
++            badge.accessibilityLabel = reaction.label
++            contentView.addSubview(badge)
++            self.badge = badge
++        }
+         setNeedsLayout()
+     }
+ 
++    private static func accessibilityText(text: String, reaction: CKReaction?) -> String {
++        guard let reaction else { return text }
++        switch reaction {
++        case .heart: return "Your iMessage, " + text + ", You loved this"
++        default: return text + ", You reacted with " + reaction.label
++        }
++    }
++
++    @objc private func handleLongPress(_ gesture: UILongPressGestureRecognizer) {
++        guard gesture.state == .began, let balloon, window != nil else { return }
++        interactionHandler?(balloon.convert(balloon.bounds, to: nil), outgoing, false)
++    }
++
++    @objc private func handleDoubleTap(_ gesture: UITapGestureRecognizer) {
++        guard gesture.state == .ended, let balloon, window != nil else { return }
++        interactionHandler?(balloon.convert(balloon.bounds, to: nil), outgoing, true)
++    }
++
+     func setHasTail(_ hasTail: Bool, animated: Bool) {
+         balloon?.setHasTail(hasTail, animated: animated)
+     }
+@@ -270,5 +367,10 @@ final class CKTranscriptBalloonCell: UICollectionViewCell {
+         let size = balloonSize(for: contentView.bounds.width)
+         let x = outgoing ? contentView.bounds.width - 16 - size.width : 16
+         balloon?.frame = CGRect(origin: CGPoint(x: x, y: 0), size: size)
++        if let balloon, let badge {
++            badge.frame = outgoing
++                ? CGRect(x: balloon.frame.minX + 8.7, y: balloon.frame.minY + 3, width: 37.7, height: 43.7)
++                : CGRect(x: balloon.frame.maxX - 46.4, y: balloon.frame.minY + 3, width: 37.7, height: 43.7)
++        }
+     }
+ }
+diff --git a/ComposerToolbar/Sources/LocalConversation.swift b/ComposerToolbar/Sources/LocalConversation.swift
+index 889b9ebe..cfad8c93 100644
+--- a/ComposerToolbar/Sources/LocalConversation.swift
++++ b/ComposerToolbar/Sources/LocalConversation.swift
+@@ -1,5 +1,35 @@
+ import Foundation
+ 
++enum CKReaction: String, Codable, CaseIterable {
++    case heart, thumbsUp, thumbsDown, ha, exclamation, questionMark, laugh, redHeart
++
++    var label: String {
++        switch self {
++        case .heart: "Heart"
++        case .thumbsUp: "Thumbs up"
++        case .thumbsDown: "Thumbs down"
++        case .ha: "Ha ha!"
++        case .exclamation: "Exclamation mark"
++        case .questionMark: "Question mark"
++        case .laugh: "😂"
++        case .redHeart: "❤️"
++        }
++    }
++
++    var glyph: String {
++        switch self {
++        case .heart: "❤️"
++        case .thumbsUp: "👍"
++        case .thumbsDown: "👎"
++        case .ha: "HA"
++        case .exclamation: "!!"
++        case .questionMark: "?"
++        case .laugh: "😂"
++        case .redHeart: "❤️"
++        }
++    }
++}
++
+ struct ConversationMessage: Codable, Identifiable, Equatable {
+     enum Sender: String, Codable {
+         case local, peer
+@@ -9,6 +39,7 @@ struct ConversationMessage: Codable, Identifiable, Equatable {
+     let sender: Sender
+     let text: String
+     let sentAt: Date
++    var reaction: CKReaction?
+ 
+     func isContiguous(with other: ConversationMessage) -> Bool {
+         sender == other.sender && abs(sentAt.timeIntervalSince(other.sentAt)) <= 60
+@@ -30,10 +61,19 @@ struct LocalConversation {
+     @discardableResult
+     func append(_ text: String, from sender: ConversationMessage.Sender, sentAt: Date = .now) throws -> [ConversationMessage] {
+         var history = try messages()
+-        history.append(ConversationMessage(id: UUID(), sender: sender, text: text, sentAt: sentAt))
++        history.append(ConversationMessage(id: UUID(), sender: sender, text: text, sentAt: sentAt, reaction: nil))
+         try FileManager.default.createDirectory(at: fileURL.deletingLastPathComponent(),
+                                                 withIntermediateDirectories: true)
+         try JSONEncoder().encode(history).write(to: fileURL, options: .atomic)
+         return history
+     }
++
++    @discardableResult
++    func setReaction(_ reaction: CKReaction?, for id: UUID) throws -> [ConversationMessage] {
++        var history = try messages()
++        guard let index = history.firstIndex(where: { $0.id == id }) else { return history }
++        history[index].reaction = reaction
++        try JSONEncoder().encode(history).write(to: fileURL, options: .atomic)
++        return history
++    }
+ }
+diff --git a/ComposerToolbar/Sources/Transcript.swift b/ComposerToolbar/Sources/Transcript.swift
+index 02f64b75..94c3f6d7 100644
+--- a/ComposerToolbar/Sources/Transcript.swift
++++ b/ComposerToolbar/Sources/Transcript.swift
+@@ -10,9 +10,12 @@ final class CKTranscriptCompositionalLayout: UICollectionViewCompositionalLayout
+ final class CKTranscriptCollectionViewController: UIViewController, UICollectionViewDataSource {
+     private let showsIncomingFixture = ProcessInfo.processInfo.arguments.contains("--incoming-bubble-fixture")
+     private let showsOutgoingFixture = ProcessInfo.processInfo.arguments.contains("--outgoing-bubble-fixture")
++    private let showsContextFixture = ProcessInfo.processInfo.arguments.contains("--fixture-context-message")
+     private var messages: [ConversationMessage] = []
+     private var scrollToLatest = false
+     private var pendingSendSource: CGRect?
++    private var contextOverlay: CKBubbleContextOverlay?
++    private let conversation = LocalConversation()
+ 
+     override func loadView() {
+         let layout = CKTranscriptCompositionalLayout { [showsIncomingFixture, showsOutgoingFixture] _, _ in
+@@ -57,7 +60,7 @@ final class CKTranscriptCollectionViewController: UIViewController, UICollection
+         let append = previousCount > 0 && messages.count == previousCount + 1
+             && messages.dropLast().elementsEqual(self.messages)
+         self.messages = messages
+-        scrollToLatest = !messages.isEmpty
++        scrollToLatest = !messages.isEmpty && !showsContextFixture
+         pendingSendSource = sendSource
+         guard let collection = view as? UICollectionView else { return }
+         if append {
+@@ -102,8 +105,45 @@ final class CKTranscriptCollectionViewController: UIViewController, UICollection
+         } else {
+             let message = messages[indexPath.item]
+             cell.configure(outgoing: message.sender == .local, text: message.text,
+-                           isFixture: false, hasTail: hasTail(at: indexPath.item))
++                           isFixture: false, hasTail: hasTail(at: indexPath.item),
++                           reaction: message.reaction)
++            cell.interactionHandler = { [weak self] frame, outgoing, pickerOnly in
++                self?.presentBubbleContext(at: indexPath.item, bubbleFrame: frame,
++                                           outgoing: outgoing, pickerOnly: pickerOnly)
++            }
+         }
+         return cell
+     }
++
++    private func presentBubbleContext(at index: Int, bubbleFrame: CGRect, outgoing: Bool, pickerOnly: Bool) {
++        guard let window = view.window else { return }
++        contextOverlay?.removeFromSuperview()
++        let overlay = CKBubbleContextOverlay(windowBounds: window.bounds, bubbleFrame: bubbleFrame,
++                                             outgoing: outgoing, showsMenu: !pickerOnly,
++                                             messageText: messages[index].text)
++        overlay.onReaction = { [weak self] reaction in
++            self?.applyReaction(reaction, at: index)
++        }
++        contextOverlay = overlay
++        window.addSubview(overlay)
++        overlay.present()
++    }
++
++    private func applyReaction(_ reaction: CKReaction, at index: Int) {
++        guard messages.indices.contains(index) else { return }
++        let newReaction = messages[index].reaction == reaction ? nil : reaction
++        let identifier = messages[index].id
++        if showsContextFixture {
++            messages[index].reaction = newReaction
++        } else {
++            do {
++                messages = try conversation.setReaction(newReaction, for: identifier)
++            } catch {
++                NSLog("Could not save reaction: %@", error.localizedDescription)
++            }
++        }
++        guard let collection = view as? UICollectionView else { return }
++        let path = IndexPath(item: index, section: 0)
++        (collection.cellForItem(at: path) as? CKTranscriptBalloonCell)?.setReaction(newReaction)
++    }
+ }

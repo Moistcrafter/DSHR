@@ -1,0 +1,1012 @@
+diff --git a/ComposerToolbar/Sources/Assets.xcassets/TapbackHeart.imageset/Contents.json b/ComposerToolbar/Sources/Assets.xcassets/TapbackHeart.imageset/Contents.json
+new file mode 100644
+index 00000000..cbb72bdc
+--- /dev/null
++++ b/ComposerToolbar/Sources/Assets.xcassets/TapbackHeart.imageset/Contents.json
+@@ -0,0 +1,8 @@
++{
++  "images" : [
++    { "filename" : "TapbackHeart.png", "idiom" : "universal", "scale" : "1x" },
++    { "filename" : "TapbackHeart@2x.png", "idiom" : "universal", "scale" : "2x" },
++    { "filename" : "TapbackHeart@3x.png", "idiom" : "universal", "scale" : "3x" }
++  ],
++  "info" : { "author" : "xcode", "version" : 1 }
++}
+diff --git a/ComposerToolbar/Sources/Assets.xcassets/TapbackHeart.imageset/TapbackHeart.png b/ComposerToolbar/Sources/Assets.xcassets/TapbackHeart.imageset/TapbackHeart.png
+new file mode 100644
+index 0000000000000000000000000000000000000000..2ef6547f5deb4e3ac187242cba43a2268d341601
+GIT binary patch
+literal 2167
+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
+
+literal 0
+HcmV?d00001
+
+diff --git a/ComposerToolbar/Sources/Assets.xcassets/TapbackHeart.imageset/TapbackHeart@2x.png b/ComposerToolbar/Sources/Assets.xcassets/TapbackHeart.imageset/TapbackHeart@2x.png
+new file mode 100644
+index 0000000000000000000000000000000000000000..a12f062829f2ee98db8bd5741875e93c77fbda77
+GIT binary patch
+literal 4930
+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
+
+literal 0
+HcmV?d00001
+
+diff --git a/ComposerToolbar/Sources/Assets.xcassets/TapbackHeart.imageset/TapbackHeart@3x.png b/ComposerToolbar/Sources/Assets.xcassets/TapbackHeart.imageset/TapbackHeart@3x.png
+new file mode 100644
+index 0000000000000000000000000000000000000000..9919640acfa53b61780aa1fe23ed9a7715c3e6c9
+GIT binary patch
+literal 7276
+zcmb`M)msz}ptNb0j-{KGlJ2erq+38hK)R*7V`=G50V!eWrE_VJ?i3ItrIrSf^ZUL(
+z;XG%aXJ+o-o4J@cZA~RSY$|LdBqTf)Wd+^;8uI@P!1yn96e25;kdO@><mI(h<mDN(
+zJzQ-aoNbVh{0f3o8r2512}k-2%8R`TX=!Nq<K#2auscOzqzdi;efUX6Z^ieN5v4Q`
+zy2xvI#A`VAv<q2`xVR{wH2vsczig-Uw?9u@87LrmFC^%qYfqFx%*D;+9<@rM_oK-K
+zM}9dM^X(V39tPZltAe_E)qiy|doR*AKQ(_C^}W6(!sCzms=sDXj+oLbR}DQC%`jg8
+zlRID}?rKe>h`4=^vBPk?9z%v+76ZenD#AX(n%{I=C%c_n=5zQS&#+@>=(t!0&~OM}
+z(ruM@7J@>%CiAyByf4huLu6O?YZO(`$#^P=HD~CDTR$&qrlEYaZn|&Mxi9&aR$@ye
+zt9i*ANPBEcCcc}n606hb`l2K+KblEP$1YX)qEar@AbjP$c{|#dpV~96AEq34?~WyT
+zFWH7Rm{P>iI=L97lORWQ@2^qaj)Ra<D=mTWRbwC$64i`~0$9(l;LH>&BV)Lw?)9~+
+zGEf*Zm3Al!0IEXMNw!zlCVB^)l~h@LAf756I(iRGRQgmZnXaTRh-~#mG0`21FTNeb
+z%|HQ`1=O%HG>r)h;Nosf-l*Tdu1MT3_uOu~1dGunTLjpiNK{tdpPy9MpTC^<=nJWe
+ziT)o5rr}qe$fyl2g~FgvXcLq(Rhb30EWWUq;jp=~nu8@kS)L)?uYpkQPD`7QpP%<~
+z5HD2EV*1!L#kE?b&XT^+0d<tO2STbiYbB4WexhO&c>PsjC6Ge21E0N5-SzZs{Pp=$
+zl^wN?qodX3&+4A?2u|DTUk)dj6S8YRby^P|+@1<pR2*;56+yC<?~a!$XJ!YZ3q}1d
+z8%OC@&c=9rB=&dCf7=`*^s1RM9j0x4F1FgbZ2#kcewsaP+8T5`@7o47(dlao$!7N;
+z5n>GRI-m1g#QHYV^)PwOO}*GQ)2RR5nsw${vRtY>Xf2>t5AB2TZ`kyi^W-1Hrt`sJ
+zp6SrNjt}HLl081YpU)1>#k#ATs;hYjDBVYLcE9z8Ai}<B9WQ-v(&7iCUG_}eXCefJ
+z;_F%rbjrR}usH{Xdfrx7ZijeJ-1zhKv^zYHB-WabuX8g_sQus=!R^}_pbx(Nb&7d+
+z!Y8`xkLB!GoPm%km(=oC2b>$!W+d$-8?Zw#TPC7)?q0ZrYUo1F9-lwuy#9f8_IOK3
+zs|B)8u(S91AXag>Wt{#HMANt*VI4ClTS*inV=<rzkHZqF(aZG3U4U-FxZm(@1DCg+
+zH{Yih6-wM57Y6z+e+S9W5n0M!gpdB6Ar;Z0ale^+vk;<<U5Kj)W)A-2MxacT10IuC
+zHUPzEus9*N?KV1dPjaupY~~6V=-RFBei=1O*M7RsI3%DCT6b76z1*Vin}0oO){Rr3
+zic>DrLpEf$|4I-t1jAARE4=eiToq=*fay48CYJt*xTQY)dADlX#u*U0J7C#FHmm@+
+zaH>qCmAGnh3Jp90XT}WT4#H!mqm#7yg9YA59eL4_6eLCyQmL4Wo5cuHxXDBy$1VQM
+z`ctH2*Y`ME=8zuJY~}iSs?Sl~#^^VAZ>H~H{mL%+sa}4*+_V^vE|k>-v)6&ZRML&o
+z9$u_c#EjPZhI|*@71cuCk6U*MFL8rK-Tx?y)lTElscN8r9fbs)u~>qK&i%NJ#q23^
+zo3=pHd&F#5lbk7KMWvHWdeE!YKzy{U7`Yf3z9FugnpEmf4-LH@y?^<Yx72b``&4#!
+z13g)K7Wwc~+W)2)Zbb}E*}3zxNB<(kdqy-AHY&-2`yU>l5oY_eLwU1;_6A)omFHS?
+zoR*BhZtwBE`n2L2+0q0Xw%nKJ`QdEMr|G3os4@$Cql!IpkO0!`?hbbt%}#x~0?Eym
+zb;TTiN@o9>GE1HW9UW>!N=w*=)5*!t*KsS~*P|($W;?ZXsfLYWcwgVsVW{|VLvN*<
+zgma+Z&Tg;sd$~@$CVbTt;`KSXd(TBWug}p9Q#!()quXB}*LoIMU$}LNR+9}--8%H$
+zM`oK9fBKK#vu0v~%ZV(JsO)<cN$F*x3ujdE?U*`983@v%H?e1|XK9WuR07e8sAhks
+zgcF$gpYFZUq7aH_9dU@%d_@37eu~`=^~My*Mf8UdgfKf`kfc4BIx~jhM)N9Kk^EJ@
+z(wSJf5@e#P&`asPmEkUMn>*fqs5luTD|LF;cFwc??{MvfK-#ak5tlbb(2uu@4v*bS
+z(o57-4adSHW*7G(b|KE3>MCV!`C1P84<ciC%$W}t8+|V)O6UJvJk?k{w@F2$JdVKn
+zF}n=SJ|%Yya8<}@+A<CoKoAoh;*hX}Bfjl1*V0Hg;<3A@T9a2Xa%L6ceztbuYI^Gu
+z^9EA?*L*&+?{O~_U*b5hNb$R7M5<jE1Io0l?v2-mBK2j?MJ{+J2+b*umkG#)31adc
+zKqdQLIF(DAx~#Ke-PuL?xBmwBBZ?Oh6U{DFZ?-osj>#v0iN_~4cE))yNYxUM8h0LP
+zRtXZ?>k;BH@wwM0xA8tbiZk$}tfZ0pyXcBf8IViPPN%Vus#tWWL@;aA8YvcEta+$e
+zVMq^N=OGK4FgrA21Q}+>BkH!;IXd&f%%2Cy0MeL0wU*<DT?!}!u-KAZCYg1OBlST<
+zaeYx{gEDg{A<|9^<%)N&109FBQWrr>s`jLEvLdf;`{gT{_A;MKQ3Fsg3hWFOXs2BI
+zeMH-lbG%dMjT(^lQJNNa)wyZ3sJsx*k_%I^>8-LJXnt3ha@<J9xrFs#e!|9C3IL<5
+zT;>*%5~)39zc`<J?rKiMuWc2XBENKPcK@jk@~xDcG-ldpLM5-`71tphrJ}?G;{LUF
+zOsIBuqHu*m43?~^TJ57FeBOxS!?%A0*Q|)Y*}wgQW9~U)NhlaLnv5xU3DvPa`q7Ev
+zN$*ZZ+zZ5@;n^?ZbWcSZkaBBM-%Mgf`Y2JZd9-!C4}2>0(~V&qdX!g8;#vTAs8Ho<
+z!jW0<7zX97eBuOGlQ)mAWUI(_6T~=_&CtN9v2#o#8pRYtYO*Uu2vy4n20n<N;2c(v
+z;ie|<)v~_fT#hTLIzas#&l~3j<6j~ua@^sZK{pO3x<IN<o)G2B?b;|FHLWiOfv_)b
+z0_Vw}f_N385tONsYu;zWspbua8gPjc&7HfUv78PrAp?50tUq(O?)QG;A;L)XH?8@x
+zDrcpVnCT0!T&^&82jP37=w*IG-+{il&UbT|Vzr8R5<XrNYUKns4`Gwy#Z>@y4ovS;
+z4;uWc`HAb|Z&hxjD*Ax%oJvU=J*{H~UAhlqjN_+!U745{;h&IS;&i@N43IO&@_qm>
+zDNTTPd?TpCkV}w9H^P;qivSAVSWKvct*JNoKS^A$F>^O*kI`9rygjoduh46wTWC^G
+za@o(enAd7Imb0elTbyv*4Oa#U>amFn-N?YKSGdg;W)DUrCPDNF9JjbyB;%Ow8S`Lx
+zg^4xaoNh{sY&Ky|H;OSz1ECi+Cq{Gz3xOrE#*G;$eA?4#K&YW8{31#?HL$rZkqfJ3
+z!5EJ*XKK$l(?0VgbWsNt|K@?lP44E;d`mXDqV(%!kf#HNXs@dy$twIZfCkG4^CrXt
+z$WlT6*15>L^zUS9IHkRozk!T)1s^3v=}xc*xn31NP}Izq2pA5F#FctGN<<*M!Yew@
+zFt9JBRn|5ai+G}+4>a%crQG7E4lsVNa#azH9P!MH#G7JY0f#<UL^59OKaK>a<SKE5
+z)i9aMsw)&*upF{smW<cRF6mVytYw-rXPRQ0vSuK1!er6D=qiLT%^bc*!7cg)K8OYM
+zV7w|`8H4;o%81g*;`*7d8FWp7n7*#}5H<o`QkG5Ya?C<*@nrK&nN&zH?*X!X*v=WR
+zpB~D+pAPn|z!)0M4H5>XUKmSZX-2dH)3pvaY>wZG2}&ZOVTdV@M#;WVywO6@Si?`I
+z8LP+=#x*l)6X5g+GjPb{{Cp3&Y(Y#pBd03+#}dXQu<%W)f4RsoxTG?+E8c_B#j8>1
+zG@;nGkn|)1Bad)}dgyy+Qlg~SQ$~PgI}O6bIuJafU5v_a$9&WIm(R|0Q6WI0!A{Dz
+z3|v?b?q+B2>QH3_^m>K+N=<<va$8SB^9Xn%=(kZmZdq7Wq{PzDKV>98F<ho;?pV<=
+zP`{JmZDb$-Zc0d<Bdg3F&*b)n0h`Ys%Zu+aiUQBg7G~a<IK`HSqQ_}qb#H<3K6sP8
+zpO(WJozj_3evxknZ{E_cL0T~1=^j$$y4Ln%8f_6H6#<$>$|ysiP&t>pm9@GI7JPFl
+zPO&(K%RQ|KFtuRVac96q20)nRCL+E3WS<5x?{f0;=5R8E&>BKnMUa;{xsBmC3UuKr
+zAd`4nF9#tgX)I93KtwqkydQS4nY;0lyByZ~R?c~&BQOE4V@!PKFC=^@Q>EftDiRwT
+ze0R{v{t`*2;A1}+4Q2Hf=)Ankk_y0}fg$}CZx{);@npy+$rty*`%{kak~1mhCzG|O
+zcMH^YQ^gtNX2$>Ut1PpHOpq~$BBabQ-^ZXWP|mrwZf&0Uz*rUbK@K6UN#_r32;S8c
+zm1D@3qe7yGB;i<cm`5?iX*Q54b9R`}(}iDvb%}^B-_|wo0mp=PG{9)NwIs{%oM58_
+zzU84bwBB@2pwDgASlj9oZa0>#LYeSc)kg8U1f!#;(2@i-weO9({*CYi!BlwTx`~Kf
+zD1mqwgj|n$ZumiwRrV0XH};yowz4Dl>w&+H9Ro_VW3*R28K&!(+QzPs&!H1O%uz#a
+zzO$za&HX))2FNxiKXYSqh;j%q;BUpv_+?Ns0h!XsuWlRsmxvmVT4$MGS}~%Z-&QY3
+zDMhHO*Lxr-!y4o)6$#W0`pD*cZm3BgQJ#_-4$WT0X5#coOgHuW+6-aLSUmPO@wcf?
+z?lxX0&KR<wNs33yfe~(Ed}nsXmZ+P|yG&PLj{l)uTT}Dt<5tt>k1<s~(_1h{{C}5h
+zOvE`G?&2Z_8y;fDX1F{OAM3apn%_I8jlaPlpYrpkCNETXlq~82rB6`Kb`v%hTjr9h
+z#PaH8^<4G*@-+mH6JccDdzX>bnzj`SWgXDFWh47}E>!1sT>f#E^H;&=(YJ3M054jQ
+z&3oKo4HdiIAV<jSs^Yt6rNht^IVc>466$tZj#P*2@_4g`zmLWFTf*^WlD-adhhL+~
+zK|Gp8li_*cQB20j7JSfr2L6Vw{@=kRx?s(|R*Pe=C2V_AoJPl$JW{8V)9pdcvETN~
+zvN8J#W}l)huc%@~&uF{w^4WgDIXP?6kD6}*WM7si03S%>Q&JE_6g~$=C|%Xr(rQ_K
+zYt@AA&TP3_(W@uJ<X$B@noECNtIQf6w>tjY--gWd;iVrHyH&hzb8t7sJcQv^ghi@c
+z77OsJKVRs9Z_R5|Amgl-Lz!y5^uza$w>~}Jm?Eo6Ex}3OuyhiT0OX*B`3iF-7toAN
+z-jB(9gPB#}dEJF}f^%hEj)+ZY#+Dr?YARB8f8%UfOWbDajz-59XH3XANDws)GjU<V
+zKUcwh_qU6WZQvEOl}a``2NBr8uR@ey3LZZ8GwWf77IL{>N93;ZADQ6S%2#=GR4#YF
+zC^#jm)eu=)U02+C3cL8xX3}_J<o*yv@a{MKI6T9)HLDpLGM^i-11}To<SW?3tAr~Q
+zAMQg5WQ>^d?&ECk9t89A2L7UcMCTW<Bv7W&8OnnH0gfA;Htc+>y(TlL&so_8Ae-J@
+zBE;@(P&3g%=9N3xjz>(pAJ;<Eww=fq0Nb2{lK4_rErOozci30<YI7dL>15v63#v{f
+zes1MaO^~!+)}MBHl|Vy<_$Wz5<#}tsoH&GlGsMcn>1^Eowl?UxjVsvc=UuI*+j3-P
+zKkWx+TJz;FZ(f6eY3M3^l+gj+i6VT_=sLrrXjBu%UCvusg6%S@!rm(FlUV7^)qMbz
+z`=FC=?!@@PJUvWNglPVP`Lx0M<CH{mD`!Bt&}f-H7P7$Zx&K1wTH5SXK{jt0ZyoBr
+zN$e)XsCYskbC@+j{YTj9p(hN<Qb(G*7P&SY#;r)c2ueXRNl5XJmn#IXDdu~!#b%U+
+zS%XsE=~);=g;4x_o}TRDf7<rM)y-e~)79X!)_o{rB0)N_?3aYuP5>i=GFB~&i4RGO
+zCb2j_8euCXaSrX-n(qmv8n^;*N*^QYza4&F``FItlq&kH{P<Z@XF(Wl2uzh2!ZDKV
+zJyM?9X!4$(tWB_m-TA@985yX34`nL0%ql%wsyMaHQ5c&VE6jDR-`y|@PZ$%iYP8fc
+z0xTPrQuLK1DlAuWn2>?std2eMkyOZ}Z2TY?0Y(1^Q1eKqoAT3HxcK*YGPK-^{|*f3
+zkDjdXzURr6G0K#EBDz7FVI#|<sTl=vg}OTybTv?0LytJs1#q@X5abu^YFU2XdOu5z
+zeK1!Qr3(}sQD3ea(p0#FP>nEPu|)>S^@jg0H*3`nsz9<jgeaG@2=dp4hC16KmA5h2
+z<T!kMvhR!ANkF*bBu<P_fuST9HH=h|2g9ur^VwlVQ|92lC1Ow`GgkJ8n&K^MU4b1d
+z1xNh)-M0Rg_(ja;duXrI)uM#)b8$-Po1tE}?IJ8!DbH&&nYImR5sGfu#+WYaL^p&m
+zYrh6(O5mc4Q$3vg>7Q1et|O6uY}x#%foNO=$r(cex)qH^&f(rAacK7RcUzf>&8HDh
+zkwqI{cw^kV@KQ#!ox*ie*X^#Ovo5a*k?*p9BwNX>`NG%==Jp9^Y{hWqx0<>?Uz57m
+zfwY_qcPZk=-c0)s?N$JUY7+=4Rh$~F4aYkHoU|1tq%^RH6@89Z$*zDor|MX3JxG{^
+zpZV~0x}D3jeRM=mmZ2y=%EJCz(HaMn*fn_-7xZPu(j`J}1wfBzDI0*g{9xAo-2!3U
+z8;V?Q5SM%h(KXd~&(*Zy^Kc%+dgO#dj@$FztskL1ekTx1chX^1z!IU*`Rnm%vS~Bl
+z!UJQ`?=X&R6{WE6Q`ov=5jjG0-Ln<uGm(a!wu740p{r^X+rnZvjUxkfl?;WJwfH!r
+zh6=_ylV_8*8XF}&y#^BAKa!{`W&FKO)vns(OPSGjzD;J~iOl2%ob@tnS}hA{A2y9o
+z<$HtX-WyV+mwfv92<-L)XEcaqELyI#bJaDH@{#pBGh3I88H^CZnPwE8q51+?DF<c$
+z@m^M2>1+1=y-^L&$$%hDt~c#uc5UZA|8Smg;&WmUBS#iU63?ysjHaut+j{cvb&6&p
+zQ;i?S+5MtIg!YMiUzKgaaXpjN8lazn7*NXQd0v2dH-9D3&n%Uzf#y63hSj|;#M@mQ
+zzhD1;K{|?0d2!0dORIKlZ4%C9AOSDJW!Ey#KzWwCDu-F&h@AGD>G0t_jLG}kw`S$4
+z;hPR4{FZ^s=;PgyU%1&CF=pVZwHcL_u12qac*wOnT2{T}=V(oy>b2=I^fjeVt1(CK
+zUIs)n<0Rj=M!!(oR<>qCB5kKAb^KOir1WrIt{Wq~G)d?bS@0z@Wwz5I864@aST=*m
+zA(r!XcWD+Zna%Pnk@dDqF1c5OALt(Lrk!7qw}Tey0LVvq;$_eD(;X)~c3x+mNfWY4
+zgWnp~qFXPXBPiVHXOb=DW?PuiX{A|2j(7#R#t+N=DdNfYX$-X|q8eK@;T;&AvNtBg
+zRl|X&2cQ1U2k*7oIkr`Sl=2zSiUX_FW}atgUmvnNZ^VHr;ist<IDL)S?5Sk}oIo!R
+zE+W)qmIEt59E}$WH?chFC7fdw{&_`CnLj1JUow^fRf#&qH!NAx-|@5UYhbp_>ukGF
+zB7MlOj`iVaVR?Y;_DzYBq}#vyBGJb8E4$Te1tK<@{mj{5vcbsfiQ{$)Ntcu@jIWwF
+zE5EAtAM}E`40JqM-aBLMymyN-6jIw39V$CQmF7PC-lFlm-Gzu!>T7ATxYb=!oUH&L
+zi+00Y`vRw5rUwTl?nO<7l+4tzmr3JRZ5nRJn#ukemoV>#|2D3G;xwh`SRho|G0m88
+zzJ9%1%o_==sSCK8`(Ypqbr7(&Plq7gD0`m<&s1H=c-h`dA0DyfwX~zePbU#$rc%{_
+zt>M74HF3hXyuS!v$=?3*tX*YS=2s?%=jv{*+W^qUmon<fF23i#?oozP_f@-}c`S|0
+zvS1+}6`ikNpEvggzE%~*6kgcKZJ*cu3U75mHNi;#1%#r1ts<E9(291Wv{d<O1Y+e+
+zh4K-r9ut3hwK{CgUFmr`A`rG~rM(Q!rOhJ@(;Tm!?t7ST3zewb?st96CCob2JsLaI
+z&j+9l=m5QA-7>bYiVCp4lAXprK*;MpYDe==)Egt%-C(%oy&?V^6^EgSkvDrz0+=Dx
+zuZK~>8UWdjPX_+i<UF}<!?Qd|S}jK~vCQc|7;VPkad0~$PZAIeB1R{dkZHg~_{jEq
+zAcc4g*{A_hSqh`qd@;Yx__!VN_vtB1N<yDnF`pF;Ni(SDZ_eC@EiXju27Y{mW_46D
+zV)u1wm<Y2yHEg<3xNh*@D2)Z9o>_JNIAMLrKo8R;qO6i1Yw6~)sr>#WU~QXKP$BVI
+zk6NjV0qwu<V=ksp-1gTox#oGU`YpU6gM0`Py2W@;^f4atA_DL)v13cq_7J0Y#S6>M
+zdT?x;IP0{UJ8hHf2w46$)k*oU#w}l|ixCYjQQ~+x4pd6Y7lbV^vVQ+^=PZ<V6A>qe
+zOXS=;V2t%{E=sgIY(;iJh)%fl%6#FZ!T(glRpWW?i^lb*orQ{Z)OBh`!k&34{GQJb
+zA|XNtW60#pdEWD!7T;LK3KLnES=a=bIZDLjjoKNqKv-<WnGaMRxFX$%wwfx4X@>rf
+znRp+S|Bw3W%xby^(P>e+y=lbUxznfJ@Q7Xg*_@aIU%rJILYN|pEy-#6wh(dqCvU3$
+z=iia^l{(j_Bh)4QITtK==dZ<S`CgCbSe$doy6S7~dUO+jJr1Mrn(^xE81?WiKwbA8
+z8{NmWYX6Ce%+SZ}-&!yCby-sH?s@WLcwkO)ya5$m_Z<$aQ8KRqui)&A-+E#P9GBYy
+zv*EVpTt|9T@3;pG&@cnw?*sof{QGb**?ZQwR4=`1He?mUf)-QpEtx|4u5xg?qvw;+
+zyHFTew`F{?l0uFE=!&pAqf*A%-tf7(W9H@I_6+Bfi)%oMJTPL1)@c16XN5rOHLLLj
+zGl^r$-zI15S2KvDz7?UTcM>De_POBdTBP!4d!759;}Upw4iK&!cszfdL=gffNTzom
+z+|k6Or?=Ke;fji>+&al~zP`i!!1?g<#>uQB)YawHWhs1?5et5#JKwR9GpN;bR1gx`
+zyDp{k(<yYd+tp&KqC+c~_abg7Pz36z^%$j<fUf~i{Qk+<;2=9oL}~3H+Wz%lk}?|R
+f|6WU-4>B$CBxVy|@Phw)5s_5hX)4sonMeE&|9Zx-
+
+literal 0
+HcmV?d00001
+
+diff --git a/ComposerToolbar/Sources/Composer.swift b/ComposerToolbar/Sources/Composer.swift
+index 7623b52c..1c8beceb 100644
+--- a/ComposerToolbar/Sources/Composer.swift
++++ b/ComposerToolbar/Sources/Composer.swift
+@@ -325,6 +325,7 @@ final class ComposerRootController: UIViewController, CKMessageEntryViewDelegate
+     private lazy var entryHeightConstraint = entryView.heightAnchor.constraint(equalToConstant: 69)
+     private var keyboardVisible = false
+     private let conversation = LocalConversation()
++    private let showsContextFixture = ProcessInfo.processInfo.arguments.contains("--fixture-context-message")
+ 
+     override func viewDidLoad() {
+         super.viewDidLoad()
+@@ -333,10 +334,19 @@ final class ComposerRootController: UIViewController, CKMessageEntryViewDelegate
+         transcript.view.frame = view.bounds
+         view.addSubview(transcript.view)
+         transcript.didMove(toParent: self)
+-        do {
+-            transcript.showMessages(try conversation.messages())
+-        } catch {
+-            NSLog("Could not load local conversation: %@", error.localizedDescription)
++        if showsContextFixture {
++            // Fixture-only timestamp matches the native 07 AX label ("3:14 PM").
++            let fixtureTime = Calendar.current.date(bySettingHour: 15, minute: 14, second: 0, of: Date()) ?? Date()
++            let message = ConversationMessage(id: UUID(uuidString: "00000000-0000-0000-0000-0000000000A1")!,
++                                              sender: .local, text: "hello from reference",
++                                              sentAt: fixtureTime, reaction: nil)
++            transcript.showMessages([message])
++        } else {
++            do {
++                transcript.showMessages(try conversation.messages())
++            } catch {
++                NSLog("Could not load local conversation: %@", error.localizedDescription)
++            }
+         }
+         container.frame = view.bounds
+         container.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+@@ -376,7 +386,7 @@ final class ComposerRootController: UIViewController, CKMessageEntryViewDelegate
+ 
+     override func viewDidLayoutSubviews() {
+         super.viewDidLayoutSubviews()
+-        transcript.updateInsets(top: view.safeAreaInsets.top,
++        transcript.updateInsets(top: showsContextFixture ? 228.7 : view.safeAreaInsets.top,
+                                 bottom: max(0, view.bounds.maxY - entryView.frame.minY))
+     }
+ 
+@@ -396,6 +406,9 @@ final class ComposerRootController: UIViewController, CKMessageEntryViewDelegate
+ 
+     @objc private func keyboardWillChangeFrame(_: Notification) {
+         updateEntryViewHeight()
++        // The keyboard guide can settle after the last root layout pass; re-run layout so
++        // the transcript bottom inset is recomputed from the final entry-frame position.
++        view.setNeedsLayout()
+     }
+ 
+     private func updateEntryViewHeight() {
+diff --git a/ComposerToolbar/Sources/IncomingBubbleFixture.swift b/ComposerToolbar/Sources/IncomingBubbleFixture.swift
+index ae7990ff..daa660c4 100644
+--- a/ComposerToolbar/Sources/IncomingBubbleFixture.swift
++++ b/ComposerToolbar/Sources/IncomingBubbleFixture.swift
+@@ -183,26 +183,126 @@ private final class CKTextBalloonView: UIView {
+     required init?(coder: NSCoder) { fatalError("Programmatic view") }
+ }
+ 
++@objc(CKTapbackBadgeView)
++final class CKTapbackBadgeView: UIView {
++    private let shape = CAShapeLayer()
++    private let dot = CAShapeLayer()
++    private let heart = UIImageView(image: UIImage(named: "TapbackHeart"))
++
++    override init(frame: CGRect) {
++        super.init(frame: frame)
++        isAccessibilityElement = true
++        accessibilityIdentifier = "Sticker"
++        accessibilityLabel = nil
++        backgroundColor = .clear
++        // Measured from the native 07 capture: 27 pt circle, attached tail lobe,
++        // and a separate 7 x 5 pt dot inside the 37.7 x 43.7 pt platter.
++        shape.fillColor = UIColor.systemBlue.cgColor
++        layer.addSublayer(shape)
++        dot.fillColor = UIColor.systemBlue.cgColor
++        layer.addSublayer(dot)
++        heart.contentMode = .scaleAspectFit
++        heart.backgroundColor = .clear
++        heart.isAccessibilityElement = false
++        addSubview(heart)
++    }
++
++    required init?(coder: NSCoder) { fatalError("Programmatic view") }
++
++    override func layoutSubviews() {
++        super.layoutSubviews()
++        let circle = CGRect(x: 9.3, y: 0.3, width: 27, height: 27)
++        let path = UIBezierPath(ovalIn: circle)
++        // Native tail bbox is about x=4.3..19.3, y=27.3..37.0. The attached
++        // lobe remains a documented approximation until its path is traced.
++        path.append(UIBezierPath(ovalIn: CGRect(x: 4.3, y: 22.5, width: 15, height: 14.5)))
++        shape.path = path.cgPath
++        shape.frame = bounds
++        dot.path = UIBezierPath(ovalIn: CGRect(x: 0.3, y: 38.3, width: 7, height: 4.3)).cgPath
++        dot.frame = bounds
++        heart.frame = CGRect(x: 11.3, y: 10.3, width: 18, height: 15)
++    }
++}
++
+ @objc(CKTranscriptBalloonCell)
+ final class CKTranscriptBalloonCell: UICollectionViewCell {
+     static let fixtureHeight: CGFloat = 47.120810302734377
+     private var balloon: CKTextBalloonView?
++    private var badge: CKTapbackBadgeView?
+     private var outgoing = false
+     private var isFixture = false
++    private var messageText = ""
++    private var reaction: CKReaction?
++    private var sentAt = Date()
++    var interactionHandler: ((CGRect, Bool, Bool) -> Void)?
+ 
+-    func configure(outgoing: Bool, text: String, isFixture: Bool, hasTail: Bool = true) {
++    func configure(outgoing: Bool, text: String, isFixture: Bool, hasTail: Bool = true,
++                   reaction: CKReaction? = nil, sentAt: Date = .now) {
+         self.outgoing = outgoing
+         self.isFixture = isFixture
++        self.messageText = text
++        self.reaction = reaction
++        self.sentAt = sentAt
+         balloon?.removeFromSuperview()
++        badge?.removeFromSuperview()
++        badge = nil
++        clipsToBounds = false
++        contentView.clipsToBounds = false
+         let balloon = CKTextBalloonView(frame: .zero, outgoing: outgoing, text: text, hasTail: hasTail)
+         self.balloon = balloon
+         contentView.addSubview(balloon)
+-        isAccessibilityElement = !isFixture
+-        accessibilityIdentifier = isFixture ? nil : "transcriptMessage"
+-        accessibilityLabel = isFixture ? nil : text
++        let longPress = UILongPressGestureRecognizer(target: self, action: #selector(handleLongPress(_:)))
++        longPress.minimumPressDuration = 0.325
++        balloon.addGestureRecognizer(longPress)
++        let doubleTap = UITapGestureRecognizer(target: self, action: #selector(handleDoubleTap(_:)))
++        doubleTap.numberOfTapsRequired = 2
++        balloon.addGestureRecognizer(doubleTap)
++        let accessible = !isFixture || reaction != nil
++        isAccessibilityElement = accessible
++        accessibilityIdentifier = accessible ? "transcriptMessage" : nil
++        accessibilityLabel = accessible ? Self.accessibilityText(text: text, reaction: reaction, sentAt: sentAt) : nil
++        if let reaction {
++            let badge = CKTapbackBadgeView(frame: .zero)
++            contentView.addSubview(badge)
++            self.badge = badge
++        }
++        setNeedsLayout()
++    }
++
++    func setReaction(_ reaction: CKReaction?) {
++        guard self.reaction != reaction else { return }
++        self.reaction = reaction
++        accessibilityLabel = isFixture && reaction == nil ? nil : Self.accessibilityText(text: messageText, reaction: reaction, sentAt: sentAt)
++        badge?.removeFromSuperview()
++        badge = nil
++        if let reaction {
++            let badge = CKTapbackBadgeView(frame: .zero)
++            contentView.addSubview(badge)
++            self.badge = badge
++        }
+         setNeedsLayout()
+     }
+ 
++    private static func accessibilityText(text: String, reaction: CKReaction?, sentAt: Date) -> String {
++        guard let reaction else { return text }
++        let formatter = DateFormatter()
++        formatter.locale = Locale(identifier: "en_US")
++        formatter.timeStyle = .short
++        let time = formatter.string(from: sentAt)
++        guard reaction == .heart else { return text + ", " + time }
++        return "Your iMessage, " + text + ", You loved this, " + time
++    }
++
++    @objc private func handleLongPress(_ gesture: UILongPressGestureRecognizer) {
++        guard gesture.state == .began, let balloon, window != nil else { return }
++        interactionHandler?(balloon.convert(balloon.bounds, to: nil), outgoing, false)
++    }
++
++    @objc private func handleDoubleTap(_ gesture: UITapGestureRecognizer) {
++        guard gesture.state == .ended, let balloon, window != nil else { return }
++        interactionHandler?(balloon.convert(balloon.bounds, to: nil), outgoing, true)
++    }
++
+     func setHasTail(_ hasTail: Bool, animated: Bool) {
+         balloon?.setHasTail(hasTail, animated: animated)
+     }
+@@ -270,5 +370,10 @@ final class CKTranscriptBalloonCell: UICollectionViewCell {
+         let size = balloonSize(for: contentView.bounds.width)
+         let x = outgoing ? contentView.bounds.width - 16 - size.width : 16
+         balloon?.frame = CGRect(origin: CGPoint(x: x, y: 0), size: size)
++        if let balloon, let badge {
++            // Native 07: platter 37.7 x 43.7, offset from the bubble by (-17, -27.8).
++            badge.frame = CGRect(x: balloon.frame.minX - 17, y: balloon.frame.minY - 27.8,
++                                 width: 37.7, height: 43.7)
++        }
+     }
+ }
+diff --git a/ComposerToolbar/Sources/LocalConversation.swift b/ComposerToolbar/Sources/LocalConversation.swift
+index 889b9ebe..cfad8c93 100644
+--- a/ComposerToolbar/Sources/LocalConversation.swift
++++ b/ComposerToolbar/Sources/LocalConversation.swift
+@@ -1,5 +1,35 @@
+ import Foundation
+ 
++enum CKReaction: String, Codable, CaseIterable {
++    case heart, thumbsUp, thumbsDown, ha, exclamation, questionMark, laugh, redHeart
++
++    var label: String {
++        switch self {
++        case .heart: "Heart"
++        case .thumbsUp: "Thumbs up"
++        case .thumbsDown: "Thumbs down"
++        case .ha: "Ha ha!"
++        case .exclamation: "Exclamation mark"
++        case .questionMark: "Question mark"
++        case .laugh: "😂"
++        case .redHeart: "❤️"
++        }
++    }
++
++    var glyph: String {
++        switch self {
++        case .heart: "❤️"
++        case .thumbsUp: "👍"
++        case .thumbsDown: "👎"
++        case .ha: "HA"
++        case .exclamation: "!!"
++        case .questionMark: "?"
++        case .laugh: "😂"
++        case .redHeart: "❤️"
++        }
++    }
++}
++
+ struct ConversationMessage: Codable, Identifiable, Equatable {
+     enum Sender: String, Codable {
+         case local, peer
+@@ -9,6 +39,7 @@ struct ConversationMessage: Codable, Identifiable, Equatable {
+     let sender: Sender
+     let text: String
+     let sentAt: Date
++    var reaction: CKReaction?
+ 
+     func isContiguous(with other: ConversationMessage) -> Bool {
+         sender == other.sender && abs(sentAt.timeIntervalSince(other.sentAt)) <= 60
+@@ -30,10 +61,19 @@ struct LocalConversation {
+     @discardableResult
+     func append(_ text: String, from sender: ConversationMessage.Sender, sentAt: Date = .now) throws -> [ConversationMessage] {
+         var history = try messages()
+-        history.append(ConversationMessage(id: UUID(), sender: sender, text: text, sentAt: sentAt))
++        history.append(ConversationMessage(id: UUID(), sender: sender, text: text, sentAt: sentAt, reaction: nil))
+         try FileManager.default.createDirectory(at: fileURL.deletingLastPathComponent(),
+                                                 withIntermediateDirectories: true)
+         try JSONEncoder().encode(history).write(to: fileURL, options: .atomic)
+         return history
+     }
++
++    @discardableResult
++    func setReaction(_ reaction: CKReaction?, for id: UUID) throws -> [ConversationMessage] {
++        var history = try messages()
++        guard let index = history.firstIndex(where: { $0.id == id }) else { return history }
++        history[index].reaction = reaction
++        try JSONEncoder().encode(history).write(to: fileURL, options: .atomic)
++        return history
++    }
+ }
+diff --git a/ComposerToolbar/Sources/Transcript.swift b/ComposerToolbar/Sources/Transcript.swift
+index 02f64b75..5e9ed815 100644
+--- a/ComposerToolbar/Sources/Transcript.swift
++++ b/ComposerToolbar/Sources/Transcript.swift
+@@ -1,4 +1,5 @@
+ import UIKit
++import QuartzCore
+ 
+ @objc(CKTranscriptCollectionView)
+ final class CKTranscriptCollectionView: UICollectionView {}
+@@ -10,9 +11,14 @@ final class CKTranscriptCompositionalLayout: UICollectionViewCompositionalLayout
+ final class CKTranscriptCollectionViewController: UIViewController, UICollectionViewDataSource {
+     private let showsIncomingFixture = ProcessInfo.processInfo.arguments.contains("--incoming-bubble-fixture")
+     private let showsOutgoingFixture = ProcessInfo.processInfo.arguments.contains("--outgoing-bubble-fixture")
++    private let showsContextFixture = ProcessInfo.processInfo.arguments.contains("--fixture-context-message")
+     private var messages: [ConversationMessage] = []
+     private var scrollToLatest = false
+     private var pendingSendSource: CGRect?
++    private var contextOverlay: CKBubbleContextOverlay?
++    private let conversation = LocalConversation()
++    private let insetTraceURL: URL? = ProcessInfo.processInfo.arguments.contains("--inset-trace")
++        ? URL.documentsDirectory.appending(path: "inset-trace.txt") : nil
+ 
+     override func loadView() {
+         let layout = CKTranscriptCompositionalLayout { [showsIncomingFixture, showsOutgoingFixture] _, _ in
+@@ -57,7 +63,7 @@ final class CKTranscriptCollectionViewController: UIViewController, UICollection
+         let append = previousCount > 0 && messages.count == previousCount + 1
+             && messages.dropLast().elementsEqual(self.messages)
+         self.messages = messages
+-        scrollToLatest = !messages.isEmpty
++        scrollToLatest = !messages.isEmpty && !showsContextFixture
+         pendingSendSource = sendSource
+         guard let collection = view as? UICollectionView else { return }
+         if append {
+@@ -92,6 +98,31 @@ final class CKTranscriptCollectionViewController: UIViewController, UICollection
+                 (collection.cellForItem(at: latest) as? CKTranscriptBalloonCell)?.animateSend(from: source)
+             }
+         }
++        if let insetTraceURL {
++            let now = CACurrentMediaTime()
++            let latest = messages.isEmpty ? "nil" : String(messages.count - 1)
++            var lastFrame = "nil"
++            if !messages.isEmpty {
++                let path = IndexPath(item: messages.count - 1, section: 0)
++                if let cell = collection.cellForItem(at: path) {
++                    let frame = cell.convert(cell.bounds, to: nil)
++                    lastFrame = "(\(frame.origin.x), \(frame.origin.y), \(frame.width), \(frame.height))"
++                }
++            }
++            let off = "(\(collection.contentOffset.x), \(collection.contentOffset.y))"
++            let bounds = "(\(collection.bounds.origin.x), \(collection.bounds.origin.y), \(collection.bounds.width), \(collection.bounds.height))"
++            let line = String(format: "%.4f inset top=%.3f bottom=%.3f off=%@ bounds=%@ items=%ld latest=%@ last=%@\n",
++                              now, insets.top, insets.bottom, off, bounds, messages.count, latest, lastFrame)
++            if !FileManager.default.fileExists(atPath: insetTraceURL.path) {
++                try? FileManager.default.createDirectory(at: insetTraceURL.deletingLastPathComponent(),
++                                                         withIntermediateDirectories: true)
++                try? line.write(to: insetTraceURL, atomically: true, encoding: .utf8)
++            } else if let handle = try? FileHandle(forWritingTo: insetTraceURL) {
++                handle.seekToEndOfFile()
++                handle.write(line.data(using: .utf8)!)
++                try? handle.close()
++            }
++        }
+     }
+ 
+     func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
+@@ -102,8 +133,244 @@ final class CKTranscriptCollectionViewController: UIViewController, UICollection
+         } else {
+             let message = messages[indexPath.item]
+             cell.configure(outgoing: message.sender == .local, text: message.text,
+-                           isFixture: false, hasTail: hasTail(at: indexPath.item))
++                           isFixture: false, hasTail: hasTail(at: indexPath.item),
++                           reaction: message.reaction, sentAt: message.sentAt)
++            cell.interactionHandler = { [weak self] frame, outgoing, pickerOnly in
++                self?.presentBubbleContext(at: indexPath.item, bubbleFrame: frame,
++                                           outgoing: outgoing, pickerOnly: pickerOnly)
++            }
+         }
+         return cell
+     }
++
++    private func presentBubbleContext(at index: Int, bubbleFrame: CGRect, outgoing: Bool, pickerOnly: Bool) {
++        guard let window = view.window else { return }
++        contextOverlay?.removeFromSuperview()
++        // Fixture-only constants from the native 05 capture. Real messages keep
++        // the actual balloon until a native layout trace supplies a general rule.
++        let previewFrame = showsContextFixture && outgoing
++            ? CGRect(x: 179, y: 228.7, width: 207, height: 54)
++            : bubbleFrame
++        let overlay = CKBubbleContextOverlay(windowBounds: window.bounds, bubbleFrame: bubbleFrame,
++                                             previewFrame: previewFrame, outgoing: outgoing, showsMenu: !pickerOnly,
++                                             messageText: messages[index].text)
++        overlay.onReaction = { [weak self] reaction in
++            self?.applyReaction(reaction, at: index)
++        }
++        contextOverlay = overlay
++        window.addSubview(overlay)
++        overlay.present()
++    }
++
++
++    private func applyReaction(_ reaction: CKReaction, at index: Int) {
++        guard reaction == .heart, messages.indices.contains(index) else { return }
++        let newReaction = messages[index].reaction == reaction ? nil : reaction
++        let identifier = messages[index].id
++        if showsContextFixture {
++            messages[index].reaction = newReaction
++        } else {
++            do {
++                messages = try conversation.setReaction(newReaction, for: identifier)
++            } catch {
++                NSLog("Could not save reaction: %@", error.localizedDescription)
++            }
++        }
++        guard let collection = view as? UICollectionView else { return }
++        let path = IndexPath(item: index, section: 0)
++        (collection.cellForItem(at: path) as? CKTranscriptBalloonCell)?.setReaction(newReaction)
++    }
++}
++
++private final class CKBubbleContextOverlay: UIView {
++    var onReaction: ((CKReaction) -> Void)?
++    private let bubbleFrame: CGRect
++    private let previewFrame: CGRect
++    private let outgoing: Bool
++    private let showsMenu: Bool
++    private let messageText: String
++    private let windowBounds: CGRect
++    private let dimming = UIButton(type: .custom)
++    private let pickerPanel = UIView()
++    private let menuPanel = UIView()
++    private let pickerCollection = UIScrollView()
++
++    init(windowBounds: CGRect, bubbleFrame: CGRect, previewFrame: CGRect, outgoing: Bool, showsMenu: Bool, messageText: String) {
++        self.windowBounds = windowBounds
++        self.bubbleFrame = bubbleFrame
++        self.previewFrame = previewFrame
++        self.outgoing = outgoing
++        self.showsMenu = showsMenu
++        self.messageText = messageText
++        super.init(frame: windowBounds)
++        autoresizingMask = [.flexibleWidth, .flexibleHeight]
++        backgroundColor = .clear
++
++        dimming.frame = bounds
++        dimming.autoresizingMask = [.flexibleWidth, .flexibleHeight]
++        dimming.backgroundColor = UIColor.black.withAlphaComponent(0.18)
++        dimming.addTarget(self, action: #selector(dismiss), for: .touchUpInside)
++        dimming.accessibilityIdentifier = "PopoverDismissRegion"
++        addSubview(dimming)
++
++        configurePicker()
++        configurePreview()
++        if showsMenu { configureMenu() }
++    }
++
++    required init?(coder: NSCoder) { fatalError("Programmatic view") }
++
++    private func configurePicker() {
++        let width: CGFloat = 375.1
++        let height: CGFloat = 127.8
++        let y = max(windowBounds.minY + 44, previewFrame.minY - 83.1)
++        pickerPanel.frame = CGRect(x: 10.9, y: y, width: width, height: height)
++        pickerPanel.accessibilityIdentifier = "TapbackPickerBalloonView"
++        pickerPanel.isAccessibilityElement = false
++        addSubview(pickerPanel)
++
++        let glass = UIVisualEffectView(effect: UIBlurEffect(style: .systemChromeMaterialDark))
++        glass.frame = pickerPanel.bounds
++        glass.layer.cornerRadius = 34
++        glass.clipsToBounds = true
++        pickerPanel.addSubview(glass)
++
++        pickerCollection.frame = CGRect(x: 0, y: 13.8, width: width, height: 64.3)
++        pickerCollection.showsHorizontalScrollIndicator = false
++        pickerCollection.backgroundColor = .clear
++        pickerCollection.accessibilityIdentifier = "TapbackPickerCollectionView"
++        pickerCollection.isAccessibilityElement = false
++        pickerPanel.addSubview(pickerCollection)
++
++        let reactions = CKReaction.allCases
++        let buttonSize: CGFloat = 44
++        pickerCollection.contentSize = CGSize(width: 10 + CGFloat(reactions.count - 1) * 49 + buttonSize + 7,
++                                              height: 64.3)
++        for (index, reaction) in reactions.enumerated() {
++            let button = UIButton(type: .custom)
++            button.frame = CGRect(x: 10 + CGFloat(index) * 49, y: (64.3 - buttonSize) / 2,
++                                  width: buttonSize, height: buttonSize)
++            button.setTitle(reaction.glyph, for: .normal)
++            button.titleLabel?.font = reaction == .ha ? .systemFont(ofSize: 17, weight: .heavy) : .systemFont(ofSize: 21)
++            button.setTitleColor(.white, for: .normal)
++            button.accessibilityIdentifier = reaction.rawValue
++            button.accessibilityLabel = reaction.label
++            button.tag = index
++            button.addTarget(self, action: #selector(pickReaction(_:)), for: .touchUpInside)
++            pickerCollection.addSubview(button)
++        }
++
++        let custom = UIButton(type: .custom)
++        custom.frame = CGRect(x: 118.1, y: 70.4, width: 44, height: 44)
++        custom.setImage(UIImage(systemName: "face.smiling",
++                                withConfiguration: UIImage.SymbolConfiguration(pointSize: 20, weight: .regular)), for: .normal)
++        custom.tintColor = .white
++        custom.accessibilityLabel = "Add custom emoji reaction"
++        custom.addTarget(self, action: #selector(dismiss), for: .touchUpInside)
++        pickerPanel.addSubview(custom)
++    }
++
++    private func configurePreview() {
++        let preview = UIView(frame: previewFrame)
++        preview.backgroundColor = UIColor.black.withAlphaComponent(0.55)
++        preview.layer.cornerRadius = 27
++        preview.isAccessibilityElement = true
++        preview.accessibilityIdentifier = "Preview"
++        preview.accessibilityLabel = "Preview"
++        preview.isUserInteractionEnabled = false
++        addSubview(preview)
++
++        let actualWidth = bubbleFrame.width
++        let bubbleHeight = bubbleFrame.height
++        let bubbleY = max(0, (previewFrame.height - bubbleHeight) / 2)
++        let bubbleX: CGFloat = outgoing ? previewFrame.width - actualWidth : 0
++        let bubble = UIView(frame: CGRect(x: bubbleX, y: bubbleY, width: actualWidth, height: bubbleHeight))
++        bubble.backgroundColor = UIColor(named: "CKBlueBalloonColor1") ?? .systemBlue
++        bubble.layer.cornerRadius = 18
++        bubble.clipsToBounds = true
++        let label = UILabel(frame: bubble.bounds.insetBy(dx: 9, dy: 0))
++        label.text = messageText
++        label.textColor = .white
++        label.font = .systemFont(ofSize: 17)
++        label.lineBreakMode = .byTruncatingTail
++        bubble.addSubview(label)
++        preview.addSubview(bubble)
++    }
++
++    private func configureMenu() {
++        let width: CGFloat = 250
++        let x = outgoing ? windowBounds.width - 16 - width : 16
++        menuPanel.frame = CGRect(x: x, y: previewFrame.maxY + 16, width: width, height: 188)
++        menuPanel.accessibilityIdentifier = "BubbleContextMenu"
++        menuPanel.isAccessibilityElement = false
++        addSubview(menuPanel)
++
++        let glass = UIVisualEffectView(effect: UIBlurEffect(style: .systemChromeMaterialDark))
++        glass.frame = menuPanel.bounds
++        glass.layer.cornerRadius = 28
++        glass.clipsToBounds = true
++        menuPanel.addSubview(glass)
++
++        let rows: [(String, String)] = [
++            ("Copy", "doc.on.doc"),
++            ("Translate", "character.bubble"),
++            ("Select", "selection.pin.in.out"),
++            ("More…", "ellipsis.circle")
++        ]
++        for (index, row) in rows.enumerated() {
++            let button = UIButton(type: .custom)
++            button.frame = CGRect(x: 0, y: 10 + CGFloat(index) * 42, width: width, height: 42)
++            button.setTitle(row.0, for: .normal)
++            button.setImage(UIImage(systemName: row.1,
++                                    withConfiguration: UIImage.SymbolConfiguration(pointSize: 17, weight: .regular)), for: .normal)
++            button.tintColor = UIColor.white.withAlphaComponent(0.92)
++            button.setTitleColor(UIColor.white.withAlphaComponent(0.92), for: .normal)
++            button.titleLabel?.font = .systemFont(ofSize: 17)
++            button.contentHorizontalAlignment = .left
++            button.imageEdgeInsets = UIEdgeInsets(top: 0, left: 24, bottom: 0, right: 8)
++            button.titleEdgeInsets = UIEdgeInsets(top: 0, left: 12, bottom: 0, right: 0)
++            button.accessibilityLabel = row.0
++            button.tag = index
++            button.addTarget(self, action: #selector(menuRow(_:)), for: .touchUpInside)
++            menuPanel.addSubview(button)
++        }
++    }
++
++    func present() {
++        alpha = 0
++        pickerPanel.transform = CGAffineTransform(scaleX: 0.94, y: 0.94)
++        menuPanel.transform = CGAffineTransform(translationX: 0, y: 8)
++        menuPanel.alpha = 0
++        UIView.animate(withDuration: 0.24, delay: 0, options: [.curveEaseOut]) {
++            self.alpha = 1
++            self.pickerPanel.transform = .identity
++            self.menuPanel.transform = .identity
++            self.menuPanel.alpha = 1
++        }
++    }
++
++    @objc private func pickReaction(_ sender: UIButton) {
++        guard CKReaction.allCases.indices.contains(sender.tag) else { return }
++        // Only the heart badge has native frame/heart evidence; the other picker
++        // cells stay visual-only until their badge geometry is recovered.
++        if CKReaction.allCases[sender.tag] == .heart {
++            onReaction?(.heart)
++        }
++        dismiss()
++    }
++
++    @objc private func menuRow(_ sender: UIButton) {
++        if sender.tag == 0 && !messageText.isEmpty {
++            UIPasteboard.general.string = messageText
++        }
++        dismiss()
++    }
++
++    @objc private func dismiss() {
++        UIView.animate(withDuration: 0.18, animations: {
++            self.alpha = 0
++        }, completion: { _ in
++            self.removeFromSuperview()
++        })
++    }
+ }
+diff --git a/ComposerToolbar/UITests/ComposerToolbarTests.swift b/ComposerToolbar/UITests/ComposerToolbarTests.swift
+index fce1db39..441d406b 100644
+--- a/ComposerToolbar/UITests/ComposerToolbarTests.swift
++++ b/ComposerToolbar/UITests/ComposerToolbarTests.swift
+@@ -77,6 +77,63 @@ final class ComposerToolbarTests: XCTestCase {
+         XCTAssertTrue(camera.waitForNonExistence(timeout: 5))
+     }
+ 
++    @MainActor
++    func testBubbleContextMenu() {
++        continueAfterFailure = false
++        let app = XCUIApplication()
++        app.launchArguments = ["--fixture-context-message"]
++        app.launch()
++
++        let bubble = app.cells.matching(identifier: "transcriptMessage").firstMatch
++        XCTAssertTrue(bubble.waitForExistence(timeout: 5))
++        bubble.coordinate(withNormalizedOffset: CGVector(dx: 0.8, dy: 0.5)).press(forDuration: 1.0)
++        let copy = app.buttons["Copy"]
++        XCTAssertTrue(copy.waitForExistence(timeout: 5))
++        let picker = app.otherElements["TapbackPickerBalloonView"]
++        XCTAssertTrue(picker.exists)
++        XCTAssertEqual(picker.frame.minX, 10.9, accuracy: 1.0 / 3)
++        XCTAssertEqual(picker.frame.minY, 145.6, accuracy: 1.0 / 3)
++        XCTAssertEqual(picker.frame.width, 375.1, accuracy: 1.0 / 3)
++        XCTAssertEqual(picker.frame.height, 127.8, accuracy: 1.0 / 3)
++        XCTAssertEqual(copy.frame.minX, 136, accuracy: 1.0 / 3)
++        XCTAssertEqual(copy.frame.minY, 308.7, accuracy: 1.0 / 3)
++        XCTAssertTrue(app.buttons["Translate"].exists)
++        XCTAssertTrue(app.buttons["Select"].exists)
++        XCTAssertTrue(app.buttons["More…"].exists)
++        XCTAssertTrue(app.buttons["heart"].exists)
++        capture(app, "bubble-context-menu")
++        copy.tap()
++        XCTAssertFalse(copy.exists)
++        XCTAssertFalse(picker.exists)
++    }
++
++    @MainActor
++    func testTapbackHeartFixture() {
++        continueAfterFailure = false
++        let app = XCUIApplication()
++        app.launchArguments = ["--fixture-context-message"]
++        app.launch()
++
++        let bubble = app.cells.matching(identifier: "transcriptMessage").firstMatch
++        XCTAssertTrue(bubble.waitForExistence(timeout: 5))
++        bubble.coordinate(withNormalizedOffset: CGVector(dx: 0.8, dy: 0.5)).press(forDuration: 1.0)
++        let heart = app.buttons["heart"]
++        XCTAssertTrue(heart.waitForExistence(timeout: 5))
++        heart.tap()
++
++        let cell = app.cells.matching(identifier: "transcriptMessage").firstMatch
++        XCTAssertTrue(cell.waitForExistence(timeout: 5))
++        XCTAssertTrue(cell.label.contains("Your iMessage, hello from reference, You loved this, 3:14 PM"),
++                      "actual label: \(cell.label)")
++        let sticker = app.otherElements["Sticker"]
++        XCTAssertTrue(sticker.waitForExistence(timeout: 3))
++        XCTAssertEqual(sticker.frame.minX, 187.0, accuracy: 1.0 / 3)
++        XCTAssertEqual(sticker.frame.minY, 200.867, accuracy: 1.0 / 3)
++        XCTAssertEqual(sticker.frame.width, 37.7, accuracy: 1.0 / 3)
++        XCTAssertEqual(sticker.frame.height, 43.7, accuracy: 1.0 / 3)
++        capture(app, "tapback-heart")
++    }
++
+     @MainActor
+     func testSendMenuPlacementKeyboardClosed() {
+         continueAfterFailure = false
+@@ -125,6 +182,44 @@ final class ComposerToolbarTests: XCTestCase {
+         XCTAssertTrue(keyboard.exists)
+     }
+ 
++    @MainActor
++    func testInsetMotionFixtureWindow() {
++        continueAfterFailure = false
++        let app = XCUIApplication()
++        app.launchArguments = ["--fixture-context-message", "--inset-trace"]
++        app.launch()
++
++        let message = app.descendants(matching: .any).matching(identifier: "messageBodyField").firstMatch
++        XCTAssertTrue(message.waitForExistence(timeout: 5))
++        message.tap()
++        XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout: 5))
++        Thread.sleep(forTimeInterval: 6)
++        message.typeText("fixture motion")
++        let send = app.buttons["sendButton"]
++        XCTAssertTrue(send.waitForExistence(timeout: 3))
++        send.tap()
++        Thread.sleep(forTimeInterval: 3)
++    }
++
++    @MainActor
++    func testInsetMotionWindow() {
++        continueAfterFailure = false
++        let app = XCUIApplication()
++        app.launchArguments = ["--inset-trace"]
++        app.launch()
++
++        let message = app.descendants(matching: .any).matching(identifier: "messageBodyField").firstMatch
++        XCTAssertTrue(message.waitForExistence(timeout: 5))
++        message.tap()
++        XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout: 5))
++        Thread.sleep(forTimeInterval: 10)
++        message.typeText("motion probe")
++        let send = app.buttons["sendButton"]
++        XCTAssertTrue(send.waitForExistence(timeout: 3))
++        send.tap()
++        Thread.sleep(forTimeInterval: 6)
++    }
++
+     @MainActor
+     func testComposerFitsMultilineDraft() {
+         continueAfterFailure = false

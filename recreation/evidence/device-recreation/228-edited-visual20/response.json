@@ -1,0 +1,15 @@
+{
+ "content": [
+  {
+   "text": "{\"applicationState\":\"NotRun\",\"hierarchyPath\":\"\\/var\\/folders\\/dt\\/c3h4wt5149lfss_cb4zhz45w0000gn\\/T\\/ActionArtifacts\\/default\\/DeviceInteractionSynthesize\\/Edited Visual20-13_55_54_865-hierarchy.txt\",\"logsPath\":\"\\/var\\/folders\\/dt\\/c3h4wt5149lfss_cb4zhz45w0000gn\\/T\\/ActionArtifacts\\/default\\/DeviceInteractionSynthesize\\/Edited Visual20-13_55_54_865-logs.txt\",\"screenshotPath\":\"\\/var\\/folders\\/dt\\/c3h4wt5149lfss_cb4zhz45w0000gn\\/T\\/ActionArtifacts\\/default\\/DeviceInteractionSynthesize\\/Edited Visual20-13_55_54_865-screenshot.png\",\"thumbnailScreenshotPath\":\"\\/var\\/folders\\/dt\\/c3h4wt5149lfss_cb4zhz45w0000gn\\/T\\/ActionArtifacts\\/default\\/DeviceInteractionSynthesize\\/Edited Visual20-13_55_54_865-thumbnailScreenshot.png\"}",
+   "type": "text"
+  }
+ ],
+ "structuredContent": {
+  "applicationState": "NotRun",
+  "hierarchyPath": "/var/folders/dt/c3h4wt5149lfss_cb4zhz45w0000gn/T/ActionArtifacts/default/DeviceInteractionSynthesize/Edited Visual20-13_55_54_865-hierarchy.txt",
+  "logsPath": "/var/folders/dt/c3h4wt5149lfss_cb4zhz45w0000gn/T/ActionArtifacts/default/DeviceInteractionSynthesize/Edited Visual20-13_55_54_865-logs.txt",
+  "screenshotPath": "/var/folders/dt/c3h4wt5149lfss_cb4zhz45w0000gn/T/ActionArtifacts/default/DeviceInteractionSynthesize/Edited Visual20-13_55_54_865-screenshot.png",
+  "thumbnailScreenshotPath": "/var/folders/dt/c3h4wt5149lfss_cb4zhz45w0000gn/T/ActionArtifacts/default/DeviceInteractionSynthesize/Edited Visual20-13_55_54_865-thumbnailScreenshot.png"
+ }
+}

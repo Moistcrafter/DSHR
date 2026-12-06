@@ -1,0 +1,147 @@
+(lldb) process attach --pid 43884
+Process 43884 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x000000010044cb5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x10044cb5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x10044cb60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x10044cb64 <+4>: svc    #0x80
+    0x10044cb68 <+8>: ret    
+Target 0: (MessagesRecreation) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/82B42408-3F44-4AA7-827B-965FE6EC4AD1/MessagesRecreation.app/MessagesRecreation".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/tv.lldb'
+Executing commands in '/tmp/tv.lldb'.
+(lldb) po (id)[(id)NSClassFromString(@"CKTypingView") performSelector:(SEL)NSSelectorFromString(@"_shortMethodDescription")]
+<CKTypingView: 0x22ea86b28>:
+in CKTypingView:
+	Properties:
+		@property (retain, nonatomic) CALayer<CKTypingIndicatorLayerProtocol>* indicatorLayer;  (@synthesize indicatorLayer = _indicatorLayer;)
+		@property (retain, nonatomic) CKBaseLayer* baseLayer;  (@synthesize baseLayer = _baseLayer;)
+	Instance Methods:
+		- (void) .cxx_destruct; (0x1d0cea840)
+		- (id) initWithFrame:(struct CGRect)arg1; (0x1d0cea6dc)
+		- (id) baseLayer; (0x1d0cea81c)
+		- (id) indicatorLayer; (0x1d0cea80c)
+		- (void) setBaseLayer:(id)arg1; (0x1d0cea82c)
+		- (void) setIndicatorLayer:(id)arg1; (0x1d0cea78c)
+(UIView ...)
+
+(lldb) po (id)[(id)NSClassFromString(@"CKTypingIndicatorLayer") performSelector:(SEL)NSSelectorFromString(@"_shortMethodDescription")]
+<CKTypingIndicatorLayer: 0x22ea7ae68>:
+in CKTypingIndicatorLayer:
+	Class Methods:
+		+ (struct CGSize) defaultSize; (0x1d0ae0130)
+		+ (struct CGRect) largeBubbleFrame; (0x1d0ae0284)
+	Properties:
+		@property (readonly, nonatomic) UIColor* defaultBubbleColor;
+		@property (readonly, nonatomic) UIColor* defaultThinkingDotColor;
+		@property (readonly, nonatomic) double defaultBubbleOpacity;
+		@property (readonly, nonatomic) double defaultThinkingDotOpacity;
+		@property (retain, nonatomic) CKTypingIndicatorPunchOutLayer* punchOutLayer;  (@synthesize punchOutLayer = _punchOutLayer;)
+		@property (retain, nonatomic) CKTypingIndicatorPunchOutLayer* vibrantStrokePunchOutLayer;  (@synthesize vibrantStrokePunchOutLayer = _vibrantStrokePunchOutLayer;)
+		@property (retain, nonatomic) _TtC7ChatKit36CKTypingIndicatorVisualConfiguration* visualConfiguration;  (@synthesize visualConfiguration = _visualConfiguration;)
+		@property (nonatomic) BOOL isPulsing;  (@synthesize isPulsing = _isPulsing;)
+		@property (retain, nonatomic) NSString* currentAnimationID;  (@synthesize currentAnimationID = _currentAnimationID;)
+		@property (retain, nonatomic) CALayer* thinkingDotContainer;  (@synthesize thinkingDotContainer = _thinkingDotContainer;)
+		@property (retain, nonatomic) CALayer* thinkingDot;  (@synthesize thinkingDot = _thinkingDot;)
+		@property (retain, nonatomic) CAReplicatorLayer* thinkingDots;  (@synthesize thinkingDots = _thinkingDots;)
+		@property (retain, nonatomic) CALayer* iconImageLayer;  (@synthesize iconImageLayer = _iconImageLayer;)
+		@property (retain, nonatomic) CALayer* captureLayer;  (@synthesize captureLayer = _captureLayer;)
+		@property (retain, nonatomic) CALayer* backgroundLayer;  (@synthesize backgroundLayer = _backgroundLayer;)
+		@property (retain, nonatomic) CALayer* vibrancyLayer;  (@synthesize vibrancyLayer = _vibrancyLayer;)
+		@property (retain, nonatomic) CALayer* thinkingDotContainer;
+		@property (retain, nonatomic) CALayer* thinkingDot;
+		@property (retain, nonatomic) CAReplicatorLayer* thinkingDots;
+		@property (retain, nonatomic) CALayer* iconImageLayer;
+		@property (retain, nonatomic) CALayer* captureLayer;
+		@property (retain, nonatomic) CALayer* backgroundLayer;
+		@property (retain, nonatomic) CALayer* vibrancyLayer;
+		@property (readonly, nonatomic, getter=isHighlighted) BOOL highlighted;  (@synthesize highlighted = _highlighted;)
+		@property (copy, nonatomic) UIColor* thinkingDotColor;  (@synthesize thinkingDotColor = _thinkingDotColor;)
+		@property (retain, nonatomic) UITraitCollection* traitCollection;  (@synthesize traitCollection = _traitCollection;)
+		@property (nonatomic) double bubbleOpacity;  (@synthesize bubbleOpacity = _bubbleOpacity;)
+		@property (nonatomic) double thinkingDotOpacity;  (@synthesize thinkingDotOpacity = _thinkingDotOpacity;)
+		@property (nonatomic) double transcriptBackgroundLuminance;  (@synthesize transcriptBackgroundLuminance = _transcriptBackgroundLuminance;)
+		@property (copy, nonatomic) UIColor* customBubbleColor;  (@synthesize customBubbleColor = _customBubbleColor;)
+		@property (readonly) unsigned long hash;
+		@property (readonly) Class superclass;
+		@property (readonly, copy) NSString* description;
+		@property (readonly, copy) NSString* debugDescription;
+		@property (retain, nonatomic) id iconImage;  (@synthesize iconImage = _iconImage;)
+		@property (nonatomic) BOOL hasDarkBackground;  (@synthesize hasDarkBackground = _hasDarkBackground;)
+	Instance Methods:
+		- (id) init; (0x1d09c9700)
+		- (void) .cxx_destruct; (0x1d09ca8d4)
+		- (void) animationDidStart:(id)arg1; (0x1d09ca550)
+		- (void) animationDidStop:(id)arg1 finished:(BOOL)arg2; (0x1d09ca5d8)
+		- (id) backgroundLayer; (0x1d09ca88c)
+		- (id) traitCollection; (0x1d09ca6cc)
+		- (id) iconImage; (0x1d09ca660)
+		- (BOOL) isHighlighted; (0x1d09ca6a0)
+		- (void) setBackgroundLayer:(id)arg1; (0x1d09ca89c)
+		- (void) setTraitCollection:(id)arg1; (0x1d09c9850)
+		- (void) stopAnimation; (0x1d09ca500)
+		- (void) updateMaterials; (0x1d0f1d404)
+		- (void) _buildIconImage; (0x1d09c9d20)
+		- (void) _updateForImage; (0x1d09c9c84)
+		- (void) setThinkingDot:(id)arg1; (0x1d09ca80c)
+		- (void) _buildThinkingDots; (0x1d09c9eb4)
+		- (void) _setup; (0x1d09c9964)
+		- (void) _updateBubbleOpacity; (0x1d09ca2e4)
+		- (double) bubbleOpacity; (0x1d09ca6dc)
+		- (id) captureLayer; (0x1d09ca868)
+		- (double) convertedCurrentMediaTime; (0x1d09c97b0)
+		- (id) currentAnimationID; (0x1d09ca7b4)
+		- (id) customBubbleColor; (0x1d09ca730)
+		- (id) defaultBubbleColor; (0x1d0ae017c)
+		- (double) defaultBubbleOpacity; (0x1d0ae0240)
+		- (id) defaultThinkingDotColor; (0x1d0ae01bc)
+		- (double) defaultThinkingDotOpacity; (0x1d0ae01fc)
+		- (BOOL) hasDarkBackground; (0x1d09ca670)
+		- (id) iconImageLayer; (0x1d09ca844)
+		- (id) initHighlighted:(BOOL)arg1; (0x1d09c9750)
+		- (BOOL) isPulsing; (0x1d09ca794)
+		- (id) punchOutLayer; (0x1d09ca74c)
+		- (void) resizeBackgroundSublayersForVisualConfiguration:(id)arg1; (0x1d0f1cf34)
+		- (id) resolvedColor:(id)arg1 forTraitCollection:(id)arg2; (0x1d09c9804)
+		- (void) setBubbleOpacity:(double)arg1; (0x1d09c97d8)
+		- (void) setCaptureLayer:(id)arg1; (0x1d09ca878)
+		- (void) setCurrentAnimationID:(id)arg1; (0x1d09ca7c4)
+		- (void) setCustomBubbleColor:(id)arg1; (0x1d09ca740)
+		- (void) setHasDarkBackground:(BOOL)arg1; (0x1d09ca680)
+		- (void) setIconImage:(id)arg1; (0x1d09c98ec)
+		- (void) setIconImageLayer:(id)arg1; (0x1d09ca854)
+		- (void) setIsPulsing:(BOOL)arg1; (0x1d09ca7a4)
+		- (void) setPunchOutLayer:(id)arg1; (0x1d09ca75c)
+		- (void) setThinkingDotColor:(id)arg1; (0x1d09ca6c0)
+		- (void) setThinkingDotContainer:(id)arg1; (0x1d09ca7e8)
+		- (void) setThinkingDotOpacity:(double)arg1; (0x1d09ca6fc)
+		- (void) setThinkingDots:(id)arg1; (0x1d09ca830)
+		- (void) setTranscriptBackgroundLuminance:(double)arg1; (0x1d09c98c0)
+		- (void) setUpMaterialLayersForVisualConfiguration:(id)arg1; (0x1d0f1cd70)
+		- (void) setVibrancyLayer:(id)arg1; (0x1d09ca8c0)
+		- (void) setVibrantStrokePunchOutLayer:(id)arg1; (0x1d09ca780)
+		- (void) setVisualConfiguration:(id)arg1; (0x1d09ca71c)
+		- (void) startGrowAnimation; (0x1d09ca370)
+		- (void) startGrowAnimationWithCompletionBlock:(^block)arg1; (0x1d09ca308)
+		- (void) startPulseAnimation; (0x1d09ca378)
+		- (void) startShrinkAnimationWithCompletionBlock:(^block)arg1; (0x1d09ca490)
+		- (void) stopPulseAnimation; (0x1d09ca404)
+		- (id) thinkingDot; (0x1d09ca7fc)
+		- (id) thinkingDotColor; (0x1d09ca6b0)
+		- (id) thinkingDotContainer; (0x1d09ca7d8)
+		- (double) thinkingDotOpacity; (0x1d09ca6ec)
+		- (id) thinkingDots; (0x1d09ca820)
+		- (double) transcriptBackgroundLuminance; (0x1d09ca690)
+		- (void) updateBackgroundOpacity:(double)arg1; (0x1d0f1d57c)
+		- (id) vibrancyLayer; (0x1d09ca8b0)
+		- (id) vibrantStrokePunchOutLayer; (0x1d09ca770)
+		- (id) visualConfiguration; (0x1d09ca70c)
+(CALayer ...)
+
+(lldb) detach
+Process 43884 detached
+(lldb) quit

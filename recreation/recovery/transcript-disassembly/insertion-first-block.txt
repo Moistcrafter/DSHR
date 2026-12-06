@@ -1,0 +1,36 @@
+
+___118-[CKTranscriptCollectionViewController _animateChatItemInsertion:inserted:wantsScrollToBottom:scrollToBottomDuration:]_block_invoke:
+0x1d0aaa11c:  ff 03 01 d1   sub	sp, sp, #0x40
+0x1d0aaa120:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1d0aaa124:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0aaa128:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0aaa12c:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0aaa130:  f3 03 00 aa   mov	x19, x0
+0x1d0aaa134:  48 75 28 d0   adrp	x8, 0x221954000
+0x1d0aaa138:  00 c5 44 f9   ldr	x0, [x8, #0x988]
+0x1d0aaa13c:  74 12 40 f9   ldr	x20, [x19, #0x20]
+0x1d0aaa140:  03 00 80 d2   mov	x3, #0
+0x1d0aaa144:  f7 c7 29 94   bl	_objc_msgSend$indexPathForItem:inSection:
+0x1d0aaa148:  db 86 2b 94   bl	0x1d158bcb4
+0x1d0aaa14c:  f5 03 00 aa   mov	x21, x0
+0x1d0aaa150:  e0 03 14 aa   mov	x0, x20
+0x1d0aaa154:  e2 03 15 aa   mov	x2, x21
+0x1d0aaa158:  02 40 29 94   bl	_objc_msgSend$cellForItemAtIndexPath:
+0x1d0aaa15c:  d6 86 2b 94   bl	0x1d158bcb4
+0x1d0aaa160:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d0aaa164:  25 87 2b 94   bl	0x1d158bdf8
+0x1d0aaa168:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d0aaa16c:  e0 00 00 b4   cbz	x0, loc_1d0aaa188 ; ⤵ 0x1c
+0x1d0aaa170:  68 16 40 f9   ldr	x8, [x19, #0x28]
+0x1d0aaa174:  08 05 40 f9   ldr	x8, [x8, #0x8]
+0x1d0aaa178:  00 15 40 f9   ldr	x0, [x8, #0x28]
+0x1d0aaa17c:  e2 07 40 f9   ldr	x2, [sp, #0x8]
+0x1d0aaa180:  08 10 29 94   bl	_objc_msgSend$addObject:
+0x1d0aaa184:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d0aaa188:  ; loc_1d0aaa188
+0x1d0aaa188:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0aaa18c:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0aaa190:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0x1d0aaa194:  ff 03 01 91   add	sp, sp, #0x40
+0x1d0aaa198:  06 87 2b 14   b	0x1d158bdb0
+

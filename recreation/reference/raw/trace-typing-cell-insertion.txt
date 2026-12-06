@@ -1,0 +1,184 @@
+(lldb) process attach --pid 73912
+Process 73912 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000100c28b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x100c28b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x100c28b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x100c28b64 <+4>: svc    #0x80
+    0x100c28b68 <+8>: ret    
+Target 0: (MessagesRecreation) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/B1065611-FC2D-4A13-886D-ACBB49729C74/MessagesRecreation.app/MessagesRecreation".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/perf.lldb'
+Executing commands in '/tmp/perf.lldb'.
+(lldb) disassemble -n "-[CKTranscriptTypingIndicatorCell performInsertion:]"
+ChatKit`-[CKTranscriptTypingIndicatorCell performInsertion:]:
+    0x1d0cead7c <+0>:   sub    sp, sp, #0x50
+    0x1d0cead80 <+4>:   stp    x20, x19, [sp, #0x30]
+    0x1d0cead84 <+8>:   stp    x29, x30, [sp, #0x40]
+    0x1d0cead88 <+12>:  add    x29, sp, #0x40
+    0x1d0cead8c <+16>:  mov    x19, x0
+    0x1d0cead90 <+20>:  bl     0x1d158bee8               ; symbol stub for: objc_retain_x2
+    0x1d0cead94 <+24>:  mov    x20, x0
+    0x1d0cead98 <+28>:  mov    x0, x19
+    0x1d0cead9c <+32>:  bl     0x1d1570160               ; objc_msgSend$startGrowAnimation
+    0x1d0ceada0 <+36>:  adrp   x8, 331232
+    0x1d0ceada4 <+40>:  ldr    x8, [x8, #0xc10]
+    0x1d0ceada8 <+44>:  str    x8, [sp, #0x8]
+    0x1d0ceadac <+48>:  adrp   x8, 1575
+    0x1d0ceadb0 <+52>:  ldr    d0, [x8, #0x9e8]
+    0x1d0ceadb4 <+56>:  str    d0, [sp, #0x10]
+    0x1d0ceadb8 <+60>:  adrp   x8, 0
+    0x1d0ceadbc <+64>:  add    x8, x8, #0xe04            ; __52-[CKTranscriptTypingIndicatorCell performInsertion:]_block_invoke
+    0x1d0ceadc0 <+68>:  adrp   x9, 339082
+    0x1d0ceadc4 <+72>:  add    x9, x9, #0xea0            ; __block_descriptor_40_e8_32bs_e5_v8?0ls32l8 + 8
+    0x1d0ceadc8 <+76>:  stp    x8, x9, [sp, #0x18]
+    0x1d0ceadcc <+80>:  str    x20, [sp, #0x28]
+    0x1d0ceadd0 <+84>:  bl     0x1d158bef4               ; symbol stub for: objc_retain_x20
+    0x1d0ceadd4 <+88>:  mov    x19, x0
+    0x1d0ceadd8 <+92>:  adrp   x8, 1577
+    0x1d0ceaddc <+96>:  ldr    d0, [x8, #0xcc8]
+    0x1d0ceade0 <+100>: add    x0, sp, #0x8
+    0x1d0ceade4 <+104>: bl     0x1d158bb58               ; symbol stub for: im_dispatch_after
+    0x1d0ceade8 <+108>: ldr    x8, [sp, #0x28]
+    0x1d0ceadec <+112>: bl     0x1d158be64               ; symbol stub for: objc_release_x8
+    0x1d0ceadf0 <+116>: bl     0x1d158bdd4               ; symbol stub for: objc_release_x19
+    0x1d0ceadf4 <+120>: ldp    x29, x30, [sp, #0x40]
+    0x1d0ceadf8 <+124>: ldp    x20, x19, [sp, #0x30]
+    0x1d0ceadfc <+128>: add    sp, sp, #0x50
+    0x1d0ceae00 <+132>: ret    
+(lldb) disassemble -n "-[CKTranscriptTypingIndicatorCell startGrowAnimation]"
+ChatKit`-[CKTranscriptTypingIndicatorCell startGrowAnimation]:
+    0x1d0ceb1c0 <+0>:  sub    sp, sp, #0x30
+    0x1d0ceb1c4 <+4>:  stp    x20, x19, [sp, #0x10]
+    0x1d0ceb1c8 <+8>:  stp    x29, x30, [sp, #0x20]
+    0x1d0ceb1cc <+12>: add    x29, sp, #0x20
+    0x1d0ceb1d0 <+16>: bl     0x1d157ba80               ; objc_msgSend$typingView
+    0x1d0ceb1d4 <+20>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0ceb1d8 <+24>: str    x0, [sp, #0x8]
+    0x1d0ceb1dc <+28>: bl     0x1d151c4a0               ; objc_msgSend$indicatorLayer
+    0x1d0ceb1e0 <+32>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0ceb1e4 <+36>: mov    x19, x0
+    0x1d0ceb1e8 <+40>: mov    x2, #0x0                  ; =0 
+    0x1d0ceb1ec <+44>: bl     0x1d1570180               ; objc_msgSend$startGrowAnimationWithCompletionBlock:
+    0x1d0ceb1f0 <+48>: bl     0x1d158bdd4               ; symbol stub for: objc_release_x19
+    0x1d0ceb1f4 <+52>: ldr    x0, [sp, #0x8]
+    0x1d0ceb1f8 <+56>: ldp    x29, x30, [sp, #0x20]
+    0x1d0ceb1fc <+60>: ldp    x20, x19, [sp, #0x10]
+    0x1d0ceb200 <+64>: add    sp, sp, #0x30
+    0x1d0ceb204 <+68>: b      0x1d158bdb0               ; symbol stub for: objc_release
+(lldb) disassemble -n "-[CKTranscriptTypingIndicatorCell layoutSubviewsForAlignmentContents]"
+ChatKit`-[CKTranscriptTypingIndicatorCell layoutSubviewsForAlignmentContents]:
+    0x1d0ceabd0 <+0>:   sub    sp, sp, #0x80
+    0x1d0ceabd4 <+4>:   stp    d15, d14, [sp, #0x10]
+    0x1d0ceabd8 <+8>:   stp    d13, d12, [sp, #0x20]
+    0x1d0ceabdc <+12>:  stp    d11, d10, [sp, #0x30]
+    0x1d0ceabe0 <+16>:  stp    d9, d8, [sp, #0x40]
+    0x1d0ceabe4 <+20>:  stp    x22, x21, [sp, #0x50]
+    0x1d0ceabe8 <+24>:  stp    x20, x19, [sp, #0x60]
+    0x1d0ceabec <+28>:  stp    x29, x30, [sp, #0x70]
+    0x1d0ceabf0 <+32>:  add    x29, sp, #0x70
+    0x1d0ceabf4 <+36>:  mov    x20, x0
+    0x1d0ceabf8 <+40>:  adrp   x8, 339419
+    0x1d0ceabfc <+44>:  ldr    x8, [x8, #0x458]
+    0x1d0ceac00 <+48>:  stp    x0, x8, [sp]
+    0x1d0ceac04 <+52>:  adrp   x8, 424046
+    0x1d0ceac08 <+56>:  add    x1, x8, #0x7bb
+    0x1d0ceac0c <+60>:  mov    x0, sp
+    0x1d0ceac10 <+64>:  bl     0x1d158bd68               ; symbol stub for: objc_msgSendSuper2
+    0x1d0ceac14 <+68>:  mov    x0, x20
+    0x1d0ceac18 <+72>:  bl     0x1d15047c0               ; objc_msgSend$contentAlignmentRect
+    0x1d0ceac1c <+76>:  mov.16b v10, v0
+    0x1d0ceac20 <+80>:  mov.16b v12, v1
+    0x1d0ceac24 <+84>:  mov.16b v13, v2
+    0x1d0ceac28 <+88>:  mov.16b v14, v3
+    0x1d0ceac2c <+92>:  adrp   x8, 339425
+    0x1d0ceac30 <+96>:  ldr    x0, [x8, #0x8c8]
+    0x1d0ceac34 <+100>: bl     0x1d153a720               ; objc_msgSend$platformConfiguration
+    0x1d0ceac38 <+104>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0ceac3c <+108>: mov    x19, x0
+    0x1d0ceac40 <+112>: mov    x0, x20
+    0x1d0ceac44 <+116>: bl     0x1d157ba80               ; objc_msgSend$typingView
+    0x1d0ceac48 <+120>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0ceac4c <+124>: mov    x21, x0
+    0x1d0ceac50 <+128>: bl     0x1d152b3e0               ; objc_msgSend$layer
+    0x1d0ceac54 <+132>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0ceac58 <+136>: mov    x22, x0
+    0x1d0ceac5c <+140>: bl     0x1d15151a0               ; objc_msgSend$frame
+    0x1d0ceac60 <+144>: mov.16b v9, v2
+    0x1d0ceac64 <+148>: mov.16b v8, v3
+    0x1d0ceac68 <+152>: bl     0x1d158be04               ; symbol stub for: objc_release_x22
+    0x1d0ceac6c <+156>: bl     0x1d158bdf8               ; symbol stub for: objc_release_x21
+    0x1d0ceac70 <+160>: mov    x0, x20
+    0x1d0ceac74 <+164>: bl     0x1d14f6d20               ; objc_msgSend$bounds
+    0x1d0ceac78 <+168>: mov.16b v11, v3
+    0x1d0ceac7c <+172>: mov    x0, x19
+    0x1d0ceac80 <+176>: bl     0x1d150a280               ; objc_msgSend$defaultSize
+    0x1d0ceac84 <+180>: mov.16b v15, v1
+    0x1d0ceac88 <+184>: mov    x0, x20
+    0x1d0ceac8c <+188>: bl     0x1d1536ce0               ; objc_msgSend$orientation
+    0x1d0ceac90 <+192>: cbz    w0, 0x1d0ceacb0           ; <+224>
+    0x1d0ceac94 <+196>: mov.16b v0, v10
+    0x1d0ceac98 <+200>: mov.16b v1, v12
+    0x1d0ceac9c <+204>: mov.16b v2, v13
+    0x1d0ceaca0 <+208>: mov.16b v3, v14
+    0x1d0ceaca4 <+212>: bl     0x1d158a2bc               ; symbol stub for: CGRectGetMaxX
+    0x1d0ceaca8 <+216>: fsub   d10, d0, d9
+    0x1d0ceacac <+220>: b      0x1d0ceacf4               ; <+292>
+    0x1d0ceacb0 <+224>: mov    x0, x20
+    0x1d0ceacb4 <+228>: bl     0x1d1581440               ; objc_msgSend$wantsContactImageLayout
+    0x1d0ceacb8 <+232>: cbz    w0, 0x1d0ceacd4           ; <+260>
+    0x1d0ceacbc <+236>: mov    x0, x19
+    0x1d0ceacc0 <+240>: bl     0x1d156ebe0               ; objc_msgSend$smallBubbleFrame
+    0x1d0ceacc4 <+244>: fmov   d0, #-0.50000000
+    0x1d0ceacc8 <+248>: fmul   d0, d2, d0
+    0x1d0ceaccc <+252>: fadd   d10, d10, d0
+    0x1d0ceacd0 <+256>: b      0x1d0ceacf4               ; <+292>
+    0x1d0ceacd4 <+260>: mov    x0, x19
+    0x1d0ceacd8 <+264>: bl     0x1d152a780               ; objc_msgSend$largeBubbleFrame
+    0x1d0ceacdc <+268>: mov.16b v12, v0
+    0x1d0ceace0 <+272>: mov.16b v13, v2
+    0x1d0ceace4 <+276>: mov    x0, x19
+    0x1d0ceace8 <+280>: bl     0x1d152a740               ; objc_msgSend$largeBubbleAnchorPoint
+    0x1d0ceacec <+284>: fmsub  d0, d13, d0, d12
+    0x1d0ceacf0 <+288>: fsub   d10, d10, d0
+    0x1d0ceacf4 <+292>: fsub   d0, d11, d15
+    0x1d0ceacf8 <+296>: fmov   d11, #0.50000000
+    0x1d0ceacfc <+300>: fmul   d12, d0, d11
+    0x1d0cead00 <+304>: mov    x0, x20
+    0x1d0cead04 <+308>: bl     0x1d157ba80               ; objc_msgSend$typingView
+    0x1d0cead08 <+312>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0cead0c <+316>: mov    x20, x0
+    0x1d0cead10 <+320>: bl     0x1d152b3e0               ; objc_msgSend$layer
+    0x1d0cead14 <+324>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0cead18 <+328>: mov    x21, x0
+    0x1d0cead1c <+332>: bl     0x1d158bdec               ; symbol stub for: objc_release_x20
+    0x1d0cead20 <+336>: movi.2d v0, #0000000000000000
+    0x1d0cead24 <+340>: movi.2d v1, #0000000000000000
+    0x1d0cead28 <+344>: mov    x0, x21
+    0x1d0cead2c <+348>: mov.16b v2, v9
+    0x1d0cead30 <+352>: mov.16b v3, v8
+    0x1d0cead34 <+356>: bl     0x1d154e7a0               ; objc_msgSend$setBounds:
+    0x1d0cead38 <+360>: fmul   d0, d9, d11
+    0x1d0cead3c <+364>: fsub   d0, d10, d0
+    0x1d0cead40 <+368>: fmul   d1, d8, d11
+    0x1d0cead44 <+372>: fadd   d1, d1, d12
+    0x1d0cead48 <+376>: mov    x0, x21
+    0x1d0cead4c <+380>: bl     0x1d155ec00               ; objc_msgSend$setPosition:
+    0x1d0cead50 <+384>: bl     0x1d158bdf8               ; symbol stub for: objc_release_x21
+    0x1d0cead54 <+388>: bl     0x1d158bdd4               ; symbol stub for: objc_release_x19
+    0x1d0cead58 <+392>: ldp    x29, x30, [sp, #0x70]
+    0x1d0cead5c <+396>: ldp    x20, x19, [sp, #0x60]
+    0x1d0cead60 <+400>: ldp    x22, x21, [sp, #0x50]
+    0x1d0cead64 <+404>: ldp    d9, d8, [sp, #0x40]
+    0x1d0cead68 <+408>: ldp    d11, d10, [sp, #0x30]
+    0x1d0cead6c <+412>: ldp    d13, d12, [sp, #0x20]
+    0x1d0cead70 <+416>: ldp    d15, d14, [sp, #0x10]
+    0x1d0cead74 <+420>: add    sp, sp, #0x80
+    0x1d0cead78 <+424>: ret    
+(lldb) detach
+Process 73912 detached
+(lldb) quit

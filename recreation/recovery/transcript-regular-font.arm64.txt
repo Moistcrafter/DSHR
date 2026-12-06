@@ -1,0 +1,110 @@
+1d0a4e688: 6db923e9    	stp	d9, d8, [sp, #-0x70]!
+1d0a4e68c: a9016ffc    	stp	x28, x27, [sp, #0x10]
+1d0a4e690: a90267fa    	stp	x26, x25, [sp, #0x20]
+1d0a4e694: a9035ff8    	stp	x24, x23, [sp, #0x30]
+1d0a4e698: a90457f6    	stp	x22, x21, [sp, #0x40]
+1d0a4e69c: a9054ff4    	stp	x20, x19, [sp, #0x50]
+1d0a4e6a0: a9067bfd    	stp	x29, x30, [sp, #0x60]
+1d0a4e6a4: 910183fd    	add	x29, sp, #0x60
+1d0a4e6a8: aa0003f9    	mov	x25, x0
+1d0a4e6ac: 97fcc50d    	bl	0x1d097fae0 <_CKPreferredContentSizeCategory>
+1d0a4e6b0: 942cf581    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a4e6b4: aa0003f3    	mov	x19, x0
+1d0a4e6b8: 942cf333    	bl	0x1d158b384 <_usleep+0x1d158b384>
+1d0a4e6bc: aa0003f5    	mov	x21, x0
+1d0a4e6c0: 942cf334    	bl	0x1d158b390 <_usleep+0x1d158b390>
+1d0a4e6c4: aa0003f6    	mov	x22, x0
+1d0a4e6c8: 97fc9466    	bl	0x1d0973860 <_CKUserPreferenceFontSize>
+1d0a4e6cc: 4ea01c08    	mov.16b	v8, v0
+1d0a4e6d0: 97fcc51a    	bl	0x1d097fb38 <_CKAccessibilityCustomTextFontSize>
+1d0a4e6d4: 4ea01c09    	mov.16b	v9, v0
+1d0a4e6d8: 97fcc51a    	bl	0x1d097fb40 <_CKAccessibilityCustomTextFontName>
+1d0a4e6dc: 942cf576    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a4e6e0: aa0003f4    	mov	x20, x0
+1d0a4e6e4: 942b761f    	bl	0x1d152bf60 <_objc_msgSend$length>
+1d0a4e6e8: d0297c48    	adrp	x8, 0x2239d8000 <_usleep+0x2239d8000>
+1d0a4e6ec: 9135c108    	add	x8, x8, #0xd70
+1d0a4e6f0: f100001f    	cmp	x0, #0x0
+1d0a4e6f4: 9a940118    	csel	x24, x8, x20, eq
+1d0a4e6f8: 942cf60b    	bl	0x1d158bf24 <_usleep+0x1d158bf24>
+1d0a4e6fc: aa0003f7    	mov	x23, x0
+1d0a4e700: b02f04a8    	adrp	x8, 0x22eae3000 <_nicknameLabelFont.sContentSizeCategory_nicknameLabelFont>
+1d0a4e704: f946c100    	ldr	x0, [x8, #0xd80]
+1d0a4e708: aa1303e1    	mov	x1, x19
+1d0a4e70c: 942cf33c    	bl	0x1d158b3fc <_usleep+0x1d158b3fc>
+1d0a4e710: aa0003fa    	mov	x26, x0
+1d0a4e714: aa1903e0    	mov	x0, x25
+1d0a4e718: 942abf7a    	bl	0x1d14fe500 <_objc_msgSend$ckShouldUpdatetranscriptRegularFont>
+1d0a4e71c: b02f04a8    	adrp	x8, 0x22eae3000 <_nicknameLabelFont.sContentSizeCategory_nicknameLabelFont>
+1d0a4e720: b02f04bc    	adrp	x28, 0x22eae3000 <_nicknameLabelFont.sContentSizeCategory_nicknameLabelFont>
+1d0a4e724: f02f02eb    	adrp	x11, 0x22eaad000 <_extraSmallTranscriptSpace.sCustomTextFontName_extraSmallTranscriptSpace>
+1d0a4e728: f02f02fb    	adrp	x27, 0x22eaad000 <_extraSmallTranscriptSpace.sCustomTextFontName_extraSmallTranscriptSpace>
+1d0a4e72c: 35000260    	cbnz	w0, 0x1d0a4e778 <-[CKUIBehavior transcriptRegularFont]+0xf0>
+1d0a4e730: b500025a    	cbnz	x26, 0x1d0a4e778 <-[CKUIBehavior transcriptRegularFont]+0xf0>
+1d0a4e734: 39762508    	ldrb	w8, [x8, #0xd89]
+1d0a4e738: 6b15011f    	cmp	w8, w21
+1d0a4e73c: 540001e1    	b.ne	0x1d0a4e778 <-[CKUIBehavior transcriptRegularFont]+0xf0>
+1d0a4e740: 39762388    	ldrb	w8, [x28, #0xd88]
+1d0a4e744: 6b16011f    	cmp	w8, w22
+1d0a4e748: 54000181    	b.ne	0x1d0a4e778 <-[CKUIBehavior transcriptRegularFont]+0xf0>
+1d0a4e74c: fd40e960    	ldr	d0, [x11, #0x1d0]
+1d0a4e750: 1e682000    	fcmp	d0, d8
+1d0a4e754: 54000121    	b.ne	0x1d0a4e778 <-[CKUIBehavior transcriptRegularFont]+0xf0>
+1d0a4e758: fd40ef60    	ldr	d0, [x27, #0x1d8]
+1d0a4e75c: 1e692000    	fcmp	d0, d9
+1d0a4e760: 540000c1    	b.ne	0x1d0a4e778 <-[CKUIBehavior transcriptRegularFont]+0xf0>
+1d0a4e764: f02f02e8    	adrp	x8, 0x22eaad000 <_extraSmallTranscriptSpace.sCustomTextFontName_extraSmallTranscriptSpace>
+1d0a4e768: f940f100    	ldr	x0, [x8, #0x1e0]
+1d0a4e76c: aa1703e2    	mov	x2, x23
+1d0a4e770: 942b5b1c    	bl	0x1d15253e0 <_objc_msgSend$isEqualToString:>
+1d0a4e774: 37000420    	tbnz	w0, #0x0, 0x1d0a4e7f8 <-[CKUIBehavior transcriptRegularFont]+0x170>
+1d0a4e778: d0288228    	adrp	x8, 0x221a94000 <_usleep+0x221a94000>
+1d0a4e77c: f9425d1a    	ldr	x26, [x8, #0x4b8]
+1d0a4e780: aa1903e0    	mov	x0, x25
+1d0a4e784: 942caf0f    	bl	0x1d157a3c0 <_objc_msgSend$transcriptTextFontStyle>
+1d0a4e788: 942cf54b    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a4e78c: aa0003f9    	mov	x25, x0
+1d0a4e790: d0288228    	adrp	x8, 0x221a94000 <_usleep+0x221a94000>
+1d0a4e794: f9431d08    	ldr	x8, [x8, #0x638]
+1d0a4e798: fd400100    	ldr	d0, [x8]
+1d0a4e79c: aa1a03e0    	mov	x0, x26
+1d0a4e7a0: aa1903e2    	mov	x2, x25
+1d0a4e7a4: 942a1697    	bl	0x1d14d4200 <_objc_msgSend$__ck_fontForStyle:weight:>
+1d0a4e7a8: 942cf543    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a4e7ac: b02f04a9    	adrp	x9, 0x22eae3000 <_nicknameLabelFont.sContentSizeCategory_nicknameLabelFont>
+1d0a4e7b0: f946c928    	ldr	x8, [x9, #0xd90]
+1d0a4e7b4: f906c920    	str	x0, [x9, #0xd90]
+1d0a4e7b8: 942cf5ab    	bl	0x1d158be64 <_usleep+0x1d158be64>
+1d0a4e7bc: 942cf59b    	bl	0x1d158be28 <_usleep+0x1d158be28>
+1d0a4e7c0: b02f04a0    	adrp	x0, 0x22eae3000 <_nicknameLabelFont.sContentSizeCategory_nicknameLabelFont>
+1d0a4e7c4: 91360000    	add	x0, x0, #0xd80
+1d0a4e7c8: aa1303e1    	mov	x1, x19
+1d0a4e7cc: 942cf603    	bl	0x1d158bfd8 <_usleep+0x1d158bfd8>
+1d0a4e7d0: b02f04a8    	adrp	x8, 0x22eae3000 <_nicknameLabelFont.sContentSizeCategory_nicknameLabelFont>
+1d0a4e7d4: 39362515    	strb	w21, [x8, #0xd89]
+1d0a4e7d8: 39362396    	strb	w22, [x28, #0xd88]
+1d0a4e7dc: f02f02e8    	adrp	x8, 0x22eaad000 <_extraSmallTranscriptSpace.sCustomTextFontName_extraSmallTranscriptSpace>
+1d0a4e7e0: fd00e908    	str	d8, [x8, #0x1d0]
+1d0a4e7e4: fd00ef69    	str	d9, [x27, #0x1d8]
+1d0a4e7e8: f02f02e0    	adrp	x0, 0x22eaad000 <_extraSmallTranscriptSpace.sCustomTextFontName_extraSmallTranscriptSpace>
+1d0a4e7ec: 91078000    	add	x0, x0, #0x1e0
+1d0a4e7f0: aa1803e1    	mov	x1, x24
+1d0a4e7f4: 942cf5f9    	bl	0x1d158bfd8 <_usleep+0x1d158bfd8>
+1d0a4e7f8: b02f04a8    	adrp	x8, 0x22eae3000 <_nicknameLabelFont.sContentSizeCategory_nicknameLabelFont>
+1d0a4e7fc: f946c915    	ldr	x21, [x8, #0xd90]
+1d0a4e800: aa1503e0    	mov	x0, x21
+1d0a4e804: 942cf5a4    	bl	0x1d158be94 <_usleep+0x1d158be94>
+1d0a4e808: 942cf582    	bl	0x1d158be10 <_usleep+0x1d158be10>
+1d0a4e80c: 942cf578    	bl	0x1d158bdec <_usleep+0x1d158bdec>
+1d0a4e810: 942cf571    	bl	0x1d158bdd4 <_usleep+0x1d158bdd4>
+1d0a4e814: aa1503e0    	mov	x0, x21
+1d0a4e818: a9467bfd    	ldp	x29, x30, [sp, #0x60]
+1d0a4e81c: a9454ff4    	ldp	x20, x19, [sp, #0x50]
+1d0a4e820: a94457f6    	ldp	x22, x21, [sp, #0x40]
+1d0a4e824: a9435ff8    	ldp	x24, x23, [sp, #0x30]
+1d0a4e828: a94267fa    	ldp	x26, x25, [sp, #0x20]
+1d0a4e82c: a9416ffc    	ldp	x28, x27, [sp, #0x10]
+1d0a4e830: 6cc723e9    	ldp	d9, d8, [sp], #0x70
+1d0a4e834: d65f03c0    	ret
+
+00000001d0a4e838 <-[CKUIBehavior ckShouldUpdatetranscriptRegularPreferredFont]>:

@@ -1,0 +1,56 @@
+CKChatController -> CKCoreChatController -> CKScrollViewController -> CKViewController -> UIViewController
+  methods=1764 ivars=184 protocols=<CKTapbackPickerViewControllerDelegate, CKTapbackPickerBalloonParentViewDelegate, CKTapbackPickerContainerAccessoryViewDelegate, CNContactPickerDelegate, PHPhotoLibraryChangeObserver, CKNavBarUnifiedC
+CKCoreChatController -> CKScrollViewController -> CKViewController -> UIViewController
+  methods=404 ivars=38 protocols=<IMChatSendProgressDelegate, IMSystemMonitorListener, _TtP7ChatKit46CKTranscriptBackgroundTranscriptLayoutDelegate_, CKFullScreenBalloonViewControllerDelegate>
+CKTranscriptCollectionViewController -> CKViewController -> UIViewController
+  methods=749 ivars=85 protocols=<_TtP7ChatKit40CKAssistantActionSuggestionModalDelegate_, _TtP7ChatKit53CKTranscriptCollectionViewChatItemPrewarmerDataSource_, UICollectionViewDelegate_Private, UICollectionViewDelegate, CKAudioContr
+CKMessageEntryView -> UIView
+  methods=392 ivars=75 protocols=<CKMessageEntryContentViewDelegate, CKAudioRecorderDelegate, UIGestureRecognizerDelegate, CKAppSelectionInterface, CKAudioMessageRecordingViewDelegate, CKAudioControllerDelegate, CKRecordingActivitySc
+CKMessagesController -> UISplitViewController
+  methods=397 ivars=39 protocols=<_TtP7ChatKit37CKInteractionNotificationViewDelegate_, UISplitViewControllerDelegate, CKCoreChatControllerDelegate, IMFocusStateManagerDelegate, UINavigationControllerDelegate, UIResponderStandardEdit
+CKMessagesSceneDelegate -> CKSceneDelegate -> NSObject
+  methods=64 ivars=8 protocols=<CKMessagesControllerDelegate, CKAlertSuppressionContextsProviding>
+CKMessagesNavigationController -> <not in ChatKit>
+  methods=0 ivars=0 protocols=
+CKChatInputController -> NSObject
+  methods=413 ivars=57 protocols=<CKMessageEntryViewInputDelegate, CKPhotoBrowserViewControllerSendDelegate, CKHandwritingViewControllerSendDelegate, CKBrowserViewControllerStoreSendDelegate, CKPluginEntryViewControllerDelegate, CKDe
+CKSendMenuViewController -> UIViewController
+  methods=23 ivars=21 protocols=<UICollectionViewDelegate>
+CKSendMenuPresentation -> NSObject
+  methods=58 ivars=13 protocols=<UIPopoverPresentationControllerDelegate, CKSendMenuPopoverPresentationDelegate>
+CKTapbackPickerViewController -> UIViewController
+  methods=15 ivars=18 protocols=<UICollectionViewDelegate, _TtP7ChatKit39TapbackPickerCollectionViewCellDelegate_>
+CKMessageEditingViewController -> UIViewController
+  methods=74 ivars=16 protocols=<CKMessageEditingViewDelegate, _TtP7ChatKit31CKTextEffectCoordinatorDelegate_, UIGestureRecognizerDelegate, CKTranscriptOverlayViewControllerProtocol>
+CKConversation -> NSObject
+  methods=429 ivars=49 protocols=<NSItemProviderWriting, CKMessageHistoryViewControllerDataSource, IMReasonTrackingUpdaterDelegate>
+CKComposition -> NSObject
+  methods=176 ivars=20 protocols=
+CKBalloonPluginManager -> NSObject
+  methods=165 ivars=30 protocols=<CKAppInstallationWatcherObserver>
+CKMediaObjectManager -> NSObject
+  methods=41 ivars=4 protocols=
+CKTranscriptChatItemRules -> IMTranscriptChatItemRules
+  methods=1 ivars=0 protocols=
+CKMessagePartChatItem -> CKBalloonChatItem -> CKChatItem -> NSObject
+  methods=62 ivars=4 protocols=
+CKAssociatedMessageChatItem -> CKChatItem -> NSObject
+  methods=37 ivars=1 protocols=
+CKAcknowledgmentGlyphView -> UIView
+  methods=10 ivars=3 protocols=
+CKBalloonView -> CKBalloonImageView -> UIView
+  methods=185 ivars=43 protocols=<CAAnimationDelegate, CKInvisibleInkEffectHostView, UIGestureRecognizerDelegate>
+CKMessageEntryContentView -> UIScrollView
+  methods=229 ivars=44 protocols=<UITextViewDelegate, CKMessageEntryRichTextViewDelegate, IMBalloonPluginDataSourceDelegate, UITextDragDelegate, CKSendLaterViewDelegate, _TtP7ChatKit31CKTextEffectCoordinatorDelegate_, CKMessageEntryT
+CKMessageEntryTextView -> EMKTextView
+  methods=137 ivars=27 protocols=<UIGestureRecognizerDelegate, CKTextEntryLayoutManagerMentionsDelegate, UIScribbleInteractionDelegate>
+CKConversationListController -> <not in ChatKit>
+  methods=0 ivars=0 protocols=
+CKConversationListCollectionViewController -> UICollectionViewController
+  methods=727 ivars=90 protocols=<IMFocusStateManagerDelegate, CKFocusFilterBannerDelegate, UICollectionViewDragDelegate, UICollectionViewDropDelegate, CKPinnedConversationViewDelegate, UICollectionViewDelegate_Private, UISearchContr
+CKThrowAnimationManager -> NSObject
+  methods=61 ivars=15 protocols=<CKSendAnimationManager, CKQuickReplyAnimationProvider>
+CKSendAnimationManager -> <not in ChatKit>
+  methods=0 ivars=0 protocols=
+CKImpactEffectManager -> NSObject
+  methods=58 ivars=14 protocols=<CKAudioControllerDelegate, CKSendAnimationManager>

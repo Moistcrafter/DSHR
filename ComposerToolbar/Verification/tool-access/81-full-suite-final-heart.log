@@ -1,0 +1,645 @@
+^DCommand line invocation:
+    /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/usr/bin/xcodebuild test -project ComposerToolbar/ComposerToolbar.xcodeproj -scheme ComposerToolbar -destination id=64A86C9F-43BB-4879-97AD-AE2208A7DC11 -derivedDataPath /tmp/sloplang-composer/CapabilityBuild -parallel-testing-enabled NO -resultBundlePath /tmp/sloplang-composer/FullFinalHeart.xcresult
+
+Writing result bundle at path:
+	/tmp/sloplang-composer/FullFinalHeart.xcresult
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'ComposerToolbarUITests' in project 'ComposerToolbar'
+        ➜ Explicit dependency on target 'ComposerToolbar' in project 'ComposerToolbar'
+    Target 'ComposerToolbar' in project 'ComposerToolbar' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ClangStatCache /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk /tmp/sloplang-composer/CapabilityBuild/SDKStatCaches.noindex/iphonesimulator27.3-24C5049b-9839732bbbaeb55941afa31d70fd75bac2890442e4ccbce83ad7584db6c770c5.sdkstatcache
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/ComposerToolbar.xcodeproj
+    /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk -o /tmp/sloplang-composer/CapabilityBuild/SDKStatCaches.noindex/iphonesimulator27.3-24C5049b-9839732bbbaeb55941afa31d70fd75bac2890442e4ccbce83ad7584db6c770c5.sdkstatcache
+
+SwiftDriver ComposerToolbar normal arm64 com.apple.xcode.tools.swift.compiler (in target 'ComposerToolbar' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    builtin-SwiftDriver -- /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name ComposerToolbar -Onone @/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk -target arm64-apple-ios27.3-simulator -g -module-cache-path /tmp/sloplang-composer/CapabilityBuild/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/sloplang-composer/CapabilityBuild/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -I /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/DerivedSources/UIKitSPI -F /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/sloplang-composer/CapabilityBuild/SDKStatCaches.noindex/iphonesimulator27.3-24C5049b-9839732bbbaeb55941afa31d70fd75bac2890442e4ccbce83ad7584db6c770c5.sdkstatcache -output-file-map /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar-OutputFileMap.json -save-temps -no-color-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar.swiftmodule -serialize-diagnostics -validate-clang-modules-once -clang-build-session-file /tmp/sloplang-composer/CapabilityBuild/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar-generated-files.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar-own-target-headers.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar-project-headers.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/DerivedSources-normal/arm64 -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/DerivedSources/arm64 -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar-Swift.h -import-objc-header /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/Sources/ComposerUIKit.h -pch-output-dir /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/PrecompiledHeaders -working-directory /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar -experimental-emit-module-separately -disable-cmo
+
+SwiftGeneratePch normal arm64 Compiling\ bridging\ header (in target 'ComposerToolbar' from project 'ComposerToolbar')
+
+SwiftCompile normal arm64 (in target 'ComposerToolbar' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling bridging header (in target 'ComposerToolbar' from project 'ComposerToolbar')
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ ComposerToolbar (in target 'ComposerToolbar' from project 'ComposerToolbar')
+
+SwiftCompile normal arm64 (in target 'ComposerToolbar' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    
+
+SwiftCompile normal arm64 Compiling\ IncomingBubbleFixture.swift /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/Sources/IncomingBubbleFixture.swift (in target 'ComposerToolbar' from project 'ComposerToolbar')
+
+SwiftCompile normal arm64 /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/Sources/IncomingBubbleFixture.swift (in target 'ComposerToolbar' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    builtin-SwiftPerFileCompile IncomingBubbleFixture.swift
+
+/Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/Sources/IncomingBubbleFixture.swift:264:16: warning: value 'reaction' was defined but never used; consider replacing with boolean test [#NoUsage]
+262 |         accessibilityIdentifier = accessible ? "transcriptMessage" : nil
+263 |         accessibilityLabel = accessible ? Self.accessibilityText(text: text, reaction: reaction, sentAt: sentAt) : nil
+264 |         if let reaction {
+    |                `- warning: value 'reaction' was defined but never used; consider replacing with boolean test [#NoUsage]
+265 |             let badge = CKTapbackBadgeView(frame: .zero)
+266 |             contentView.addSubview(badge)
+
+/Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/Sources/IncomingBubbleFixture.swift:278:16: warning: value 'reaction' was defined but never used; consider replacing with boolean test [#NoUsage]
+276 |         badge?.removeFromSuperview()
+277 |         badge = nil
+278 |         if let reaction {
+    |                `- warning: value 'reaction' was defined but never used; consider replacing with boolean test [#NoUsage]
+279 |             let badge = CKTapbackBadgeView(frame: .zero)
+280 |             contentView.addSubview(badge)
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+SwiftDriverJobDiscovery normal arm64 Emitting module for ComposerToolbar (in target 'ComposerToolbar' from project 'ComposerToolbar')
+
+SwiftDriver\ Compilation\ Requirements ComposerToolbar normal arm64 com.apple.xcode.tools.swift.compiler (in target 'ComposerToolbar' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name ComposerToolbar -Onone @/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk -target arm64-apple-ios27.3-simulator -g -module-cache-path /tmp/sloplang-composer/CapabilityBuild/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/sloplang-composer/CapabilityBuild/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -I /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/DerivedSources/UIKitSPI -F /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/sloplang-composer/CapabilityBuild/SDKStatCaches.noindex/iphonesimulator27.3-24C5049b-9839732bbbaeb55941afa31d70fd75bac2890442e4ccbce83ad7584db6c770c5.sdkstatcache -output-file-map /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar-OutputFileMap.json -save-temps -no-color-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar.swiftmodule -serialize-diagnostics -validate-clang-modules-once -clang-build-session-file /tmp/sloplang-composer/CapabilityBuild/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar-generated-files.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar-own-target-headers.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar-project-headers.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/DerivedSources-normal/arm64 -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/DerivedSources/arm64 -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar-Swift.h -import-objc-header /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/Sources/ComposerUIKit.h -pch-output-dir /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/PrecompiledHeaders -working-directory /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar -experimental-emit-module-separately -disable-cmo
+
+Copy /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar.swiftsourceinfo (in target 'ComposerToolbar' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar.swiftsourceinfo /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+Copy /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.swiftmodule/arm64-apple-ios-simulator.abi.json /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar.abi.json (in target 'ComposerToolbar' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar.abi.json /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+SwiftDriverJobDiscovery normal arm64 Compiling IncomingBubbleFixture.swift (in target 'ComposerToolbar' from project 'ComposerToolbar')
+
+SwiftDriver\ Compilation ComposerToolbar normal arm64 com.apple.xcode.tools.swift.compiler (in target 'ComposerToolbar' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    builtin-Swift-Compilation -- /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name ComposerToolbar -Onone @/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk -target arm64-apple-ios27.3-simulator -g -module-cache-path /tmp/sloplang-composer/CapabilityBuild/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/sloplang-composer/CapabilityBuild/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -I /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/DerivedSources/UIKitSPI -F /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/sloplang-composer/CapabilityBuild/SDKStatCaches.noindex/iphonesimulator27.3-24C5049b-9839732bbbaeb55941afa31d70fd75bac2890442e4ccbce83ad7584db6c770c5.sdkstatcache -output-file-map /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar-OutputFileMap.json -save-temps -no-color-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar.swiftmodule -serialize-diagnostics -validate-clang-modules-once -clang-build-session-file /tmp/sloplang-composer/CapabilityBuild/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar-generated-files.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar-own-target-headers.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar-project-headers.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/DerivedSources-normal/arm64 -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/DerivedSources/arm64 -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar-Swift.h -import-objc-header /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/Sources/ComposerUIKit.h -pch-output-dir /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/PrecompiledHeaders -working-directory /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar -experimental-emit-module-separately -disable-cmo
+
+Ld /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.app/ComposerToolbar.debug.dylib normal (in target 'ComposerToolbar' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios27.3-simulator -dynamiclib -isysroot /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -F/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -filelist /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar.LinkFileList -install_name @rpath/ComposerToolbar.debug.dylib -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar_dependency_info.dat -fobjc-arc -fobjc-link-runtime -L/Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar.swiftmodule /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/Support/EmojiKit.tbd -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.app/ComposerToolbar.debug.dylib
+
+ConstructStubExecutorLinkFileList /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar-ExecutorLinkFileList-normal-arm64.txt (in target 'ComposerToolbar' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    construct-stub-executor-link-file-list /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.app/ComposerToolbar.debug.dylib /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'ComposerToolbar' from project 'ComposerToolbar')
+
+Ld /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.app/ComposerToolbar normal (in target 'ComposerToolbar' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios27.3-simulator -isysroot /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -F/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar-ExecutorLinkFileList-normal-arm64.txt /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.app/ComposerToolbar.debug.dylib -o /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.app/ComposerToolbar
+
+ExtractAppIntentsMetadata (in target 'ComposerToolbar' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.3.5035.9.Bs2IAe/Metal.xctoolchain --module-name ComposerToolbar --sdk-root /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk --xcode-version 27C5035i --platform-family iOS --deployment-target 27.3 --bundle-identifier local.recovery.ComposerToolbar --output /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.app --target-triple arm64-apple-ios27.3-simulator --binary-file /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.app/ComposerToolbar --dependency-file /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar_dependency_info.dat --stringsdata-file /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar.SwiftFileList --metadata-file-list /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar.DependencyMetadataFileList --static-metadata-file-list /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/ComposerToolbar.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/Objects-normal/arm64/ComposerToolbar.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-06 06:44:20.809 appintentsmetadataprocessor[51219:672752] Starting App Intents metadata extraction
+2026-12-06 06:44:20.810 appintentsmetadataprocessor[51219:672752] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+CopySwiftLibs /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.app (in target 'ComposerToolbar' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.app/ComposerToolbar.debug.dylib --scan-folder /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.app/Frameworks --scan-folder /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.app/PlugIns --scan-folder /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.app/SystemExtensions --scan-folder /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.3.5035.9.Bs2IAe/Metal.xctoolchain --toolchain /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbar.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+PruneExplicitPrecompiledModules /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/sloplang-composer/CapabilityBuild/SDKExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+Testing started
+2026-12-06 06:44:21.636037-0700 ComposerToolbarUITests-Runner[51220:672891] [Default] Running tests...
+2026-12-06 06:44:21.661484-0700 ComposerToolbarUITests-Runner[51220:672891] [loading] Error loading /System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib (100):  dlopen(/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib, 0x0106): tried: '/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/IOHIDLib' (no such file), '/Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/IOHIDLib' (no such file), '/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/IOHIDLib' (no such file), '/Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/IOHIDLib' (no such file), '/private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.Qzgy2c/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (no such file), '/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (fat file, but missing compatible architecture (have 'x86_64,arm64e,arm64e.x1', need 'arm64, arm64'))
+2026-12-06 06:44:21.661791-0700 ComposerToolbarUITests-Runner[51220:672891] [plugin] Cannot find function pointer IOHIDLibFactory for factory <CFUUID 0x1066a99e0> 13AA9C44-6F1B-11D4-907C-0005028F18D5 in CFBundle/CFPlugIn 0x1064d5dc0 </System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin> (bundle, not loaded)
+2026-12-06 06:44:21.661884-0700 ComposerToolbarUITests-Runner[51220:672891] [default] failed to create instance for plugin for <CFUUID 0x1066a8740> 7DDEECA8-A7B4-11DA-8A0E-0014519758EF
+2026-12-06 06:44:21.661966-0700 ComposerToolbarUITests-Runner[51220:672891] [default] IOCreatePlugInInterfaceForService:0xe00002be for serviceID:0x100000de1
+2026-12-06 06:44:21.705978-0700 ComposerToolbarUITests-Runner[51220:672891] [loading] Error loading /System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib (100):  dlopen(/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib, 0x0106): tried: '/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/IOHIDLib' (no such file), '/Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/IOHIDLib' (no such file), '/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/IOHIDLib' (no such file), '/Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/IOHIDLib' (no such file), '/private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.Qzgy2c/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (no such file), '/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (fat file, but missing compatible architecture (have 'x86_64,arm64e,arm64e.x1', need 'arm64, arm64'))
+2026-12-06 06:44:21.706147-0700 ComposerToolbarUITests-Runner[51220:672891] [plugin] Cannot find function pointer IOHIDLibFactory for factory <CFUUID 0x1066a99e0> 13AA9C44-6F1B-11D4-907C-0005028F18D5 in CFBundle/CFPlugIn 0x1064d5dc0 </System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin> (bundle, not loaded)
+2026-12-06 06:44:21.706179-0700 ComposerToolbarUITests-Runner[51220:672891] [default] failed to create instance for plugin for <CFUUID 0x1066a8740> 7DDEECA8-A7B4-11DA-8A0E-0014519758EF
+2026-12-06 06:44:21.706217-0700 ComposerToolbarUITests-Runner[51220:672891] [default] IOCreatePlugInInterfaceForService:0xe00002be for serviceID:0x100000de1
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-12-06 06:44:24.902.
+Test Suite 'ComposerToolbarUITests.xctest' started at 2026-12-06 06:44:24.902.
+Test Suite 'ComposerToolbarTests' started at 2026-12-06 06:44:24.903.
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testBubbleContextMenu]' started.
+    t =     0.00s Start Test at 2026-12-06 06:44:24.906
+    t =     0.02s Set Up
+    t =     0.03s Open local.recovery.ComposerToolbar
+    t =     0.03s     Launch local.recovery.ComposerToolbar
+2026-12-06 06:44:24.983 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 06:44:24.983 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: no debugger version
+objc[51220]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.Qzgy2c/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10a0c8310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.Qzgy2c/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10a0fc398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     0.52s         Setting up automation session
+    t =     1.90s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.19s Waiting 5.0s for "transcriptMessage" Cell to exist
+    t =     4.26s     Checking `Expect predicate `existsNoRetry == 1` for object "transcriptMessage" Cell`
+    t =     4.26s         Checking existence of `"transcriptMessage" Cell`
+    t =     4.29s Press "transcriptMessage" Cell[0.80, 0.50] for 1.0 seconds
+    t =     4.29s     Wait for local.recovery.ComposerToolbar to idle
+    t =     4.29s     Find the "transcriptMessage" Cell
+    t =     4.29s     Check for interrupting elements affecting "transcriptMessage" Cell
+    t =     4.32s     Synthesize event
+    t =     4.32s         Find the "transcriptMessage" Cell
+    t =     4.33s         Find the "transcriptMessage" Cell
+    t =     4.33s         Find the "transcriptMessage" Cell
+    t =     5.56s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.57s Waiting 5.0s for "Copy" Button to exist
+    t =     6.64s     Checking `Expect predicate `existsNoRetry == 1` for object "Copy" Button`
+    t =     6.64s         Checking existence of `"Copy" Button`
+    t =     6.68s Checking existence of `"TapbackPickerBalloonView" Other`
+    t =     6.70s Find the "TapbackPickerBalloonView" Other
+    t =     6.72s Find the "TapbackPickerBalloonView" Other
+    t =     6.74s Find the "TapbackPickerBalloonView" Other
+    t =     6.76s Find the "TapbackPickerBalloonView" Other
+    t =     6.78s Find the "Copy" Button
+    t =     6.80s Find the "Copy" Button
+    t =     6.81s Checking existence of `"Translate" Button`
+    t =     6.83s Checking existence of `"Select" Button`
+    t =     6.84s Checking existence of `"More…" Button`
+    t =     6.86s Checking existence of `"heart" Button`
+    t =     6.87s Requesting snapshot of accessibility hierarchy for app with pid 51226
+    t =     6.96s Requesting snapshot of accessibility hierarchy for app with pid 51226
+    t =     6.98s Added attachment named 'bubble-context-menu-accessibility'
+    t =     6.98s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.08s Added attachment named 'bubble-context-menu-screenshot'
+    t =     7.09s Tap "Copy" Button
+    t =     7.09s     Wait for local.recovery.ComposerToolbar to idle
+    t =     7.09s     Find the "Copy" Button
+    t =     7.10s     Check for interrupting elements affecting "Copy" Button
+    t =     7.12s     Synthesize event
+    t =     7.40s     Wait for local.recovery.ComposerToolbar to idle
+    t =     7.43s Checking existence of `"Copy" Button`
+    t =     7.44s Checking existence of `"TapbackPickerBalloonView" Other`
+    t =     7.45s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testBubbleContextMenu]' passed (7.680 seconds).
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testComposer]' started.
+    t =     0.00s Start Test at 2026-12-06 06:44:32.587
+    t =     0.02s Set Up
+    t =     0.02s Open local.recovery.ComposerToolbar
+    t =     0.02s     Launch local.recovery.ComposerToolbar
+    t =     0.02s         Terminate local.recovery.ComposerToolbar:51226
+2026-12-06 06:44:33.690 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 06:44:33.690 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.32s         Setting up automation session
+    t =     2.43s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.72s Waiting 5.0s for "messageBodyField" Any to exist
+    t =     4.79s     Checking `Expect predicate `existsNoRetry == 1` for object "messageBodyField" Any`
+    t =     4.79s         Checking existence of `"messageBodyField" Any`
+    t =     4.84s Checking existence of `"add" Button`
+    t =     4.86s Checking existence of `"sendButton" Button`
+    t =     4.87s Find the "add" Button
+    t =     4.88s Find the "messageBodyField" Any
+    t =     4.90s Requesting snapshot of accessibility hierarchy for app with pid 51232
+    t =     4.97s Requesting snapshot of accessibility hierarchy for app with pid 51232
+    t =     4.99s Added attachment named 'empty-accessibility'
+    t =     4.99s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     5.08s Added attachment named 'empty-screenshot'
+    t =     5.08s Tap "messageBodyField" TextField[0.50, 0.50]
+    t =     5.08s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.08s     Find the "messageBodyField" TextField
+    t =     5.09s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     5.11s     Synthesize event
+    t =     5.11s         Find the "messageBodyField" TextField
+    t =     5.13s         Find the "messageBodyField" TextField
+    t =     5.14s         Find the "messageBodyField" TextField
+    t =     5.44s     Wait for local.recovery.ComposerToolbar to idle
+    t =     6.57s Checking existence of `Keyboard (First Match)`
+    t =     6.59s Find the Keyboard (First Match)
+    t =     6.60s Find the "messageBodyField" TextField
+    t =     6.64s Find the Keyboard at {{0.0, 590.0}, {402.0, 226.0}}
+    t =     6.65s Find the "add" Button
+    t =     6.69s Find the "messageBodyField" TextField
+    t =     6.73s Find the "messageBodyField" TextField
+    t =     6.76s Find the "messageBodyField" TextField
+    t =     6.79s Type 'hello from referen...' into "messageBodyField" TextField
+    t =     6.79s     Wait for local.recovery.ComposerToolbar to idle
+    t =     6.80s     Find the "messageBodyField" TextField
+    t =     6.83s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     6.87s     Synthesize event
+    t =     7.41s     Wait for local.recovery.ComposerToolbar to idle
+    t =     7.42s Checking existence of `"messageBodyField" TextField`
+    t =     7.47s Waiting 5.0s for "sendButton" Button to exist
+    t =     8.54s     Checking `Expect predicate `existsNoRetry == 1` for object "sendButton" Button`
+    t =     8.54s         Checking existence of `"sendButton" Button`
+    t =     8.59s Find the "sendButton" Button
+    t =     8.64s Find the "messageBodyField" TextField
+    t =     8.67s Find the "messageBodyField" TextField
+    t =     8.70s Requesting snapshot of accessibility hierarchy for app with pid 51232
+    t =     8.92s Requesting snapshot of accessibility hierarchy for app with pid 51232
+    t =     8.97s Added attachment named 'typed-accessibility'
+    t =     8.97s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     9.08s Added attachment named 'typed-screenshot'
+    t =     9.08s Tap "sendButton" Button
+    t =     9.08s     Wait for local.recovery.ComposerToolbar to idle
+    t =     9.09s     Find the "sendButton" Button
+    t =     9.12s     Check for interrupting elements affecting "sendButton" Button
+    t =     9.16s     Synthesize event
+    t =     9.45s     Wait for local.recovery.ComposerToolbar to idle
+    t =    10.19s Checking existence of `"sendButton" Button`
+    t =    10.24s Find the "messageBodyField" TextField
+    t =    10.27s Find the "messageBodyField" TextField
+    t =    10.30s Waiting 5.0s for "transcriptMessage" Cell to exist
+    t =    11.38s     Checking `Expect predicate `existsNoRetry == 1` for object "transcriptMessage" Cell`
+    t =    11.38s         Checking existence of `"transcriptMessage" Cell`
+    t =    11.39s Tap "add" Button
+    t =    11.39s     Wait for local.recovery.ComposerToolbar to idle
+    t =    11.40s     Find the "add" Button
+    t =    11.44s     Check for interrupting elements affecting "add" Button
+    t =    11.47s     Synthesize event
+    t =    11.76s     Wait for local.recovery.ComposerToolbar to idle
+    t =    12.66s Waiting 5.0s for Cell (First Match) to exist
+    t =    13.73s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (First Match)`
+    t =    13.73s         Checking existence of `Cell (First Match)`
+    t =    13.76s Checking existence of `Keyboard at {{0.0, 590.0}, {402.0, 226.0}}`
+    t =    13.77s Find the Cell (First Match)
+    t =    13.80s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =    13.82s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =    13.85s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =    13.87s Requesting snapshot of accessibility hierarchy for app with pid 51232
+    t =    14.13s Requesting snapshot of accessibility hierarchy for app with pid 51232
+    t =    14.19s Added attachment named 'menu-accessibility'
+    t =    14.19s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    14.31s Added attachment named 'menu-screenshot'
+    t =    14.31s Tap Target Application 'local.recovery.ComposerToolbar'[0.90, 0.20]
+    t =    14.31s     Wait for local.recovery.ComposerToolbar to idle
+    t =    14.31s     Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    14.34s     Check for interrupting elements affecting "ComposerToolbar" Application
+    t =    14.38s     Synthesize event
+    t =    14.38s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    14.41s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    14.44s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    14.75s     Wait for local.recovery.ComposerToolbar to idle
+    t =    15.80s Checking existence of `Cell at {{28.0, 302.0}, {320.0, 66.0}}`
+    t =    15.83s Tap "add" Button
+    t =    15.83s     Wait for local.recovery.ComposerToolbar to idle
+    t =    15.83s     Find the "add" Button
+    t =    15.87s     Check for interrupting elements affecting "add" Button
+    t =    15.90s     Synthesize event
+    t =    16.18s     Wait for local.recovery.ComposerToolbar to idle
+    t =    16.96s Waiting 5.0s for Cell at {{28.0, 302.0}, {320.0, 66.0}} to exist
+    t =    18.03s     Checking `Expect predicate `existsNoRetry == 1` for object Cell at {{28.0, 302.0}, {320.0, 66.0}}`
+    t =    18.03s         Checking existence of `Cell at {{28.0, 302.0}, {320.0, 66.0}}`
+    t =    18.06s Tap Cell at {{28.0, 302.0}, {320.0, 66.0}}
+    t =    18.06s     Wait for local.recovery.ComposerToolbar to idle
+    t =    18.06s     Find the Cell at {{28.0, 302.0}, {320.0, 66.0}}
+    t =    18.09s     Check for interrupting elements affecting "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =    18.13s     Synthesize event
+    t =    18.42s     Wait for local.recovery.ComposerToolbar to idle
+    t =    19.44s Waiting 5.0s for "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell to not exist
+    t =    20.52s     Checking `Expect predicate `existsNoRetry == 0` for object "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell`
+    t =    20.52s         Checking existence of `"com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell`
+    t =    20.56s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testComposer]' passed (20.800 seconds).
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testComposerFitsMultilineDraft]' started.
+    t =     0.00s Start Test at 2026-12-06 06:44:53.388
+    t =     0.02s Set Up
+    t =     0.02s Open local.recovery.ComposerToolbar
+    t =     0.02s     Launch local.recovery.ComposerToolbar
+    t =     0.02s         Terminate local.recovery.ComposerToolbar:51232
+2026-12-06 06:44:54.515 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 06:44:54.515 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.34s         Setting up automation session
+    t =     2.44s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.69s Waiting 5.0s for "messageBodyField" Any to exist
+    t =     4.76s     Checking `Expect predicate `existsNoRetry == 1` for object "messageBodyField" Any`
+    t =     4.76s         Checking existence of `"messageBodyField" Any`
+    t =     4.80s Tap "messageBodyField" Any
+    t =     4.80s     Wait for local.recovery.ComposerToolbar to idle
+    t =     4.81s     Find the "messageBodyField" Any
+    t =     4.82s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     4.84s     Synthesize event
+    t =     5.13s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.97s Type 'first line' into "messageBodyField" TextField
+    t =     5.97s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.98s     Find the "messageBodyField" TextField
+    t =     6.02s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     6.06s     Synthesize event
+    t =     6.43s     Wait for local.recovery.ComposerToolbar to idle
+    t =     6.43s Checking existence of `"sendButton" Button`
+    t =     6.48s Find the "messageBodyField" TextField
+    t =     6.52s Find the "add" Button
+    t =     6.56s Find the "sendButton" Button
+    t =     6.59s Type '
+second line
+third...' into "messageBodyField" TextField
+    t =     6.59s     Wait for local.recovery.ComposerToolbar to idle
+    t =     6.60s     Find the "messageBodyField" TextField
+    t =     6.63s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     6.66s     Synthesize event
+    t =     7.25s     Wait for local.recovery.ComposerToolbar to idle
+    t =     7.26s Find the "messageBodyField" TextField
+    t =     7.30s Find the "messageBodyField" TextField
+    t =     7.33s Find the "messageBodyField" TextField
+    t =     7.37s Find the "add" Button
+    t =     7.41s Find the "sendButton" Button
+    t =     7.44s Requesting snapshot of accessibility hierarchy for app with pid 51244
+    t =     7.69s Requesting snapshot of accessibility hierarchy for app with pid 51244
+    t =     7.75s Added attachment named 'multiline-accessibility'
+    t =     7.75s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.86s Added attachment named 'multiline-screenshot'
+    t =     7.87s Tap "sendButton" Button
+    t =     7.87s     Wait for local.recovery.ComposerToolbar to idle
+    t =     7.87s     Find the "sendButton" Button
+    t =     7.91s     Check for interrupting elements affecting "sendButton" Button
+    t =     7.94s     Synthesize event
+    t =     8.23s     Wait for local.recovery.ComposerToolbar to idle
+    t =     8.96s Waiting 5.0s for "sendButton" Button to not exist
+    t =    10.02s     Checking `Expect predicate `existsNoRetry == 0` for object "sendButton" Button`
+    t =    10.02s         Checking existence of `"sendButton" Button`
+    t =    10.07s Find the "messageBodyField" TextField
+    t =    10.10s Find the "messageBodyField" TextField
+    t =    10.13s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testComposerFitsMultilineDraft]' passed (10.369 seconds).
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testInsetMotionFixtureWindow]' started.
+    t =     0.00s Start Test at 2026-12-06 06:45:03.757
+    t =     0.03s Set Up
+    t =     0.03s Open local.recovery.ComposerToolbar
+    t =     0.03s     Launch local.recovery.ComposerToolbar
+    t =     0.03s         Terminate local.recovery.ComposerToolbar:51244
+2026-12-06 06:45:04.882 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 06:45:04.882 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.33s         Setting up automation session
+    t =     2.43s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.64s Waiting 5.0s for "messageBodyField" Any to exist
+    t =     4.66s     Checking `Expect predicate `existsNoRetry == 1` for object "messageBodyField" Any`
+    t =     4.66s         Checking existence of `"messageBodyField" Any`
+    t =     4.70s Tap "messageBodyField" Any
+    t =     4.70s     Wait for local.recovery.ComposerToolbar to idle
+    t =     4.71s     Find the "messageBodyField" Any
+    t =     4.72s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     4.74s     Synthesize event
+    t =     5.03s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.84s Waiting 5.0s for Keyboard (First Match) to exist
+    t =     6.89s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+    t =     6.89s         Checking existence of `Keyboard (First Match)`
+    t =    12.91s Type 'fixture motion' into "messageBodyField" TextField
+    t =    12.91s     Wait for local.recovery.ComposerToolbar to idle
+    t =    12.91s     Find the "messageBodyField" TextField
+    t =    12.95s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =    12.98s     Synthesize event
+    t =    13.42s     Wait for local.recovery.ComposerToolbar to idle
+    t =    13.42s Waiting 3.0s for "sendButton" Button to exist
+    t =    14.48s     Checking `Expect predicate `existsNoRetry == 1` for object "sendButton" Button`
+    t =    14.48s         Checking existence of `"sendButton" Button`
+    t =    14.52s Tap "sendButton" Button
+    t =    14.52s     Wait for local.recovery.ComposerToolbar to idle
+    t =    14.52s     Find the "sendButton" Button
+    t =    14.54s     Check for interrupting elements affecting "sendButton" Button
+    t =    14.56s     Synthesize event
+    t =    14.85s     Wait for local.recovery.ComposerToolbar to idle
+    t =    18.61s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testInsetMotionFixtureWindow]' passed (18.833 seconds).
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testInsetMotionWindow]' started.
+    t =     0.00s Start Test at 2026-12-06 06:45:22.590
+    t =     0.03s Set Up
+    t =     0.03s Open local.recovery.ComposerToolbar
+    t =     0.03s     Launch local.recovery.ComposerToolbar
+    t =     0.03s         Terminate local.recovery.ComposerToolbar:51252
+2026-12-06 06:45:23.698 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 06:45:23.698 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.32s         Setting up automation session
+    t =     2.40s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.66s Waiting 5.0s for "messageBodyField" Any to exist
+    t =     4.74s     Checking `Expect predicate `existsNoRetry == 1` for object "messageBodyField" Any`
+    t =     4.74s         Checking existence of `"messageBodyField" Any`
+    t =     4.79s Tap "messageBodyField" Any
+    t =     4.79s     Wait for local.recovery.ComposerToolbar to idle
+    t =     4.79s     Find the "messageBodyField" Any
+    t =     4.81s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     4.83s     Synthesize event
+    t =     5.12s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.95s Waiting 5.0s for Keyboard (First Match) to exist
+    t =     7.01s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+    t =     7.02s         Checking existence of `Keyboard (First Match)`
+    t =    17.04s Type 'motion probe' into "messageBodyField" TextField
+    t =    17.04s     Wait for local.recovery.ComposerToolbar to idle
+    t =    17.04s     Find the "messageBodyField" TextField
+    t =    17.08s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =    17.12s     Synthesize event
+    t =    17.53s     Wait for local.recovery.ComposerToolbar to idle
+    t =    17.53s Waiting 3.0s for "sendButton" Button to exist
+    t =    18.59s     Checking `Expect predicate `existsNoRetry == 1` for object "sendButton" Button`
+    t =    18.59s         Checking existence of `"sendButton" Button`
+    t =    18.64s Tap "sendButton" Button
+    t =    18.64s     Wait for local.recovery.ComposerToolbar to idle
+    t =    18.64s     Find the "sendButton" Button
+    t =    18.68s     Check for interrupting elements affecting "sendButton" Button
+    t =    18.71s     Synthesize event
+    t =    19.03s     Wait for local.recovery.ComposerToolbar to idle
+    t =    25.74s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testInsetMotionWindow]' passed (25.987 seconds).
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testSendMenuPlacementKeyboardClosed]' started.
+    t =     0.00s Start Test at 2026-12-06 06:45:48.578
+    t =     0.02s Set Up
+    t =     0.03s Open local.recovery.ComposerToolbar
+    t =     0.03s     Launch local.recovery.ComposerToolbar
+    t =     0.03s         Terminate local.recovery.ComposerToolbar:51266
+2026-12-06 06:45:49.664 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 06:45:49.664 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.30s         Setting up automation session
+    t =     2.41s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.70s Waiting 5.0s for "add" Button to exist
+    t =     4.75s     Checking `Expect predicate `existsNoRetry == 1` for object "add" Button`
+    t =     4.75s         Checking existence of `"add" Button`
+    t =     4.81s Tap "add" Button
+    t =     4.81s     Wait for local.recovery.ComposerToolbar to idle
+    t =     4.81s     Find the "add" Button
+    t =     4.83s     Check for interrupting elements affecting "add" Button
+    t =     4.84s     Synthesize event
+    t =     5.13s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.95s Waiting 5.0s for Cell (First Match) to exist
+    t =     7.01s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (First Match)`
+    t =     7.01s         Checking existence of `Cell (First Match)`
+    t =     7.04s Checking existence of `Keyboard (First Match)`
+    t =     7.05s Find the Cell (First Match)
+    t =     7.07s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =     7.09s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =     7.10s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =     7.11s Requesting snapshot of accessibility hierarchy for app with pid 51353
+    t =     7.25s Requesting snapshot of accessibility hierarchy for app with pid 51353
+    t =     7.27s Added attachment named 'menu-closed-accessibility'
+    t =     7.27s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.37s Added attachment named 'menu-closed-screenshot'
+    t =     7.37s Tap Target Application 'local.recovery.ComposerToolbar'[0.90, 0.20]
+    t =     7.37s     Wait for local.recovery.ComposerToolbar to idle
+    t =     7.37s     Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.39s     Check for interrupting elements affecting "ComposerToolbar" Application
+    t =     7.40s     Synthesize event
+    t =     7.41s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.42s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.43s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.73s     Wait for local.recovery.ComposerToolbar to idle
+    t =     8.78s Checking existence of `Cell at {{28.0, 410.3}, {320.0, 66.0}}`
+    t =     8.79s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testSendMenuPlacementKeyboardClosed]' passed (9.026 seconds).
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testSendMenuPlacementKeyboardOpen]' started.
+    t =     0.00s Start Test at 2026-12-06 06:45:57.604
+    t =     0.02s Set Up
+    t =     0.02s Open local.recovery.ComposerToolbar
+    t =     0.03s     Launch local.recovery.ComposerToolbar
+    t =     0.03s         Terminate local.recovery.ComposerToolbar:51353
+2026-12-06 06:45:58.706 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 06:45:58.706 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.32s         Setting up automation session
+    t =     2.42s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.67s Waiting 5.0s for "messageBodyField" Any to exist
+    t =     4.72s     Checking `Expect predicate `existsNoRetry == 1` for object "messageBodyField" Any`
+    t =     4.73s         Checking existence of `"messageBodyField" Any`
+    t =     4.76s Tap "messageBodyField" Any
+    t =     4.76s     Wait for local.recovery.ComposerToolbar to idle
+    t =     4.76s     Find the "messageBodyField" Any
+    t =     4.77s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     4.79s     Synthesize event
+    t =     5.09s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.96s Waiting 5.0s for Keyboard (First Match) to exist
+    t =     7.02s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+    t =     7.03s         Checking existence of `Keyboard (First Match)`
+    t =     7.04s Find the "add" Button
+    t =     7.10s Tap "add" Button
+    t =     7.10s     Wait for local.recovery.ComposerToolbar to idle
+    t =     7.10s     Find the "add" Button
+    t =     7.13s     Check for interrupting elements affecting "add" Button
+    t =     7.16s     Synthesize event
+    t =     7.45s     Wait for local.recovery.ComposerToolbar to idle
+    t =     8.26s Waiting 5.0s for Cell (First Match) to exist
+    t =     9.28s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (First Match)`
+    t =     9.28s         Checking existence of `Cell (First Match)`
+    t =     9.32s Checking existence of `Keyboard (First Match)`
+    t =     9.32s Find the Cell (First Match)
+    t =     9.35s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =     9.38s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =     9.41s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =     9.43s Requesting snapshot of accessibility hierarchy for app with pid 51360
+    t =     9.71s Requesting snapshot of accessibility hierarchy for app with pid 51360
+    t =     9.77s Added attachment named 'menu-open-accessibility'
+    t =     9.77s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     9.89s Added attachment named 'menu-open-screenshot'
+    t =     9.89s Tap Target Application 'local.recovery.ComposerToolbar'[0.90, 0.20]
+    t =     9.89s     Wait for local.recovery.ComposerToolbar to idle
+    t =     9.89s     Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     9.92s     Check for interrupting elements affecting "ComposerToolbar" Application
+    t =     9.95s     Synthesize event
+    t =     9.95s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     9.97s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    10.00s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    10.31s     Wait for local.recovery.ComposerToolbar to idle
+    t =    11.37s Checking existence of `Cell at {{28.0, 302.0}, {320.0, 66.0}}`
+    t =    11.40s Checking existence of `Keyboard (First Match)`
+    t =    11.40s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testSendMenuPlacementKeyboardOpen]' passed (11.644 seconds).
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testTapbackHeartFixture]' started.
+    t =     0.00s Start Test at 2026-12-06 06:46:09.249
+    t =     0.02s Set Up
+    t =     0.02s Open local.recovery.ComposerToolbar
+    t =     0.02s     Launch local.recovery.ComposerToolbar
+    t =     0.02s         Terminate local.recovery.ComposerToolbar:51360
+2026-12-06 06:46:10.356 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 06:46:10.356 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.32s         Setting up automation session
+    t =     2.41s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.63s Waiting 5.0s for "transcriptMessage" Cell to exist
+    t =     4.69s     Checking `Expect predicate `existsNoRetry == 1` for object "transcriptMessage" Cell`
+    t =     4.69s         Checking existence of `"transcriptMessage" Cell`
+    t =     4.70s Press "transcriptMessage" Cell[0.80, 0.50] for 1.0 seconds
+    t =     4.70s     Wait for local.recovery.ComposerToolbar to idle
+    t =     4.70s     Find the "transcriptMessage" Cell
+    t =     4.70s     Check for interrupting elements affecting "transcriptMessage" Cell
+    t =     4.73s     Synthesize event
+    t =     4.73s         Find the "transcriptMessage" Cell
+    t =     4.73s         Find the "transcriptMessage" Cell
+    t =     4.85s         Find the "transcriptMessage" Cell
+    t =     6.08s     Wait for local.recovery.ComposerToolbar to idle
+    t =     6.08s Waiting 5.0s for "heart" Button to exist
+    t =     7.16s     Checking `Expect predicate `existsNoRetry == 1` for object "heart" Button`
+    t =     7.16s         Checking existence of `"heart" Button`
+    t =     7.19s Tap "heart" Button
+    t =     7.19s     Wait for local.recovery.ComposerToolbar to idle
+    t =     7.20s     Find the "heart" Button
+    t =     7.21s     Check for interrupting elements affecting "heart" Button
+    t =     7.23s     Synthesize event
+    t =     7.52s     Wait for local.recovery.ComposerToolbar to idle
+    t =     7.52s Waiting 5.0s for "transcriptMessage" Cell to exist
+    t =     8.58s     Checking `Expect predicate `existsNoRetry == 1` for object "transcriptMessage" Cell`
+    t =     8.58s         Checking existence of `"transcriptMessage" Cell`
+    t =     8.59s Find the "transcriptMessage" Cell
+    t =     8.60s Waiting 3.0s for "Sticker" Other to exist
+    t =     9.66s     Checking `Expect predicate `existsNoRetry == 1` for object "Sticker" Other`
+    t =     9.66s         Checking existence of `"Sticker" Other`
+    t =     9.71s Find the "Sticker" Other
+    t =     9.73s Find the "Sticker" Other
+    t =     9.75s Find the "Sticker" Other
+    t =     9.77s Find the "Sticker" Other
+    t =     9.78s Requesting snapshot of accessibility hierarchy for app with pid 51370
+    t =     9.85s Requesting snapshot of accessibility hierarchy for app with pid 51370
+    t =     9.86s Added attachment named 'tapback-heart-accessibility'
+    t =     9.86s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     9.95s Added attachment named 'tapback-heart-screenshot'
+    t =     9.95s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testTapbackHeartFixture]' passed (10.169 seconds).
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testTranscriptDragDismissesKeyboard]' started.
+    t =     0.00s Start Test at 2026-12-06 06:46:19.419
+    t =     0.02s Set Up
+    t =     0.02s Open local.recovery.ComposerToolbar
+    t =     0.03s     Launch local.recovery.ComposerToolbar
+    t =     0.03s         Terminate local.recovery.ComposerToolbar:51370
+2026-12-06 06:46:20.531 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 06:46:20.531 xcodebuild[51203:672541] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.32s         Setting up automation session
+    t =     2.44s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.71s Waiting 5.0s for "messageBodyField" Any to exist
+    t =     4.76s     Checking `Expect predicate `existsNoRetry == 1` for object "messageBodyField" Any`
+    t =     4.76s         Checking existence of `"messageBodyField" Any`
+    t =     4.80s Tap "messageBodyField" Any
+    t =     4.80s     Wait for local.recovery.ComposerToolbar to idle
+    t =     4.81s     Find the "messageBodyField" Any
+    t =     4.82s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     4.84s     Synthesize event
+    t =     5.13s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.98s Waiting 5.0s for Keyboard (First Match) to exist
+    t =     7.01s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+    t =     7.01s         Checking existence of `Keyboard (First Match)`
+    t =     7.03s Press Target Application 'local.recovery.ComposerToolbar'[0.50, 0.42] for 0.1 seconds, then drag to Target Application 'local.recovery.ComposerToolbar'[0.50, 0.98] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =     7.03s     Wait for local.recovery.ComposerToolbar to idle
+    t =     7.03s     Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.06s     Check for interrupting elements affecting "ComposerToolbar" Application
+    t =     7.09s     Synthesize event
+    t =     7.09s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.11s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.14s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.16s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.18s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     8.47s     Wait for local.recovery.ComposerToolbar to idle
+    t =    10.05s Waiting 5.0s for Keyboard (First Match) to not exist
+    t =    11.12s     Checking `Expect predicate `existsNoRetry == 0` for object Keyboard (First Match)`
+    t =    11.12s         Checking existence of `Keyboard (First Match)`
+    t =    11.16s Find the "messageBodyField" TextField
+    t =    11.18s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testTranscriptDragDismissesKeyboard]' passed (11.438 seconds).
+Test Suite 'ComposerToolbarTests' passed at 2026-12-06 06:46:30.857.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 125.946 (125.954) seconds
+Test Suite 'ComposerToolbarUITests.xctest' passed at 2026-12-06 06:46:30.860.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 125.946 (125.957) seconds
+Test Suite 'All tests' passed at 2026-12-06 06:46:30.861.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 125.946 (125.959) seconds
+2026-12-06 06:46:31.192 xcodebuild[51203:672541] [MT] IDETestOperationsObserverDebug: 130.362 elapsed -- Testing started completed.
+2026-12-06 06:46:31.192 xcodebuild[51203:672541] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-06 06:46:31.192 xcodebuild[51203:672541] [MT] IDETestOperationsObserverDebug: 130.362 sec, +130.362 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/sloplang-composer/FullFinalHeart.xcresult
+
+** TEST SUCCEEDED **
+

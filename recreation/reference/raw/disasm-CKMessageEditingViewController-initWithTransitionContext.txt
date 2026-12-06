@@ -1,0 +1,310 @@
+
+-[CKMessageEditingViewController initWithTransitionContext:conversation:]
+0x1d0b2ee64:  ff 43 01 d1   sub	sp, sp, #0x50
+0x1d0b2ee68:  f8 5f 01 a9   stp	x24, x23, [sp, #0x10]
+0x1d0b2ee6c:  f6 57 02 a9   stp	x22, x21, [sp, #0x20]
+0x1d0b2ee70:  f4 4f 03 a9   stp	x20, x19, [sp, #0x30]
+0x1d0b2ee74:  fd 7b 04 a9   stp	fp, lr, [sp, #0x40]
+0x1d0b2ee78:  fd 03 01 91   add	fp, sp, #0x40
+0x1d0b2ee7c:  f6 03 03 aa   mov	x22, x3
+0x1d0b2ee80:  f7 03 02 aa   mov	x23, x2
+0x1d0b2ee84:  f5 03 00 aa   mov	x21, x0
+0x1d0b2ee88:  24 74 29 94   bl	j__objc_retain_x23
+0x1d0b2ee8c:  f3 03 00 aa   mov	x19, x0
+0x1d0b2ee90:  1f 74 29 94   bl	j__objc_retain_x22
+0x1d0b2ee94:  f4 03 00 aa   mov	x20, x0
+0x1d0b2ee98:  a8 7c 29 d0   adrp	x8, 0x223ac4000
+0x1d0b2ee9c:  08 f9 44 f9   ldr	x8, [x8, #0x9f0] ; _ptr.CKMessageEditingViewController
+0x1d0b2eea0:  f5 23 00 a9   stp	x21, x8, [sp]
+0x1d0b2eea4:  a8 a6 33 b0   adrp	x8, 0x238003000
+0x1d0b2eea8:  01 49 3a 91   add	x1, x8, #0xe92 ; init
+0x1d0b2eeac:  e0 03 00 91   mov	x0, sp
+0x1d0b2eeb0:  ae 73 29 94   bl	j__objc_msgSendSuper2
+0x1d0b2eeb4:  f5 03 00 aa   mov	x21, x0
+0x1d0b2eeb8:  e0 05 00 b4   cbz	x0, loc_1d0b2ef74 ; ⤵ 0xbc
+0x1d0b2eebc:  28 fa 2e d0   adrp	x8, 0x22ea74000
+0x1d0b2eec0:  08 fd 81 b9   ldrsw	x8, [x8, #0x1fc] ; _OBJC_IVAR_$_CKMessageEditingViewController._isInitialLoad
+0x1d0b2eec4:  29 00 80 52   mov	w9, #0x1
+0x1d0b2eec8:  a9 6a 28 38   strb	w9, [x21, x8]
+0x1d0b2eecc:  28 fa 2e d0   adrp	x8, 0x22ea74000
+0x1d0b2eed0:  08 01 82 b9   ldrsw	x8, [x8, #0x200] ; _OBJC_IVAR_$_CKMessageEditingViewController._transitionContext
+0x1d0b2eed4:  a0 02 08 8b   add	x0, x21, x8
+0x1d0b2eed8:  e1 03 17 aa   mov	x1, x23
+0x1d0b2eedc:  3f 74 29 94   bl	j__objc_storeStrong
+0x1d0b2eee0:  28 fa 2e d0   adrp	x8, 0x22ea74000
+0x1d0b2eee4:  08 05 82 b9   ldrsw	x8, [x8, #0x204] ; _OBJC_IVAR_$_CKMessageEditingViewController._editedMessageAchorPosition
+0x1d0b2eee8:  a8 02 08 8b   add	x8, x21, x8
+0x1d0b2eeec:  69 70 28 b0   adrp	x9, 0x22193b000
+0x1d0b2eef0:  29 d5 47 f9   ldr	x9, [x9, #0xfa8] ; _ptr._CGRectZero
+0x1d0b2eef4:  20 05 40 ad   ldp	q0, q1, [x9]
+0x1d0b2eef8:  00 05 00 ad   stp	q0, q1, [x8]
+0x1d0b2eefc:  28 fa 2e d0   adrp	x8, 0x22ea74000
+0x1d0b2ef00:  08 09 82 b9   ldrsw	x8, [x8, #0x208] ; _OBJC_IVAR_$_CKMessageEditingViewController._conversation
+0x1d0b2ef04:  a0 02 08 8b   add	x0, x21, x8
+0x1d0b2ef08:  e1 03 16 aa   mov	x1, x22
+0x1d0b2ef0c:  33 74 29 94   bl	j__objc_storeStrong
+0x1d0b2ef10:  f7 7c 29 b0   adrp	x23, 0x223acb000
+0x1d0b2ef14:  e0 52 44 f9   ldr	x0, [x23, #0x8a0] ; _ptr._TtC7ChatKit23CKTextEffectCoordinator
+0x1d0b2ef18:  b2 07 28 94   bl	_objc_msgSend$messageEditingTextEffectCoordinationDisabled
+0x1d0b2ef1c:  c0 02 00 37   tbnz	w0, #0, loc_1d0b2ef74 ; ⤵ 0x58
+0x1d0b2ef20:  28 fb 2e f0   adrp	x8, 0x22ea95000
+0x1d0b2ef24:  00 61 3d 91   add	x0, x8, #0xf58 ; CKTextEffectCoordinatorConfiguration
+0x1d0b2ef28:  4b 73 29 94   bl	j__objc_alloc
+0x1d0b2ef2c:  82 75 29 90   adrp	x2, 0x2239de000
+0x1d0b2ef30:  42 c0 06 91   add	x2, x2, #0x1b0 ; _ptr.__NSCFConstantString
+0x1d0b2ef34:  00 90 61 1e   fmov	d0, #3.50000000
+0x1d0b2ef38:  6a c1 27 94   bl	_objc_msgSend$initWithLogIdentifier:timeAfterLastAnimationInSeconds:
+0x1d0b2ef3c:  f6 03 00 aa   mov	x22, x0
+0x1d0b2ef40:  e0 52 44 f9   ldr	x0, [x23, #0x8a0]
+0x1d0b2ef44:  44 73 29 94   bl	j__objc_alloc
+0x1d0b2ef48:  e2 03 16 aa   mov	x2, x22
+0x1d0b2ef4c:  c5 b9 27 94   bl	_objc_msgSend$initWithConfiguration:
+0x1d0b2ef50:  28 fa 2e d0   adrp	x8, 0x22ea74000
+0x1d0b2ef54:  17 0d 82 b9   ldrsw	x23, [x8, #0x20c] ; _OBJC_IVAR_$_CKMessageEditingViewController._textEffectsCoordinator
+0x1d0b2ef58:  a8 6a 77 f8   ldr	x8, [x21, x23]
+0x1d0b2ef5c:  a0 6a 37 f8   str	x0, [x21, x23]
+0x1d0b2ef60:  c1 73 29 94   bl	j__objc_release_x8
+0x1d0b2ef64:  a0 6a 77 f8   ldr	x0, [x21, x23]
+0x1d0b2ef68:  e2 03 15 aa   mov	x2, x21
+0x1d0b2ef6c:  3d 8d 28 94   bl	_objc_msgSend$setDelegate:
+0x1d0b2ef70:  a5 73 29 94   bl	j__objc_release_x22
+0x1d0b2ef74:  ; loc_1d0b2ef74
+0x1d0b2ef74:  9e 73 29 94   bl	j__objc_release_x20
+0x1d0b2ef78:  97 73 29 94   bl	j__objc_release_x19
+0x1d0b2ef7c:  e0 03 15 aa   mov	x0, x21
+0x1d0b2ef80:  fd 7b 44 a9   ldp	fp, lr, [sp, #0x40]
+0x1d0b2ef84:  f4 4f 43 a9   ldp	x20, x19, [sp, #0x30]
+0x1d0b2ef88:  f6 57 42 a9   ldp	x22, x21, [sp, #0x20]
+0x1d0b2ef8c:  f8 5f 41 a9   ldp	x24, x23, [sp, #0x10]
+0x1d0b2ef90:  ff 43 01 91   add	sp, sp, #0x50
+0x1d0b2ef94:  c0 03 5f d6   ret
+
+-[CKMessageEditingViewController viewDidLoad]
+0x1d0b2ef98:  ff 43 02 d1   sub	sp, sp, #0x90
+0x1d0b2ef9c:  fc 6f 03 a9   stp	x28, x27, [sp, #0x30]
+0x1d0b2efa0:  fa 67 04 a9   stp	x26, x25, [sp, #0x40]
+0x1d0b2efa4:  f8 5f 05 a9   stp	x24, x23, [sp, #0x50]
+0x1d0b2efa8:  f6 57 06 a9   stp	x22, x21, [sp, #0x60]
+0x1d0b2efac:  f4 4f 07 a9   stp	x20, x19, [sp, #0x70]
+0x1d0b2efb0:  fd 7b 08 a9   stp	fp, lr, [sp, #0x80]
+0x1d0b2efb4:  fd 03 02 91   add	fp, sp, #0x80
+0x1d0b2efb8:  f3 03 00 aa   mov	x19, x0
+0x1d0b2efbc:  a8 7c 29 d0   adrp	x8, 0x223ac4000
+0x1d0b2efc0:  08 f9 44 f9   ldr	x8, [x8, #0x9f0] ; _ptr.CKMessageEditingViewController
+0x1d0b2efc4:  e0 23 02 a9   stp	x0, x8, [sp, #0x20]
+0x1d0b2efc8:  c8 b9 33 d0   adrp	x8, 0x238268000
+0x1d0b2efcc:  01 25 10 91   add	x1, x8, #0x409 ; viewDidLoad
+0x1d0b2efd0:  e0 83 00 91   add	x0, sp, #0x20
+0x1d0b2efd4:  65 73 29 94   bl	j__objc_msgSendSuper2
+0x1d0b2efd8:  e0 03 13 aa   mov	x0, x19
+0x1d0b2efdc:  91 45 29 94   bl	_objc_msgSend$view
+0x1d0b2efe0:  35 73 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2efe4:  f4 03 00 aa   mov	x20, x0
+0x1d0b2efe8:  02 00 80 d2   mov	x2, #0
+0x1d0b2efec:  ad 7a 28 94   bl	_objc_msgSend$setBackgroundColor:
+0x1d0b2eff0:  7f 73 29 94   bl	j__objc_release_x20
+0x1d0b2eff4:  48 7b 28 f0   adrp	x8, 0x221a99000
+0x1d0b2eff8:  00 d9 43 f9   ldr	x0, [x8, #0x7b0] ; _ptr.UIView
+0x1d0b2effc:  16 73 29 94   bl	j__objc_alloc
+0x1d0b2f000:  f4 03 00 aa   mov	x20, x0
+0x1d0b2f004:  e0 03 13 aa   mov	x0, x19
+0x1d0b2f008:  86 45 29 94   bl	_objc_msgSend$view
+0x1d0b2f00c:  2a 73 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f010:  f5 03 00 aa   mov	x21, x0
+0x1d0b2f014:  43 1f 27 94   bl	_objc_msgSend$bounds
+0x1d0b2f018:  e0 03 14 aa   mov	x0, x20
+0x1d0b2f01c:  f9 bd 27 94   bl	_objc_msgSend$initWithFrame:
+0x1d0b2f020:  f4 03 00 aa   mov	x20, x0
+0x1d0b2f024:  75 73 29 94   bl	j__objc_release_x21
+0x1d0b2f028:  e0 03 13 aa   mov	x0, x19
+0x1d0b2f02c:  7d 45 29 94   bl	_objc_msgSend$view
+0x1d0b2f030:  21 73 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f034:  f5 03 00 aa   mov	x21, x0
+0x1d0b2f038:  e2 03 14 aa   mov	x2, x20
+0x1d0b2f03c:  03 00 80 d2   mov	x3, #0
+0x1d0b2f040:  28 cd 27 94   bl	_objc_msgSend$insertSubview:atIndex:
+0x1d0b2f044:  6d 73 29 94   bl	j__objc_release_x21
+0x1d0b2f048:  e0 03 13 aa   mov	x0, x19
+0x1d0b2f04c:  e2 03 14 aa   mov	x2, x20
+0x1d0b2f050:  e4 df 28 94   bl	_objc_msgSend$setTranscriptOverlayView:
+0x1d0b2f054:  48 7b 28 d0   adrp	x8, 0x221a99000
+0x1d0b2f058:  00 b5 42 f9   ldr	x0, [x8, #0x568] ; _ptr.UITapGestureRecognizer
+0x1d0b2f05c:  fe 72 29 94   bl	j__objc_alloc
+0x1d0b2f060:  88 d3 33 b0   adrp	x8, 0x2385a0000
+0x1d0b2f064:  03 e5 18 91   add	x3, x8, #0x639 ; transcriptOverlayTapGestureRecognized:
+0x1d0b2f068:  e2 03 13 aa   mov	x2, x19
+0x1d0b2f06c:  2d c7 27 94   bl	_objc_msgSend$initWithTarget:action:
+0x1d0b2f070:  f5 03 00 aa   mov	x21, x0
+0x1d0b2f074:  e2 03 13 aa   mov	x2, x19
+0x1d0b2f078:  fa 8c 28 94   bl	_objc_msgSend$setDelegate:
+0x1d0b2f07c:  e0 03 14 aa   mov	x0, x20
+0x1d0b2f080:  e2 03 15 aa   mov	x2, x21
+0x1d0b2f084:  8f fb 26 94   bl	_objc_msgSend$addGestureRecognizer:
+0x1d0b2f088:  e0 03 13 aa   mov	x0, x19
+0x1d0b2f08c:  f5 0b 00 f9   str	x21, [sp, #0x10]
+0x1d0b2f090:  e2 03 15 aa   mov	x2, x21
+0x1d0b2f094:  b3 d9 28 94   bl	_objc_msgSend$setTapGestureRecognizer:
+0x1d0b2f098:  e0 03 13 aa   mov	x0, x19
+0x1d0b2f09c:  c1 58 27 94   bl	_objc_msgSend$conversation
+0x1d0b2f0a0:  05 73 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f0a4:  f7 03 00 aa   mov	x23, x0
+0x1d0b2f0a8:  fe 2d 27 94   bl	_objc_msgSend$chat
+0x1d0b2f0ac:  02 73 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f0b0:  f8 03 00 aa   mov	x24, x0
+0x1d0b2f0b4:  83 2f 29 94   bl	_objc_msgSend$translationLanguageCode
+0x1d0b2f0b8:  ff 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f0bc:  f6 03 00 aa   mov	x22, x0
+0x1d0b2f0c0:  57 73 29 94   bl	j__objc_release_x24
+0x1d0b2f0c4:  53 73 29 94   bl	j__objc_release_x23
+0x1d0b2f0c8:  e0 03 16 aa   mov	x0, x22
+0x1d0b2f0cc:  a5 f3 27 94   bl	_objc_msgSend$length
+0x1d0b2f0d0:  80 02 00 b4   cbz	x0, loc_1d0b2f120 ; ⤵ 0x50
+0x1d0b2f0d4:  e0 03 13 aa   mov	x0, x19
+0x1d0b2f0d8:  b2 58 27 94   bl	_objc_msgSend$conversation
+0x1d0b2f0dc:  f6 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f0e0:  f7 03 00 aa   mov	x23, x0
+0x1d0b2f0e4:  ef 2d 27 94   bl	_objc_msgSend$chat
+0x1d0b2f0e8:  f3 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f0ec:  f8 03 00 aa   mov	x24, x0
+0x1d0b2f0f0:  bc d3 27 94   bl	_objc_msgSend$isAutomaticTranslationEnabled
+0x1d0b2f0f4:  f9 03 00 aa   mov	x25, x0
+0x1d0b2f0f8:  49 73 29 94   bl	j__objc_release_x24
+0x1d0b2f0fc:  45 73 29 94   bl	j__objc_release_x23
+0x1d0b2f100:  19 01 00 34   cbz	w25, loc_1d0b2f120 ; ⤵ 0x20
+0x1d0b2f104:  48 70 28 90   adrp	x8, 0x221937000
+0x1d0b2f108:  00 ad 46 f9   ldr	x0, [x8, #0xd58] ; _ptr.NSLocale
+0x1d0b2f10c:  e2 03 16 aa   mov	x2, x22
+0x1d0b2f110:  2c f8 27 94   bl	_objc_msgSend$localeWithLocaleIdentifier:
+0x1d0b2f114:  e8 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f118:  f7 03 00 aa   mov	x23, x0
+0x1d0b2f11c:  02 00 00 14   b	loc_1d0b2f124 ; ⤵ 0x8
+0x1d0b2f120:  ; loc_1d0b2f120
+0x1d0b2f120:  17 00 80 d2   mov	x23, #0
+0x1d0b2f124:  ; loc_1d0b2f124
+0x1d0b2f124:  e0 03 13 aa   mov	x0, x19
+0x1d0b2f128:  9e 58 27 94   bl	_objc_msgSend$conversation
+0x1d0b2f12c:  e2 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f130:  f9 03 00 aa   mov	x25, x0
+0x1d0b2f134:  db 2d 27 94   bl	_objc_msgSend$chat
+0x1d0b2f138:  df 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f13c:  fa 03 00 aa   mov	x26, x0
+0x1d0b2f140:  98 42 29 94   bl	_objc_msgSend$userTranslationLanguageCode
+0x1d0b2f144:  dc 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f148:  f5 03 00 aa   mov	x21, x0
+0x1d0b2f14c:  3a 73 29 94   bl	j__objc_release_x26
+0x1d0b2f150:  36 73 29 94   bl	j__objc_release_x25
+0x1d0b2f154:  e0 03 15 aa   mov	x0, x21
+0x1d0b2f158:  82 f3 27 94   bl	_objc_msgSend$length
+0x1d0b2f15c:  f6 0f 00 f9   str	x22, [sp, #0x18]
+0x1d0b2f160:  f5 07 00 f9   str	x21, [sp, #0x8]
+0x1d0b2f164:  80 02 00 b4   cbz	x0, loc_1d0b2f1b4 ; ⤵ 0x50
+0x1d0b2f168:  e0 03 13 aa   mov	x0, x19
+0x1d0b2f16c:  8d 58 27 94   bl	_objc_msgSend$conversation
+0x1d0b2f170:  d1 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f174:  f9 03 00 aa   mov	x25, x0
+0x1d0b2f178:  ca 2d 27 94   bl	_objc_msgSend$chat
+0x1d0b2f17c:  ce 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f180:  fa 03 00 aa   mov	x26, x0
+0x1d0b2f184:  97 d3 27 94   bl	_objc_msgSend$isAutomaticTranslationEnabled
+0x1d0b2f188:  fb 03 00 aa   mov	x27, x0
+0x1d0b2f18c:  2a 73 29 94   bl	j__objc_release_x26
+0x1d0b2f190:  26 73 29 94   bl	j__objc_release_x25
+0x1d0b2f194:  1b 01 00 34   cbz	w27, loc_1d0b2f1b4 ; ⤵ 0x20
+0x1d0b2f198:  48 70 28 90   adrp	x8, 0x221937000
+0x1d0b2f19c:  00 ad 46 f9   ldr	x0, [x8, #0xd58] ; _ptr.NSLocale
+0x1d0b2f1a0:  e2 03 15 aa   mov	x2, x21
+0x1d0b2f1a4:  07 f8 27 94   bl	_objc_msgSend$localeWithLocaleIdentifier:
+0x1d0b2f1a8:  c3 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f1ac:  f9 03 00 aa   mov	x25, x0
+0x1d0b2f1b0:  02 00 00 14   b	loc_1d0b2f1b8 ; ⤵ 0x8
+0x1d0b2f1b4:  ; loc_1d0b2f1b4
+0x1d0b2f1b4:  19 00 80 d2   mov	x25, #0
+0x1d0b2f1b8:  ; loc_1d0b2f1b8
+0x1d0b2f1b8:  c8 7c 29 f0   adrp	x8, 0x223aca000
+0x1d0b2f1bc:  00 d1 46 f9   ldr	x0, [x8, #0xda0] ; _ptr.CKMessageEditingView
+0x1d0b2f1c0:  a5 72 29 94   bl	j__objc_alloc
+0x1d0b2f1c4:  e2 03 13 aa   mov	x2, x19
+0x1d0b2f1c8:  e3 03 17 aa   mov	x3, x23
+0x1d0b2f1cc:  e4 03 19 aa   mov	x4, x25
+0x1d0b2f1d0:  94 c1 27 94   bl	_objc_msgSend$initWithMessageEditingViewDelegate:translationLanguage:toTranslationLanguage:
+0x1d0b2f1d4:  fa 03 00 aa   mov	x26, x0
+0x1d0b2f1d8:  e2 03 13 aa   mov	x2, x19
+0x1d0b2f1dc:  21 b1 28 94   bl	_objc_msgSend$setMessageEditingViewDelegate:
+0x1d0b2f1e0:  e0 03 14 aa   mov	x0, x20
+0x1d0b2f1e4:  e2 03 1a aa   mov	x2, x26
+0x1d0b2f1e8:  de fc 26 94   bl	_objc_msgSend$addSubview:
+0x1d0b2f1ec:  e0 03 13 aa   mov	x0, x19
+0x1d0b2f1f0:  e2 03 1a aa   mov	x2, x26
+0x1d0b2f1f4:  0b b1 28 94   bl	_objc_msgSend$setMessageEditingView:
+0x1d0b2f1f8:  e0 03 13 aa   mov	x0, x19
+0x1d0b2f1fc:  69 58 27 94   bl	_objc_msgSend$conversation
+0x1d0b2f200:  ad 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f204:  fb 03 00 aa   mov	x27, x0
+0x1d0b2f208:  a6 2d 27 94   bl	_objc_msgSend$chat
+0x1d0b2f20c:  aa 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f210:  fc 03 00 aa   mov	x28, x0
+0x1d0b2f214:  02 02 a0 52   mov	w2, #0x100000
+0x1d0b2f218:  e2 0e 29 94   bl	_objc_msgSend$supportsCapabilities:
+0x1d0b2f21c:  f6 03 00 aa   mov	x22, x0
+0x1d0b2f220:  0b 73 29 94   bl	j__objc_release_x28
+0x1d0b2f224:  07 73 29 94   bl	j__objc_release_x27
+0x1d0b2f228:  e0 03 13 aa   mov	x0, x19
+0x1d0b2f22c:  f5 06 28 94   bl	_objc_msgSend$messageEditingView
+0x1d0b2f230:  a1 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f234:  fb 03 00 aa   mov	x27, x0
+0x1d0b2f238:  4a 06 28 94   bl	_objc_msgSend$messageEditingBalloonView
+0x1d0b2f23c:  9e 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f240:  fc 03 00 aa   mov	x28, x0
+0x1d0b2f244:  2f 06 28 94   bl	_objc_msgSend$messageEditingBalloonTextView
+0x1d0b2f248:  9b 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f24c:  f5 03 17 aa   mov	x21, x23
+0x1d0b2f250:  f7 03 00 aa   mov	x23, x0
+0x1d0b2f254:  e2 03 16 aa   mov	x2, x22
+0x1d0b2f258:  fa 94 28 94   bl	_objc_msgSend$setExpressiveTextEnabled:
+0x1d0b2f25c:  ed 72 29 94   bl	j__objc_release_x23
+0x1d0b2f260:  fb 72 29 94   bl	j__objc_release_x28
+0x1d0b2f264:  f7 72 29 94   bl	j__objc_release_x27
+0x1d0b2f268:  c8 7c 29 f0   adrp	x8, 0x223aca000
+0x1d0b2f26c:  00 a9 46 f9   ldr	x0, [x8, #0xd50] ; _ptr.CKMentionsController
+0x1d0b2f270:  79 72 29 94   bl	j__objc_alloc
+0x1d0b2f274:  f6 03 00 aa   mov	x22, x0
+0x1d0b2f278:  e0 03 13 aa   mov	x0, x19
+0x1d0b2f27c:  e1 06 28 94   bl	_objc_msgSend$messageEditingView
+0x1d0b2f280:  8d 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f284:  f7 03 00 aa   mov	x23, x0
+0x1d0b2f288:  36 06 28 94   bl	_objc_msgSend$messageEditingBalloonView
+0x1d0b2f28c:  8a 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f290:  fb 03 00 aa   mov	x27, x0
+0x1d0b2f294:  1b 06 28 94   bl	_objc_msgSend$messageEditingBalloonTextView
+0x1d0b2f298:  87 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f29c:  fc 03 00 aa   mov	x28, x0
+0x1d0b2f2a0:  e0 03 13 aa   mov	x0, x19
+0x1d0b2f2a4:  3f 58 27 94   bl	_objc_msgSend$conversation
+0x1d0b2f2a8:  83 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f2ac:  f8 03 00 aa   mov	x24, x0
+0x1d0b2f2b0:  e0 03 16 aa   mov	x0, x22
+0x1d0b2f2b4:  e2 03 1c aa   mov	x2, x28
+0x1d0b2f2b8:  e3 03 18 aa   mov	x3, x24
+0x1d0b2f2bc:  c1 bc 27 94   bl	_objc_msgSend$initWithEntryTextView:conversation:
+0x1d0b2f2c0:  f6 03 00 aa   mov	x22, x0
+0x1d0b2f2c4:  e0 03 13 aa   mov	x0, x19
+0x1d0b2f2c8:  e2 03 16 aa   mov	x2, x22
+0x1d0b2f2cc:  45 b0 28 94   bl	_objc_msgSend$setMentionsController:
+0x1d0b2f2d0:  cd 72 29 94   bl	j__objc_release_x22
+0x1d0b2f2d4:  d2 72 29 94   bl	j__objc_release_x24
+0x1d0b2f2d8:  dd 72 29 94   bl	j__objc_release_x28
+0x1d0b2f2dc:  d9 72 29 94   bl	j__objc_release_x27
+0x1d0b2f2e0:  cc 72 29 94   bl	j__objc_release_x23
+0x1d0b2f2e4:  e0 03 13 aa   mov	x0, x19
+0x1d0b2f2e8:  e6 02 28 94   bl	_objc_msgSend$mentionsController
+0x1d0b2f2ec:  72 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f2f0:  f6 03 00 aa   mov	x22, x0
+0x1d0b2f2f4:  bb 6c 27 94   bl	_objc_msgSend$deferredSetup
+0x1d0b2f2f8:  c3 72 29 94   bl	j__objc_release_x22
+0x1d0b2f2fc:  e0 03 13 aa   mov	x0, x19
+0x1d0b2f300:  c8 44 29 94   bl	_objc_msgSend$view
+0x1d0b2f304:  6c 72 29 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b2f308:  f6 03 00 aa   mov	x22, x0
+0x1d0b2f30c:  0d b4 28 94   bl	_objc_msgSend$setNeedsLayout
+0x1d0b2f310:  bd 72 29 94   bl	j__objc_release_x22
+

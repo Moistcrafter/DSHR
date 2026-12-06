@@ -1,0 +1,222 @@
+
+-[CKChatInputController presentSendMenuForAppCardOverseerWithAppCardViewController:presentationStyle:]
+0x1d0c1f894:  7b 0a 23 14   b	_objc_msgSend$_presentSendMenuForAppCardContentViewController:appCardPresentationStyle:
+
+-[CKChatInputController shouldPresentAppCardInSendMenuWithTraitCollection:]
+0x1d0c1f898:  f6 57 bd a9   stp	x22, x21, [sp, #-0x30]!
+0x1d0c1f89c:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0c1f8a0:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0c1f8a4:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0c1f8a8:  f3 03 00 aa   mov	x19, x0
+0x1d0c1f8ac:  8f b1 25 94   bl	j__objc_retain_x2
+0x1d0c1f8b0:  f4 03 00 aa   mov	x20, x0
+0x1d0c1f8b4:  e0 03 13 aa   mov	x0, x19
+0x1d0c1f8b8:  fa 43 23 94   bl	_objc_msgSend$appCardPresentationOverseer
+0x1d0c1f8bc:  fe b0 25 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0c1f8c0:  f5 03 00 aa   mov	x21, x0
+0x1d0c1f8c4:  3f 20 24 94   bl	_objc_msgSend$isRepresentingSendLaterAppCard
+0x1d0c1f8c8:  f6 03 00 aa   mov	x22, x0
+0x1d0c1f8cc:  4b b1 25 94   bl	j__objc_release_x21
+0x1d0c1f8d0:  e0 03 13 aa   mov	x0, x19
+0x1d0c1f8d4:  e2 03 14 aa   mov	x2, x20
+0x1d0c1f8d8:  e3 03 16 aa   mov	x3, x22
+0x1d0c1f8dc:  f9 b0 23 94   bl	_objc_msgSend$determineSendMenuPresentationStyleCompatibleWithTraitCollection:isSendLaterAppCard:
+0x1d0c1f8e0:  f3 03 00 aa   mov	x19, x0
+0x1d0c1f8e4:  42 b1 25 94   bl	j__objc_release_x20
+0x1d0c1f8e8:  7f 06 00 f1   cmp	x19, #0x1
+0x1d0c1f8ec:  e0 17 9f 1a   cset	w0, eq
+0x1d0c1f8f0:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0c1f8f4:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0c1f8f8:  f6 57 c3 a8   ldp	x22, x21, [sp], #0x30
+0x1d0c1f8fc:  c0 03 5f d6   ret
+
+-[CKChatInputController activeSendMenuPresentationForAppCardOverseer]
+0x1d0c1f900:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1d0c1f904:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d0c1f908:  fd 43 00 91   add	fp, sp, #0x10
+0x1d0c1f90c:  f3 03 00 aa   mov	x19, x0
+0x1d0c1f910:  5c ab 23 94   bl	_objc_msgSend$delegate
+0x1d0c1f914:  e8 b0 25 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0c1f918:  f4 03 00 aa   mov	x20, x0
+0x1d0c1f91c:  e2 03 13 aa   mov	x2, x19
+0x1d0c1f920:  b0 35 23 94   bl	_objc_msgSend$activeSendMenuPresentationForChatInputController:
+0x1d0c1f924:  e4 b0 25 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0c1f928:  f3 03 00 aa   mov	x19, x0
+0x1d0c1f92c:  30 b1 25 94   bl	j__objc_release_x20
+0x1d0c1f930:  e0 03 13 aa   mov	x0, x19
+0x1d0c1f934:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d0c1f938:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d0c1f93c:  d8 b0 25 14   b	j__objc_autoreleaseReturnValue
+
+-[CKChatInputController appCardOverseerDidDismissAppCard]
+0x1d0c1f940:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1d0c1f944:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0c1f948:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0c1f94c:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0c1f950:  f3 03 00 aa   mov	x19, x0
+0x1d0c1f954:  1f b0 00 78   sturh	wzr, [x0, #0xb]
+0x1d0c1f958:  da 10 24 94   bl	_objc_msgSend$isAppCardUsingPopoverPresentation
+0x1d0c1f95c:  60 01 00 34   cbz	w0, loc_1d0c1f988 ; ⤵ 0x2c
+0x1d0c1f960:  e0 03 13 aa   mov	x0, x19
+0x1d0c1f964:  02 00 80 52   mov	w2, #0
+0x1d0c1f968:  86 e1 24 94   bl	_objc_msgSend$setIsAppCardUsingPopoverPresentation:
+0x1d0c1f96c:  e0 03 13 aa   mov	x0, x19
+0x1d0c1f970:  bc c5 23 94   bl	_objc_msgSend$entryView
+0x1d0c1f974:  d0 b0 25 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0c1f978:  f4 03 00 aa   mov	x20, x0
+0x1d0c1f97c:  02 00 80 52   mov	w2, #0
+0x1d0c1f980:  a0 aa 24 94   bl	_objc_msgSend$sendMenuModalPresentationStyleDidChange:
+0x1d0c1f984:  1a b1 25 94   bl	j__objc_release_x20
+0x1d0c1f988:  ; loc_1d0c1f988
+0x1d0c1f988:  e0 03 13 aa   mov	x0, x19
+0x1d0c1f98c:  1d 5f 23 94   bl	_objc_msgSend$browserWillDismiss
+0x1d0c1f990:  e0 03 13 aa   mov	x0, x19
+0x1d0c1f994:  02 00 80 52   mov	w2, #0
+0x1d0c1f998:  52 e2 24 94   bl	_objc_msgSend$setIsDismissingAppCardForKeyboardPresentation:
+0x1d0c1f99c:  e0 03 13 aa   mov	x0, x19
+0x1d0c1f9a0:  38 e7 23 94   bl	_objc_msgSend$hasStickerReactionSession
+0x1d0c1f9a4:  e0 00 00 37   tbnz	w0, #0, loc_1d0c1f9c0 ; ⤵ 0x1c
+0x1d0c1f9a8:  e0 03 13 aa   mov	x0, x19
+0x1d0c1f9ac:  35 ab 23 94   bl	_objc_msgSend$delegate
+0x1d0c1f9b0:  c1 b0 25 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0c1f9b4:  f4 03 00 aa   mov	x20, x0
+0x1d0c1f9b8:  da 73 25 94   bl	_objc_msgSend$updateActiveEntryViewPositioningGuide
+0x1d0c1f9bc:  0c b1 25 94   bl	j__objc_release_x20
+0x1d0c1f9c0:  ; loc_1d0c1f9c0
+0x1d0c1f9c0:  e0 03 13 aa   mov	x0, x19
+0x1d0c1f9c4:  2f e7 23 94   bl	_objc_msgSend$hasStickerReactionSession
+0x1d0c1f9c8:  c0 00 00 34   cbz	w0, loc_1d0c1f9e0 ; ⤵ 0x18
+0x1d0c1f9cc:  e0 03 13 aa   mov	x0, x19
+0x1d0c1f9d0:  04 b2 23 94   bl	_objc_msgSend$didDismissAppCardForStickerDrag
+0x1d0c1f9d4:  60 00 00 37   tbnz	w0, #0, loc_1d0c1f9e0 ; ⤵ 0xc
+0x1d0c1f9d8:  e0 03 13 aa   mov	x0, x19
+0x1d0c1f9dc:  e1 c3 23 94   bl	_objc_msgSend$endStickerReactionSession
+0x1d0c1f9e0:  ; loc_1d0c1f9e0
+0x1d0c1f9e0:  e0 03 13 aa   mov	x0, x19
+0x1d0c1f9e4:  27 ab 23 94   bl	_objc_msgSend$delegate
+0x1d0c1f9e8:  b3 b0 25 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0c1f9ec:  f4 03 00 aa   mov	x20, x0
+0x1d0c1f9f0:  cc 46 25 94   bl	_objc_msgSend$stopForcingOrientation
+0x1d0c1f9f4:  fe b0 25 94   bl	j__objc_release_x20
+0x1d0c1f9f8:  e0 03 13 aa   mov	x0, x19
+0x1d0c1f9fc:  21 ab 23 94   bl	_objc_msgSend$delegate
+0x1d0c1fa00:  ad b0 25 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0c1fa04:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d0c1fa08:  16 43 23 94   bl	_objc_msgSend$appCardDidDismiss
+0x1d0c1fa0c:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d0c1fa10:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0c1fa14:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0c1fa18:  ff c3 00 91   add	sp, sp, #0x30
+0x1d0c1fa1c:  e5 b0 25 14   b	j__objc_release
+
+-[CKChatInputController appCardOverseerWillDismissAppCard]
+0x1d0c1fa20:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1d0c1fa24:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0c1fa28:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0c1fa2c:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0c1fa30:  f3 03 00 aa   mov	x19, x0
+0x1d0c1fa34:  28 00 80 52   mov	w8, #0x1
+0x1d0c1fa38:  08 b0 00 78   sturh	w8, [x0, #0xb]
+0x1d0c1fa3c:  11 e7 23 94   bl	_objc_msgSend$hasStickerReactionSession
+0x1d0c1fa40:  a0 00 00 36   tbz	w0, #0, loc_1d0c1fa54 ; ⤵ 0x14
+0x1d0c1fa44:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0c1fa48:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0c1fa4c:  ff c3 00 91   add	sp, sp, #0x30
+0x1d0c1fa50:  c0 03 5f d6   ret
+0x1d0c1fa54:  ; loc_1d0c1fa54
+0x1d0c1fa54:  e0 03 13 aa   mov	x0, x19
+0x1d0c1fa58:  0a ab 23 94   bl	_objc_msgSend$delegate
+0x1d0c1fa5c:  96 b0 25 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0c1fa60:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d0c1fa64:  af 73 25 94   bl	_objc_msgSend$updateActiveEntryViewPositioningGuide
+0x1d0c1fa68:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d0c1fa6c:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0c1fa70:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0c1fa74:  ff c3 00 91   add	sp, sp, #0x30
+0x1d0c1fa78:  ce b0 25 14   b	j__objc_release
+
+-[CKChatInputController appCardDidMoveToWindow:]
+0x1d0c1fa7c:  ff 83 00 d1   sub	sp, sp, #0x20
+0x1d0c1fa80:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d0c1fa84:  fd 43 00 91   add	fp, sp, #0x10
+0x1d0c1fa88:  fe aa 23 94   bl	_objc_msgSend$delegate
+0x1d0c1fa8c:  8a b0 25 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0c1fa90:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d0c1fa94:  f3 c3 23 94   bl	_objc_msgSend$enforceSendMenuOrderingInWindowSubviews
+0x1d0c1fa98:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d0c1fa9c:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d0c1faa0:  ff 83 00 91   add	sp, sp, #0x20
+0x1d0c1faa4:  c3 b0 25 14   b	j__objc_release
+
+-[CKChatInputController appCardOverseerWillPresentAppCard]
+0x1d0c1faa8:  ff 03 01 d1   sub	sp, sp, #0x40
+0x1d0c1faac:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1d0c1fab0:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0c1fab4:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0c1fab8:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0c1fabc:  f3 03 00 aa   mov	x19, x0
+0x1d0c1fac0:  1f 2c 00 39   strb	wzr, [x0, #0xb]
+0x1d0c1fac4:  77 43 23 94   bl	_objc_msgSend$appCardPresentationOverseer
+0x1d0c1fac8:  7b b0 25 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0c1facc:  f4 03 00 aa   mov	x20, x0
+0x1d0c1fad0:  dc 13 24 94   bl	_objc_msgSend$isDelayingAppCardPresentation
+0x1d0c1fad4:  f5 03 00 aa   mov	x21, x0
+0x1d0c1fad8:  c5 b0 25 94   bl	j__objc_release_x20
+0x1d0c1fadc:  35 01 00 37   tbnz	w21, #0, loc_1d0c1fb00 ; ⤵ 0x24
+0x1d0c1fae0:  28 00 80 52   mov	w8, #0x1
+0x1d0c1fae4:  68 32 00 39   strb	w8, [x19, #0xc]
+0x1d0c1fae8:  e0 03 13 aa   mov	x0, x19
+0x1d0c1faec:  e5 aa 23 94   bl	_objc_msgSend$delegate
+0x1d0c1faf0:  71 b0 25 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0c1faf4:  f4 03 00 aa   mov	x20, x0
+0x1d0c1faf8:  8a 73 25 94   bl	_objc_msgSend$updateActiveEntryViewPositioningGuide
+0x1d0c1fafc:  bc b0 25 94   bl	j__objc_release_x20
+0x1d0c1fb00:  ; loc_1d0c1fb00
+0x1d0c1fb00:  e0 03 13 aa   mov	x0, x19
+0x1d0c1fb04:  df aa 23 94   bl	_objc_msgSend$delegate
+0x1d0c1fb08:  6b b0 25 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0c1fb0c:  f4 03 00 aa   mov	x20, x0
+0x1d0c1fb10:  54 43 23 94   bl	_objc_msgSend$appCardOverseerWillPresentAppCard
+0x1d0c1fb14:  b6 b0 25 94   bl	j__objc_release_x20
+0x1d0c1fb18:  e0 03 13 aa   mov	x0, x19
+0x1d0c1fb1c:  b1 5d 23 94   bl	_objc_msgSend$browserPlugin
+0x1d0c1fb20:  65 b0 25 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0c1fb24:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d0c1fb28:  2e ec 23 94   bl	_objc_msgSend$identifier
+0x1d0c1fb2c:  62 b0 25 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0c1fb30:  f4 03 00 aa   mov	x20, x0
+0x1d0c1fb34:  e0 03 13 aa   mov	x0, x19
+0x1d0c1fb38:  e2 03 14 aa   mov	x2, x20
+0x1d0c1fb3c:  03 00 80 d2   mov	x3, #0
+0x1d0c1fb40:  a8 3b 23 94   bl	_objc_msgSend$adjustSupportedInterfaceOrientationForPluginID:requiredPortrait:
+0x1d0c1fb44:  aa b0 25 94   bl	j__objc_release_x20
+0x1d0c1fb48:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d0c1fb4c:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0c1fb50:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0c1fb54:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0x1d0c1fb58:  ff 03 01 91   add	sp, sp, #0x40
+0x1d0c1fb5c:  95 b0 25 14   b	j__objc_release
+
+-[CKChatInputController appCardOverseerPreparingPresentationOfAppCard]
+0x1d0c1fb60:  ff 03 01 d1   sub	sp, sp, #0x40
+0x1d0c1fb64:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1d0c1fb68:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0c1fb6c:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0c1fb70:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0c1fb74:  f3 03 00 aa   mov	x19, x0
+0x1d0c1fb78:  4a 43 23 94   bl	_objc_msgSend$appCardPresentationOverseer
+0x1d0c1fb7c:  4e b0 25 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0c1fb80:  f4 03 00 aa   mov	x20, x0
+0x1d0c1fb84:  17 1e 24 94   bl	_objc_msgSend$isPreventingKeyboardPresentation
+0x1d0c1fb88:  f5 03 00 aa   mov	x21, x0
+0x1d0c1fb8c:  98 b0 25 94   bl	j__objc_release_x20
+0x1d0c1fb90:  15 02 00 34   cbz	w21, loc_1d0c1fbd0 ; ⤵ 0x40
+0x1d0c1fb94:  e0 03 13 aa   mov	x0, x19
+0x1d0c1fb98:  32 c5 23 94   bl	_objc_msgSend$entryView
+0x1d0c1fb9c:  46 b0 25 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0c1fba0:  f4 03 00 aa   mov	x20, x0
+0x1d0c1fba4:  5f 94 23 94   bl	_objc_msgSend$contentView
+0x1d0c1fba8:  43 b0 25 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0c1fbac:  f5 03 00 aa   mov	x21, x0
+0x1d0c1fbb0:  44 58 25 94   bl	_objc_msgSend$textView
+

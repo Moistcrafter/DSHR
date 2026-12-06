@@ -1,0 +1,15 @@
+0.005726 entryY=0.000 entryH=69.000 bubbleY=74.667 bubbleH=40.333
+0.159656 entryY=0.000 entryH=69.000 bubbleY=74.667 bubbleH=40.333
+0.334929 entryY=0.000 entryH=69.000 bubbleY=74.667 bubbleH=40.333
+0.461473 entryY=0.000 entryH=69.000 bubbleY=74.667 bubbleH=40.333
+0.667362 entryY=0.000 entryH=69.000 bubbleY=74.667 bubbleH=40.333
+0.817829 entryY=0.000 entryH=69.000 bubbleY=74.667 bubbleH=40.333
+1.002548 entryY=0.000 entryH=69.000 bubbleY=74.667 bubbleH=40.333
+1.105152 entryY=0.000 entryH=69.000 bubbleY=74.667 bubbleH=40.333
+1.286540 entryY=0.000 entryH=69.000 bubbleY=74.667 bubbleH=40.333
+1.449986 entryY=0.000 entryH=69.000 bubbleY=74.667 bubbleH=40.333
+1.638230 entryY=0.000 entryH=69.000 bubbleY=74.667 bubbleH=40.333
+1.841392 entryY=0.000 entryH=69.000 bubbleY=74.667 bubbleH=40.333
+2.048564 entryY=0.000 entryH=69.000 bubbleY=74.667 bubbleH=40.333
+2.253451 entryY=0.000 entryH=69.000 bubbleY=74.667 bubbleH=40.333
+2.458799 entryY=0.000 entryH=69.000 bubbleY=74.667 bubbleH=40.333

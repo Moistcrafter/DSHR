@@ -1,0 +1,51 @@
+(lldb) process attach --pid 44946
+Process 44946 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x00000001049f0b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x1049f0b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x1049f0b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x1049f0b64 <+4>: svc    #0x80
+    0x1049f0b68 <+8>: ret    
+Target 0: (MobileSMS) stopped.
+Executable binary set to "/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.Qzgy2c/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/Applications/MobileSMS.app/MobileSMS".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/sloplang-composer/native-tapback-layers.lldb'
+Executing commands in '/tmp/sloplang-composer/native-tapback-layers.lldb'.
+(lldb) expression -l objc++ -O -- @import UIKit; @import QuartzCore; ({ UIApplication *pbApp=[UIApplication sharedApplication]; UIWindow *pbWin=pbApp.windows.firstObject; NSMutableString *pbOut=[NSMutableString new]; __block void (^pbWalk)(UIView*); pbWalk=^(UIView *v){ NSString *pbC=NSStringFromClass(v.class); if([pbC containsString:@"Tapback"]||[pbC containsString:@"Acknowledgment"]||[pbC containsString:@"Platter"]){ CGRect pbF=[v convertRect:v.bounds toView:pbWin]; [pbOut appendFormat:@"VIEW %@ frame=%@ sub=%lu layer=%@ contents=%@\n", pbC, NSStringFromCGRect(pbF), (unsigned long)v.subviews.count, v.layer, v.layer.contents]; for(CALayer *pbL in v.layer.sublayers){ [pbOut appendFormat:@"  LAYER %@ frame=%@ contents=%@\n", NSStringFromClass(pbL.class), NSStringFromCGRect(pbL.frame), pbL.contents]; if([pbL isKindOfClass:[CAShapeLayer class]]){ CGPathRef pbP=((CAShapeLayer*)pbL).path; CGRect pbB=pbP?CGPathGetPathBoundingBox(pbP):CGRectZero; [pbOut appendFormat:@"    PATHBB %@\n", NSStringFromCGRect(pbB)]; } } } for(UIView *pbS in v.subviews) pbWalk(pbS); }; pbWalk(pbWin); (id)pbOut; })
+VIEW CKAggregateAcknowledgmentTranscriptCell frame={{0, 231.89015177593248}, {402, 43.443181557400834}} sub=1 layer=<CALayer: 0x11b926d90> contents=(null)
+  LAYER CALayer frame={{0, 0}, {402, 43.443181557400848}} contents=(null)
+VIEW CKAggregateAcknowledgmentGradientBalloonView frame={{230.33333333333334, 231.89015177593248}, {37.666666666666657, 43.666666666666657}} sub=1 layer=<CALayer: 0x11b9344e0> contents=(null)
+  LAYER CALayer frame={{0, 0}, {37.485418971403277, 43.443181557400848}} contents=(null)
+VIEW CKTapbackPlatterView frame={{230.33333333333334, 231.89015177593248}, {37.485418971403277, 43.443181557400834}} sub=5 layer=<CALayer: 0x117b46370> contents=(null)
+  LAYER CALayer frame={{-0.5, 37.943181557400848}, {6, 6}} contents=(null)
+  LAYER CALayer frame={{3.4644454909194113, 27.169068644530263}, {11, 11}} contents=(null)
+  LAYER CALayer frame={{2.4854189714032806, 0}, {35, 35}} contents=(null)
+  LAYER CALayer frame={{0, 0}, {37.485418971403277, 43.443181557400848}} contents=(null)
+  LAYER CALayer frame={{2.9854189714032806, 0.5}, {34, 34}} contents=(null)
+VIEW ChatKit.TapbackPlatterPunchOutView frame={{229.83333333333334, 269.83333333333331}, {6, 6}} sub=0 layer=<CALayer: 0x117b44480> contents=(null)
+VIEW ChatKit.TapbackPlatterPunchOutView frame={{233.79777882425276, 259.05922042046274}, {11, 11}} sub=0 layer=<CALayer: 0x105dd49f0> contents=(null)
+VIEW ChatKit.TapbackPlatterPunchOutView frame={{232.81875230473662, 231.89015177593248}, {35, 35.000000000000028}} sub=0 layer=<CALayer: 0x105dd53b0> contents=(null)
+VIEW ChatKit.TapbackPlatterContentView frame={{233.31875230473662, 232.39015177593248}, {34, 34.000000000000028}} sub=1 layer=<CALayer: 0x105dd4120> contents=(null)
+  LAYER CALayer frame={{1, 1}, {32, 32}} contents=(null)
+VIEW CKTapbackClassicView frame={{234.31875230473662, 233.39015177593248}, {32, 32.000000000000028}} sub=1 layer=<CALayer: 0x11b935500> contents=(null)
+  LAYER CALayer frame={{0, 0}, {32, 32}} contents=<CGImage 0x1180b7e80> (IP)
+	<<CGColorSpace 0x105d138e0> (kCGColorSpaceICCBased; kCGColorSpaceModelRGB; sRGB IEC61966-2.1; extended range)>
+		width = 132, height = 132, bpc = 16, bpp = 64, row bytes = 1056, 
+		kCGImageAlphaPremultipliedLast | kCGImageByteOrder16Little  | kCGImagePixelFormatPacked | kCGBitmapFloatComponents 
+		is mask? No, has masking color? No, has soft mask? No, has matte? No, should interpolate? Yes
+VIEW UIKit.NavigationBarPlatterContainer frame={{0, 61.999999999999993}, {402, 95.333333333333314}} sub=2 layer=<CALayer: 0x1093ffed0> contents=(null)
+  LAYER CALayer frame={{0, 0}, {402, 95.333333333333329}} contents=(null)
+  LAYER CALayer frame={{0, 0}, {0, 0}} contents=(null)
+VIEW _TtGC5UIKitP10$1c574fad827PlatterContainerHostingViewVS_P10$1c574fc2427NavigationBarPlatterContent_ frame={{0, 61.999999999999993}, {402, 95.333333333333314}} sub=1 layer=<CALayer: 0x1093ffb10> contents=(null)
+  LAYER CALayer frame={{0, 0}, {402, 95.333333333333329}} contents=(null)
+VIEW _TtGC5UIKit25UIKitCorePlatformViewHostGVS_32PlatformViewRepresentableAdaptorVS_P10$1c574fd0433NavigationBarPlatterRepresentable__ frame={{0, 61.999999999999993}, {402, 95.333333333333314}} sub=1 layer=<CALayer: 0x11a230840> contents=(null)
+  LAYER CALayer frame={{0, 0}, {402, 95.333333333333329}} contents=(null)
+VIEW _TtGC5UIKit25UIKitCorePlatformViewHostGVS_32PlatformViewRepresentableAdaptorVS_P10$1c574fd0433NavigationBarPlatterRepresentable__ frame={{16, 61.999999999999993}, {44, 44.000000000000007}} sub=1 layer=<CALayer: 0x11a2307b0> contents=(null)
+  LAYER CALayer frame={{0, 0}, {44, 44}} contents=(null)
+
+(lldb) detach
+Process 44946 detached
+(lldb) quit

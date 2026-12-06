@@ -1,0 +1,1834 @@
+IPSW_VERSION=Version: 3.1.748, BuildCommit: 1b674ab4ef7fe0e10174e886563f02b35b7021d7
+CACHE=/private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.Qzgy2c/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/Caches/com.apple.dyld/dyld_sim_shared_cache_arm64
+SHA256=f1292a7a88eb10e3eef4c779940cf37fe3682a38c12f71b186d94434ca200bcc
+ipsw_exit=0
+--- ipsw dyld info --dylibs
+Header
+======
+Magic          = "dyld_v1   arm64"
+Platform       = iOsSimulator
+OS Version     = 27.3
+Cache CPU      = AARCH64, ARM64 (type: 0x0100000c, subtype: 0x00000000, reserved: 0x0)
+Format         = 0 (Simulator|NewFormatTLVs)
+Num Images     = 1775
+Num SubCaches  = 1
+
+Shared Region:                 3GB, address: 0x1C0000000 -> 0x2A4FB0000
+ImagesText Info:              55KB, offset:  0x000015F48 -> 0x000023D28
+Patch Info:                   70MB, address: 0x26748F7C0 -> 0x26BA98268
+Prebuilt Loader Set:           1MB, address: 0x26BA9A270 -> 0x26BBEE880
+Prebuilt Loader Pool:          0MB, address: 0x26BBEE880 -> 0x26BBEE880
+Dynamic Config:               16kB, address: 0x2A4FAC000 -> 0x2A4FB0000
+ObjC Opts:                    136B, offset:  0x077FEF248 -> 0x077FEF2D0
+Swift Opts:                    0kB, offset:  0x0758FC000 -> 0x0758FC068
+
+dyld MachO:    address: 0x000000000
+_dyld_start:   address: 0x000000000
+
+> Cache UUID: A874D6E0-171C-34A2-888D-655843BBC398
+
+Mappings
+--------
+
+ Seg          | InitProt | MaxProt | Size                | Address     | File Offset | Slide Info (v0) Offset | Flags                        
+--------------+----------+---------+---------------------+-------------+-------------+------------------------+------------------------------
+ __TEXT       | r-x      | r-x     | 0x61928000 (1.6 GB) | 0x1c0000000 | 0x00000000  |                        |                              
+ __DATA_CONST | r--      | rw-     | 0x0a278000 (170 MB) | 0x221928000 | 0x61928000  |                        | CONST_DATA                   
+ __TPRO_CONST | r--      | rw-     | 0x00004000 (16 kB)  | 0x22dba0000 | 0x6bba0000  |                        | CONST_TPRO_DATA | CONST_DATA 
+ __DATA       | rw-      | rw-     | 0x05d58000 (98 MB)  | 0x22dba4000 | 0x6bba4000  |                        |                              
+ __LINKEDIT   | r--      | r--     | 0x0776c000 (125 MB) | 0x2358fc000 | 0x718fc000  |                        | READ_ONLY_DATA               
+Code Signature:   3MB, offset:  0x079068000 -> 0x079434000
+
+> Cache (.01) UUID: 40D35108-D10E-3E0B-98DB-23EF3E1BB747
+
+Mappings
+--------
+
+ Seg          | InitProt | MaxProt | Size                | Address     | File Offset | Slide Info (v0) Offset | Flags                        
+--------------+----------+---------+---------------------+-------------+-------------+------------------------+------------------------------
+ __TEXT       | r-x      | r-x     | 0x214ac000 (559 MB) | 0x23d068000 | 0x00000000  |                        |                              
+ __DATA_CONST | r--      | rw-     | 0x02e58000 (49 MB)  | 0x25e514000 | 0x214ac000  |                        | CONST_DATA                   
+ __TPRO_CONST | r--      | rw-     | 0x00004000 (16 kB)  | 0x26336c000 | 0x24304000  |                        | CONST_TPRO_DATA | CONST_DATA 
+ __DATA       | rw-      | rw-     | 0x01f5c000 (33 MB)  | 0x263370000 | 0x24308000  |                        |                              
+ __LINKEDIT   | r--      | r--     | 0x001a8000 (1.7 MB) | 0x2672cc000 | 0x26264000  |                        | READ_ONLY_DATA               
+ __LINKEDIT   | r--      | r--     | 0x3db38000 (1.0 GB) | 0x267474000 | 0x2640c000  |                        |                              
+Code Signature:   3MB, offset:  0x063F44000 -> 0x064264000
+
+Images
+======
+   1: (973.2.0.0.0)        /usr/lib/libobjc.A.dylib
+   2: (973.2.0.0.0)        /usr/lib/objc/libobjcMsgSend.dylib
+   3: (27200.1.0.0.0)      /usr/lib/system/libdyld.dylib
+   4: (0.0.0.0.0)          /usr/lib/system/libsystem_pthread.dylib
+   5: (886.60.6.0.0)       /usr/lib/system/libsystem_malloc.dylib
+   6: (3298.60.20.0.0)     /usr/lib/system/libxpc.dylib
+   7: (5027.2.9.0.0)       /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+   8: (5027.2.9.0.0)       /System/Library/Frameworks/Foundation.framework/Foundation
+   9: (6.4.4.3.15)         /usr/lib/swift/libswift_Concurrency.dylib
+  10: (6.4.4.3.15)         /usr/lib/swift/libswiftCore.dylib
+  11: (6681.60.37.0.0)     /System/Library/Frameworks/Network.framework/Network
+  12: (6681.60.37.0.0)     /usr/lib/libquic.dylib
+  13: (2050.2.2.0.0)       /System/Library/Frameworks/CoreGraphics.framework/CoreGraphics
+  14: (1223.20.10.0.0)     /System/Library/Frameworks/QuartzCore.framework/QuartzCore
+  15: (9127.2.11.0.101)    /System/Library/PrivateFrameworks/UIKitCore.framework/UIKitCore
+  16: (259.5.0.0.0)        /System/Library/PrivateFrameworks/BiomeStreams.framework/BiomeStreams
+  17: (1517.2.6.0.0)       /System/Library/Frameworks/CoreServices.framework/CoreServices
+  18: (290.2.2.0.0)        /System/Library/Frameworks/ExtensionFoundation.framework/ExtensionFoundation
+  19: (297.15.13.0.0)      /System/Library/PrivateFrameworks/GenerativeFunctionsFoundation.framework/GenerativeFunctionsFoundation
+  20: (297.15.13.0.0)      /System/Library/PrivateFrameworks/GenerativeModels.framework/GenerativeModels
+  21: (626.1.17.0.0)       /System/Library/PrivateFrameworks/MobileSafari.framework/MobileSafari
+  22: (8.2.11.0.0)         /System/Library/Frameworks/SwiftUICore.framework/SwiftUICore
+  23: (2851.2.5.0.0)       /System/Library/Frameworks/ImageIO.framework/ImageIO
+  24: (1786.60.2.0.0)      /usr/lib/system/libsystem_c.dylib
+  25: (62460.60.60.0.1)    /System/Library/Frameworks/Security.framework/Security
+  26: (1635.2.0.0.0)       /System/Library/Frameworks/CoreData.framework/CoreData
+  27: (3245.8.23.0.0)      /System/Library/PrivateFrameworks/AXCoreUtilities.framework/AXCoreUtilities
+  28: (3245.8.23.0.0)      /System/Library/PrivateFrameworks/AccessibilityUtilities.framework/AccessibilityUtilities
+  29: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/ContactsUI.axbundle/ContactsUI
+  30: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/PhotosUICore.axbundle/PhotosUICore
+  31: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/HealthKit.axbundle/HealthKit
+  32: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/SpringBoardHome.axbundle/SpringBoardHome
+  33: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/PreferencesFramework.axbundle/PreferencesFramework
+  34: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/ContactsAutocompleteUI.axbundle/ContactsAutocompleteUI
+  35: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/RemoteUIFramework.axbundle/RemoteUIFramework
+  36: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/EventKitUIFramework.axbundle/EventKitUIFramework
+  37: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/AVKit.axbundle/AVKit
+  38: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/AuthKitUI.axbundle/AuthKitUI
+  39: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/OnBoardingKit.axbundle/OnBoardingKit
+  40: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/Pegasus.axbundle/Pegasus
+  41: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/PosterKit.axbundle/PosterKit
+  42: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/SwiftUI.axbundle/SwiftUI
+  43: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/PencilKit.axbundle/PencilKit
+  44: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/PDFKit.axbundle/PDFKit
+  45: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/MessageUIFramework.axbundle/MessageUIFramework
+  46: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/PosterUIFoundation.axbundle/PosterUIFoundation
+  47: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/WorkflowUIServices.axbundle/WorkflowUIServices
+  48: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/SpringBoardUIServices.axbundle/SpringBoardUIServices
+  49: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/LocalAuthenticationPrivateUI.axbundle/LocalAuthenticationPrivateUI
+  50: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/ControlCenterUIKit.axbundle/ControlCenterUIKit
+  51: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/BannerKit.axbundle/BannerKit
+  52: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/ShareSheet.axbundle/ShareSheet
+  53: (3245.8.23.0.0)      /System/Library/AccessibilityBundles/AccessibilitySettingsLoader.bundle/AccessibilitySettingsLoader
+  54: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/UIKit.axbundle/UIKit
+  55: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/AVFoundation.axbundle/AVFoundation
+  56: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/PhotosUIFramework.axbundle/PhotosUIFramework
+  57: (877.3.9.0.0)        /System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices
+  58: (9127.2.10.0.0)      /System/Library/PrivateFrameworks/Gestures.framework/Gestures
+  59: (3568.2.8.0.0)       /System/Library/PrivateFrameworks/TextInput.framework/TextInput
+  60: (8.1.3.0.0)          /System/Library/PrivateFrameworks/AttributeGraph.framework/AttributeGraph
+  61: (8.2.11.0.0)         /System/Library/Frameworks/SwiftUI.framework/SwiftUI
+  62: (749.3.14.0.0)       /System/Library/Frameworks/WidgetKit.framework/WidgetKit
+  63: (920.6.0.0.0)        /System/Library/PrivateFrameworks/CoreUtils.framework/CoreUtils
+  64: (749.3.14.0.0)       /System/Library/PrivateFrameworks/ChronoServices.framework/ChronoServices
+  65: (8.2.11.0.0)         /System/Library/PrivateFrameworks/DesignLibrary.framework/DesignLibrary
+  66: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/TextInputUI.axbundle/TextInputUI
+  67: (1084.60.3.0.0)      /System/Library/PrivateFrameworks/RunningBoardServices.framework/RunningBoardServices
+  68: (0.0.0.0.0)          /usr/lib/system/libsystem_platform.dylib
+  69: (10.2.18.0.0)        /System/Library/PrivateFrameworks/AppleMediaServices.framework/AppleMediaServices
+  70: (3896.300.71.2.4)    /System/Library/Frameworks/CFNetwork.framework/CFNetwork
+  71: (2076.32.9.18.10)    /System/Library/PrivateFrameworks/GeoServices.framework/GeoServices
+  72: (4016.2.11.0.0)      /System/Library/Frameworks/Intents.framework/Intents
+  73: (301.2.12.2.0)       /System/Library/Frameworks/AppIntents.framework/AppIntents
+  74: (301.2.12.2.0)       /System/Library/PrivateFrameworks/LinkMetadata.framework/LinkMetadata
+  75: (301.2.12.2.0)       /System/Library/PrivateFrameworks/LinkServices.framework/LinkServices
+  76: (6.4.4.3.15)         /usr/lib/swift/libswift_RegexParser.dylib
+  77: (6.4.4.3.15)         /usr/lib/swift/libswift_StringProcessing.dylib
+  78: (441.45.5.0.0)       /System/Library/PrivateFrameworks/BiomeLibrary.framework/BiomeLibrary
+  79: (490.60.1.0.0)       /System/Library/PrivateFrameworks/UserManagement.framework/UserManagement
+  80: (1966.60.8.0.0)      /usr/lib/system/libsystem_trace.dylib
+  81: (3395.8.1.0.0)       /System/Library/Frameworks/VideoToolbox.framework/VideoToolbox
+  82: (3395.8.1.0.0)       /System/Library/Frameworks/CoreMedia.framework/CoreMedia
+  83: (100288.60.4.0.0)    /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  84: (2465.2.13.0.0)      /System/Library/Frameworks/CoreSpotlight.framework/CoreSpotlight
+  85: (578.0.3.0.2)        /System/Library/PrivateFrameworks/Proximity.framework/Proximity
+  86: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/FMFindingUI.axbundle/FMFindingUI
+  87: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/ChatKitFramework.axbundle/ChatKitFramework
+  88: (1491.300.74.0.0)    /System/Library/PrivateFrameworks/ChatKit.framework/ChatKit
+  89: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/CommunicationDetails.axbundle/CommunicationDetails
+  90: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/VoiceTriggerUI.axbundle/VoiceTriggerUI
+  91: (5027.2.1.0.0)       /System/Library/PrivateFrameworks/CollectionsInternal.framework/CollectionsInternal
+  92: (78138.2.1.0.0)      /usr/lib/libicucore.A.dylib
+  93: (1605.60.5.0.0)      /usr/lib/swift/libswiftDispatch.dylib
+  94: (3245.8.23.0.0)      /usr/lib/libAccessibility.dylib
+  95: (3245.8.23.0.0)      /System/Library/PrivateFrameworks/AXRuntime.framework/AXRuntime
+  96: (827.2.3.0.0)        /System/Library/PrivateFrameworks/BaseBoard.framework/BaseBoard
+  97: (827.2.3.0.0)        /System/Library/PrivateFrameworks/BoardServices.framework/BoardServices
+  98: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/WritingToolsUI.axbundle/WritingToolsUI
+  99: (151.2.7.0.0)        /System/Library/PrivateFrameworks/WritingTools.framework/WritingTools
+ 100: (9127.2.11.0.0)      /System/Library/PrivateFrameworks/TextInputUI.framework/TextInputUI
+ 101: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/AppleMediaServicesUI.axbundle/AppleMediaServicesUI
+ 102: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/SearchUI.axbundle/SearchUI
+ 103: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/SiriSharedUI.axbundle/SiriSharedUI
+ 104: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/HealthExperienceUI.axbundle/HealthExperienceUI
+ 105: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/MedicalIDUI.axbundle/MedicalIDUI
+ 106: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/HealthUI.axbundle/HealthUI
+ 107: (2027.2.6.0.0)       /System/Library/PrivateFrameworks/FitnessUI.framework/FitnessUI
+ 108: (3023.0.0.0.0)       /System/Library/Frameworks/Combine.framework/Combine
+ 109: (7027.2.519.2.2)     /System/Library/Frameworks/HealthKit.framework/HealthKit
+ 110: (1075.17.4.0.0)      /System/Library/PrivateFrameworks/PairedDeviceRegistry.framework/PairedDeviceRegistry
+ 111: (6.4.4.3.15)         /usr/lib/swift/libswiftRegexBuilder.dylib
+ 112: (2483.60.9.0.0)      /System/Library/PrivateFrameworks/ManagedConfiguration.framework/ManagedConfiguration
+ 113: (167.0.2.0.0)        /usr/lib/swift/libswiftXPC.dylib
+ 114: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/PassKitUI.axbundle/PassKitUI
+ 115: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/PassKitUIFoundation.axbundle/PassKitUIFoundation
+ 116: (1058.3.0.0.0)       /System/Library/PrivateFrameworks/UIFoundation.framework/UIFoundation
+ 117: (2672.1.6.0.0)       /System/Library/PrivateFrameworks/AppSupport.framework/AppSupport
+ 118: (3610.2.4.0.0)       /System/Library/PrivateFrameworks/Espresso.framework/Espresso
+ 119: (3610.2.3.0.0)       /System/Library/Frameworks/CoreML.framework/CoreML
+ 120: (1977.0.2.0.0)       /System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+ 121: (3846.300.54.0.0)    /System/Library/Frameworks/Contacts.framework/Contacts
+ 122: (919.2.5.0.0)        /System/Library/Frameworks/UniformTypeIdentifiers.framework/UniformTypeIdentifiers
+ 123: (2485.8.1.0.0)       /System/Library/PrivateFrameworks/AVFCore.framework/AVFCore
+ 124: (3395.8.1.0.0)       /System/Library/Frameworks/MediaToolbox.framework/MediaToolbox
+ 125: (2200.32.0.0.0)      /usr/lib/libc++.1.dylib
+ 126: (2003.300.71.0.0)    /System/Library/PrivateFrameworks/IDSFoundation.framework/IDSFoundation
+ 127: (2003.300.71.0.0)    /System/Library/PrivateFrameworks/IDS.framework/IDS
+ 128: (2730.20.0.0.0)      /System/Library/Frameworks/CloudKit.framework/CloudKit
+ 129: (441.45.5.0.0)       /System/Library/PrivateFrameworks/IntelligencePlatformLibrary.framework/IntelligencePlatformLibrary
+ 130: (3610.19.4.0.0)      /System/Library/PrivateFrameworks/AssistantServices.framework/AssistantServices
+ 131: (241.0.10.0.0)       /System/Library/Frameworks/MediaAccessibility.framework/MediaAccessibility
+ 132: (609.2.1.0.0)        /System/Library/PrivateFrameworks/CoreServicesInternal.framework/CoreServicesInternal
+ 133: (129.2.2.0.0)        /System/Library/PrivateFrameworks/TipKitCore.framework/TipKitCore
+ 134: (188.0.0.0.0)        /System/Library/Frameworks/SwiftData.framework/SwiftData
+ 135: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotoLibraryServices.framework/PhotoLibraryServices
+ 136: (920.12.210.0.0)     /System/Library/Frameworks/Photos.framework/Photos
+ 137: (9127.2.11.0.101)    /System/Library/PrivateFrameworks/UIKitServices.framework/UIKitServices
+ 138: (4637.2.17.3.0)      /System/Library/PrivateFrameworks/SpringBoardServices.framework/SpringBoardServices
+ 139: (910.2.0.2.0)        /System/Library/Frameworks/CoreText.framework/CoreText
+ 140: (626.1.17.0.0)       /System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+ 141: (626.1.17.0.0)       /System/Library/Frameworks/WebKit.framework/WebKit
+ 142: (626.1.17.0.0)       /System/Library/PrivateFrameworks/WebCore.framework/WebCore
+ 143: (603.40.2.0.0)       /usr/lib/system/libsystem_info.dylib
+ 144: (408.0.0.0.0)        /usr/lib/libsqlite3.dylib
+ 145: (27200.1.0.0.0)      /System/Library/PrivateFrameworks/Dyld.framework/Dyld
+ 146: (203.1.1.0.0)        /usr/lib/system/libsystem_coreservices.dylib
+ 147: (13508.0.0.0.0)      /System/Library/Frameworks/CoreTelephony.framework/CoreTelephony
+ 148: (313.3.7.0.0)        /System/Library/Frameworks/ActivityKit.framework/ActivityKit
+ 149: (1626.300.62.0.0)    /System/Library/PrivateFrameworks/TelephonyUtilities.framework/TelephonyUtilities
+ 150: (9127.2.11.0.0)      /System/Library/PrivateFrameworks/UIIntelligenceSupport.framework/UIIntelligenceSupport
+ 151: (1090.60.2.0.0)      /usr/lib/swift/libswiftos.dylib
+ 152: (3929.2.3.0.0)       /System/Library/Frameworks/ColorSync.framework/ColorSync
+ 153: (1638.308.0.0.0)     /System/Library/PrivateFrameworks/AudioToolboxCore.framework/AudioToolboxCore
+ 154: (449.305.0.0.0)      /System/Library/PrivateFrameworks/AudioSession.framework/AudioSession
+ 155: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/StickerKit.axbundle/StickerKit
+ 156: (9127.2.11.0.101)    /System/Library/PrivateFrameworks/AnimationKit.framework/AnimationKit
+ 157: (714.60.17.0.0)      /System/Library/PrivateFrameworks/ModelManagerServices.framework/ModelManagerServices
+ 158: (2718.60.6.0.0)      /System/Library/PrivateFrameworks/SoftwareUpdateCoreConnect.framework/SoftwareUpdateCoreConnect
+ 159: (1430.300.2.0.0)     /System/Library/PrivateFrameworks/ContactsFoundation.framework/ContactsFoundation
+ 160: (3723.300.52.0.0)    /System/Library/PrivateFrameworks/ContactsUICore.framework/ContactsUICore
+ 161: (1463.300.53.0.0)    /System/Library/Frameworks/ContactsUI.framework/ContactsUI
+ 162: (1491.300.74.0.0)    /System/Library/PrivateFrameworks/IMSharedUtilities.framework/IMSharedUtilities
+ 163: (1138.300.1.0.0)     /System/Library/PrivateFrameworks/IMFoundation.framework/IMFoundation
+ 164: (1127.0.0.0.0)       /System/Library/Frameworks/Accounts.framework/Accounts
+ 165: (1696.3.5.4.0)       /System/Library/PrivateFrameworks/PassKitCore.framework/PassKitCore
+ 166: (1535.3.8.0.0)       /System/Library/Frameworks/HomeKit.framework/HomeKit
+ 167: (383.40.14.0.0)      /System/Library/Frameworks/CryptoKit.framework/CryptoKit
+ 168: (384.7.0.0.0)        /System/Library/Frameworks/Metal.framework/Metal
+ 169: (1667.60.3.0.0)      /System/Library/Frameworks/CoreImage.framework/CoreImage
+ 170: (10.2.7.1.0)         /System/Library/Frameworks/Vision.framework/Vision
+ 171: (488.60.6.0.0)       /System/Library/PrivateFrameworks/CMPhoto.framework/CMPhoto
+ 172: (10.2.17.0.0)        /System/Library/PrivateFrameworks/JetEngine.framework/JetEngine
+ 173: (4026.300.20.0.0)    /System/Library/Frameworks/MediaPlayer.framework/MediaPlayer
+ 174: (4026.310.18.1.0)    /System/Library/PrivateFrameworks/MediaRemote.framework/MediaRemote
+ 175: (2552.32.9.10.7)     /System/Library/Frameworks/MapKit.framework/MapKit
+ 176: (2076.32.9.18.10)    /System/Library/PrivateFrameworks/GeoAnalytics.framework/GeoAnalytics
+ 177: (3188.0.11.0.0)      /System/Library/Frameworks/CoreLocation.framework/CoreLocation
+ 178: (3188.0.11.0.0)      /System/Library/Frameworks/CoreMotion.framework/CoreMotion
+ 179: (64578.132.1.0.0)    /System/Library/PrivateFrameworks/MallocStackLogging.framework/MallocStackLogging
+ 180: (6576.0.0.0.0)       /usr/lib/libTelephonyUtilDynamic.dylib
+ 181: (1153.3.2.0.0)       /System/Library/PrivateFrameworks/FrontBoardServices.framework/FrontBoardServices
+ 182: (4637.2.17.3.0)      /System/Library/PrivateFrameworks/SpringBoardUIServices.framework/SpringBoardUIServices
+ 183: (1069.250.6.0.0)     /System/Library/PrivateFrameworks/AppleAccount.framework/AppleAccount
+ 184: (560.250.6.1.0)      /System/Library/PrivateFrameworks/AuthKit.framework/AuthKit
+ 185: (190.11.0.0.0)       /System/Library/PrivateFrameworks/RTCReporting.framework/RTCReporting
+ 186: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/DisplayAndBrightnessSettings.axbundle/DisplayAndBrightnessSettings
+ 187: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/CameraUI.axbundle/CameraUI
+ 188: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosUIPrivate.framework/PhotosUIPrivate
+ 189: (355.3.12.0.0)       /System/Library/PrivateFrameworks/PosterKit.framework/PosterKit
+ 190: (2465.2.13.0.0)      /System/Library/PrivateFrameworks/SpotlightResources.framework/SpotlightResources
+ 191: (5168.60.18.0.0)     /System/Library/PrivateFrameworks/CloudDocs.framework/CloudDocs
+ 192: (4838.60.55.0.0)     /System/Library/Frameworks/FileProvider.framework/FileProvider
+ 193: (1354.3.14.0.0)      /System/Library/PrivateFrameworks/PersonalizationPortrait.framework/PersonalizationPortrait
+ 194: (188.0.0.0.0)        /System/Library/PrivateFrameworks/Montreal.framework/Montreal
+ 195: (727.3.22.0.0)       /System/Library/PrivateFrameworks/TextToSpeech.framework/TextToSpeech
+ 196: (1977.0.2.0.0)       /System/Library/PrivateFrameworks/CoreDuetContext.framework/CoreDuetContext
+ 197: (583.60.1.0.1)       /usr/lib/libboringssl.dylib
+ 198: (990.60.12.0.1)      /System/Library/PrivateFrameworks/NetworkServiceProxy.framework/NetworkServiceProxy
+ 199: (301.2.12.2.0)       /System/Library/Frameworks/_AppIntents_UIKit.framework/_AppIntents_UIKit
+ 200: (129.2.2.0.0)        /System/Library/Frameworks/TipKit.framework/TipKit
+ 201: (2131.30.65.0.0)     /System/Library/PrivateFrameworks/Sharing.framework/Sharing
+ 202: (626.1.17.0.0)       /System/Library/PrivateFrameworks/SafariCore.framework/SafariCore
+ 203: (626.1.17.0.0)       /System/Library/PrivateFrameworks/SafariShared.framework/SafariShared
+ 204: (10.2.17.0.0)        /System/Library/PrivateFrameworks/JetAsset.framework/JetAsset
+ 205: (2.2.3.0.0)          /System/Library/PrivateFrameworks/AppleMediaServicesKitInternal.framework/AppleMediaServicesKitInternal
+ 206: (1680.60.7.0.0)      /System/Library/PrivateFrameworks/InstalledContentLibrary.framework/InstalledContentLibrary
+ 207: (1453.60.7.0.0)      /System/Library/Frameworks/SystemConfiguration.framework/SystemConfiguration
+ 208: (2365.60.13.0.1)     /usr/lib/system/libsystem_networkextension.dylib
+ 209: (2365.60.13.0.1)     /System/Library/Frameworks/NetworkExtension.framework/NetworkExtension
+ 210: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotoLibraryServicesCore.framework/PhotoLibraryServicesCore
+ 211: (101.0.0.0.0)        /System/Library/PrivateFrameworks/CoreSceneUnderstanding.framework/CoreSceneUnderstanding
+ 212: (319.2.0.0.0)        /System/Library/Frameworks/LinkPresentation.framework/LinkPresentation
+ 213: (151.1.0.0.0)        /System/Library/Frameworks/SensitiveContentAnalysis.framework/SensitiveContentAnalysis
+ 214: (764.60.13.0.1)      /System/Library/PrivateFrameworks/AVFCapture.framework/AVFCapture
+ 215: (2467.60.20.0.0)     /System/Library/PrivateFrameworks/BackgroundSystemTasks.framework/BackgroundSystemTasks
+ 216: (425.0.0.0.0)        /System/Library/PrivateFrameworks/ProactiveSupport.framework/ProactiveSupport
+ 217: (196.1.0.1.0)        /System/Library/PrivateFrameworks/IntelligencePlatform.framework/IntelligencePlatform
+ 218: (19.0.0.0.0)         /System/Library/PrivateFrameworks/GRDBInternal.framework/GRDBInternal
+ 219: (241.2.3.0.0)        /System/Library/PrivateFrameworks/Coherence.framework/Coherence
+ 220: (2215.60.11.0.0)     /System/Library/PrivateFrameworks/MobileAsset.framework/MobileAsset
+ 221: (113.60.10.0.0)      /System/Library/PrivateFrameworks/DMCUtilities.framework/DMCUtilities
+ 222: (217.300.31.0.0)     /System/Library/Frameworks/SharedWithYou.framework/SharedWithYou
+ 223: (591.4.23.0.0)       /System/Library/Frameworks/Accessibility.framework/Accessibility
+ 224: (6.4.4.3.15)         /usr/lib/swift/libswiftObservation.dylib
+ 225: (390.9.1.0.0)        /System/Library/PrivateFrameworks/MediaExperience.framework/MediaExperience
+ 226: (1605.60.5.0.0)      /usr/lib/system/libdispatch.dylib
+ 227: (7626.1.11.1.0)      /System/Library/Frameworks/BrowserEngineKit.framework/BrowserEngineKit
+ 228: (626.1.17.0.0)       /System/Library/Frameworks/AuthenticationServices.framework/AuthenticationServices
+ 229: (816.2.14.0.0)       /System/Library/Frameworks/StoreKit.framework/StoreKit
+ 230: (8.2.15.2.2)         /System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/AppleMediaServicesUI
+ 231: (1395.9.1.0.0)       /System/Library/Frameworks/AVKit.framework/AVKit
+ 232: (42.1.0.0.0)         /usr/lib/libxml2.2.dylib
+ 233: (626.1.17.0.0)       /System/Library/PrivateFrameworks/WebKitLegacy.framework/WebKitLegacy
+ 234: (626.1.17.0.0)       /System/Library/Frameworks/SafariServices.framework/SafariServices
+ 235: (1622.60.6.0.0)      /usr/lib/libMobileGestalt.dylib
+ 236: (3605.8.1.0.0)       /System/Library/PrivateFrameworks/QueryParser.framework/QueryParser
+ 237: (297.15.13.0.0)      /System/Library/PrivateFrameworks/GenerativeFunctionsInstrumentation.framework/GenerativeFunctionsInstrumentation
+ 238: (297.15.13.0.0)      /System/Library/PrivateFrameworks/GenerativeModelsFoundation.framework/GenerativeModelsFoundation
+ 239: (764.60.13.0.1)      /System/Library/PrivateFrameworks/CMCapture.framework/CMCapture
+ 240: (780.2.11.1.0)       /System/Library/Frameworks/CoreVideo.framework/CoreVideo
+ 241: (2467.60.20.0.0)     /System/Library/Frameworks/BackgroundTasks.framework/BackgroundTasks
+ 242: (630.2.1.0.0)        /System/Library/PrivateFrameworks/UserActivity.framework/UserActivity
+ 243: (1976.3.2.0.0)       /System/Library/Frameworks/EventKit.framework/EventKit
+ 244: (577.60.9.0.0)       /System/Library/PrivateFrameworks/CoreAnalytics.framework/CoreAnalytics
+ 245: (1056.60.4.502.1)    /System/Library/PrivateFrameworks/OSAnalytics.framework/OSAnalytics
+ 246: (22.0.0.0.0)         /System/Library/PrivateFrameworks/InternalSwiftProtobuf.framework/InternalSwiftProtobuf
+ 247: (3188.0.11.0.0)      /System/Library/Frameworks/_LocationEssentials.framework/_LocationEssentials
+ 248: (3610.14.1.0.0)      /System/Library/PrivateFrameworks/SiriTTSService.framework/SiriTTSService
+ 249: (1638.308.0.0.0)     /System/Library/Frameworks/AudioToolbox.framework/AudioToolbox
+ 250: (233.60.2.0.0)       /System/Library/PrivateFrameworks/VFX.framework/VFX
+ 251: (12880.300.22.0.0)   /System/Library/PrivateFrameworks/AddressBookLegacy.framework/AddressBookLegacy
+ 252: (8.2.7.0.0)          /System/Library/PrivateFrameworks/RenderBox.framework/RenderBox
+ 253: (5206.0.3.0.0)       /System/Library/PrivateFrameworks/VoiceShortcutClient.framework/VoiceShortcutClient
+ 254: (3610.18.2.0.0)      /System/Library/PrivateFrameworks/SearchFoundation.framework/SearchFoundation
+ 255: (3610.18.2.0.0)      /System/Library/PrivateFrameworks/CoreParsec.framework/CoreParsec
+ 256: (1354.3.14.0.0)      /System/Library/PrivateFrameworks/CoreSuggestions.framework/CoreSuggestions
+ 257: (371.0.0.0.0)        /System/Library/PrivateFrameworks/CoreNLP.framework/CoreNLP
+ 258: (355.3.12.0.0)       /System/Library/PrivateFrameworks/PosterUIFoundation.framework/PosterUIFoundation
+ 259: (159.3.14.0.0)       /System/Library/PrivateFrameworks/CoverSheetKit.framework/CoverSheetKit
+ 260: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosFormats.framework/PhotosFormats
+ 261: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosUICore.framework/PhotosUICore
+ 262: (4026.300.16.0.0)    /System/Library/PrivateFrameworks/iTunesCloud.framework/iTunesCloud
+ 263: (4026.300.6.0.0)     /System/Library/PrivateFrameworks/MediaServices.framework/MediaServices
+ 264: (2044.32.9.18.9)     /System/Library/PrivateFrameworks/VectorKit.framework/VectorKit
+ 265: (2131.30.65.0.0)     /System/Library/PrivateFrameworks/ShareSheet.framework/ShareSheet
+ 266: (322.60.4.0.0)       /System/Library/PrivateFrameworks/ManagedSettingsObjC.framework/ManagedSettingsObjC
+ 267: (517.0.0.0.0)        /System/Library/PrivateFrameworks/PlugInKit.framework/PlugInKit
+ 268: (176.3.4.0.0)        /System/Library/PrivateFrameworks/ReplicatorServices.framework/ReplicatorServices
+ 269: (2333.3.6.0.0)       /System/Library/PrivateFrameworks/MobileTimer.framework/MobileTimer
+ 270: (156.300.74.0.0)     /System/Library/PrivateFrameworks/CallHistory.framework/CallHistory
+ 271: (301.2.12.2.0)       /System/Library/PrivateFrameworks/AppIntentsLiveEntitySupport.framework/AppIntentsLiveEntitySupport
+ 272: (1168.300.55.0.0)    /System/Library/PrivateFrameworks/ApplePushService.framework/ApplePushService
+ 273: (2027.2.2.0.0)       /System/Library/PrivateFrameworks/MessageDispatch.framework/MessageDispatch
+ 274: (463.2.0.1.0)        /System/Library/PrivateFrameworks/FontServices.framework/libFontParser.dylib
+ 275: (8.2.10.0.0)         /System/Library/Frameworks/Charts.framework/Charts
+ 276: (3610.17.1.0.0)      /System/Library/PrivateFrameworks/SiriInstrumentation.framework/SiriInstrumentation
+ 277: (308.15.9.0.100)     /System/Library/PrivateFrameworks/ModelCatalog.framework/ModelCatalog
+ 278: (307.15.13.0.0)      /System/Library/PrivateFrameworks/TokenGenerationCore.framework/TokenGenerationCore
+ 279: (2465.2.13.0.0)      /System/Library/PrivateFrameworks/MetadataUtilities.framework/MetadataUtilities
+ 280: (265.60.4.0.3)       /System/Library/PrivateFrameworks/AttentionAwareness.framework/AttentionAwareness
+ 281: (543.2.22.0.0)       /System/Library/PrivateFrameworks/HearingUtilities.framework/HearingUtilities
+ 282: (8.0.31.0.0)         /System/Library/PrivateFrameworks/TextAnimationSupport.framework/TextAnimationSupport
+ 283: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/Moments.axbundle/Moments
+ 284: (156.300.74.0.0)     /System/Library/PrivateFrameworks/TelephonyUI.framework/TelephonyUI
+ 285: (1977.0.2.0.0)       /System/Library/PrivateFrameworks/PeopleSuggester.framework/PeopleSuggester
+ 286: (2076.32.9.18.10)    /System/Library/PrivateFrameworks/GeoServicesCore.framework/GeoServicesCore
+ 287: (55.2.2.0.0)         /System/Library/PrivateFrameworks/AppProtection.framework/AppProtection
+ 288: (3901.300.60.0.0)    /System/Library/PrivateFrameworks/Message.framework/Message
+ 289: (291.250.6.0.0)      /System/Library/PrivateFrameworks/FamilyCircle.framework/FamilyCircle
+ 290: (259.5.0.0.0)        /System/Library/PrivateFrameworks/BiomeFoundation.framework/BiomeFoundation
+ 291: (259.5.0.0.0)        /System/Library/PrivateFrameworks/CascadeSets.framework/CascadeSets
+ 292: (2467.60.20.0.0)     /System/Library/PrivateFrameworks/DuetActivityScheduler.framework/DuetActivityScheduler
+ 293: (925.0.12.0.0)       /System/Library/PrivateFrameworks/TCC.framework/TCC
+ 294: (308.0.0.0.0)        /System/Library/PrivateFrameworks/ContextKitExtraction.framework/ContextKitExtraction
+ 295: (3610.12.1.0.0)      /System/Library/Frameworks/Speech.framework/Speech
+ 296: (232.40.23.0.0)      /System/Library/PrivateFrameworks/AppleIntelligenceReporting.framework/AppleIntelligenceReporting
+ 297: (1011.4.0.0.0)       /System/Library/PrivateFrameworks/CoreUI.framework/CoreUI
+ 298: (827.2.3.0.0)        /System/Library/PrivateFrameworks/BaseBoardUI.framework/BaseBoardUI
+ 299: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/ToneKit.axbundle/ToneKit
+ 300: (226.0.0.0.0)        /System/Library/PrivateFrameworks/CoreMaterial.framework/CoreMaterial
+ 301: (4637.2.17.3.0)      /System/Library/PrivateFrameworks/SpringBoardFoundation.framework/SpringBoardFoundation
+ 302: (3245.8.23.0.0)      /System/Library/PrivateFrameworks/UIAccessibility.framework/UIAccessibility
+ 303: (3610.1.1.0.0)       /System/Library/PrivateFrameworks/SAObjects.framework/SAObjects
+ 304: (3610.18.2.0.0)      /System/Library/PrivateFrameworks/PegasusAPI.framework/PegasusAPI
+ 305: (307.15.13.0.0)      /System/Library/PrivateFrameworks/TokenGeneration.framework/TokenGeneration
+ 306: (878.60.2.0.0)       /System/Library/Frameworks/CryptoTokenKit.framework/CryptoTokenKit
+ 307: (818.302.0.0.0)      /System/Library/Frameworks/AudioToolbox.framework/AudioCodecs
+ 308: (4026.310.18.1.0)    /System/Library/PrivateFrameworks/MediaControls.framework/MediaControls
+ 309: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/MediaControls.axbundle/MediaControls
+ 310: (2412.0.0.0.0)       /usr/lib/swift/libswiftCoreFoundation.dylib
+ 311: (1491.300.74.0.0)    /System/Library/PrivateFrameworks/IMCore.framework/IMCore
+ 312: (1491.300.74.0.0)    /System/Library/PrivateFrameworks/IMDPersistence.framework/IMDPersistence
+ 313: (919.2.5.0.0)        /usr/lib/swift/libswiftUniformTypeIdentifiers.dylib
+ 314: (3901.300.60.0.0)    /System/Library/Frameworks/MessageUI.framework/MessageUI
+ 315: (301.24.2.1.0)       /System/Library/PrivateFrameworks/CloudSubscriptionFeatures.framework/CloudSubscriptionFeatures
+ 316: (376.2.2.0.0)        /System/Library/Frameworks/FinanceKit.framework/FinanceKit
+ 317: (4178.60.10.0.0)     /System/Library/PrivateFrameworks/CameraUI.framework/CameraUI
+ 318: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosUIFoundation.framework/PhotosUIFoundation
+ 319: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotoFoundation.framework/PhotoFoundation
+ 320: (920.12.210.0.0)     /System/Library/PrivateFrameworks/NeutrinoCore.framework/NeutrinoCore
+ 321: (117.250.4.0.0)      /System/Library/PrivateFrameworks/AAAFoundationSwift.framework/AAAFoundationSwift
+ 322: (141.32.9.13.6)      /System/Library/PrivateFrameworks/FindMyLocate.framework/FindMyLocate
+ 323: (2365.60.13.0.1)     /usr/lib/libnetworkextension.dylib
+ 324: (64578.132.1.0.0)    /System/Library/PrivateFrameworks/Symbolication.framework/Symbolication
+ 325: (751.300.65.0.0)     /System/Library/PrivateFrameworks/Rapport.framework/Rapport
+ 326: (655.2.12.100.0)     /System/Library/PrivateFrameworks/ScreenTimeCore.framework/ScreenTimeCore
+ 327: (10.2.17.0.0)        /System/Library/PrivateFrameworks/_JetEngine_SwiftUI.framework/_JetEngine_SwiftUI
+ 328: (920.6.0.0.0)        /System/Library/PrivateFrameworks/CoreUtilsSwift.framework/CoreUtilsSwift
+ 329: (5206.0.3.0.0)       /System/Library/PrivateFrameworks/ToolKit.framework/ToolKit
+ 330: (596.0.0.0.0)        /System/Library/PrivateFrameworks/AppAnalytics.framework/AppAnalytics
+ 331: (794.305.1.0.0)      /System/Library/Frameworks/AVFAudio.framework/AVFAudio
+ 332: (313.3.7.0.0)        /System/Library/PrivateFrameworks/ActivityUIServices.framework/ActivityUIServices
+ 333: (5315.2.2.0.0)       /System/Library/PrivateFrameworks/Preferences.framework/Preferences
+ 334: (73.16.1.0.1)        /System/Library/PrivateFrameworks/GenerativeSearch.framework/GenerativeSearch
+ 335: (2718.60.6.0.0)      /System/Library/PrivateFrameworks/SoftwareUpdateCoreSupport.framework/SoftwareUpdateCoreSupport
+ 336: (1636.3.4.0.0)       /System/Library/PrivateFrameworks/CalendarFoundation.framework/CalendarFoundation
+ 337: (3001.60.10.0.0)     /System/Library/PrivateFrameworks/NotesSupport.framework/NotesSupport
+ 338: (285.2.3.0.0)        /System/Library/PrivateFrameworks/CoreEmoji.framework/CoreEmoji
+ 339: (2027.2.17.0.0)      /System/Library/PrivateFrameworks/FitnessIntelligence.framework/FitnessIntelligence
+ 340: (720.3.13.0.0)       /System/Library/Frameworks/UserNotifications.framework/UserNotifications
+ 341: (1406.300.71.0.0)    /System/Library/Frameworks/CallKit.framework/CallKit
+ 342: (2003.300.71.0.0)    /System/Library/PrivateFrameworks/FTServices.framework/FTServices
+ 343: (302.300.11.0.0)     /System/Library/PrivateFrameworks/CommonUtilities.framework/CommonUtilities
+ 344: (211.37.5.0.0)       /System/Library/PrivateFrameworks/TextComposer.framework/TextComposer
+ 345: (286.2.3.0.0)        /System/Library/PrivateFrameworks/EmojiFoundation.framework/EmojiFoundation
+ 346: (841.300.31.0.0)     /System/Library/PrivateFrameworks/ContactsAutocompleteUI.framework/ContactsAutocompleteUI
+ 347: (4112.0.0.0.0)       /System/Library/PrivateFrameworks/ReminderKit.framework/ReminderKit
+ 348: (793.2.5.0.0)        /System/Library/PrivateFrameworks/IconServices.framework/IconServices
+ 349: (626.1.17.0.0)       /System/Library/PrivateFrameworks/SafariSharedUI.framework/SafariSharedUI
+ 350: (1034.2.6.0.0)       /System/Library/PrivateFrameworks/QuickLookUICore.framework/QuickLookUICore
+ 351: (3610.18.2.0.0)      /System/Library/PrivateFrameworks/PegasusConfiguration.framework/PegasusConfiguration
+ 352: (259.5.0.0.0)        /System/Library/PrivateFrameworks/BiomePubSub.framework/BiomePubSub
+ 353: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotoImaging.framework/PhotoImaging
+ 354: (151.1.0.0.0)        /System/Library/PrivateFrameworks/SensitiveContentAnalysisUI.framework/SensitiveContentAnalysisUI
+ 355: (4178.60.10.0.0)     /System/Library/PrivateFrameworks/CameraEditKit.framework/CameraEditKit
+ 356: (808.9.1.0.0)        /System/Library/PrivateFrameworks/CarKit.framework/CarKit
+ 357: (3610.25.4.551.4)    /System/Library/PrivateFrameworks/ProactiveDaemonSupport.framework/ProactiveDaemonSupport
+ 358: (3.2.14.0.0)         /System/Library/PrivateFrameworks/OnDeviceStorageCore.framework/OnDeviceStorageCore
+ 359: (849.60.11.0.0)      /System/Library/PrivateFrameworks/InstallCoordination.framework/InstallCoordination
+ 360: (106.32.9.13.5)      /System/Library/PrivateFrameworks/SwiftSQLite.framework/SwiftSQLite
+ 361: (403.1.3.0.0)        /System/Library/Frameworks/IOSurface.framework/IOSurface
+ 362: (1966.60.8.0.0)      /System/Library/PrivateFrameworks/LoggingSupport.framework/LoggingSupport
+ 363: (557.3.16.0.0)       /System/Library/PrivateFrameworks/PromotedContentUI.framework/PromotedContentUI
+ 364: (97.2.13.1.0)        /System/Library/PrivateFrameworks/ScreenTimeSettingsServices.framework/ScreenTimeSettingsServices
+ 365: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/VideosUIFramework.axbundle/VideosUIFramework
+ 366: (1145.20.11.0.0)     /System/Library/PrivateFrameworks/VideosUI.framework/VideosUI
+ 367: (167.0.2.0.0)        /System/Library/PrivateFrameworks/XPCDistributed.framework/XPCDistributed
+ 368: (311.1.2.600.0)      /System/Library/PrivateFrameworks/Pegasus.framework/Pegasus
+ 369: (390.9.1.0.0)        /System/Library/Frameworks/AVRouting.framework/AVRouting
+ 370: (1560.0.0.0.0)       /System/Library/PrivateFrameworks/TeaUI.framework/TeaUI
+ 371: (1537.2.4.0.0)       /System/Library/Frameworks/PDFKit.framework/PDFKit
+ 372: (592.2.5.0.0)        /System/Library/PrivateFrameworks/CoreHandwriting.framework/CoreHandwriting
+ 373: (749.3.14.0.0)       /System/Library/PrivateFrameworks/ChronoKit.framework/ChronoKit
+ 374: (1153.3.2.0.0)       /System/Library/PrivateFrameworks/FrontBoard.framework/FrontBoard
+ 375: (226.3.12.0.0)       /System/Library/PrivateFrameworks/SpringBoardHome.framework/SpringBoardHome
+ 376: (678.2.6.0.2)        /System/Library/PrivateFrameworks/AppPredictionClient.framework/AppPredictionClient
+ 377: (685.2.9.0.0)        /System/Library/PrivateFrameworks/TemplateKit.framework/TemplateKit
+ 378: (43.4.0.0.0)         /System/Library/PrivateFrameworks/AppSupportUI.framework/AppSupportUI
+ 379: (355.3.12.0.0)       /System/Library/PrivateFrameworks/PosterFoundation.framework/PosterFoundation
+ 380: (355.3.12.0.0)       /System/Library/PrivateFrameworks/PosterBoardServices.framework/PosterBoardServices
+ 381: (511.3.10.0.0)       /System/Library/PrivateFrameworks/DoNotDisturb.framework/DoNotDisturb
+ 382: (156.300.74.0.0)     /System/Library/PrivateFrameworks/CommunicationsUI.framework/CommunicationsUI
+ 383: (624.300.63.0.0)     /System/Library/PrivateFrameworks/ConversationKit.framework/ConversationKit
+ 384: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/CommunicationsUI.axbundle/CommunicationsUI
+ 385: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/ConversationKit.axbundle/ConversationKit
+ 386: (3977.2.4.0.0)       /System/Library/PrivateFrameworks/OnBoardingKit.framework/OnBoardingKit
+ 387: (2027.2.40.0.0)      /System/Library/PrivateFrameworks/SeymourCore.framework/SeymourCore
+ 388: (1123.0.9.0.0)       /System/Library/PrivateFrameworks/CoreRoutine.framework/CoreRoutine
+ 389: (35.0.0.0.0)         /System/Library/PrivateFrameworks/CoreAutoLayout.framework/CoreAutoLayout
+ 390: (5027.2.1.0.0)       /System/Library/PrivateFrameworks/AsyncAlgorithmsInternal.framework/AsyncAlgorithmsInternal
+ 391: (854.0.0.0.0)        /System/Library/PrivateFrameworks/DataDetectorsCore.framework/DataDetectorsCore
+ 392: (196.1.0.1.0)        /System/Library/PrivateFrameworks/IntelligencePlatformCore.framework/IntelligencePlatformCore
+ 393: (2483.562.8.4.0)     /System/Library/Frameworks/ClockKit.framework/ClockKit
+ 394: (1560.0.0.0.0)       /System/Library/PrivateFrameworks/TeaFoundation.framework/TeaFoundation
+ 395: (1696.3.5.4.0)       /System/Library/PrivateFrameworks/PassKitUI.framework/PassKitUI
+ 396: (287.32.9.18.8)      /System/Library/PrivateFrameworks/MapsUI.framework/MapsUI
+ 397: (188.32.9.10.1)      /System/Library/PrivateFrameworks/MapsSync.framework/MapsSync
+ 398: (57.0.0.0.0)         /usr/lib/swift/libswiftCoreLocation.dylib
+ 399: (2131.30.65.0.0)     /System/Library/PrivateFrameworks/SharingUI.framework/SharingUI
+ 400: (209.0.0.0.0)        /System/Library/Frameworks/Symbols.framework/Symbols
+ 401: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/PaperKit.axbundle/PaperKit
+ 402: (622.2.5.0.0)        /System/Library/Frameworks/PencilKit.framework/PencilKit
+ 403: (1516.0.0.0.0)       /System/Library/PrivateFrameworks/WeatherCore.framework/WeatherCore
+ 404: (1516.0.0.0.0)       /System/Library/PrivateFrameworks/WeatherDaemon.framework/WeatherDaemon
+ 405: (2319.60.22.0.0)     /System/Library/Frameworks/LocalAuthentication.framework/LocalAuthentication
+ 406: (1303.60.5.0.0)      /System/Library/PrivateFrameworks/ProtectedCloudStorage.framework/ProtectedCloudStorage
+ 407: (64578.104.1.0.0)    /System/Library/PrivateFrameworks/CoreSymbolication.framework/CoreSymbolication
+ 408: (176.3.4.0.0)        /System/Library/PrivateFrameworks/ReplicatorEngine.framework/ReplicatorEngine
+ 409: (300.304.0.0.0)      /System/Library/PrivateFrameworks/AudioAnalytics.framework/AudioAnalytics
+ 410: (5412.2.5.0.100)     /System/Library/PrivateFrameworks/SetupAssistant.framework/SetupAssistant
+ 411: (866.3.3.0.0)        /System/Library/PrivateFrameworks/TipsCore.framework/TipsCore
+ 412: (3610.16.1.0.0)      /System/Library/PrivateFrameworks/SiriEntityMatcher.framework/SiriEntityMatcher
+ 413: (3610.18.2.0.0)      /System/Library/PrivateFrameworks/PegasusKit.framework/PegasusKit
+ 414: (449.32.9.13.7)      /System/Library/PrivateFrameworks/SPOwner.framework/SPOwner
+ 415: (219.32.9.13.2)      /System/Library/PrivateFrameworks/FMCoreLite.framework/FMCoreLite
+ 416: (220.1.0.0.0)        /System/Library/PrivateFrameworks/Lexicon.framework/Lexicon
+ 417: (80.1.0.0.0)         /System/Library/PrivateFrameworks/VisualUnderstanding.framework/VisualUnderstanding
+ 418: (3245.8.23.0.0)      /System/Library/PrivateFrameworks/AccessibilityUIUtilities.framework/AccessibilityUIUtilities
+ 419: (3245.8.23.0.0)      /System/Library/PrivateFrameworks/ClarityFoundation.framework/ClarityFoundation
+ 420: (591.4.23.0.0)       /System/Library/PrivateFrameworks/AccessibilitySharedSupport.framework/AccessibilitySharedSupport
+ 421: (643.60.14.0.0)      /System/Library/PrivateFrameworks/AppSSO.framework/AppSSO
+ 422: (643.60.14.0.0)      /System/Library/PrivateFrameworks/AppSSOCore.framework/AppSSOCore
+ 423: (557.3.16.0.0)       /System/Library/PrivateFrameworks/PromotedContent.framework/PromotedContent
+ 424: (10.2.16.0.0)        /System/Library/PrivateFrameworks/JetUI.framework/JetUI
+ 425: (557.3.16.0.0)       /System/Library/PrivateFrameworks/AdPlatformsCommon.framework/AdPlatformsCommon
+ 426: (309.300.41.0.0)     /System/Library/Frameworks/GroupActivities.framework/GroupActivities
+ 427: (207.20.11.0.0)      /System/Library/PrivateFrameworks/TVAppServices.framework/TVAppServices
+ 428: (240.0.0.0.0)        /System/Library/PrivateFrameworks/SportsKit.framework/SportsKit
+ 429: (2485.8.1.0.0)       /usr/lib/swift/libswiftAVFoundation.dylib
+ 430: (368.101.0.0.0)      /System/Library/PrivateFrameworks/AvatarKit.framework/AvatarKit
+ 431: (406.300.21.0.0)     /System/Library/PrivateFrameworks/AvatarUI.framework/AvatarUI
+ 432: (328.0.0.0.0)        /System/Library/PrivateFrameworks/BatteryCenterUI.framework/BatteryCenterUI
+ 433: (243.2.2.0.0)        /System/Library/PrivateFrameworks/Calculate.framework/Calculate
+ 434: (1327.3.4.0.0)       /System/Library/PrivateFrameworks/CalendarLink.framework/CalendarLink
+ 435: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosSwiftUICore.framework/PhotosSwiftUICore
+ 436: (120.0.0.0.0)        /System/Library/PrivateFrameworks/IconRendering.framework/IconRendering
+ 437: (3610.17.2.0.0)      /System/Library/PrivateFrameworks/SiriSharedUI.framework/SiriSharedUI
+ 438: (3610.17.2.0.0)      /System/Library/PrivateFrameworks/SiriActivation.framework/SiriActivation
+ 439: (3610.1.1.0.0)       /System/Library/PrivateFrameworks/SiriUICore.framework/SiriUICore
+ 440: (3520.8.1.0.0)       /System/Library/PrivateFrameworks/CardKit.framework/CardKit
+ 441: (685.2.9.0.0)        /System/Library/PrivateFrameworks/SearchUI.framework/SearchUI
+ 442: (27.2.10.0.0)        /System/Library/PrivateFrameworks/AppStoreComponents.framework/AppStoreComponents
+ 443: (73.16.1.0.1)        /System/Library/PrivateFrameworks/HybridQueryProcessing.framework/HybridQueryProcessing
+ 444: (73.16.1.0.1)        /System/Library/PrivateFrameworks/GenerativeSearchResultRanker.framework/GenerativeSearchResultRanker
+ 445: (73.16.1.0.1)        /System/Library/PrivateFrameworks/GenerativeSearchAdapter.framework/GenerativeSearchAdapter
+ 446: (297.15.13.0.0)      /System/Library/PrivateFrameworks/AgentSessionKit.framework/AgentSessionKit
+ 447: (4.2.6.0.0)          /System/Library/Frameworks/ManagedAppDistribution.framework/ManagedAppDistribution
+ 448: (774.0.0.0.0)        /System/Library/Frameworks/Social.framework/Social
+ 449: (355.3.12.0.0)       /System/Library/PrivateFrameworks/PosterBoardUIServices.framework/PosterBoardUIServices
+ 450: (2436.32.9.18.6)     /System/Library/PrivateFrameworks/Navigation.framework/Navigation
+ 451: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/VectorKit.axbundle/VectorKit
+ 452: (39.60.8.0.0)        /System/Library/PrivateFrameworks/DeviceConfiguration.framework/DeviceConfiguration
+ 453: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/CallsDialer.axbundle/CallsDialer
+ 454: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/CommunicationsSetupUI.axbundle/CommunicationsSetupUI
+ 455: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthBalance.framework/HealthBalance
+ 456: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthBalanceUI.framework/HealthBalanceUI
+ 457: (2027.2.40.0.0)      /System/Library/PrivateFrameworks/SeymourMetricsCore.framework/SeymourMetricsCore
+ 458: (2027.2.4.0.0)       /System/Library/PrivateFrameworks/ActivitySharingClient.framework/ActivitySharingClient
+ 459: (1535.3.8.0.0)       /System/Library/PrivateFrameworks/HMFoundation.framework/HMFoundation
+ 460: (2972.32.9.10.24)    /System/Library/PrivateFrameworks/MapsSupport.framework/MapsSupport
+ 461: (169.3.2.0.0)        /System/Library/PrivateFrameworks/BannerKit.framework/BannerKit
+ 462: (391.2.1.0.0)        /System/Library/PrivateFrameworks/PlatterKit.framework/PlatterKit
+ 463: (156.300.74.0.0)     /System/Library/PrivateFrameworks/CallIntelligence.framework/CallIntelligence
+ 464: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/MailUI.axbundle/MailUI
+ 465: (3901.300.60.0.0)    /System/Library/PrivateFrameworks/EmailFoundation.framework/EmailFoundation
+ 466: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/SystemApertureUI.axbundle/SystemApertureUI
+ 467: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/UserNotificationsUIKit.axbundle/UserNotificationsUIKit
+ 468: (4026.300.15.0.0)    /System/Library/PrivateFrameworks/MediaCoreUI.framework/MediaCoreUI
+ 469: (26300.26.46.101.0)  /System/Library/PrivateFrameworks/MediaPlaybackCore.framework/MediaPlaybackCore
+ 470: (1246.3.4.0.0)       /System/Library/PrivateFrameworks/CalendarDaemon.framework/CalendarDaemon
+ 471: (3901.300.60.0.0)    /System/Library/PrivateFrameworks/Email.framework/Email
+ 472: (195.5.0.0.0)        /System/Library/PrivateFrameworks/TextUnderstanding.framework/TextUnderstanding
+ 473: (699.0.0.0.0)        /System/Library/PrivateFrameworks/ProofReader.framework/ProofReader
+ 474: (131.0.0.0.0)        /System/Library/PrivateFrameworks/CVNLP.framework/CVNLP
+ 475: (3001.60.10.0.0)     /System/Library/PrivateFrameworks/NotesShared.framework/NotesShared
+ 476: (187.3.22.0.0)       /System/Library/PrivateFrameworks/AXMediaUtilities.framework/AXMediaUtilities
+ 477: (347.2.2.0.0)        /System/Library/PrivateFrameworks/VisionKitCore.framework/VisionKitCore
+ 478: (125.1.2.0.0)        /System/Library/PrivateFrameworks/InternationalSupport.framework/InternationalSupport
+ 479: (470.7.1.0.0)        /System/Library/PrivateFrameworks/MediaAnalysisServices.framework/MediaAnalysisServices
+ 480: (2.2.12.2.0)         /System/Library/Frameworks/FoundationModels.framework/FoundationModels
+ 481: (4026.300.21.0.0)    /System/Library/PrivateFrameworks/MusicKitInternal.framework/MusicKitInternal
+ 482: (1453.2.3.0.0)       /System/Library/PrivateFrameworks/StoreServices.framework/StoreServices
+ 483: (4026.300.19.0.0)    /System/Library/PrivateFrameworks/MusicLibrary.framework/MusicLibrary
+ 484: (148.0.0.0.0)        /System/Library/PrivateFrameworks/ComputationalGraph.framework/ComputationalGraph
+ 485: (6.4.4.3.15)         /usr/lib/swift/libswiftSynchronization.dylib
+ 486: (176.0.0.0.0)        /System/Library/PrivateFrameworks/FontServices.framework/libGSFont.dylib
+ 487: (866.3.3.0.0)        /System/Library/PrivateFrameworks/TipsUI.framework/TipsUI
+ 488: (677.302.0.0.0)      /System/Library/PrivateFrameworks/ToneLibrary.framework/ToneLibrary
+ 489: (543.2.22.0.0)       /System/Library/PrivateFrameworks/HearingCore.framework/HearingCore
+ 490: (578.60.14.0.2)      /System/Library/PrivateFrameworks/BiometricKit.framework/BiometricKit
+ 491: (127.0.0.0.0)        /System/Library/PrivateFrameworks/ClockFacePosters.framework/ClockFacePosters
+ 492: (90.2.7.0.0)         /System/Library/PrivateFrameworks/Stickers.framework/Stickers
+ 493: (2.2.3.0.0)          /System/Library/PrivateFrameworks/AppleMediaServicesUIKitInternal.framework/AppleMediaServicesUIKitInternal
+ 494: (1680.60.7.0.0)      /System/Library/PrivateFrameworks/MobileInstallation.framework/MobileInstallation
+ 495: (176.0.0.0.0)        /System/Library/PrivateFrameworks/FontServices.framework/FontServices
+ 496: (62460.60.60.0.1)    /System/Library/PrivateFrameworks/KeychainCircle.framework/KeychainCircle
+ 497: (117.250.4.0.0)      /System/Library/PrivateFrameworks/AAAFoundation.framework/AAAFoundation
+ 498: (920.12.210.0.0)     /System/Library/PrivateFrameworks/CloudPhotoLibrary.framework/CloudPhotoLibrary
+ 499: (3605.4.1.0.0)       /System/Library/PrivateFrameworks/SiriOntology.framework/SiriOntology
+ 500: (3610.19.5.0.0)      /System/Library/PrivateFrameworks/CoreSpeechFoundation.framework/CoreSpeechFoundation
+ 501: (3610.7.2.0.0)       /System/Library/PrivateFrameworks/EmbeddedAcousticRecognition.framework/EmbeddedAcousticRecognition
+ 502: (185.0.0.0.0)        /System/Library/Frameworks/NaturalLanguage.framework/NaturalLanguage
+ 503: (2109.60.7.0.0)      /usr/lib/system/libcorecrypto.dylib
+ 504: (18.20.0.0.0)        /System/Library/PrivateFrameworks/CloudCoreInternal.framework/CloudCoreInternal
+ 505: (2720.0.0.0.0)       /System/Library/PrivateFrameworks/SyncedDefaults.framework/SyncedDefaults
+ 506: (106.32.9.13.5)      /System/Library/PrivateFrameworks/FindMyBase.framework/FindMyBase
+ 507: (3610.5.1.0.0)       /System/Library/PrivateFrameworks/CoreKnowledge.framework/CoreKnowledge
+ 508: (118.125.3.0.0)      /System/Library/PrivateFrameworks/AppleIDSSOAuthentication.framework/AppleIDSSOAuthentication
+ 509: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosPosterUI.framework/PhotosPosterUI
+ 510: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/StoreDynamicUIPlugin.axbundle/StoreDynamicUIPlugin
+ 511: (13.2.11.0.0)        /System/Library/PrivateFrameworks/AppStoreDaemon.framework/AppStoreDaemon
+ 512: (4.1.1.0.0)          /System/Library/Frameworks/AdAttributionKit.framework/AdAttributionKit
+ 513: (5206.0.3.0.0)       /System/Library/PrivateFrameworks/ContentKit.framework/ContentKit
+ 514: (5206.0.3.0.0)       /System/Library/PrivateFrameworks/WorkflowKit.framework/WorkflowKit
+ 515: (1327.3.4.0.0)       /System/Library/PrivateFrameworks/CalendarUIKit.framework/CalendarUIKit
+ 516: (764.60.13.0.1)      /System/Library/PrivateFrameworks/CMImaging.framework/CMImaging
+ 517: (1491.300.74.0.0)    /System/Library/Frameworks/Messages.framework/Messages
+ 518: (3610.19.2.1.2)      /System/Library/PrivateFrameworks/AssistantIsland.framework/AssistantIsland
+ 519: (3610.17.2.0.0)      /System/Library/PrivateFrameworks/SiriActivationFoundation.framework/SiriActivationFoundation
+ 520: (5206.0.3.0.0)       /System/Library/PrivateFrameworks/WorkflowUIServices.framework/WorkflowUIServices
+ 521: (301.2.12.2.0)       /System/Library/Frameworks/_AppIntents_SwiftUI.framework/_AppIntents_SwiftUI
+ 522: (920.12.210.0.0)     /System/Library/Frameworks/PhotosUI.framework/PhotosUI
+ 523: (793.2.5.0.0)        /System/Library/PrivateFrameworks/_IconServices_SwiftUI.framework/_IconServices_SwiftUI
+ 524: (250.3.3.0.0)        /System/Library/PrivateFrameworks/SpotlightUIInternal.framework/SpotlightUIInternal
+ 525: (250.3.3.0.0)        /System/Library/PrivateFrameworks/SpotlightUIShared.framework/SpotlightUIShared
+ 526: (854.0.0.0.0)        /System/Library/Frameworks/DataDetection.framework/DataDetection
+ 527: (297.15.13.0.0)      /System/Library/PrivateFrameworks/GenerativePartnerService.framework/GenerativePartnerService
+ 528: (4016.2.11.0.0)      /System/Library/Frameworks/IntentsUI.framework/IntentsUI
+ 529: (2333.3.6.0.0)       /System/Library/PrivateFrameworks/MobileTimerSupport.framework/MobileTimerSupport
+ 530: (2144.3.4.0.0)       /System/Library/PrivateFrameworks/WallpaperKit.framework/WallpaperKit
+ 531: (562.200.1.0.0)      /System/Library/PrivateFrameworks/PersistentConnection.framework/PersistentConnection
+ 532: (308.0.0.0.0)        /System/Library/PrivateFrameworks/ContextKit.framework/ContextKit
+ 533: (3610.2.3.0.0)       /System/Library/PrivateFrameworks/MLAssetIO.framework/MLAssetIO
+ 534: (2465.2.13.0.0)      /System/Library/PrivateFrameworks/SpotlightIndex.framework/SpotlightIndex
+ 535: (4838.60.55.0.0)     /System/Library/PrivateFrameworks/FileProviderDaemon.framework/FileProviderDaemon
+ 536: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/CallsSearch.axbundle/CallsSearch
+ 537: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/CallsAppUI.axbundle/CallsAppUI
+ 538: (3.9.1.0.0)          /System/Library/PrivateFrameworks/LighthouseBackground.framework/LighthouseBackground
+ 539: (429.0.1.0.0)        /System/Library/PrivateFrameworks/CoreNavigation.framework/CoreNavigation
+ 540: (2027.2.34.0.0)      /System/Library/Frameworks/WorkoutKit.framework/WorkoutKit
+ 541: (2027.2.40.0.0)      /System/Library/PrivateFrameworks/SeymourClientServices.framework/SeymourClientServices
+ 542: (2027.2.2.0.0)       /System/Library/PrivateFrameworks/ActivityRingsUI.framework/ActivityRingsUI
+ 543: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/HeadphoneCommonUIKit.axbundle/HeadphoneCommonUIKit
+ 544: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/HearingModeUI.axbundle/HearingModeUI
+ 545: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthExperienceUI.framework/HealthExperienceUI
+ 546: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthPlatform.framework/HealthPlatform
+ 547: (7027.2.519.2.2)     /System/Library/Health/FeedItemPlugins/MenstrualCyclesAppPlugin.healthplugin/MenstrualCyclesAppPlugin
+ 548: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/UserDomainConceptsSupport.framework/UserDomainConceptsSupport
+ 549: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthVisualization.framework/HealthVisualization
+ 550: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthRecordsUI.framework/HealthRecordsUI
+ 551: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthUI.framework/HealthUI
+ 552: (7027.2.519.2.2)     /System/Library/Health/FeedItemPlugins/Summaries.healthplugin/Summaries
+ 553: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthPluginHost.framework/HealthPluginHost
+ 554: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/DMCEnrollmentProvider.axbundle/DMCEnrollmentProvider
+ 555: (1284.3.8.1.1)       /System/Library/PrivateFrameworks/HomeDataModel.framework/HomeDataModel
+ 556: (522.3.1.0.0)        /System/Library/PrivateFrameworks/HomeServices.framework/HomeServices
+ 557: (309.300.41.0.0)     /System/Library/PrivateFrameworks/CopresenceCore.framework/CopresenceCore
+ 558: (14.2.2.0.0)         /System/Library/Frameworks/GameController.framework/GameController
+ 559: (14.2.2.0.0)         /System/Library/PrivateFrameworks/GameControllerFoundation.framework/GameControllerFoundation
+ 560: (114.2.1.0.0)        /System/Library/PrivateFrameworks/AutoFillUI.framework/AutoFillUI
+ 561: (180.2.1.0.0)        /System/Library/PrivateFrameworks/RemoteTextInput.framework/RemoteTextInput
+ 562: (53.0.0.0.0)         /System/Library/PrivateFrameworks/VectorSearch.framework/VectorSearch
+ 563: (322.60.4.0.0)       /System/Library/Frameworks/ManagedSettings.framework/ManagedSettings
+ 564: (1573.3.3.0.0)       /System/Library/Frameworks/EventKitUI.framework/EventKitUI
+ 565: (2552.32.9.10.7)     /System/Library/Frameworks/_MapKit_SwiftUI.framework/_MapKit_SwiftUI
+ 566: (557.3.16.0.0)       /System/Library/PrivateFrameworks/APFoundation.framework/APFoundation
+ 567: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/CoverSheet.axbundle/CoverSheet
+ 568: (44.0.0.0.0)         /System/Library/PrivateFrameworks/EmojiKit.framework/EmojiKit
+ 569: (2.2.4.0.0)          /System/Library/PrivateFrameworks/ManagedBackgroundAssetsXPC.framework/ManagedBackgroundAssetsXPC
+ 570: (1622.60.6.0.0)      /usr/lib/libMobileGestaltExtensions.dylib
+ 571: (3901.300.60.0.0)    /System/Library/PrivateFrameworks/MailSupport.framework/MailSupport
+ 572: (3901.300.60.0.0)    /System/Library/PrivateFrameworks/EmailCore.framework/EmailCore
+ 573: (3901.300.60.0.0)    /System/Library/PrivateFrameworks/MIME.framework/MIME
+ 574: (3901.300.60.0.0)    /System/Library/PrivateFrameworks/MessageSupport.framework/MessageSupport
+ 575: (384.2.6.0.0)        /System/Library/Frameworks/PaperKit.framework/PaperKit
+ 576: (3001.60.10.0.0)     /System/Library/PrivateFrameworks/NotesUI.framework/NotesUI
+ 577: (447.2.1.0.0)        /System/Library/PrivateFrameworks/TextRecognition.framework/TextRecognition
+ 578: (26300.26.46.101.0)  /System/Library/PrivateFrameworks/SonicKit.framework/SonicKit
+ 579: (309.300.41.0.0)     /System/Library/Frameworks/_GroupActivities_UIKit.framework/_GroupActivities_UIKit
+ 580: (4026.300.21.0.0)    /System/Library/Frameworks/MusicKit.framework/MusicKit
+ 581: (82.0.0.0.0)         /usr/lib/swift/libswiftAccelerate.dylib
+ 582: (1560.0.0.0.0)       /System/Library/PrivateFrameworks/TeaBreeze.framework/TeaBreeze
+ 583: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/NewsArticles.framework/NewsArticles
+ 584: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/NewsFeed.framework/NewsFeed
+ 585: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/NewsCore.framework/NewsCore
+ 586: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/NewsAds.framework/NewsAds
+ 587: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/NewsSubscription.framework/NewsSubscription
+ 588: (821.2.11.0.0)       /System/Library/PrivateFrameworks/GameServices.framework/GameServices
+ 589: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/NewsLiveActivitiesCore.framework/NewsLiveActivitiesCore
+ 590: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/NewsPersonalization.framework/NewsPersonalization
+ 591: (217.300.31.0.0)     /System/Library/PrivateFrameworks/SocialLayer.framework/SocialLayer
+ 592: (3605.11.1.0.0)      /System/Library/PrivateFrameworks/PoirotSQLite.framework/PoirotSQLite
+ 593: (3605.11.1.0.0)      /System/Library/PrivateFrameworks/PoirotUDFs.framework/PoirotUDFs
+ 594: (3610.4.1.0.0)       /System/Library/PrivateFrameworks/AIMLInstrumentationStreams.framework/AIMLInstrumentationStreams
+ 595: (3600.5.1.0.0)       /System/Library/PrivateFrameworks/SiriPrivateLearningAnalytics.framework/SiriPrivateLearningAnalytics
+ 596: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosIntelligence.framework/PhotosIntelligence
+ 597: (920.12.210.0.0)     /System/Library/PrivateFrameworks/Leo.framework/Leo
+ 598: (4027.300.28.1.0)    /System/Library/PrivateFrameworks/PodcastsFoundation.framework/PodcastsFoundation
+ 599: (5027.2.1.0.0)       /System/Library/PrivateFrameworks/AtomicsInternal.framework/AtomicsInternal
+ 600: (749.3.14.0.0)       /System/Library/PrivateFrameworks/ChronoUIServices.framework/ChronoUIServices
+ 601: (355.3.12.0.0)       /System/Library/PrivateFrameworks/PaperBoardUI.framework/PaperBoardUI
+ 602: (42.6.0.0.0)         /System/Library/PrivateFrameworks/HeadphoneManager.framework/HeadphoneManager
+ 603: (2027.2.4.0.0)       /System/Library/PrivateFrameworks/CoreFollowUp.framework/CoreFollowUp
+ 604: (557.3.16.0.0)       /System/Library/PrivateFrameworks/PromotedContentJetClient.framework/PromotedContentJetClient
+ 605: (4112.0.0.0.0)       /System/Library/PrivateFrameworks/ReminderKitInternal.framework/ReminderKitInternal
+ 606: (3610.17.1.0.0)      /System/Library/PrivateFrameworks/SiriAnalytics.framework/SiriAnalytics
+ 607: (4838.60.55.0.0)     /System/Library/PrivateFrameworks/FileProviderResolver.framework/FileProviderResolver
+ 608: (2702.6.0.0.0)       /System/Library/PrivateFrameworks/MobileBluetooth.framework/MobileBluetooth
+ 609: (3610.17.2.0.0)      /System/Library/PrivateFrameworks/SiriUI.framework/SiriUI
+ 610: (3610.17.2.0.0)      /System/Library/PrivateFrameworks/AssistantUI.framework/AssistantUI
+ 611: (452.2.3.0.0)        /System/Library/PrivateFrameworks/ScreenshotServices.framework/ScreenshotServices
+ 612: (3245.8.23.0.0)      /System/Library/PrivateFrameworks/AXGuestPassServices.framework/AXGuestPassServices
+ 613: (3610.15.1.0.0)      /System/Library/PrivateFrameworks/SiriCrossDeviceArbitration.framework/SiriCrossDeviceArbitration
+ 614: (1354.3.14.0.0)      /System/Library/PrivateFrameworks/ProactiveSummarizationClient.framework/ProactiveSummarizationClient
+ 615: (288.2.8.0.0)        /System/Library/PrivateFrameworks/SystemStatus.framework/SystemStatus
+ 616: (4026.310.18.1.0)    /System/Library/PrivateFrameworks/MediaControl.framework/MediaControl
+ 617: (500.1.1.0.0)        /System/Library/PrivateFrameworks/IntlPreferences.framework/IntlPreferences
+ 618: (720.3.13.0.0)       /System/Library/PrivateFrameworks/UserNotificationsCore.framework/UserNotificationsCore
+ 619: (154.200.31.0.0)     /System/Library/PrivateFrameworks/LocalStatusKit.framework/LocalStatusKit
+ 620: (2111.0.0.0.0)       /System/Library/PrivateFrameworks/StocksCore.framework/StocksCore
+ 621: (5027.0.67.0.0)      /usr/lib/swift/libswiftSystem.dylib
+ 622: (1516.0.0.0.0)       /System/Library/PrivateFrameworks/WeatherAppSupport.framework/WeatherAppSupport
+ 623: (1516.0.0.0.0)       /System/Library/PrivateFrameworks/WeatherUI.framework/WeatherUI
+ 624: (749.3.14.0.0)       /System/Library/PrivateFrameworks/WidgetRenderer.framework/WidgetRenderer
+ 625: (2708.3.2.0.0)       /System/Library/PrivateFrameworks/DataAccessExpress.framework/DataAccessExpress
+ 626: (1291.2.5.0.0)       /System/Library/PrivateFrameworks/CalendarDatabase.framework/CalendarDatabase
+ 627: (383.40.14.0.0)      /System/Library/PrivateFrameworks/CryptoKitPrivate.framework/CryptoKitPrivate
+ 628: (3610.12.1.0.0)      /System/Library/PrivateFrameworks/UnifiedAssetFramework.framework/UnifiedAssetFramework
+ 629: (3610.7.1.0.0)       /System/Library/PrivateFrameworks/DialogEngine.framework/DialogEngine
+ 630: (3610.12.1.0.0)      /System/Library/PrivateFrameworks/SiriKitRuntime.framework/SiriKitRuntime
+ 631: (3610.19.5.0.0)      /System/Library/PrivateFrameworks/CoreSpeech.framework/CoreSpeech
+ 632: (3600.1.3.0.0)       /System/Library/PrivateFrameworks/SiriUtilities.framework/SiriUtilities
+ 633: (3610.11.1.0.0)      /System/Library/PrivateFrameworks/CDMFoundation.framework/CDMFoundation
+ 634: (3400.7.1.0.0)       /System/Library/PrivateFrameworks/AIMLExperimentationAnalytics.framework/AIMLExperimentationAnalytics
+ 635: (3610.19.5.0.0)      /System/Library/PrivateFrameworks/SpeakerRecognition.framework/SpeakerRecognition
+ 636: (3610.17.2.0.0)      /System/Library/PrivateFrameworks/FeatureStore.framework/FeatureStore
+ 637: (881.307.0.0.0)      /System/Library/PrivateFrameworks/HAENotifications.framework/HAENotifications
+ 638: (881.307.0.0.0)      /System/Library/Frameworks/AudioToolbox.framework/libAudioDSP.dylib
+ 639: (73.301.0.0.0)       /System/Library/PrivateFrameworks/AudioDSPGraph.framework/AudioDSPGraph
+ 640: (2265.4.1.0.0)       /System/Library/PrivateFrameworks/AVConference.framework/AVConference
+ 641: (2319.60.22.0.0)     /System/Library/PrivateFrameworks/LocalAuthenticationCore.framework/LocalAuthenticationCore
+ 642: (259.5.0.0.0)        /System/Library/PrivateFrameworks/BiomeStorage.framework/BiomeStorage
+ 643: (678.2.6.0.2)        /System/Library/PrivateFrameworks/ProactiveSuggestionClientModel.framework/ProactiveSuggestionClientModel
+ 644: (1517.2.6.0.0)       /System/Library/PrivateFrameworks/CoreServicesStore.framework/CoreServicesStore
+ 645: (63.0.0.0.0)         /System/Library/PrivateFrameworks/WebPrivacy.framework/WebPrivacy
+ 646: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/WebProcessLoader.axbundle/WebProcessLoader
+ 647: (3901.300.60.0.0)    /System/Library/PrivateFrameworks/EmailDaemon.framework/EmailDaemon
+ 648: (150.0.1.0.0)        /System/Library/PrivateFrameworks/PrivacyAccounting.framework/PrivacyAccounting
+ 649: (833.60.4.502.1)     /System/Library/PrivateFrameworks/ContainerManagerCommon.framework/ContainerManagerCommon
+ 650: (833.60.4.502.1)     /usr/lib/system/libsystem_containermanager.dylib
+ 651: (2702.6.0.0.0)       /System/Library/Frameworks/CoreBluetooth.framework/CoreBluetooth
+ 652: (9.206.0.0.0)        /System/Library/PrivateFrameworks/CoreIDVShared.framework/CoreIDVShared
+ 653: (904.60.1.0.1)       /System/Library/PrivateFrameworks/CacheDelete.framework/CacheDelete
+ 654: (482.32.9.13.7)      /System/Library/PrivateFrameworks/FindMyDevice.framework/FindMyDevice
+ 655: (106.32.9.13.5)      /System/Library/PrivateFrameworks/FindMyBluetooth.framework/FindMyBluetooth
+ 656: (106.32.9.13.5)      /System/Library/PrivateFrameworks/FindMyServerInteraction.framework/FindMyServerInteraction
+ 657: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/SleepHealth.framework/SleepHealth
+ 658: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthOrchestration.framework/HealthOrchestration
+ 659: (3610.25.4.551.4)    /System/Library/PrivateFrameworks/IntelligenceFlowProto.framework/IntelligenceFlowProto
+ 660: (154.2.7.0.0)        /System/Library/PrivateFrameworks/InputAnalytics.framework/InputAnalytics
+ 661: (117.0.0.0.0)        /System/Library/PrivateFrameworks/DataDeliveryServices.framework/DataDeliveryServices
+ 662: (279.0.0.0.0)        /System/Library/PrivateFrameworks/CompanionSync.framework/CompanionSync
+ 663: (326.32.9.10.1)      /System/Library/PrivateFrameworks/ProtocolBuffer.framework/ProtocolBuffer
+ 664: (409.60.2.0.0)       /usr/lib/system/libsystem_asl.dylib
+ 665: (262.0.0.0.0)        /System/Library/PrivateFrameworks/StreamingZip.framework/StreamingZip
+ 666: (2465.2.13.0.0)      /System/Library/PrivateFrameworks/SpotlightKnowledge.framework/SpotlightKnowledge
+ 667: (2465.2.13.0.0)      /System/Library/PrivateFrameworks/SpotlightKnowledgeDaemon.framework/SpotlightKnowledgeDaemon
+ 668: (1766.60.7.0.0)      /System/Library/PrivateFrameworks/Transparency.framework/Transparency
+ 669: (41.14.0.0.0)        /System/Library/PrivateFrameworks/Archetype.framework/Archetype
+ 670: (1.5.10.0.0)         /System/Library/PrivateFrameworks/AppleMediaDiscovery.framework/AppleMediaDiscovery
+ 671: (453.60.2.0.2)       /System/Library/Frameworks/RealityKit.framework/RealityKit
+ 672: (453.60.2.0.2)       /System/Library/Frameworks/RealityFoundation.framework/RealityFoundation
+ 673: (453.60.2.0.2)       /System/Library/PrivateFrameworks/CoreRE.framework/CoreRE
+ 674: (3050.3.22.0.0)      /System/Library/AccessibilityBundles/AppStore.axbundle/AppStore
+ 675: (821.2.11.0.0)       /System/Library/PrivateFrameworks/GameCenterUI.framework/GameCenterUI
+ 676: (400.101.0.0.0)      /System/Library/Frameworks/PHASE.framework/PHASE
+ 677: (651.20.1.0.0)       /System/Library/PrivateFrameworks/ITMLKit.framework/ITMLKit
+ 678: (5206.0.3.0.0)       /System/Library/PrivateFrameworks/ActionKit.framework/ActionKit
+ 679: (3610.19.2.0.0)      /System/Library/PrivateFrameworks/FlowToolsRegistry.framework/FlowToolsRegistry
+ 680: (2360.0.0.0.0)       /System/Library/PrivateFrameworks/BookFoundation.framework/BookFoundation
+ 681: (2360.0.0.0.0)       /System/Library/PrivateFrameworks/BookDataStore.framework/BookDataStore
+ 682: (243.2.2.0.0)        /System/Library/PrivateFrameworks/CalculateUI.framework/CalculateUI
+ 683: (415.3.3.0.0)        /System/Library/PrivateFrameworks/CalendarPoster.framework/CalendarPoster
+ 684: (415.3.3.0.0)        /System/Library/PrivateFrameworks/CalendarWidget.framework/CalendarWidget
+ 685: (2465.2.13.0.0)      /System/Library/PrivateFrameworks/SpotlightServices.framework/SpotlightServices
+ 686: (383.8.0.0.0)        /System/Library/PrivateFrameworks/DictionaryServices.framework/DictionaryServices
+ 687: (3610.19.2.1.2)      /System/Library/PrivateFrameworks/AssistantIslandClient.framework/AssistantIslandClient
+ 688: (678.2.6.0.2)        /System/Library/PrivateFrameworks/AssistantActionSuggestionSupport.framework/AssistantActionSuggestionSupport
+ 689: (2465.2.13.0.0)      /System/Library/PrivateFrameworks/Spotlight.framework/Spotlight
+ 690: (3610.19.2.1.2)      /System/Library/PrivateFrameworks/AgentCanvasUICore.framework/AgentCanvasUICore
+ 691: (250.3.3.0.0)        /System/Library/PrivateFrameworks/SpotlightUIServices.framework/SpotlightUIServices
+ 692: (8.0.39.0.0)         /System/Library/Frameworks/CoreTransferable.framework/CoreTransferable
+ 693: (3610.19.2.1.2)      /System/Library/PrivateFrameworks/CampoServices.framework/CampoServices
+ 694: (3610.19.2.1.2)      /System/Library/PrivateFrameworks/AssistantUICore.framework/AssistantUICore
+ 695: (3610.19.2.1.2)      /System/Library/PrivateFrameworks/AgentCanvasFoundation.framework/AgentCanvasFoundation
+ 696: (3610.19.2.1.2)      /System/Library/PrivateFrameworks/AgentCanvasPersistence.framework/AgentCanvasPersistence
+ 697: (3610.19.2.1.2)      /System/Library/PrivateFrameworks/CampoMarkdown.framework/CampoMarkdown
+ 698: (1491.300.74.0.0)    /System/Library/PrivateFrameworks/BubbleKit.framework/BubbleKit
+ 699: (290.2.2.0.0)        /System/Library/Frameworks/ExtensionKit.framework/ExtensionKit
+ 700: (198.3.7.0.100)      /System/Library/Frameworks/ImagePlayground.framework/ImagePlayground
+ 701: (150.0.0.0.0)        /System/Library/PrivateFrameworks/NeuralNetworks.framework/NeuralNetworks
+ 702: (62460.60.60.0.1)    /System/Library/PrivateFrameworks/OctagonTrust.framework/OctagonTrust
+ 703: (1857.2.10.0.0)      /System/Library/PrivateFrameworks/DesktopServicesPriv.framework/DesktopServicesPriv
+ 704: (2027.2.6.0.0)       /System/Library/PrivateFrameworks/Fitness.framework/Fitness
+ 705: (2027.2.40.0.0)      /System/Library/PrivateFrameworks/SeymourClient.framework/SeymourClient
+ 706: (7027.2.519.2.2)     /System/Library/Frameworks/HealthKitUI.framework/HealthKitUI
+ 707: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthReportUI.framework/HealthReportUI
+ 708: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthToolbox.framework/HealthToolbox
+ 709: (522.3.1.0.0)        /System/Library/PrivateFrameworks/HomeEnergyUI.framework/HomeEnergyUI
+ 710: (522.3.1.0.0)        /System/Library/Frameworks/EnergyKit.framework/EnergyKit
+ 711: (522.3.1.0.0)        /System/Library/PrivateFrameworks/EnergyKitFoundation.framework/EnergyKitFoundation
+ 712: (522.3.1.0.0)        /System/Library/PrivateFrameworks/EnergyKitInternal.framework/EnergyKitInternal
+ 713: (218.3.2.0.0)        /System/Library/Frameworks/QuickLookThumbnailing.framework/QuickLookThumbnailing
+ 714: (156.300.74.0.0)     /System/Library/PrivateFrameworks/CommunicationsUICore.framework/CommunicationsUICore
+ 715: (217.300.31.0.0)     /System/Library/Frameworks/SharedWithYouCore.framework/SharedWithYouCore
+ 716: (2.2.4.0.0)          /System/Library/PrivateFrameworks/ManagedBackgroundAssetsHelper.framework/ManagedBackgroundAssetsHelper
+ 717: (82.32.9.10.9)       /System/Library/PrivateFrameworks/MapsDesign.framework/MapsDesign
+ 718: (557.3.16.0.0)       /System/Library/PrivateFrameworks/SearchAds.framework/SearchAds
+ 719: (557.3.16.0.0)       /System/Library/PrivateFrameworks/APConfigurationSystem.framework/APConfigurationSystem
+ 720: (308.0.0.0.0)        /System/Library/Frameworks/NotificationCenter.framework/NotificationCenter
+ 721: (18.2.6.0.0)         /System/Library/PrivateFrameworks/CoreSuggestionsUI.framework/CoreSuggestionsUI
+ 722: (3001.60.10.0.0)     /System/Library/PrivateFrameworks/NotesUIServices.framework/NotesUIServices
+ 723: (626.1.17.0.0)       /System/Library/PrivateFrameworks/WebUI.framework/WebUI
+ 724: (1463.300.53.0.0)    /System/Library/PrivateFrameworks/MonogramPoster.framework/MonogramPoster
+ 725: (4026.300.21.0.0)    /System/Library/Frameworks/_MusicKit_SwiftUI.framework/_MusicKit_SwiftUI
+ 726: (4026.300.21.0.0)    /System/Library/PrivateFrameworks/_MusicKitInternal_SwiftUI.framework/_MusicKitInternal_SwiftUI
+ 727: (973.2.0.0.0)        /usr/lib/swift/libswiftObjectiveC.dylib
+ 728: (75.4.1.0.0)         /System/Library/PrivateFrameworks/SwiftMedia.framework/SwiftMedia
+ 729: (1560.0.0.0.0)       /System/Library/PrivateFrameworks/TeaDB.framework/TeaDB
+ 730: (430.0.0.0.0)        /System/Library/PrivateFrameworks/RemoteConfiguration.framework/RemoteConfiguration
+ 731: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/CookingSupport.framework/CookingSupport
+ 732: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/CookingKit.framework/CookingKit
+ 733: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/NewsAnalytics.framework/NewsAnalytics
+ 734: (1696.3.5.4.0)       /System/Library/PrivateFrameworks/PaymentUIBase.framework/PaymentUIBase
+ 735: (2319.60.22.0.0)     /System/Library/PrivateFrameworks/LocalAuthenticationPrivateUI.framework/LocalAuthenticationPrivateUI
+ 736: (1696.3.5.4.0)       /System/Library/PrivateFrameworks/PassKitUIFoundation.framework/PassKitUIFoundation
+ 737: (206.0.0.0.0)        /System/Library/PrivateFrameworks/SignpostSupport.framework/SignpostSupport
+ 738: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosUIEdit.framework/PhotosUIEdit
+ 739: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotoLibrary.framework/PhotoLibrary
+ 740: (920.12.210.0.0)     /System/Library/PrivateFrameworks/Tungsten.framework/Tungsten
+ 741: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosPlayer.framework/PhotosPlayer
+ 742: (920.12.210.0.0)     /System/Library/PrivateFrameworks/GridZero.framework/GridZero
+ 743: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosGenerativeServices.framework/PhotosGenerativeServices
+ 744: (108.0.0.0.0)        /System/Library/PrivateFrameworks/NetAppsUtilities.framework/NetAppsUtilities
+ 745: (1077.3.10.0.0)      /System/Library/PrivateFrameworks/UserNotificationsKit.framework/UserNotificationsKit
+ 746: (2027.2.1.0.0)       /System/Library/PrivateFrameworks/Settings.framework/Settings
+ 747: (640.250.10.0.0)     /System/Library/PrivateFrameworks/RemoteUI.framework/RemoteUI
+ 748: (4.2.6.0.0)          /System/Library/Frameworks/MarketplaceKit.framework/MarketplaceKit
+ 749: (2027.0.1.0.0)       /System/Library/PrivateFrameworks/PreferencesExtended.framework/PreferencesExtended
+ 750: (720.3.13.0.0)       /System/Library/Frameworks/AccessoryNotifications.framework/AccessoryNotifications
+ 751: (370.1.0.0.0)        /System/Library/PrivateFrameworks/AccountsUI.framework/AccountsUI
+ 752: (677.302.0.0.0)      /System/Library/PrivateFrameworks/ToneKit.framework/ToneKit
+ 753: (291.250.6.0.0)      /System/Library/PrivateFrameworks/FamilyCircleUI.framework/FamilyCircleUI
+ 754: (41.2.12.0.0)        /System/Library/PrivateFrameworks/AppIntentsServices.framework/AppIntentsServices
+ 755: (655.2.12.100.0)     /System/Library/PrivateFrameworks/ScreenTimeSwift.framework/ScreenTimeSwift
+ 756: (3605.11.1.0.0)      /System/Library/PrivateFrameworks/PoirotSchematizer.framework/PoirotSchematizer
+ 757: (4637.2.17.3.0)      /System/Library/PrivateFrameworks/SpringBoardUI.framework/SpringBoardUI
+ 758: (3600.12.2.0.0)      /System/Library/PrivateFrameworks/VoiceServices.framework/VoiceServices
+ 759: (226.0.0.0.0)        /System/Library/PrivateFrameworks/MaterialKit.framework/MaterialKit
+ 760: (165.1.2.0.0)        /System/Library/PrivateFrameworks/PrototypeTools.framework/PrototypeTools
+ 761: (54.3.2.0.0)         /System/Library/PrivateFrameworks/ShellSceneKit.framework/ShellSceneKit
+ 762: (704.3.8.0.0)        /System/Library/PrivateFrameworks/ControlCenterUIServices.framework/ControlCenterUIServices
+ 763: (720.3.13.0.0)       /System/Library/PrivateFrameworks/UserNotificationsServices.framework/UserNotificationsServices
+ 764: (6.2.3.0.0)          /System/Library/PrivateFrameworks/BacklightServicesHost.framework/BacklightServicesHost
+ 765: (6.2.3.0.0)          /System/Library/PrivateFrameworks/BacklightServices.framework/BacklightServices
+ 766: (172.2.1.0.0)        /System/Library/PrivateFrameworks/PointerUIServices.framework/PointerUIServices
+ 767: (704.3.8.0.0)        /System/Library/PrivateFrameworks/ControlCenterUIKit.framework/ControlCenterUIKit
+ 768: (32.0.0.0.0)         /usr/lib/libapp_launch_measurement.dylib
+ 769: (6.4.4.3.15)         /usr/lib/swift/libswiftDistributed.dylib
+ 770: (3111.60.12.0.0)     /usr/lib/system/libsystem_dnssd.dylib
+ 771: (920.12.210.0.0)     /System/Library/Frameworks/_PhotosUI_WidgetKit.framework/_PhotosUI_WidgetKit
+ 772: (1015.8.1.0.0)       /System/Library/PrivateFrameworks/AirPlaySupport.framework/AirPlaySupport
+ 773: (560.250.6.1.0)      /System/Library/PrivateFrameworks/AuthKitUI.framework/AuthKitUI
+ 774: (341.60.13.0.0)      /System/Library/PrivateFrameworks/MessageSecurity.framework/MessageSecurity
+ 775: (920.12.210.0.0)     /System/Library/PrivateFrameworks/MediaConversionService.framework/MediaConversionService
+ 776: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosIntelligenceCore.framework/PhotosIntelligenceCore
+ 777: (3605.2.1.0.0)       /System/Library/PrivateFrameworks/Marrs.framework/Marrs
+ 778: (3605.12.1.0.0)      /System/Library/PrivateFrameworks/SiriNaturalLanguageParsing.framework/SiriNaturalLanguageParsing
+ 779: (3610.2.1.0.0)       /System/Library/PrivateFrameworks/SiriSuggestionsAPI.framework/SiriSuggestionsAPI
+ 780: (3605.4.1.0.0)       /System/Library/PrivateFrameworks/SiriDialogEngine.framework/SiriDialogEngine
+ 781: (3600.5.1.0.0)       /System/Library/PrivateFrameworks/SiriPrivateLearningInference.framework/SiriPrivateLearningInference
+ 782: (3500.13.1.0.0)      /System/Library/PrivateFrameworks/SiriReferenceResolution.framework/SiriReferenceResolution
+ 783: (3610.12.1.0.0)      /System/Library/PrivateFrameworks/SiriKitFlow.framework/SiriKitFlow
+ 784: (3610.16.2.0.0)      /System/Library/PrivateFrameworks/SiriRequestDispatcher.framework/SiriRequestDispatcher
+ 785: (3400.14.1.0.0)      /System/Library/PrivateFrameworks/SiriInCall.framework/SiriInCall
+ 786: (3610.19.4.0.0)      /System/Library/PrivateFrameworks/SiriObservation.framework/SiriObservation
+ 787: (3600.36.1.0.0)      /System/Library/PrivateFrameworks/MorphunAssets.framework/MorphunAssets
+ 788: (3610.2.1.0.0)       /System/Library/PrivateFrameworks/SiriMessageTypes.framework/SiriMessageTypes
+ 789: (3610.15.1.0.0)      /System/Library/PrivateFrameworks/SiriCrossDeviceArbitrationFeedback.framework/SiriCrossDeviceArbitrationFeedback
+ 790: (482.303.0.0.0)      /System/Library/Frameworks/CoreAudio.framework/CoreAudio
+ 791: (85.301.0.0.0)       /System/Library/PrivateFrameworks/VoiceProcessor.framework/VoiceProcessor
+ 792: (293.301.0.0.0)      /System/Library/Frameworks/CoreHaptics.framework/CoreHaptics
+ 793: (449.305.0.0.0)      /System/Library/PrivateFrameworks/AudioSession.framework/libSessionUtility.dylib
+ 794: (1510.9.0.0.0)       /System/Library/PrivateFrameworks/TimeSync.framework/TimeSync
+ 795: (2265.4.1.0.0)       /System/Library/PrivateFrameworks/AVConference.framework/Frameworks/ViceroyTrace.framework/ViceroyTrace
+ 796: (3245.8.23.0.0)      /System/Library/PrivateFrameworks/AXAssetLoader.framework/AXAssetLoader
+ 797: (2300.60.34.0.2)     /System/Library/PrivateFrameworks/CoreBrightness.framework/CoreBrightness
+ 798: (9127.0.78.0.0)      /System/Library/PrivateFrameworks/GraphicsServices.framework/GraphicsServices
+ 799: (259.5.0.0.0)        /System/Library/PrivateFrameworks/BiomeDSL.framework/BiomeDSL
+ 800: (560.60.5.0.0)       /System/Library/PrivateFrameworks/Portrait.framework/Portrait
+ 801: (448.250.5.0.0)      /System/Library/PrivateFrameworks/CoreCDP.framework/CoreCDP
+ 802: (362.0.0.0.0)        /System/Library/PrivateFrameworks/CoreSVG.framework/CoreSVG
+ 803: (626.1.17.0.0)       /System/Library/PrivateFrameworks/WebGPU.framework/WebGPU
+ 804: (218.3.2.0.0)        /System/Library/PrivateFrameworks/QuickLookSupport.framework/QuickLookSupport
+ 805: (1130.200.1.0.0)     /System/Library/PrivateFrameworks/ContactsDonation.framework/ContactsDonation
+ 806: (149.1.1.0.0)        /System/Library/PrivateFrameworks/Synapse.framework/Synapse
+ 807: (2319.60.22.0.0)     /System/Library/Frameworks/LocalAuthentication.framework/Support/SharedUtils.framework/SharedUtils
+ 808: (3610.8.1.0.0)       /System/Library/PrivateFrameworks/CoreEmbeddedSpeechRecognition.framework/CoreEmbeddedSpeechRecognition
+ 809: (269.60.2.0.0)       /System/Library/PrivateFrameworks/DeviceManagement.framework/DeviceManagement
+ 810: (678.2.6.0.2)        /System/Library/PrivateFrameworks/AppPredictionFoundation.framework/AppPredictionFoundation
+ 811: (1626.300.62.0.0)    /System/Library/PrivateFrameworks/FaceTimeMessageStore.framework/FaceTimeMessageStore
+ 812: (821.2.11.0.0)       /System/Library/PrivateFrameworks/GameServicesCore.framework/GameServicesCore
+ 813: (821.2.11.0.0)       /System/Library/PrivateFrameworks/GameCenterFoundation.framework/GameCenterFoundation
+ 814: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthPlatformFoundation.framework/HealthPlatformFoundation
+ 815: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthAppHealthDaemonSupport.framework/HealthAppHealthDaemonSupport
+ 816: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthMedicationsUI.framework/HealthMedicationsUI
+ 817: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthPlatformCore.framework/HealthPlatformCore
+ 818: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthMedicationsExperience.framework/HealthMedicationsExperience
+ 819: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/Sleep.framework/Sleep
+ 820: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthDomains.framework/HealthDomains
+ 821: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthDaemon.framework/HealthDaemon
+ 822: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthDaemonFoundation.framework/HealthDaemonFoundation
+ 823: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthOntologyKit.framework/HealthOntologyKit
+ 824: (591.4.23.0.0)       /System/Library/PrivateFrameworks/LiveTranscription.framework/LiveTranscription
+ 825: (1535.3.8.0.0)       /System/Library/PrivateFrameworks/HomeKitFeatures.framework/HomeKitFeatures
+ 826: (1535.3.8.0.0)       /System/Library/PrivateFrameworks/HomeKitMetrics.framework/HomeKitMetrics
+ 827: (1535.3.8.0.0)       /System/Library/PrivateFrameworks/HomeKitEventRouter.framework/HomeKitEventRouter
+ 828: (793.2.5.0.0)        /System/Library/PrivateFrameworks/IconFoundation.framework/IconFoundation
+ 829: (197.0.0.0.0)        /System/Library/PrivateFrameworks/PairedSync.framework/PairedSync
+ 830: (198.3.7.0.100)      /System/Library/PrivateFrameworks/ImageGenerationServices.framework/ImageGenerationServices
+ 831: (198.3.7.0.100)      /System/Library/PrivateFrameworks/SuggestedImage.framework/SuggestedImage
+ 832: (9127.2.11.0.0)      /System/Library/PrivateFrameworks/UIIntelligenceSupportAgent.framework/UIIntelligenceSupportAgent
+ 833: (3610.25.4.551.4)    /System/Library/PrivateFrameworks/IntelligenceFlowShared.framework/IntelligenceFlowShared
+ 834: (3610.25.4.551.4)    /System/Library/PrivateFrameworks/IntelligenceFlow.framework/IntelligenceFlow
+ 835: (449.5.0.0.0)        /System/Library/PrivateFrameworks/LanguageModeling.framework/LanguageModeling
+ 836: (1786.60.2.0.0)      /usr/lib/system/libsystem_darwin.dylib
+ 837: (0.0.0.0.0)          /usr/lib/system/libsystem_kernel.dylib
+ 838: (111.0.0.0.0)        /usr/lib/system/libsystem_featureflags.dylib
+ 839: (19.0.0.0.0)         /System/Library/PrivateFrameworks/GRDBv7Internal.framework/GRDBv7Internal
+ 840: (313.3.7.0.0)        /System/Library/PrivateFrameworks/SessionFoundation.framework/SessionFoundation
+ 841: (462.40.2.0.0)       /System/Library/Frameworks/ExternalAccessory.framework/ExternalAccessory
+ 842: (2186.60.1.0.0)      /System/Library/PrivateFrameworks/IAP.framework/IAP
+ 843: (3188.0.11.0.0)      /System/Library/PrivateFrameworks/LocationSupport.framework/LocationSupport
+ 844: (74.0.0.0.0)         /System/Library/PrivateFrameworks/RegulatoryDomain.framework/RegulatoryDomain
+ 845: (340.0.14.0.0)       /System/Library/PrivateFrameworks/CoreTime.framework/CoreTime
+ 846: (154.200.31.0.0)     /System/Library/PrivateFrameworks/StatusKit.framework/StatusKit
+ 847: (470.7.1.0.0)        /System/Library/PrivateFrameworks/MediaAnalysis.framework/MediaAnalysis
+ 848: (130.2.4.0.0)        /System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSNDArray.framework/MPSNDArray
+ 849: (10.2.7.1.0)         /System/Library/PrivateFrameworks/VisionCore.framework/VisionCore
+ 850: (7.3.8.0.0)          /System/Library/Frameworks/MetalPerformanceShadersGraph.framework/MetalPerformanceShadersGraph
+ 851: (6.2.17.0.0)         /System/Library/PrivateFrameworks/VisualLookUp.framework/VisualLookUp
+ 852: (6681.60.37.0.0)     /usr/lib/libusrtcp.dylib
+ 853: (920.12.210.0.0)     /System/Library/PrivateFrameworks/MediaStream.framework/MediaStream
+ 854: (335.0.0.0.0)        /System/Library/PrivateFrameworks/NanoPreferencesSync.framework/NanoPreferencesSync
+ 855: (1075.17.4.0.0)      /System/Library/PrivateFrameworks/NanoRegistry.framework/NanoRegistry
+ 856: (2483.562.8.4.0)     /System/Library/PrivateFrameworks/NanoTimeKit.framework/NanoTimeKit
+ 857: (148.250.3.0.0)      /System/Library/PrivateFrameworks/People.framework/People
+ 858: (113.60.10.0.0)      /System/Library/PrivateFrameworks/MDMClientLibrary.framework/MDMClientLibrary
+ 859: (1237.300.2.0.0)     /System/Library/PrivateFrameworks/CoreRecents.framework/CoreRecents
+ 860: (624.60.12.0.0)      /System/Library/PrivateFrameworks/RemoteManagement.framework/RemoteManagement
+ 861: (1123.0.9.0.0)       /System/Library/PrivateFrameworks/CoreRoutineDiagnostics.framework/CoreRoutineDiagnostics
+ 862: (2465.2.13.0.0)      /System/Library/PrivateFrameworks/SpotlightDaemon.framework/SpotlightDaemon
+ 863: (2131.30.65.0.0)     /System/Library/PrivateFrameworks/SharingCore.framework/SharingCore
+ 864: (3610.16.1.0.0)      /System/Library/PrivateFrameworks/SiriInference.framework/SiriInference
+ 865: (3610.16.1.0.0)      /System/Library/PrivateFrameworks/SiriRemembers.framework/SiriRemembers
+ 866: (3610.2.1.0.0)       /System/Library/PrivateFrameworks/SiriSuggestionsKit.framework/SiriSuggestionsKit
+ 867: (3610.5.1.0.0)       /System/Library/PrivateFrameworks/Koa.framework/Koa
+ 868: (3610.13.1.0.0)      /System/Library/PrivateFrameworks/SiriTTS.framework/SiriTTS
+ 869: (1114.60.3.0.0)      /System/Library/PrivateFrameworks/SoftwareUpdateServices.framework/SoftwareUpdateServices
+ 870: (63.40.7.0.0)        /System/Library/PrivateFrameworks/FileDerivatives.framework/FileDerivatives
+ 871: (1056.60.4.502.1)    /System/Library/PrivateFrameworks/OSAServicesClient.framework/OSAServicesClient
+ 872: (2465.2.13.0.0)      /System/Library/PrivateFrameworks/SpotlightReceiver.framework/SpotlightReceiver
+ 873: (37.2.3.0.0)         /System/Library/PrivateFrameworks/SupportFlowCore.framework/SupportFlowCore
+ 874: (7019.0.0.0.0)       /usr/lib/libprotobuf-lite.dylib
+ 875: (781.60.1.0.1)       /System/Library/Frameworks/ARKit.framework/ARKit
+ 876: (2485.8.1.0.0)       /System/Library/Frameworks/AVFoundation.framework/AVFoundation
+ 877: (1155.60.2.0.0)      /System/Library/Frameworks/Accelerate.framework/Accelerate
+ 878: (650.60.2.0.0)       /System/Library/Frameworks/Accelerate.framework/Frameworks/vImage.framework/Libraries/libCGInterfaces.dylib
+ 879: (650.60.2.0.0)       /System/Library/Frameworks/Accelerate.framework/Frameworks/vImage.framework/vImage
+ 880: (1617.40.9.0.0)      /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libBLAS.dylib
+ 881: (2212.60.5.0.0)      /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libBNNS.dylib
+ 882: (1617.40.9.0.0)      /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libLAPACK.dylib
+ 883: (1617.40.9.0.0)      /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libLinearAlgebra.dylib
+ 884: (10.0.0.0.0)         /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libQuadrature.dylib
+ 885: (196.60.3.0.0)       /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libSparse.dylib
+ 886: (196.60.3.0.0)       /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libSparseBLAS.dylib
+ 887: (1155.60.2.0.0)      /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libvDSP.dylib
+ 888: (1155.60.2.0.0)      /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/libvMisc.dylib
+ 889: (1155.60.2.0.0)      /System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/vecLib
+ 890: (749.3.14.0.0)       /System/Library/Frameworks/AccessoryLiveActivities.framework/AccessoryLiveActivities
+ 891: (2702.8.0.0.0)       /System/Library/Frameworks/AccessorySetupKit.framework/AccessorySetupKit
+ 892: (2702.8.0.0.0)       /System/Library/Frameworks/AccessoryTransportExtension.framework/AccessoryTransportExtension
+ 893: (12679.200.1.0.0)    /System/Library/Frameworks/AddressBook.framework/AddressBook
+ 894: (2333.3.6.0.0)       /System/Library/Frameworks/AlarmKit.framework/AlarmKit
+ 895: (301.2.12.2.0)       /System/Library/Frameworks/AppIntentsTypeSupport.framework/AppIntentsTypeSupport
+ 896: (106.3.4.0.0)        /System/Library/Frameworks/AppTrackingTransparency.framework/AppTrackingTransparency
+ 897: (279.60.2.0.0)       /System/Library/Frameworks/BackgroundAssets.framework/BackgroundAssets
+ 898: (7626.1.11.1.0)      /System/Library/Frameworks/BrowserEngineCore.framework/BrowserEngineCore
+ 899: (30123.32.10.15.3)   /System/Library/Frameworks/BusinessChat.framework/BusinessChat
+ 900: (553.14.1.0.0)       /System/Library/Frameworks/CarPlay.framework/CarPlay
+ 901: (152.2.1.0.0)        /System/Library/Frameworks/ClassKit.framework/ClassKit
+ 902: (333.205.0.0.0)      /System/Library/Frameworks/CoreMIDI.framework/CoreMIDI
+ 903: (1431.60.5.0.0)      /System/Library/Frameworks/CreateMLComponents.framework/CreateMLComponents
+ 904: (28.250.3.0.0)       /System/Library/Frameworks/DeclaredAgeRange.framework/DeclaredAgeRange
+ 905: (24.30.4.0.0)        /System/Library/Frameworks/DeveloperToolsSupport.framework/DeveloperToolsSupport
+ 906: (407.2.3.0.0)        /System/Library/Frameworks/DeviceActivity.framework/DeviceActivity
+ 907: (162.3.0.0.0)        /System/Library/Frameworks/DeviceCheck.framework/DeviceCheck
+ 908: (129.0.0.0.0)        /System/Library/Frameworks/GLKit.framework/GLKit
+ 909: (725.60.2.0.0)       /System/Library/Frameworks/GSS.framework/GSS
+ 910: (821.2.11.0.0)       /System/Library/Frameworks/GameKit.framework/GameKit
+ 911: (102.2.1.0.0)        /System/Library/Frameworks/GameplayKit.framework/GameplayKit
+ 912: (34.32.9.10.2)       /System/Library/Frameworks/GeoToolbox.framework/GeoToolbox
+ 913: (1406.300.71.0.0)    /System/Library/Frameworks/IdentityLookup.framework/IdentityLookup
+ 914: (2118.2.0.0.0)       /System/Library/Frameworks/ImageCaptureCore.framework/ImageCaptureCore
+ 915: (156.300.74.0.0)     /System/Library/Frameworks/LiveCommunicationKit.framework/LiveCommunicationKit
+ 916: (2319.60.22.0.0)     /System/Library/Frameworks/LocalAuthenticationEmbeddedUI.framework/LocalAuthenticationEmbeddedUI
+ 917: (159.3.14.0.0)       /System/Library/Frameworks/LockedCameraCapture.framework/LockedCameraCapture
+ 918: (345.3.2.0.0)        /System/Library/Frameworks/Matter.framework/Matter
+ 919: (3610.6.1.0.0)       /System/Library/Frameworks/MediaIntents.framework/MediaIntents
+ 920: (174.4.0.0.0)        /System/Library/Frameworks/MetalKit.framework/MetalKit
+ 921: (130.2.4.0.0)        /System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSBenchmarkLoop.framework/MPSBenchmarkLoop
+ 922: (130.2.4.0.0)        /System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/MPSCore
+ 923: (130.2.4.0.0)        /System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSFunctions.framework/MPSFunctions
+ 924: (130.2.4.0.0)        /System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSHost.framework/MPSHost
+ 925: (130.2.4.0.0)        /System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/MPSImage
+ 926: (130.2.4.0.0)        /System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/MPSMatrix
+ 927: (130.2.4.0.0)        /System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSNeuralNetwork.framework/MPSNeuralNetwork
+ 928: (130.2.4.0.0)        /System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSRayIntersector.framework/MPSRayIntersector
+ 929: (130.2.4.0.0)        /System/Library/Frameworks/MetalPerformanceShaders.framework/MetalPerformanceShaders
+ 930: (1517.2.6.0.0)       /System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices
+ 931: (270.3.2.0.0)        /System/Library/Frameworks/ModelIO.framework/ModelIO
+ 932: (180.100.1.0.0)      /System/Library/Frameworks/MultipeerConnectivity.framework/MultipeerConnectivity
+ 933: (578.0.3.0.2)        /System/Library/Frameworks/NearbyInteraction.framework/NearbyInteraction
+ 934: (1966.60.8.0.0)      /System/Library/Frameworks/OSLog.framework/OSLog
+ 935: (84.1.0.0.0)         /System/Library/Frameworks/OpenAL.framework/OpenAL
+ 936: (24.0.2.0.0)         /System/Library/Frameworks/OpenGLES.framework/OpenGLES
+ 937: (24.0.2.0.0)         /System/Library/Frameworks/OpenGLES.framework/libCVMSPluginSupport.dylib
+ 938: (405.0.0.0.0)        /System/Library/Frameworks/OpenGLES.framework/libCoreFSCache.dylib
+ 939: (24.0.2.0.0)         /System/Library/Frameworks/OpenGLES.framework/libGFXShared.dylib
+ 940: (24.0.2.0.0)         /System/Library/Frameworks/OpenGLES.framework/libGLImage.dylib
+ 941: (1696.3.5.4.0)       /System/Library/Frameworks/PassKit.framework/PassKit
+ 942: (97.250.4.0.0)       /System/Library/Frameworks/PermissionKit.framework/PermissionKit
+ 943: (111.100.1.0.0)      /System/Library/Frameworks/PushKit.framework/PushKit
+ 944: (1034.2.6.0.0)       /System/Library/Frameworks/QuickLook.framework/QuickLook
+ 945: (262.0.0.0.0)        /System/Library/Frameworks/RelevanceKit.framework/RelevanceKit
+ 946: (770.4.1.0.0)        /System/Library/Frameworks/ReplayKit.framework/ReplayKit
+ 947: (612.200.0.0.0)      /System/Library/Frameworks/SceneKit.framework/SceneKit
+ 948: (55222.60.2.0.0)     /System/Library/Frameworks/SecurityUI.framework/SecurityUI
+ 949: (427.3.5.0.0)        /System/Library/Frameworks/ShazamKit.framework/ShazamKit
+ 950: (520.6.0.0.0)        /System/Library/Frameworks/SoundAnalysis.framework/SoundAnalysis
+ 951: (53.1.1.0.0)         /System/Library/Frameworks/SpriteKit.framework/SpriteKit
+ 952: (55.40.2.0.0)        /System/Library/Frameworks/TabularData.framework/TabularData
+ 953: (397.3.2.0.0)        /System/Library/Frameworks/Translation.framework/Translation
+ 954: (9127.2.11.0.101)    /System/Library/Frameworks/UIKit.framework/UIKit
+ 955: (10.2.7.1.0)         /System/Library/Frameworks/Vision.framework/libfaceCore.dylib
+ 956: (347.2.2.0.0)        /System/Library/Frameworks/VisionKit.framework/VisionKit
+ 957: (224.100.1.0.0)      /System/Library/Frameworks/WatchConnectivity.framework/WatchConnectivity
+ 958: (2001.4.2.0.0)       /System/Library/Frameworks/WatchKit.framework/WatchKit
+ 959: (1516.0.0.0.0)       /System/Library/Frameworks/WeatherKit.framework/WeatherKit
+ 960: (889.6.0.0.0)        /System/Library/Frameworks/WiFiAware.framework/WiFiAware
+ 961: (1395.9.1.0.0)       /System/Library/Frameworks/_AVKit_SwiftUI.framework/_AVKit_SwiftUI
+ 962: (4.1.1.0.0)          /System/Library/Frameworks/_AdAttributionKit_StoreKit.framework/_AdAttributionKit_StoreKit
+ 963: (3846.300.54.0.0)    /System/Library/Frameworks/_Contacts_AppIntents.framework/_Contacts_AppIntents
+ 964: (376.2.2.0.0)        /System/Library/Frameworks/_FinanceKit_AppIntents.framework/_FinanceKit_AppIntents
+ 965: (34.32.9.10.2)       /System/Library/Frameworks/_GeoToolbox_AppIntents.framework/_GeoToolbox_AppIntents
+ 966: (319.2.0.0.0)        /System/Library/Frameworks/_LinkPresentation_AppIntents.framework/_LinkPresentation_AppIntents
+ 967: (1696.3.5.4.0)       /System/Library/Frameworks/_PassKit_SwiftUI.framework/_PassKit_SwiftUI
+ 968: (97.250.4.0.0)       /System/Library/Frameworks/_PermissionKit_SwiftUI.framework/_PermissionKit_SwiftUI
+ 969: (97.250.4.0.0)       /System/Library/Frameworks/_PermissionKit_UIKit.framework/_PermissionKit_UIKit
+ 970: (920.12.210.0.0)     /System/Library/Frameworks/_PhotosUI_SwiftUI.framework/_PhotosUI_SwiftUI
+ 971: (920.12.210.0.0)     /System/Library/Frameworks/_Photos_AppIntents.framework/_Photos_AppIntents
+ 972: (1034.2.6.0.0)       /System/Library/Frameworks/_QuickLook_SwiftUI.framework/_QuickLook_SwiftUI
+ 973: (816.2.14.0.0)       /System/Library/Frameworks/_StoreKit_SwiftUI.framework/_StoreKit_SwiftUI
+ 974: (188.0.0.0.0)        /System/Library/Frameworks/_SwiftData_CoreData.framework/_SwiftData_CoreData
+ 975: (626.1.17.0.0)       /System/Library/Frameworks/_WebKit_SwiftUI.framework/_WebKit_SwiftUI
+ 976: (117.250.4.0.0)      /System/Library/PrivateFrameworks/AAAFoundationUI.framework/AAAFoundationUI
+ 977: (56.60.5.0.0)        /System/Library/PrivateFrameworks/AACCore.framework/AACCore
+ 978: (301.24.1.1.0)       /System/Library/PrivateFrameworks/ACSEFoundation.framework/ACSEFoundation
+ 979: (2265.4.1.0.0)       /System/Library/PrivateFrameworks/AVConference.framework/Frameworks/ICE.framework/ICE
+ 980: (2265.4.1.0.0)       /System/Library/PrivateFrameworks/AVConference.framework/Frameworks/LegacyHandle.framework/LegacyHandle
+ 981: (2265.4.1.0.0)       /System/Library/PrivateFrameworks/AVConference.framework/Frameworks/SimpleKeyExchange.framework/SimpleKeyExchange
+ 982: (2265.4.1.0.0)       /System/Library/PrivateFrameworks/AVConference.framework/Frameworks/snatmap.framework/snatmap
+ 983: (3245.8.23.0.0)      /System/Library/PrivateFrameworks/AXFrontBoardUtils.framework/AXFrontBoardUtils
+ 984: (3245.8.23.0.0)      /System/Library/PrivateFrameworks/AXIDSServices.framework/AXIDSServices
+ 985: (543.2.22.0.0)       /System/Library/PrivateFrameworks/AXSoundDetection.framework/AXSoundDetection
+ 986: (591.4.23.0.0)       /System/Library/PrivateFrameworks/AccessibilityPlatformTranslation.framework/AccessibilityPlatformTranslation
+ 987: (591.4.23.0.0)       /System/Library/PrivateFrameworks/AccessibilitySharedUISupport.framework/AccessibilitySharedUISupport
+ 988: (3245.8.23.0.0)      /System/Library/PrivateFrameworks/AccessibilityUI.framework/AccessibilityUI
+ 989: (3245.8.23.0.0)      /System/Library/PrivateFrameworks/AccessibilityUIShared.framework/AccessibilityUIShared
+ 990: (1127.0.0.0.0)       /System/Library/PrivateFrameworks/AccountsDaemon.framework/AccountsDaemon
+ 991: (24.0.1.0.0)         /System/Library/PrivateFrameworks/AcousticMaterials.framework/AcousticMaterials
+ 992: (2027.2.4.0.0)       /System/Library/PrivateFrameworks/ActivityAchievements.framework/ActivityAchievements
+ 993: (2027.2.4.0.0)       /System/Library/PrivateFrameworks/ActivitySharing.framework/ActivitySharing
+ 994: (638.3.0.0.0)        /System/Library/PrivateFrameworks/AdCore.framework/AdCore
+ 995: (638.3.0.0.0)        /System/Library/PrivateFrameworks/AdPlatforms.framework/AdPlatforms
+ 996: (557.3.16.0.0)       /System/Library/PrivateFrameworks/AdPlatformsCommonUI.framework/AdPlatformsCommonUI
+ 997: (3610.19.2.1.2)      /System/Library/PrivateFrameworks/AgentCanvasUIFoundation.framework/AgentCanvasUIFoundation
+ 998: (446.0.0.0.0)        /System/Library/PrivateFrameworks/AggregateDictionary.framework/AggregateDictionary
+ 999: (1977.0.2.0.0)       /System/Library/PrivateFrameworks/AirPlayRoutePrediction.framework/AirPlayRoutePrediction
+1000: (2333.3.6.0.0)       /System/Library/PrivateFrameworks/AlarmKitFoundation.framework/AlarmKitFoundation
+1001: (5027.2.1.0.0)       /System/Library/PrivateFrameworks/AlgorithmsInternal.framework/AlgorithmsInternal
+1002: (109.3.7.0.0)        /System/Library/PrivateFrameworks/Ambient.framework/Ambient
+1003: (109.3.7.0.0)        /System/Library/PrivateFrameworks/AmbientUIServices.framework/AmbientUIServices
+1004: (584.2.3.0.0)        /System/Library/PrivateFrameworks/AnnotationKit.framework/AnnotationKit
+1005: (408.60.2.0.0)       /System/Library/PrivateFrameworks/AppConduit.framework/AppConduit
+1006: (3502.2.12.0.0)      /System/Library/PrivateFrameworks/AppIntentSchemas.framework/AppIntentSchemas
+1007: (678.2.6.0.2)        /System/Library/PrivateFrameworks/AppPredictionUIFoundation.framework/AppPredictionUIFoundation
+1008: (11.0.0.0.0)         /System/Library/PrivateFrameworks/AppPrivateData.framework/AppPrivateData
+1009: (55.2.2.0.0)         /System/Library/PrivateFrameworks/AppProtectionUI.framework/AppProtectionUI
+1010: (3298.60.20.0.0)     /System/Library/PrivateFrameworks/AppServerSupport.framework/AppServerSupport
+1011: (13.2.11.0.0)        /System/Library/PrivateFrameworks/AppStoreFoundation.framework/AppStoreFoundation
+1012: (27.2.10.0.0)        /System/Library/PrivateFrameworks/AppStoreOverlays.framework/AppStoreOverlays
+1013: (2027.2.3.0.0)       /System/Library/PrivateFrameworks/AppSystemSettings.framework/AppSystemSettings
+1014: (2027.2.3.0.0)       /System/Library/PrivateFrameworks/AppSystemSettingsUI.framework/AppSystemSettingsUI
+1015: (24.0.0.0.0)         /System/Library/PrivateFrameworks/AppUserEvents.framework/AppUserEvents
+1016: (589.250.6.0.0)      /System/Library/PrivateFrameworks/AppleAccountUI.framework/AppleAccountUI
+1017: (17.0.0.0.0)         /System/Library/PrivateFrameworks/AppleFlatBuffers.framework/AppleFlatBuffers
+1018: (115.0.1.0.0)        /System/Library/PrivateFrameworks/AppleIDAuthSupport.framework/AppleIDAuthSupport
+1019: (247.60.1.0.0)       /System/Library/PrivateFrameworks/AppleJPEG.framework/AppleJPEG
+1020: (24.60.3.0.0)        /System/Library/PrivateFrameworks/AppleJPEGXL.framework/AppleJPEGXL
+1021: (40.0.0.0.0)         /System/Library/PrivateFrameworks/AppleSRP.framework/AppleSRP
+1022: (17.7.0.0.0)         /System/Library/PrivateFrameworks/AppleSauce.framework/AppleSauce
+1023: (1.3.6.0.0)          /System/Library/PrivateFrameworks/ArgumentParserInternal.framework/ArgumentParserInternal
+1024: (130.2.8.0.0)        /System/Library/PrivateFrameworks/AskPermission.framework/AskPermission
+1025: (97.250.4.0.0)       /System/Library/PrivateFrameworks/AskTo.framework/AskTo
+1026: (97.250.4.0.0)       /System/Library/PrivateFrameworks/AskToCore.framework/AskToCore
+1027: (97.250.4.0.0)       /System/Library/PrivateFrameworks/AskToUI.framework/AskToUI
+1028: (1084.60.3.0.0)      /System/Library/PrivateFrameworks/AssertionServices.framework/AssertionServices
+1029: (157.40.2.0.0)       /System/Library/PrivateFrameworks/AssetCacheServices.framework/AssetCacheServices
+1030: (567.40.3.0.0)       /System/Library/PrivateFrameworks/AssetViewer.framework/AssetViewer
+1031: (678.2.6.0.2)        /System/Library/PrivateFrameworks/AssistantActionSuggestion.framework/AssistantActionSuggestion
+1032: (3610.17.2.0.0)      /System/Library/PrivateFrameworks/AssistantCardServiceSupport.framework/AssistantCardServiceSupport
+1033: (24.304.0.0.0)       /System/Library/PrivateFrameworks/AudioDSPAnalysis.framework/AudioDSPAnalysis
+1034: (881.307.0.0.0)      /System/Library/PrivateFrameworks/AudioDataAnalysis.framework/AudioDataAnalysis
+1035: (626.1.17.0.0)       /System/Library/PrivateFrameworks/AuthenticationServicesCore.framework/AuthenticationServicesCore
+1036: (43.0.0.0.0)         /System/Library/PrivateFrameworks/AutoFillCore.framework/AutoFillCore
+1037: (2131.30.65.0.0)     /System/Library/PrivateFrameworks/AutoUnlock.framework/AutoUnlock
+1038: (154.200.31.0.0)     /System/Library/PrivateFrameworks/AvailabilityKit.framework/AvailabilityKit
+1039: (406.300.21.0.0)     /System/Library/PrivateFrameworks/AvatarPersistence.framework/AvatarPersistence
+1040: (328.0.0.0.0)        /System/Library/PrivateFrameworks/BatteryCenter.framework/BatteryCenter
+1041: (259.5.0.0.0)        /System/Library/PrivateFrameworks/BiomeSync.framework/BiomeSync
+1042: (2702.6.0.0.0)       /System/Library/PrivateFrameworks/BluetoothManager.framework/BluetoothManager
+1043: (282.0.0.0.0)        /System/Library/PrivateFrameworks/Bom.framework/Bom
+1044: (2360.0.0.0.0)       /System/Library/PrivateFrameworks/BookLibraryCore.framework/BookLibraryCore
+1045: (2360.0.0.0.0)       /System/Library/PrivateFrameworks/BookUtility.framework/BookUtility
+1046: (467.3.22.0.0)       /System/Library/PrivateFrameworks/BrailleFoundation.framework/BrailleFoundation
+1047: (467.3.22.0.0)       /System/Library/PrivateFrameworks/BrailleServer.framework/BrailleServer
+1048: (467.3.22.0.0)       /System/Library/PrivateFrameworks/BrailleTranslation.framework/BrailleTranslation
+1049: (1379.3.8.0.0)       /System/Library/PrivateFrameworks/BridgePreferences.framework/BridgePreferences
+1050: (626.1.17.0.0)       /System/Library/PrivateFrameworks/BrowserSupportKit.framework/BrowserSupportKit
+1051: (955.3.9.0.0)        /System/Library/PrivateFrameworks/BulletinBoard.framework/BulletinBoard
+1052: (30123.32.10.15.3)   /System/Library/PrivateFrameworks/BusinessChatService.framework/BusinessChatService
+1053: (30123.32.10.15.3)   /System/Library/PrivateFrameworks/BusinessFoundation.framework/BusinessFoundation
+1054: (30123.32.10.15.3)   /System/Library/PrivateFrameworks/BusinessServices.framework/BusinessServices
+1055: (30123.32.10.15.3)   /System/Library/PrivateFrameworks/BusinessServicesUI.framework/BusinessServicesUI
+1056: (2730.0.0.0.0)       /System/Library/PrivateFrameworks/C2.framework/C2
+1057: (6.0.5.0.0)          /System/Library/PrivateFrameworks/CBORLibrary.framework/CBORLibrary
+1058: (764.60.13.0.1)      /System/Library/PrivateFrameworks/CMCaptureCore.framework/CMCaptureCore
+1059: (764.60.13.0.1)      /System/Library/PrivateFrameworks/CMCaptureDevice.framework/CMCaptureDevice
+1060: (920.12.210.0.0)     /System/Library/PrivateFrameworks/CPAnalytics.framework/CPAnalytics
+1061: (2465.2.13.0.0)      /System/Library/PrivateFrameworks/CSExattrCrypto.framework/CSExattrCrypto
+1062: (13508.0.0.0.0)      /System/Library/PrivateFrameworks/CTBlastDoorSupport.framework/CTBlastDoorSupport
+1063: (13508.0.0.0.0)      /System/Library/PrivateFrameworks/CTLazuliSupport.framework/CTLazuliSupport
+1064: (1166.3.1.0.0)       /System/Library/PrivateFrameworks/CalDAV.framework/CalDAV
+1065: (156.300.74.0.0)     /System/Library/PrivateFrameworks/CallsPersistence.framework/CallsPersistence
+1066: (156.300.74.0.0)     /System/Library/PrivateFrameworks/CallsUtilities.framework/CallsUtilities
+1067: (156.300.74.0.0)     /System/Library/PrivateFrameworks/CallsXPC.framework/CallsXPC
+1068: (4178.60.10.0.0)     /System/Library/PrivateFrameworks/CameraOverlayServices.framework/CameraOverlayServices
+1069: (545.60.2.0.0)       /System/Library/PrivateFrameworks/CaptiveNetwork.framework/CaptiveNetwork
+1070: (808.9.1.0.0)        /System/Library/PrivateFrameworks/CarPlayDisplayUtils.framework/CarPlayDisplayUtils
+1071: (592.11.0.0.0)       /System/Library/PrivateFrameworks/CarPlayServices.framework/CarPlayServices
+1072: (808.9.1.0.0)        /System/Library/PrivateFrameworks/CarPlaySetup.framework/CarPlaySetup
+1073: (592.11.0.0.0)       /System/Library/PrivateFrameworks/CarPlayUIServices.framework/CarPlayUIServices
+1074: (3520.8.1.0.0)       /System/Library/PrivateFrameworks/CardServices.framework/CardServices
+1075: (3188.0.11.0.0)      /System/Library/PrivateFrameworks/CardioHealth.framework/CardioHealth
+1076: (3520.8.1.0.0)       /System/Library/PrivateFrameworks/Cards.framework/Cards
+1077: (24.40.2.0.0)        /System/Library/PrivateFrameworks/Catalyst.framework/Catalyst
+1078: (58.2.7.0.0)         /System/Library/PrivateFrameworks/Categories.framework/Categories
+1079: (3395.8.1.0.0)       /System/Library/PrivateFrameworks/Celestial.framework/Celestial
+1080: (13508.0.0.0.0)      /System/Library/PrivateFrameworks/CellularPlanManager.framework/CellularPlanManager
+1081: (2055.0.0.0.0)       /System/Library/PrivateFrameworks/CertInfo.framework/CertInfo
+1082: (2055.0.0.0.0)       /System/Library/PrivateFrameworks/CertUI.framework/CertUI
+1083: (383.40.14.0.0)      /System/Library/PrivateFrameworks/Chirp.framework/Chirp
+1084: (2700.1.0.0.0)       /System/Library/PrivateFrameworks/ChunkingLibrary.framework/ChunkingLibrary
+1085: (560.60.5.0.0)       /System/Library/PrivateFrameworks/CinematicCommunication.framework/CinematicCommunication
+1086: (560.60.5.0.0)       /System/Library/PrivateFrameworks/CinematicUtil.framework/CinematicUtil
+1087: (1040.1.0.0.0)       /System/Library/PrivateFrameworks/ClipServices.framework/ClipServices
+1088: (2483.562.8.4.0)     /System/Library/PrivateFrameworks/ClockComplications.framework/ClockComplications
+1089: (127.0.0.0.0)        /System/Library/PrivateFrameworks/ClockFacePostersUI.framework/ClockFacePostersUI
+1090: (2483.562.8.4.0)     /System/Library/PrivateFrameworks/ClockKitUI.framework/ClockKitUI
+1091: (21.0.3.0.0)         /System/Library/PrivateFrameworks/ClothPhysics.framework/ClothPhysics
+1092: (2730.20.0.0.0)      /System/Library/PrivateFrameworks/CloudAsset.framework/CloudAsset
+1093: (2730.20.0.0.0)      /System/Library/PrivateFrameworks/CloudKitCode.framework/CloudKitCode
+1094: (27.250.5.0.0)       /System/Library/PrivateFrameworks/CloudKitSharingManagement.framework/CloudKitSharingManagement
+1095: (920.12.210.0.0)     /System/Library/PrivateFrameworks/CloudPhotoServices.framework/CloudPhotoServices
+1096: (301.24.1.6.0)       /System/Library/PrivateFrameworks/CloudRecommendation.framework/CloudRecommendation
+1097: (301.24.1.6.0)       /System/Library/PrivateFrameworks/CloudRecommendationUI.framework/CloudRecommendationUI
+1098: (747.60.3.0.0)       /System/Library/PrivateFrameworks/CloudServices.framework/CloudServices
+1099: (113.0.0.0.0)        /System/Library/PrivateFrameworks/CloudSettings.framework/CloudSettings
+1100: (240.2.6.0.0)        /System/Library/PrivateFrameworks/CloudSharing.framework/CloudSharing
+1101: (240.2.6.0.0)        /System/Library/PrivateFrameworks/CloudSharingUI.framework/CloudSharingUI
+1102: (9127.2.11.0.101)    /System/Library/PrivateFrameworks/CollectionViewCore.framework/CollectionViewCore
+1103: (725.60.2.0.0)       /System/Library/PrivateFrameworks/CommonAuth.framework/CommonAuth
+1104: (1491.300.74.0.0)    /System/Library/PrivateFrameworks/CommunicationDetails.framework/CommunicationDetails
+1105: (2027.1.2.0.0)       /System/Library/PrivateFrameworks/CommunicationSafetySettingsUI.framework/CommunicationSafetySettingsUI
+1106: (156.300.74.0.0)     /System/Library/PrivateFrameworks/CommunicationTrust.framework/CommunicationTrust
+1107: (196.300.1.0.0)      /System/Library/PrivateFrameworks/CommunicationsFilter.framework/CommunicationsFilter
+1108: (1576.300.21.0.0)    /System/Library/PrivateFrameworks/CommunicationsSetupUI.framework/CommunicationsSetupUI
+1109: (2483.562.8.4.0)     /System/Library/PrivateFrameworks/ComplicationDisplay.framework/ComplicationDisplay
+1110: (269.60.2.0.0)       /System/Library/PrivateFrameworks/ConfigurationEngineModel.framework/ConfigurationEngineModel
+1111: (28.0.0.0.0)         /System/Library/PrivateFrameworks/ConstantClasses.framework/ConstantClasses
+1112: (29.0.0.0.0)         /System/Library/PrivateFrameworks/ContactsAssistantServices.framework/ContactsAssistantServices
+1113: (1384.300.31.0.0)    /System/Library/PrivateFrameworks/ContactsAutocomplete.framework/ContactsAutocomplete
+1114: (28.300.11.0.0)      /System/Library/PrivateFrameworks/ContactsMetrics.framework/ContactsMetrics
+1115: (148.250.3.0.0)      /System/Library/PrivateFrameworks/ContactsWidgetUI.framework/ContactsWidgetUI
+1116: (308.0.0.0.0)        /System/Library/PrivateFrameworks/ContextKitCore.framework/ContextKitCore
+1117: (259.5.0.0.0)        /System/Library/PrivateFrameworks/ContextSync.framework/ContextSync
+1118: (678.2.6.0.2)        /System/Library/PrivateFrameworks/ContextualSuggestionClient.framework/ContextualSuggestionClient
+1119: (704.3.8.0.0)        /System/Library/PrivateFrameworks/ControlCenterServices.framework/ControlCenterServices
+1120: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/CookingData.framework/CookingData
+1121: (4.4.1.0.0)          /System/Library/PrivateFrameworks/CoreAppleCVA.framework/CoreAppleCVA
+1122: (448.250.5.0.0)      /System/Library/PrivateFrameworks/CoreCDPInternal.framework/CoreCDPInternal
+1123: (448.250.5.0.0)      /System/Library/PrivateFrameworks/CoreCDPUI.framework/CoreCDPUI
+1124: (1248.2.1.0.0)       /System/Library/PrivateFrameworks/CoreDAV.framework/CoreDAV
+1125: (3610.15.1.0.0)      /System/Library/PrivateFrameworks/CoreDeviceSelection.framework/CoreDeviceSelection
+1126: (1977.0.2.0.0)       /System/Library/PrivateFrameworks/CoreDuetDaemonProtocol.framework/CoreDuetDaemonProtocol
+1127: (9.206.0.0.0)        /System/Library/PrivateFrameworks/CoreIDCred.framework/CoreIDCred
+1128: (9.206.0.0.0)        /System/Library/PrivateFrameworks/CoreIDV.framework/CoreIDV
+1129: (271.0.1.0.0)        /System/Library/PrivateFrameworks/CoreIK.framework/CoreIK
+1130: (22.40.1.0.0)        /System/Library/PrivateFrameworks/CoreMaterial3D.framework/CoreMaterial3D
+1131: (920.12.210.0.0)     /System/Library/PrivateFrameworks/CoreMediaStream.framework/CoreMediaStream
+1132: (117.0.0.0.0)        /System/Library/PrivateFrameworks/CoreOptimization.framework/CoreOptimization
+1133: (556.0.0.0.0)        /System/Library/PrivateFrameworks/CorePDF.framework/CorePDF
+1134: (156.300.74.0.0)     /System/Library/PrivateFrameworks/CorePhoneNumbers.framework/CorePhoneNumbers
+1135: (117.0.0.0.0)        /System/Library/PrivateFrameworks/CorePrediction.framework/CorePrediction
+1136: (235.60.2.0.0)       /System/Library/PrivateFrameworks/CoreRealityIO.framework/CoreRealityIO
+1137: (211.200.1.0.0)      /System/Library/PrivateFrameworks/CoreSDB.framework/CoreSDB
+1138: (3610.19.5.0.0)      /System/Library/PrivateFrameworks/CoreSpeechUtils.framework/CoreSpeechUtils
+1139: (1766.60.7.0.0)      /System/Library/PrivateFrameworks/CoreTransparency.framework/CoreTransparency
+1140: (920.6.0.0.0)        /System/Library/PrivateFrameworks/CoreUtilsExtras.framework/CoreUtilsExtras
+1141: (5.40.1.0.0)         /System/Library/PrivateFrameworks/Cosmo.framework/Cosmo
+1142: (383.40.14.0.0)      /System/Library/PrivateFrameworks/CryptoKitCBridging.framework/CryptoKitCBridging
+1143: (4026.300.13.0.0)    /System/Library/PrivateFrameworks/DAAPKit.framework/DAAPKit
+1144: (113.60.10.0.0)      /System/Library/PrivateFrameworks/DEPClientLibrary.framework/DEPClientLibrary
+1145: (113.60.10.0.0)      /System/Library/PrivateFrameworks/DMCEnrollmentLibrary.framework/DMCEnrollmentLibrary
+1146: (2708.3.2.0.0)       /System/Library/PrivateFrameworks/DataAccess.framework/DataAccess
+1147: (621.0.0.0.0)        /System/Library/PrivateFrameworks/DataDetectorsUI.framework/DataDetectorsUI
+1148: (2858.1.6.0.0)       /System/Library/PrivateFrameworks/DataMigration.framework/DataMigration
+1149: (2027.0.1.0.0)       /System/Library/PrivateFrameworks/DefaultAppsSettings.framework/DefaultAppsSettings
+1150: (2027.0.1.0.0)       /System/Library/PrivateFrameworks/DefaultAppsSettingsUI.framework/DefaultAppsSettingsUI
+1151: (8.0.0.0.0)          /System/Library/PrivateFrameworks/Dendrite.framework/Dendrite
+1152: (2027.2.3.0.0)       /System/Library/PrivateFrameworks/DepthCore.framework/DepthCore
+1153: (2702.8.0.0.0)       /System/Library/PrivateFrameworks/DeviceAccess.framework/DeviceAccess
+1154: (3610.15.1.0.0)      /System/Library/PrivateFrameworks/DeviceSelectionEmergencyFlow.framework/DeviceSelectionEmergencyFlow
+1155: (151.0.0.0.0)        /System/Library/PrivateFrameworks/DiagnosticExtensions.framework/DiagnosticExtensions
+1156: (225.0.0.0.0)        /System/Library/PrivateFrameworks/DiagnosticExtensionsDaemon.framework/DiagnosticExtensionsDaemon
+1157: (151.0.0.0.0)        /System/Library/PrivateFrameworks/DiagnosticExtensionsKit.framework/DiagnosticExtensionsKit
+1158: (1138.300.1.0.0)     /System/Library/PrivateFrameworks/DiagnosticLogCollection.framework/DiagnosticLogCollection
+1159: (469.60.2.0.0)       /System/Library/PrivateFrameworks/DiagnosticRequest.framework/DiagnosticRequest
+1160: (47.40.1.0.0)        /System/Library/PrivateFrameworks/DirectResource.framework/DirectResource
+1161: (113.0.0.0.0)        /System/Library/PrivateFrameworks/DistributedEvaluation.framework/DistributedEvaluation
+1162: (211.40.4.0.0)       /System/Library/PrivateFrameworks/DocumentCamera.framework/DocumentCamera
+1163: (403.2.6.0.0)        /System/Library/PrivateFrameworks/DocumentManager.framework/DocumentManager
+1164: (403.2.6.0.0)        /System/Library/PrivateFrameworks/DocumentManagerCore.framework/DocumentManagerCore
+1165: (195.5.0.0.0)        /System/Library/PrivateFrameworks/DocumentUnderstandingClient.framework/DocumentUnderstandingClient
+1166: (27.3.2.0.0)         /System/Library/PrivateFrameworks/Dormancy.framework/Dormancy
+1167: (27.3.2.0.0)         /System/Library/PrivateFrameworks/DormancyCore.framework/DormancyCore
+1168: (4.0.0.0.0)          /System/Library/PrivateFrameworks/DownloadAssertions.framework/DownloadAssertions
+1169: (4.0.0.0.0)          /System/Library/PrivateFrameworks/DownloadObtainer.framework/DownloadObtainer
+1170: (3901.300.60.0.0)    /System/Library/PrivateFrameworks/EmailAddressing.framework/EmailAddressing
+1171: (470.7.1.0.0)        /System/Library/PrivateFrameworks/EmbeddingCore.framework/EmbeddingCore
+1172: (3605.8.1.0.0)       /System/Library/PrivateFrameworks/EmbeddingService.framework/EmbeddingService
+1173: (3610.12.1.0.0)      /System/Library/PrivateFrameworks/EncoreXPCService.framework/EncoreXPCService
+1174: (1138.300.1.0.0)     /System/Library/PrivateFrameworks/Engram.framework/Engram
+1175: (277.60.6.0.0)       /System/Library/PrivateFrameworks/EnhancedLogging.framework/EnhancedLogging
+1176: (107.0.0.0.0)        /System/Library/PrivateFrameworks/EnhancedLoggingState.framework/EnhancedLoggingState
+1177: (415.3.3.0.0)        /System/Library/PrivateFrameworks/EventKitTCCUI.framework/EventKitTCCUI
+1178: (219.32.9.13.2)      /System/Library/PrivateFrameworks/FMCore.framework/FMCore
+1179: (196.32.9.13.1)      /System/Library/PrivateFrameworks/FMCoreUI.framework/FMCoreUI
+1180: (514.32.9.13.1)      /System/Library/PrivateFrameworks/FMF.framework/FMF
+1181: (514.32.9.13.1)      /System/Library/PrivateFrameworks/FMFUI.framework/FMFUI
+1182: (104.32.9.13.6)      /System/Library/PrivateFrameworks/FMFindingUI.framework/FMFindingUI
+1183: (1138.300.1.0.0)     /System/Library/PrivateFrameworks/FTAWD.framework/FTAWD
+1184: (2003.300.71.0.0)    /System/Library/PrivateFrameworks/FTClientServices.framework/FTClientServices
+1185: (156.300.74.0.0)     /System/Library/PrivateFrameworks/FaceTimeFeatureControl.framework/FaceTimeFeatureControl
+1186: (1626.300.62.0.0)    /System/Library/PrivateFrameworks/FaceTimeNameUtility.framework/FaceTimeNameUtility
+1187: (1250.2.1.0.0)       /System/Library/PrivateFrameworks/FamilyControlsObjC.framework/FamilyControlsObjC
+1188: (111.0.0.0.0)        /System/Library/PrivateFrameworks/FeatureFlags.framework/FeatureFlags
+1189: (111.0.0.0.0)        /System/Library/PrivateFrameworks/FeatureFlagsSupport.framework/FeatureFlagsSupport
+1190: (243.3.0.0.0)        /System/Library/PrivateFrameworks/Feedback.framework/Feedback
+1191: (243.3.0.0.0)        /System/Library/PrivateFrameworks/FeedbackCore.framework/FeedbackCore
+1192: (3610.18.2.0.0)      /System/Library/PrivateFrameworks/FeedbackLogger.framework/FeedbackLogger
+1193: (243.3.0.0.0)        /System/Library/PrivateFrameworks/FeedbackService.framework/FeedbackService
+1194: (4838.60.55.0.0)     /System/Library/PrivateFrameworks/FileProviderTelemetry.framework/FileProviderTelemetry
+1195: (1.9.3.1.0)          /System/Library/PrivateFrameworks/FinHealth.framework/FinHealth
+1196: (1.9.3.1.0)          /System/Library/PrivateFrameworks/FinHealthCore.framework/FinHealthCore
+1197: (1.9.3.1.0)          /System/Library/PrivateFrameworks/FinHealthInsights.framework/FinHealthInsights
+1198: (106.32.9.13.5)      /System/Library/PrivateFrameworks/FindMyCommon.framework/FindMyCommon
+1199: (470.32.9.13.10)     /System/Library/PrivateFrameworks/FindMyCore.framework/FindMyCore
+1200: (106.32.9.13.5)      /System/Library/PrivateFrameworks/FindMyCrypto.framework/FindMyCrypto
+1201: (146.32.9.13.1)      /System/Library/PrivateFrameworks/FindMyDeviceUI.framework/FindMyDeviceUI
+1202: (51.32.9.13.1)       /System/Library/PrivateFrameworks/FindMyFeatureFlags.framework/FindMyFeatureFlags
+1203: (106.32.9.13.5)      /System/Library/PrivateFrameworks/FindMyMessaging.framework/FindMyMessaging
+1204: (470.32.9.13.10)     /System/Library/PrivateFrameworks/FindMyUICore.framework/FindMyUICore
+1205: (2027.2.40.0.0)      /System/Library/PrivateFrameworks/FitnessUtilities.framework/FitnessUtilities
+1206: (18.82.0.0.0)        /System/Library/PrivateFrameworks/FlexMusicKit.framework/FlexMusicKit
+1207: (185.0.0.0.0)        /System/Library/PrivateFrameworks/FlightUtilities.framework/FlightUtilities
+1208: (185.0.0.0.0)        /System/Library/PrivateFrameworks/FlightUtilitiesCore.framework/FlightUtilitiesCore
+1209: (3610.12.1.0.0)      /System/Library/PrivateFrameworks/FlowFrameKit.framework/FlowFrameKit
+1210: (3610.19.2.0.0)      /System/Library/PrivateFrameworks/FlowToolsSnippetService.framework/FlowToolsSnippetService
+1211: (359.0.0.0.0)        /System/Library/PrivateFrameworks/FontServices.framework/libGSFontCache.dylib
+1212: (5.0.26.0.0)         /System/Library/PrivateFrameworks/FramePacing.framework/FramePacing
+1213: (31.0.0.0.0)         /System/Library/PrivateFrameworks/FriendKit.framework/FriendKit
+1214: (560.60.5.0.0)       /System/Library/PrivateFrameworks/FusionTracker.framework/FusionTracker
+1215: (121.0.0.0.0)        /System/Library/PrivateFrameworks/Futhark.framework/Futhark
+1216: (32023.925.12.0.0)   /System/Library/PrivateFrameworks/GPUCompiler.framework/Versions/32023/Libraries/libGPUCompilerUtils.dylib
+1217: (32023.925.12.0.0)   /System/Library/PrivateFrameworks/GPUCompiler.framework/Versions/32023/Libraries/libllvm-flatbuffers.dylib
+1218: (2.1.2.201.0)        /System/Library/PrivateFrameworks/GRPCCoreInternal.framework/GRPCCoreInternal
+1219: (2.0.0.1.0)          /System/Library/PrivateFrameworks/GRPCProtobufInternal.framework/GRPCProtobufInternal
+1220: (1.3.4.5.0)          /System/Library/PrivateFrameworks/GRPCURLSessionTransportInternal.framework/GRPCURLSessionTransportInternal
+1221: (821.2.11.0.0)       /System/Library/PrivateFrameworks/GameCenterOverlayService.framework/GameCenterOverlayService
+1222: (821.2.11.0.0)       /System/Library/PrivateFrameworks/GameCenterServerClient.framework/GameCenterServerClient
+1223: (821.2.11.0.0)       /System/Library/PrivateFrameworks/GameCenterUICore.framework/GameCenterUICore
+1224: (14.2.2.0.0)         /System/Library/PrivateFrameworks/GameControllerIO.framework/GameControllerIO
+1225: (14.2.2.0.0)         /System/Library/PrivateFrameworks/GameControllerSettings.framework/GameControllerSettings
+1226: (14.2.2.0.0)         /System/Library/PrivateFrameworks/GameControllerUI.framework/GameControllerUI
+1227: (2265.4.1.0.0)       /System/Library/PrivateFrameworks/GameKitServices.framework/GameKitServices
+1228: (413.60.8.502.1)     /System/Library/PrivateFrameworks/GenerationalStorage.framework/GenerationalStorage
+1229: (297.15.13.0.0)      /System/Library/PrivateFrameworks/GenerativeAgents.framework/GenerativeAgents
+1230: (297.15.13.0.0)      /System/Library/PrivateFrameworks/GenerativeExperiences.framework/GenerativeExperiences
+1231: (297.15.13.0.0)      /System/Library/PrivateFrameworks/GenerativeExperiencesUI.framework/GenerativeExperiencesUI
+1232: (297.15.13.0.0)      /System/Library/PrivateFrameworks/GenerativeFunctions.framework/GenerativeFunctions
+1233: (297.15.13.0.0)      /System/Library/PrivateFrameworks/GenerativePartnerServiceUI.framework/GenerativePartnerServiceUI
+1234: (67.40.1.0.0)        /System/Library/PrivateFrameworks/Geometry.framework/Geometry
+1235: (310.0.0.0.0)        /System/Library/PrivateFrameworks/GraphVisualizer.framework/GraphVisualizer
+1236: (2360.60.6.0.0)      /System/Library/PrivateFrameworks/HID.framework/HID
+1237: (1138.300.1.0.0)     /System/Library/PrivateFrameworks/HSAAuthentication.framework/HSAAuthentication
+1238: (6681.60.37.0.0)     /System/Library/PrivateFrameworks/HTTPTypesInternal.framework/HTTPTypesInternal
+1239: (151.0.0.0.0)        /System/Library/PrivateFrameworks/HealthAlgorithms.framework/HealthAlgorithms
+1240: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthAppServices.framework/HealthAppServices
+1241: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthArticlesGeneration.framework/HealthArticlesGeneration
+1242: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthArticlesUI.framework/HealthArticlesUI
+1243: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthCharts.framework/HealthCharts
+1244: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthChartsCore.framework/HealthChartsCore
+1245: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthCoaching.framework/HealthCoaching
+1246: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthContent.framework/HealthContent
+1247: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthContentUI.framework/HealthContentUI
+1248: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthDomainsUI.framework/HealthDomainsUI
+1249: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthEvaluations.framework/HealthEvaluations
+1250: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthEvaluationsUI.framework/HealthEvaluationsUI
+1251: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthExperience.framework/HealthExperience
+1252: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthExpressions.framework/HealthExpressions
+1253: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthFacts.framework/HealthFacts
+1254: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthFeatures.framework/HealthFeatures
+1255: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthFoundationUI.framework/HealthFoundationUI
+1256: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthHearing.framework/HealthHearing
+1257: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthHeartRateStream.framework/HealthHeartRateStream
+1258: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthHistory.framework/HealthHistory
+1259: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthHistoryTopics.framework/HealthHistoryTopics
+1260: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthKitAdditions.framework/HealthKitAdditions
+1261: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthKitOrchestrationAdditions.framework/HealthKitOrchestrationAdditions
+1262: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthMedications.framework/HealthMedications
+1263: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthMedicationsVision.framework/HealthMedicationsVision
+1264: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthMedicationsVisionUI.framework/HealthMedicationsVisionUI
+1265: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthMenstrualCycles.framework/HealthMenstrualCycles
+1266: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthMenstrualCyclesUI.framework/HealthMenstrualCyclesUI
+1267: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthRecordServices.framework/HealthRecordServices
+1268: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthRecordsWalletSupport.framework/HealthRecordsWalletSupport
+1269: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthReport.framework/HealthReport
+1270: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthReportCoreUI.framework/HealthReportCoreUI
+1271: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthReportPlatform.framework/HealthReportPlatform
+1272: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthTopics.framework/HealthTopics
+1273: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthTopicsCore.framework/HealthTopicsCore
+1274: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthUtilities.framework/HealthUtilities
+1275: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HeartHealth.framework/HeartHealth
+1276: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HeartRhythmUI.framework/HeartRhythmUI
+1277: (725.60.2.0.0)       /System/Library/PrivateFrameworks/Heimdal.framework/Heimdal
+1278: (208.3.1.0.0)        /System/Library/PrivateFrameworks/HelpKit.framework/HelpKit
+1279: (678.2.6.0.2)        /System/Library/PrivateFrameworks/HeroDataClient.framework/HeroDataClient
+1280: (1535.3.8.0.0)       /System/Library/PrivateFrameworks/HomeKitClips.framework/HomeKitClips
+1281: (4026.300.4.0.0)     /System/Library/PrivateFrameworks/HomeSharing.framework/HomeSharing
+1282: (522.3.1.0.0)        /System/Library/PrivateFrameworks/HomeUtilityServices.framework/HomeUtilityServices
+1283: (196.1.0.1.0)        /System/Library/PrivateFrameworks/HumanUnderstandingEvidence.framework/HumanUnderstandingEvidence
+1284: (2003.300.71.0.0)    /System/Library/PrivateFrameworks/IDSKVStore.framework/IDSKVStore
+1285: (1491.300.74.0.0)    /System/Library/PrivateFrameworks/IMSharedUI.framework/IMSharedUI
+1286: (1491.300.74.0.0)    /System/Library/PrivateFrameworks/IMTranscoding.framework/IMTranscoding
+1287: (1138.300.1.0.0)     /System/Library/PrivateFrameworks/IMTransferServices.framework/IMTransferServices
+1288: (500.2.0.0.0)        /System/Library/PrivateFrameworks/IOKitten.framework/IOKitten
+1289: (41.0.0.0.0)         /System/Library/PrivateFrameworks/IdleTimerServices.framework/IdleTimerServices
+1290: (2118.2.0.0.0)       /System/Library/PrivateFrameworks/ImageCaptureDevices.framework/ImageCaptureDevices
+1291: (101.0.0.0.0)        /System/Library/PrivateFrameworks/ImageHarmonizationKit.framework/ImageHarmonizationKit
+1292: (198.3.7.0.100)      /System/Library/PrivateFrameworks/ImagePlaygroundInternal.framework/ImagePlaygroundInternal
+1293: (4024.100.3.1.0)     /System/Library/PrivateFrameworks/InAppMessages.framework/InAppMessages
+1294: (4024.100.3.1.0)     /System/Library/PrivateFrameworks/InAppMessagesCore.framework/InAppMessagesCore
+1295: (196.300.1.0.0)      /System/Library/PrivateFrameworks/IncomingCallFilter.framework/IncomingCallFilter
+1296: (50.1.0.0.0)         /System/Library/PrivateFrameworks/InertiaCam.framework/InertiaCam
+1297: (3610.11.1.0.0)      /System/Library/PrivateFrameworks/InfoQueryPersonalizationFeatures.framework/InfoQueryPersonalizationFeatures
+1298: (41.3.0.0.0)         /System/Library/PrivateFrameworks/InputToolKit.framework/InputToolKit
+1299: (3500.3.1.0.0)       /System/Library/PrivateFrameworks/IntelligenceEngine.framework/IntelligenceEngine
+1300: (3610.25.4.551.4)    /System/Library/PrivateFrameworks/IntelligenceFlowContext.framework/IntelligenceFlowContext
+1301: (3610.25.4.551.4)    /System/Library/PrivateFrameworks/IntelligenceFlowErrorTypes.framework/IntelligenceFlowErrorTypes
+1302: (259.5.0.0.0)        /System/Library/PrivateFrameworks/IntelligencePlatformQuery.framework/IntelligencePlatformQuery
+1303: (4016.2.11.0.0)      /System/Library/PrivateFrameworks/IntentsCore.framework/IntentsCore
+1304: (4016.2.11.0.0)      /System/Library/PrivateFrameworks/IntentsFoundation.framework/IntentsFoundation
+1305: (4016.2.11.0.0)      /System/Library/PrivateFrameworks/IntentsServices.framework/IntentsServices
+1306: (1027.300.21.0.0)    /System/Library/PrivateFrameworks/InternationalTextSearch.framework/InternationalTextSearch
+1307: (14.1.0.0.0)         /System/Library/PrivateFrameworks/Jet.framework/Jet
+1308: (10.2.17.0.0)        /System/Library/PrivateFrameworks/JetFoundation.framework/JetFoundation
+1309: (10.2.17.0.0)        /System/Library/PrivateFrameworks/JetPack.framework/JetPack
+1310: (161.0.0.0.0)        /System/Library/PrivateFrameworks/KeyboardServices.framework/KeyboardServices
+1311: (920.12.210.0.0)     /System/Library/PrivateFrameworks/KnowledgeGraphKit.framework/KnowledgeGraphKit
+1312: (3500.5.1.0.0)       /System/Library/PrivateFrameworks/LLMCache.framework/LLMCache
+1313: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/LabKit.framework/LabKit
+1314: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/LabKitUI.framework/LabKitUI
+1315: (821.2.11.0.0)       /System/Library/PrivateFrameworks/LegacyGameKit.framework/LegacyGameKit
+1316: (301.24.2.0.0)       /System/Library/PrivateFrameworks/LiftUI.framework/LiftUI
+1317: (8.1.5.0.0)          /System/Library/PrivateFrameworks/LightSourceSupport.framework/LightSourceSupport
+1318: (638.3.0.0.0)        /System/Library/PrivateFrameworks/LimitAdTracking.framework/LimitAdTracking
+1319: (693.3.0.0.0)        /System/Library/PrivateFrameworks/LinguisticData.framework/LinguisticData
+1320: (2319.60.22.0.0)     /System/Library/PrivateFrameworks/LocalAuthenticationCoreUI.framework/LocalAuthenticationCoreUI
+1321: (2319.60.22.0.0)     /System/Library/PrivateFrameworks/LocalAuthenticationCredentialServices.framework/LocalAuthenticationCredentialServices
+1322: (3610.19.5.0.0)      /System/Library/PrivateFrameworks/LocalSpeechRecognitionBridge.framework/LocalSpeechRecognitionBridge
+1323: (3188.0.11.0.0)      /System/Library/PrivateFrameworks/LocationLogEncryption.framework/LocationLogEncryption
+1324: (159.3.14.0.0)       /System/Library/PrivateFrameworks/LockedContentServices.framework/LockedContentServices
+1325: (2027.2.1.0.0)       /System/Library/PrivateFrameworks/MCCFoundation.framework/MCCFoundation
+1326: (3605.1.1.0.0)       /System/Library/PrivateFrameworks/MIL.framework/MIL
+1327: (3600.11.1.0.0)      /System/Library/PrivateFrameworks/MLCompilerRuntime.framework/MLCompilerRuntime
+1328: (3600.11.1.0.0)      /System/Library/PrivateFrameworks/MLCompilerServices.framework/MLCompilerServices
+1329: (107.40.2.0.0)       /System/Library/PrivateFrameworks/MLModelSpecification.framework/MLModelSpecification
+1330: (113.0.0.0.0)        /System/Library/PrivateFrameworks/MLRuntime.framework/MLRuntime
+1331: (2730.0.0.0.0)       /System/Library/PrivateFrameworks/MMCS.framework/MMCS
+1332: (4026.100.1.0.0)     /System/Library/PrivateFrameworks/MPUFoundation.framework/MPUFoundation
+1333: (48.0.1.0.0)         /System/Library/PrivateFrameworks/MXI.framework/MXI
+1334: (3901.300.60.0.0)    /System/Library/PrivateFrameworks/MailKit.framework/MailKit
+1335: (3901.300.60.0.0)    /System/Library/PrivateFrameworks/MailServices.framework/MailServices
+1336: (2.2.4.0.0)          /System/Library/PrivateFrameworks/ManagedBackgroundAssets.framework/ManagedBackgroundAssets
+1337: (2.2.4.0.0)          /System/Library/PrivateFrameworks/ManagedBackgroundAssetsHelperFetching.framework/ManagedBackgroundAssetsHelperFetching
+1338: (152.2.1.0.0)        /System/Library/PrivateFrameworks/ManagedOrganizationContacts.framework/ManagedOrganizationContacts
+1339: (322.60.4.0.0)       /System/Library/PrivateFrameworks/ManagedSettingsSupport.framework/ManagedSettingsSupport
+1340: (1138.300.1.0.0)     /System/Library/PrivateFrameworks/Marco.framework/Marco
+1341: (584.2.3.0.0)        /System/Library/PrivateFrameworks/MarkupUI.framework/MarkupUI
+1342: (8.1.3.0.0)          /System/Library/PrivateFrameworks/MathTypesetting.framework/MathTypesetting
+1343: (470.7.1.0.0)        /System/Library/PrivateFrameworks/MediaAnalysisCore.framework/MediaAnalysisCore
+1344: (470.7.1.0.0)        /System/Library/PrivateFrameworks/MediaAnalysisGeneration.framework/MediaAnalysisGeneration
+1345: (470.7.1.0.0)        /System/Library/PrivateFrameworks/MediaAnalysisPhotosServices.framework/MediaAnalysisPhotosServices
+1346: (4026.310.18.1.0)    /System/Library/PrivateFrameworks/MediaControlUI.framework/MediaControlUI
+1347: (4026.300.12.0.0)    /System/Library/PrivateFrameworks/MediaFoundation.framework/MediaFoundation
+1348: (4026.300.13.0.0)    /System/Library/PrivateFrameworks/MediaLibraryCore.framework/MediaLibraryCore
+1349: (4026.100.1.0.0)     /System/Library/PrivateFrameworks/MediaPlayerUI.framework/MediaPlayerUI
+1350: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/MedicalIDUI.framework/MedicalIDUI
+1351: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/MentalHealth.framework/MentalHealth
+1352: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/MentalHealthUI.framework/MentalHealthUI
+1353: (2027.2.2.0.0)       /System/Library/PrivateFrameworks/MessageDispatchCore.framework/MessageDispatchCore
+1354: (398.40.2.0.0)       /System/Library/PrivateFrameworks/MessageProtection.framework/MessageProtection
+1355: (1491.300.74.0.0)    /System/Library/PrivateFrameworks/MessagesSupport.framework/MessagesSupport
+1356: (384.7.0.0.0)        /System/Library/PrivateFrameworks/MetalTools.framework/MetalTools
+1357: (793.2.5.0.0)        /System/Library/PrivateFrameworks/MobileIcons.framework/MobileIcons
+1358: (24.0.0.0.0)         /System/Library/PrivateFrameworks/MobileSystemServices.framework/MobileSystemServices
+1359: (2333.3.6.0.0)       /System/Library/PrivateFrameworks/MobileTimerUI.framework/MobileTimerUI
+1360: (3600.36.1.0.0)      /System/Library/PrivateFrameworks/MorphunSwift.framework/MorphunSwift
+1361: (3188.0.11.0.0)      /System/Library/PrivateFrameworks/MotionHealthAlgorithms.framework/MotionHealthAlgorithms
+1362: (4026.300.21.0.0)    /System/Library/PrivateFrameworks/MusicKitPlaybackSupport.framework/MusicKitPlaybackSupport
+1363: (237.0.0.0.0)        /System/Library/PrivateFrameworks/NLP.framework/NLP
+1364: (2483.562.8.4.0)     /System/Library/PrivateFrameworks/NanoFaceGallery.framework/NanoFaceGallery
+1365: (8.0.0.0.0)          /System/Library/PrivateFrameworks/NanoNetAppsUI.framework/NanoNetAppsUI
+1366: (118.0.0.0.0)        /System/Library/PrivateFrameworks/NanoResourceGrabber.framework/NanoResourceGrabber
+1367: (1626.300.62.0.0)    /System/Library/PrivateFrameworks/NeighborhoodActivityConduit.framework/NeighborhoodActivityConduit
+1368: (108.0.0.0.0)        /System/Library/PrivateFrameworks/NetAppsUtilitiesUI.framework/NetAppsUtilitiesUI
+1369: (920.12.210.0.0)     /System/Library/PrivateFrameworks/NeutrinoKit.framework/NeutrinoKit
+1370: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/NewsAnalyticsUpload.framework/NewsAnalyticsUpload
+1371: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/NewsDaemon.framework/NewsDaemon
+1372: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/NewsEngagement.framework/NewsEngagement
+1373: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/NewsFoundation.framework/NewsFoundation
+1374: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/NewsServices.framework/NewsServices
+1375: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/NewsServicesInternal.framework/NewsServicesInternal
+1376: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/NewsTransport.framework/NewsTransport
+1377: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/NewsUI.framework/NewsUI
+1378: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/NewsURLBucket.framework/NewsURLBucket
+1379: (3001.60.10.0.0)     /System/Library/PrivateFrameworks/Notes.framework/Notes
+1380: (32.0.0.0.0)         /System/Library/PrivateFrameworks/OAuth.framework/OAuth
+1381: (3610.5.4.0.0)       /System/Library/PrivateFrameworks/ODIE.framework/Frameworks/libODIECompiler.dylib
+1382: (3610.5.4.0.0)       /System/Library/PrivateFrameworks/ODIE.framework/ODIE
+1383: (446.60.33.0.5)      /System/Library/PrivateFrameworks/OSEligibility.framework/OSEligibility
+1384: (910.2.0.2.0)        /System/Library/PrivateFrameworks/OTSVG.framework/OTSVG
+1385: (322.3.2.0.0)        /System/Library/PrivateFrameworks/OfficeImport.framework/OfficeImport
+1386: (3.2.14.0.0)         /System/Library/PrivateFrameworks/OnDeviceFoundation.framework/OnDeviceFoundation
+1387: (1.8.3.1.0)          /System/Library/PrivateFrameworks/OpenAPIRuntimeInternal.framework/OpenAPIRuntimeInternal
+1388: (1.1.0.2.0)          /System/Library/PrivateFrameworks/OpenAPIURLSessionInternal.framework/OpenAPIURLSessionInternal
+1389: (3500.5.1.0.0)       /System/Library/PrivateFrameworks/Osprey.framework/Osprey
+1390: (1379.3.8.0.0)       /System/Library/PrivateFrameworks/PBBridgeSupport.framework/PBBridgeSupport
+1391: (2003.300.71.0.0)    /System/Library/PrivateFrameworks/PDS.framework/PDS
+1392: (184.4.4.0.0)        /System/Library/PrivateFrameworks/PairedUnlock.framework/PairedUnlock
+1393: (3610.18.2.0.0)      /System/Library/PrivateFrameworks/ParsecSubscriptionServiceSupport.framework/ParsecSubscriptionServiceSupport
+1394: (5027.2.1.0.0)       /System/Library/PrivateFrameworks/ParsingInternal.framework/ParsingInternal
+1395: (7626.1.17.0.0)      /System/Library/PrivateFrameworks/PasswordManagerUI.framework/PasswordManagerUI
+1396: (9127.2.2.0.0)       /System/Library/PrivateFrameworks/Pasteboard.framework/Pasteboard
+1397: (148.250.3.0.0)      /System/Library/PrivateFrameworks/PeopleUI.framework/PeopleUI
+1398: (148.250.3.0.0)      /System/Library/PrivateFrameworks/PeopleUIInternal.framework/PeopleUIInternal
+1399: (1372.300.11.0.0)    /System/Library/PrivateFrameworks/PersonaKit.framework/PersonaKit
+1400: (1372.300.11.0.0)    /System/Library/PrivateFrameworks/PersonaUI.framework/PersonaUI
+1401: (543.2.22.0.0)       /System/Library/PrivateFrameworks/PersonalAudio.framework/PersonalAudio
+1402: (1354.3.14.0.0)      /System/Library/PrivateFrameworks/PersonalIntelligenceCore.framework/PersonalIntelligenceCore
+1403: (156.300.74.0.0)     /System/Library/PrivateFrameworks/PhoneKit.framework/PhoneKit
+1404: (156.300.74.0.0)     /System/Library/PrivateFrameworks/PhoneNumbers.framework/PhoneNumbers
+1405: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosEditing.framework/PhotosEditing
+1406: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosImagingFoundation.framework/PhotosImagingFoundation
+1407: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosMediaFoundation.framework/PhotosMediaFoundation
+1408: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosPosterCore.framework/PhotosPosterCore
+1409: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosRendering.framework/PhotosRendering
+1410: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosSpatialMedia.framework/PhotosSpatialMedia
+1411: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosSpatialMediaCore.framework/PhotosSpatialMediaCore
+1412: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosSpatialMediaEditing.framework/PhotosSpatialMediaEditing
+1413: (920.12.210.0.0)     /System/Library/PrivateFrameworks/PhotosUIComponents.framework/PhotosUIComponents
+1414: (241.0.10.0.0)       /System/Library/PrivateFrameworks/PhotosensitivityProcessing.framework/PhotosensitivityProcessing
+1415: (43.0.1.0.0)         /System/Library/PrivateFrameworks/PhysicsKit.framework/PhysicsKit
+1416: (355.3.12.0.0)       /System/Library/PrivateFrameworks/PosterFuturesKit.framework/PosterFuturesKit
+1417: (355.3.12.0.0)       /System/Library/PrivateFrameworks/PosterLegibilityKit.framework/PosterLegibilityKit
+1418: (355.3.12.0.0)       /System/Library/PrivateFrameworks/PosterModel.framework/PosterModel
+1419: (355.3.12.0.0)       /System/Library/PrivateFrameworks/PosterPlatformSupport.framework/PosterPlatformSupport
+1420: (327.1.0.0.0)        /System/Library/PrivateFrameworks/PrintKit.framework/PrintKit
+1421: (97.7.0.0.0)         /System/Library/PrivateFrameworks/PrintKitUI.framework/PrintKitUI
+1422: (12.0.0.0.0)         /System/Library/PrivateFrameworks/PrivacyPolicy.framework/PrivacyPolicy
+1423: (678.2.6.0.2)        /System/Library/PrivateFrameworks/ProactiveContextClient.framework/ProactiveContextClient
+1424: (425.0.0.0.0)        /System/Library/PrivateFrameworks/ProactiveEventTracker.framework/ProactiveEventTracker
+1425: (678.2.6.0.2)        /System/Library/PrivateFrameworks/ProactivePredictionClient.framework/ProactivePredictionClient
+1426: (155.300.42.0.0)     /System/Library/PrivateFrameworks/ProductKit.framework/ProductKit
+1427: (155.300.42.0.0)     /System/Library/PrivateFrameworks/ProductKitCore.framework/ProductKitCore
+1428: (2858.1.6.0.0)       /System/Library/PrivateFrameworks/ProgressUI.framework/ProgressUI
+1429: (557.3.16.0.0)       /System/Library/PrivateFrameworks/PromotedContentProxy.framework/PromotedContentProxy
+1430: (557.3.16.0.0)       /System/Library/PrivateFrameworks/PromotedContentSupport.framework/PromotedContentSupport
+1431: (297.15.13.0.0)      /System/Library/PrivateFrameworks/PromptKit.framework/PromptKit
+1432: (165.1.2.0.0)        /System/Library/PrivateFrameworks/PrototypeToolsUI.framework/PrototypeToolsUI
+1433: (2131.30.65.0.0)     /System/Library/PrivateFrameworks/ProxCardKit.framework/ProxCardKit
+1434: (322.3.2.0.0)        /System/Library/PrivateFrameworks/QLCharts.framework/QLCharts
+1435: (2025.1.0.0.0)       /System/Library/PrivateFrameworks/QOSToolkit.framework/QOSToolkit
+1436: (234.0.0.0.0)        /System/Library/PrivateFrameworks/Quagga.framework/Quagga
+1437: (3605.8.1.0.0)       /System/Library/PrivateFrameworks/QueryUnderstanding.framework/QueryUnderstanding
+1438: (453.60.2.0.2)       /System/Library/PrivateFrameworks/RESync.framework/RESync
+1439: (543.2.22.0.0)       /System/Library/PrivateFrameworks/RTTUI.framework/RTTUI
+1440: (543.2.22.0.0)       /System/Library/PrivateFrameworks/RTTUtilities.framework/RTTUtilities
+1441: (453.60.2.0.2)       /System/Library/PrivateFrameworks/RealityFusion.framework/RealityFusion
+1442: (235.60.2.0.0)       /System/Library/PrivateFrameworks/RealityIO.framework/RealityIO
+1443: (202.2.9.0.0)        /System/Library/PrivateFrameworks/Recap.framework/Recap
+1444: (56.2.0.0.0)         /System/Library/PrivateFrameworks/RecapPerformanceTesting.framework/RecapPerformanceTesting
+1445: (5027.2.1.0.0)       /System/Library/PrivateFrameworks/ReflectionInternal.framework/ReflectionInternal
+1446: (70.0.0.0.0)         /System/Library/PrivateFrameworks/RegionalSafetyAnalysis.framework/RegionalSafetyAnalysis
+1447: (576.0.0.0.0)        /System/Library/PrivateFrameworks/RelevanceEngine.framework/RelevanceEngine
+1448: (576.0.0.0.0)        /System/Library/PrivateFrameworks/RelevanceEngineUI.framework/RelevanceEngineUI
+1449: (4112.0.0.0.0)       /System/Library/PrivateFrameworks/ReminderKitUI.framework/ReminderKitUI
+1450: (624.60.12.0.0)      /System/Library/PrivateFrameworks/RemoteManagementModel.framework/RemoteManagementModel
+1451: (624.60.12.0.0)      /System/Library/PrivateFrameworks/RemoteManagementProtocol.framework/RemoteManagementProtocol
+1452: (624.60.12.0.0)      /System/Library/PrivateFrameworks/RemoteManagementStore.framework/RemoteManagementStore
+1453: (176.3.4.0.0)        /System/Library/PrivateFrameworks/ReplicatorDependencies.framework/ReplicatorDependencies
+1454: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/RespiratoryHealth.framework/RespiratoryHealth
+1455: (207.0.0.0.0)        /System/Library/PrivateFrameworks/ResponseKit.framework/ResponseKit
+1456: (3600.6.1.0.0)       /System/Library/PrivateFrameworks/ResponseUI.framework/ResponseUI
+1457: (64.0.0.0.0)         /System/Library/PrivateFrameworks/RevealCore.framework/RevealCore
+1458: (5027.2.1.0.0)       /System/Library/PrivateFrameworks/RuntimeInternal.framework/RuntimeInternal
+1459: (19.0.0.0.0)         /System/Library/PrivateFrameworks/SDAPI.framework/SDAPI
+1460: (209.0.0.0.0)        /System/Library/PrivateFrameworks/SFSymbols.framework/SFSymbols
+1461: (670.300.21.0.0)     /System/Library/PrivateFrameworks/SOS.framework/SOS
+1462: (626.1.17.0.0)       /System/Library/PrivateFrameworks/SafariFoundation.framework/SafariFoundation
+1463: (1123.0.9.0.0)       /System/Library/PrivateFrameworks/SafetyMonitor.framework/SafetyMonitor
+1464: (297.15.13.0.0)      /System/Library/PrivateFrameworks/Sage.framework/Sage
+1465: (38.3.3.0.0)         /System/Library/PrivateFrameworks/SceneHosting.framework/SceneHosting
+1466: (128.4.0.0.0)        /System/Library/PrivateFrameworks/ScreenContinuityServices.framework/ScreenContinuityServices
+1467: (285.0.20.0.0)       /System/Library/PrivateFrameworks/ScreenReaderCore.framework/ScreenReaderCore
+1468: (467.3.22.0.0)       /System/Library/PrivateFrameworks/ScreenReaderOutput.framework/ScreenReaderOutput
+1469: (128.4.0.0.0)        /System/Library/PrivateFrameworks/ScreenSharingKit.framework/ScreenSharingKit
+1470: (97.2.13.1.0)        /System/Library/PrivateFrameworks/ScreenTimeSettingsServicesUI.framework/ScreenTimeSettingsServicesUI
+1471: (655.2.12.100.0)     /System/Library/PrivateFrameworks/ScreenTimeSettingsUI.framework/ScreenTimeSettingsUI
+1472: (655.2.12.100.0)     /System/Library/PrivateFrameworks/ScreenTimeUI.framework/ScreenTimeUI
+1473: (655.2.12.100.0)     /System/Library/PrivateFrameworks/ScreenTimeUICore.framework/ScreenTimeUICore
+1474: (2465.2.13.0.0)      /System/Library/PrivateFrameworks/Search.framework/Search
+1475: (140.2.18.0.0)       /System/Library/PrivateFrameworks/SearchIntrospectionKit.framework/SearchIntrospectionKit
+1476: (159.3.14.0.0)       /System/Library/PrivateFrameworks/SecureCaptureKit.framework/SecureCaptureKit
+1477: (55294.0.2.0.0)      /System/Library/PrivateFrameworks/SecurityFoundation.framework/SecurityFoundation
+1478: (55222.60.2.0.0)     /System/Library/PrivateFrameworks/SecurityUICore.framework/SecurityUICore
+1479: (165.5.0.0.0)        /System/Library/PrivateFrameworks/SensitiveContentAnalysisML.framework/SensitiveContentAnalysisML
+1480: (70.3.0.0.0)         /System/Library/PrivateFrameworks/SentencePieceInternal.framework/SentencePieceInternal
+1481: (3.2.14.0.0)         /System/Library/PrivateFrameworks/ServicesAnalyticsCore.framework/ServicesAnalyticsCore
+1482: (3.2.14.0.0)         /System/Library/PrivateFrameworks/ServicesAnalyticsKit.framework/ServicesAnalyticsKit
+1483: (313.3.7.0.0)        /System/Library/PrivateFrameworks/SessionAssertion.framework/SessionAssertion
+1484: (2027.2.1.0.0)       /System/Library/PrivateFrameworks/Settings/PrivacySettingsUI.framework/PrivacySettingsUI
+1485: (2027.2.1.0.0)       /System/Library/PrivateFrameworks/SettingsFoundation.framework/SettingsFoundation
+1486: (568.1.5.0.0)        /System/Library/PrivateFrameworks/SetupAssistantSupport.framework/SetupAssistantSupport
+1487: (5412.2.5.0.100)     /System/Library/PrivateFrameworks/SetupAssistantUI.framework/SetupAssistantUI
+1488: (920.6.0.0.0)        /System/Library/PrivateFrameworks/SetupKit.framework/SetupKit
+1489: (2027.2.40.0.0)      /System/Library/PrivateFrameworks/SeymourClientFoundation.framework/SeymourClientFoundation
+1490: (2027.2.40.0.0)      /System/Library/PrivateFrameworks/SeymourCoreFoundation.framework/SeymourCoreFoundation
+1491: (2027.2.40.0.0)      /System/Library/PrivateFrameworks/SeymourServiceSubscriptionCore.framework/SeymourServiceSubscriptionCore
+1492: (1040.2.0.0.0)       /System/Library/PrivateFrameworks/SharedWebCredentials.framework/SharedWebCredentials
+1493: (427.3.5.0.0)        /System/Library/PrivateFrameworks/ShazamCore.framework/ShazamCore
+1494: (391.2.1.0.0)        /System/Library/PrivateFrameworks/ShortcutUIKit.framework/ShortcutUIKit
+1495: (32.0.0.0.0)         /System/Library/PrivateFrameworks/SignalCompression.framework/SignalCompression
+1496: (206.0.0.0.0)        /System/Library/PrivateFrameworks/SignpostCollection.framework/SignpostCollection
+1497: (206.0.0.0.0)        /System/Library/PrivateFrameworks/SignpostMetrics.framework/SignpostMetrics
+1498: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/Silex.framework/Silex
+1499: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/SilexVideo.framework/SilexVideo
+1500: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/SilexWeb.framework/SilexWeb
+1501: (127.0.0.0.0)        /System/Library/PrivateFrameworks/SimpleClockFacePosters.framework/SimpleClockFacePosters
+1502: (3610.12.1.0.0)      /System/Library/PrivateFrameworks/SiriAppResolution.framework/SiriAppResolution
+1503: (3610.12.1.0.0)      /System/Library/PrivateFrameworks/SiriAssetUtilities.framework/SiriAssetUtilities
+1504: (3610.2.1.0.0)       /System/Library/PrivateFrameworks/SiriAutoCompleteAPI.framework/SiriAutoCompleteAPI
+1505: (3610.9.1.0.0)       /System/Library/PrivateFrameworks/SiriAvailability.framework/SiriAvailability
+1506: (3605.3.1.0.0)       /System/Library/PrivateFrameworks/SiriCam.framework/SiriCam
+1507: (3500.4.1.0.0)       /System/Library/PrivateFrameworks/SiriCorrections.framework/SiriCorrections
+1508: (3610.15.1.0.0)      /System/Library/PrivateFrameworks/SiriDeviceSelection.framework/SiriDeviceSelection
+1509: (3610.15.1.0.0)      /System/Library/PrivateFrameworks/SiriDeviceSelectionSignals.framework/SiriDeviceSelectionSignals
+1510: (3600.1.3.0.0)       /System/Library/PrivateFrameworks/SiriFlowEnvironment.framework/SiriFlowEnvironment
+1511: (3204.7.1.0.0)       /System/Library/PrivateFrameworks/SiriInferenceIntents.framework/SiriInferenceIntents
+1512: (3610.11.1.0.0)      /System/Library/PrivateFrameworks/SiriInformationTypes.framework/SiriInformationTypes
+1513: (3610.16.1.0.0)      /System/Library/PrivateFrameworks/SiriIntentEvents.framework/SiriIntentEvents
+1514: (3520.3.1.0.0)       /System/Library/PrivateFrameworks/SiriKitInvocation.framework/SiriKitInvocation
+1515: (3610.19.5.0.0)      /System/Library/PrivateFrameworks/SiriLiminal.framework/SiriLiminal
+1516: (3610.11.1.0.0)      /System/Library/PrivateFrameworks/SiriNLUOverrides.framework/SiriNLUOverrides
+1517: (3610.1.1.0.0)       /System/Library/PrivateFrameworks/SiriNLUTypes.framework/SiriNLUTypes
+1518: (3605.4.1.0.0)       /System/Library/PrivateFrameworks/SiriOntologyProtobuf.framework/SiriOntologyProtobuf
+1519: (3500.3.1.0.0)       /System/Library/PrivateFrameworks/SiriPowerInstrumentation.framework/SiriPowerInstrumentation
+1520: (3200.3.1.0.0)       /System/Library/PrivateFrameworks/SiriPrivateLearningLogging.framework/SiriPrivateLearningLogging
+1521: (3500.13.1.0.0)      /System/Library/PrivateFrameworks/SiriReferenceResolutionDataModel.framework/SiriReferenceResolutionDataModel
+1522: (3500.3.1.0.0)       /System/Library/PrivateFrameworks/SiriReferenceResolver.framework/SiriReferenceResolver
+1523: (3610.16.1.0.0)      /System/Library/PrivateFrameworks/SiriSignals.framework/SiriSignals
+1524: (3610.3.1.0.0)       /System/Library/PrivateFrameworks/SiriUIBridge.framework/SiriUIBridge
+1525: (3610.17.2.0.0)      /System/Library/PrivateFrameworks/SiriUIFoundation.framework/SiriUIFoundation
+1526: (3520.3.1.0.0)       /System/Library/PrivateFrameworks/SiriVirtualDeviceResolution.framework/SiriVirtualDeviceResolution
+1527: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/SleepHealthUI.framework/SleepHealthUI
+1528: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/SleepWidgetUI.framework/SleepWidgetUI
+1529: (3610.11.2.0.0)      /System/Library/PrivateFrameworks/SnippetKit.framework/SnippetKit
+1530: (3610.11.2.0.0)      /System/Library/PrivateFrameworks/SnippetUI.framework/SnippetUI
+1531: (72.0.0.0.0)         /System/Library/PrivateFrameworks/SoftLinking.framework/SoftLinking
+1532: (26300.26.46.101.0)  /System/Library/PrivateFrameworks/SonicFoundation.framework/SonicFoundation
+1533: (499.60.3.0.0)       /System/Library/PrivateFrameworks/SpaceAttribution.framework/SpaceAttribution
+1534: (3245.8.23.0.0)      /System/Library/PrivateFrameworks/SpeakThisServices.framework/SpeakThisServices
+1535: (3245.8.23.0.0)      /System/Library/PrivateFrameworks/SpeakTypingServices.framework/SpeakTypingServices
+1536: (3610.19.5.0.0)      /System/Library/PrivateFrameworks/SpeechDetector.framework/SpeechDetector
+1537: (3610.4.1.0.0)       /System/Library/PrivateFrameworks/SpeechEngine.framework/SpeechEngine
+1538: (2465.2.13.0.0)      /System/Library/PrivateFrameworks/SpotlightDiagnostics.framework/SpotlightDiagnostics
+1539: (2465.2.13.0.0)      /System/Library/PrivateFrameworks/SpotlightEmbedding.framework/SpotlightEmbedding
+1540: (2465.2.13.0.0)      /System/Library/PrivateFrameworks/SpotlightEmbeddingCore.framework/SpotlightEmbeddingCore
+1541: (2465.2.13.0.0)      /System/Library/PrivateFrameworks/SpotlightFoundation.framework/SpotlightFoundation
+1542: (2465.2.13.0.0)      /System/Library/PrivateFrameworks/SpotlightLinguistics.framework/SpotlightLinguistics
+1543: (2465.2.13.0.0)      /System/Library/PrivateFrameworks/SpotlightRecommendation.framework/SpotlightRecommendation
+1544: (250.3.3.0.0)        /System/Library/PrivateFrameworks/SpotlightUI.framework/SpotlightUI
+1545: (90.2.7.0.0)         /System/Library/PrivateFrameworks/Stickers.framework/Support/IndexerService.framework/IndexerService
+1546: (90.2.7.0.0)         /System/Library/PrivateFrameworks/Stickers.framework/Support/RecencyService.framework/RecencyService
+1547: (90.2.7.0.0)         /System/Library/PrivateFrameworks/Stickers.framework/Support/ServiceShared.framework/ServiceShared
+1548: (90.2.7.0.0)         /System/Library/PrivateFrameworks/Stickers.framework/Support/StarmojiSearch.framework/StarmojiSearch
+1549: (1555.1.0.0.0)       /System/Library/PrivateFrameworks/Stocks.framework/Stocks
+1550: (2111.0.0.0.0)       /System/Library/PrivateFrameworks/StocksKit.framework/StocksKit
+1551: (833.60.4.502.1)     /System/Library/PrivateFrameworks/StorageContainersPrivate.framework/StorageContainersPrivate
+1552: (157.0.0.0.0)        /System/Library/PrivateFrameworks/StorageData.framework/StorageData
+1553: (157.0.0.0.0)        /System/Library/PrivateFrameworks/StorageSettings.framework/StorageSettings
+1554: (4026.300.4.0.0)     /System/Library/PrivateFrameworks/StoreBookkeeperClient.framework/StoreBookkeeperClient
+1555: (3401.1.1.0.0)       /System/Library/PrivateFrameworks/StrokeAnimation.framework/StrokeAnimation
+1556: (1354.3.14.0.0)      /System/Library/PrivateFrameworks/SuggestionsSpotlightMetrics.framework/SuggestionsSpotlightMetrics
+1557: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/SummariesHealthDaemon.framework/SummariesHealthDaemon
+1558: (37.2.3.0.0)         /System/Library/PrivateFrameworks/SupportFlowUI.framework/SupportFlowUI
+1559: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/SurveyKit.framework/SurveyKit
+1560: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/SurveyKitUI.framework/SurveyKitUI
+1561: (26.0.1.0.0)         /System/Library/PrivateFrameworks/SwiftASN1Internal.framework/SwiftASN1Internal
+1562: (341.60.13.0.0)      /System/Library/PrivateFrameworks/SwiftMLS.framework/SwiftMLS
+1563: (105.2.2.0.0)        /System/Library/PrivateFrameworks/SystemUIAnimationKit.framework/SystemUIAnimationKit
+1564: (9.1.1.0.0)          /System/Library/PrivateFrameworks/SystemUITraits.framework/SystemUITraits
+1565: (827.2.3.0.0)        /System/Library/PrivateFrameworks/SystemWake.framework/SystemWake
+1566: (811.0.0.0.0)        /System/Library/PrivateFrameworks/TSReading.framework/TSReading
+1567: (811.0.0.0.0)        /System/Library/PrivateFrameworks/TSUtility.framework/TSUtility
+1568: (1151.20.3.0.0)      /System/Library/PrivateFrameworks/TVMLKit.framework/TVMLKit
+1569: (635.20.7.0.0)       /System/Library/PrivateFrameworks/TVPlayback.framework/TVPlayback
+1570: (182.20.1.0.0)       /System/Library/PrivateFrameworks/TVUIKit.framework/TVUIKit
+1571: (1560.0.0.0.0)       /System/Library/PrivateFrameworks/TeaSettings.framework/TeaSettings
+1572: (1560.0.0.0.0)       /System/Library/PrivateFrameworks/TeaState.framework/TeaState
+1573: (1560.0.0.0.0)       /System/Library/PrivateFrameworks/TeaTemplate.framework/TeaTemplate
+1574: (195.5.0.0.0)        /System/Library/PrivateFrameworks/TextUnderstandingFoundation.framework/TextUnderstandingFoundation
+1575: (3.11.0.0.0)         /System/Library/PrivateFrameworks/TextureIO.framework/TextureIO
+1576: (22.0.0.0.0)         /System/Library/PrivateFrameworks/Timeline.framework/Timeline
+1577: (129.2.2.0.0)        /System/Library/PrivateFrameworks/TipKitServices.framework/TipKitServices
+1578: (5206.0.3.0.0)       /System/Library/PrivateFrameworks/ToolRenderer.framework/ToolRenderer
+1579: (3245.8.23.0.0)      /System/Library/PrivateFrameworks/TouchAccommodations.framework/TouchAccommodations
+1580: (210.20.2.0.0)       /System/Library/PrivateFrameworks/TouchRemote.framework/TouchRemote
+1581: (397.3.2.0.0)        /System/Library/PrivateFrameworks/TranslationUIServices.framework/TranslationUIServices
+1582: (638.3.0.0.0)        /System/Library/PrivateFrameworks/TransparencyDetailsView.framework/TransparencyDetailsView
+1583: (511.2.4.0.0)        /System/Library/PrivateFrameworks/Trial.framework/Trial
+1584: (511.2.4.0.0)        /System/Library/PrivateFrameworks/TrialProto.framework/TrialProto
+1585: (319.2.0.0.0)        /System/Library/PrivateFrameworks/URLFormatting.framework/URLFormatting
+1586: (24.3.2.0.0)         /System/Library/PrivateFrameworks/USDLib_FormatLoaderProxy.framework/USDLib_FormatLoaderProxy
+1587: (59.2.2.0.0)         /System/Library/PrivateFrameworks/USDObjCKit.framework/USDObjCKit
+1588: (3.2.11.0.0)         /System/Library/PrivateFrameworks/UnifiedMessagingKit.framework/UnifiedMessagingKit
+1589: (94.2.1.0.0)         /System/Library/PrivateFrameworks/UniversalHID.framework/UniversalHID
+1590: (9127.2.2.0.0)       /System/Library/PrivateFrameworks/UpdateCycle.framework/UpdateCycle
+1591: (407.2.3.0.0)        /System/Library/PrivateFrameworks/UsageTracking.framework/UsageTracking
+1592: (15.1.1.1.0)         /System/Library/PrivateFrameworks/UserAlerts.framework/UserAlerts
+1593: (720.3.13.0.0)       /System/Library/PrivateFrameworks/UserNotificationsSettings.framework/UserNotificationsSettings
+1594: (33.13.0.0.0)        /System/Library/PrivateFrameworks/VideoIntelligence.framework/VideoIntelligence
+1595: (1145.20.11.0.0)     /System/Library/PrivateFrameworks/VideosUICore.framework/VideosUICore
+1596: (2436.32.9.18.6)     /System/Library/PrivateFrameworks/VirtualGarage.framework/VirtualGarage
+1597: (205.300.1.0.0)      /System/Library/PrivateFrameworks/VisualPairing.framework/VisualPairing
+1598: (958.0.0.0.0)        /System/Library/PrivateFrameworks/VisualVoicemail.framework/VisualVoicemail
+1599: (1454.2.0.0.0)       /System/Library/PrivateFrameworks/VoiceMemos.framework/VoiceMemos
+1600: (3245.8.23.0.0)      /System/Library/PrivateFrameworks/VoiceOverServices.framework/VoiceOverServices
+1601: (952.20.3.0.0)       /System/Library/PrivateFrameworks/WatchListKit.framework/WatchListKit
+1602: (1516.0.0.0.0)       /System/Library/PrivateFrameworks/WeatherData.framework/WeatherData
+1603: (626.1.17.0.0)       /System/Library/PrivateFrameworks/WebBookmarks.framework/WebBookmarks
+1604: (626.1.17.0.0)       /System/Library/PrivateFrameworks/WebCore.framework/Frameworks/libANGLE-shared.dylib
+1605: (626.1.17.0.0)       /System/Library/PrivateFrameworks/WebCore.framework/Frameworks/libwebrtc.dylib
+1606: (7626.1.17.0.0)      /System/Library/PrivateFrameworks/WebInspector.framework/WebInspector
+1607: (889.6.0.0.0)        /System/Library/PrivateFrameworks/WiFiPeerToPeer.framework/WiFiPeerToPeer
+1608: (998.0.0.0.0)        /System/Library/PrivateFrameworks/WirelessDiagnostics.framework/WirelessDiagnostics
+1609: (2027.2.34.0.0)      /System/Library/PrivateFrameworks/WorkoutKitServices.framework/WorkoutKitServices
+1610: (25513.1.0.0.0)      /System/Library/PrivateFrameworks/XCTTargetBootstrap.framework/XCTTargetBootstrap
+1611: (3610.2.3.0.0)       /System/Library/PrivateFrameworks/XGBoostFramework.framework/XGBoostFramework
+1612: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/XavierCore.framework/XavierCore
+1613: (6011.0.0.0.0)       /System/Library/PrivateFrameworks/XavierNews.framework/XavierNews
+1614: (41.2.12.0.0)        /System/Library/PrivateFrameworks/_AppIntentsServices_AppIntents.framework/_AppIntentsServices_AppIntents
+1615: (41.2.12.0.0)        /System/Library/PrivateFrameworks/_AppIntentsServices_ToolKit.framework/_AppIntentsServices_ToolKit
+1616: (156.300.74.0.0)     /System/Library/PrivateFrameworks/_CommunicationsUICore_PosterBoardServices.framework/_CommunicationsUICore_PosterBoardServices
+1617: (34.32.9.10.2)       /System/Library/PrivateFrameworks/_GeoServices_GeoToolbox.framework/_GeoServices_GeoToolbox
+1618: (26300.26.46.101.0)  /System/Library/PrivateFrameworks/_SonicKit_MusicKit.framework/_SonicKit_MusicKit
+1619: (75.4.1.0.0)         /System/Library/PrivateFrameworks/_SwiftMedia_SwiftUI.framework/_SwiftMedia_SwiftUI
+1620: (5206.0.3.0.0)       /System/Library/PrivateFrameworks/_ToolKit_AppIntents.framework/_ToolKit_AppIntents
+1621: (247.0.0.0.0)        /System/Library/PrivateFrameworks/caulk.framework/caulk
+1622: (1178.0.0.0.0)       /System/Library/PrivateFrameworks/iCalendar.framework/iCalendar
+1623: (2027.2.1.0.0)       /System/Library/PrivateFrameworks/iCloudMailAccountUI.framework/iCloudMailAccountUI
+1624: (301.24.2.8.0)       /System/Library/PrivateFrameworks/iCloudNotification.framework/iCloudNotification
+1625: (301.24.2.8.0)       /System/Library/PrivateFrameworks/iCloudQuota.framework/iCloudQuota
+1626: (301.24.2.8.0)       /System/Library/PrivateFrameworks/iCloudQuotaUI.framework/iCloudQuotaUI
+1627: (1453.2.3.0.0)       /System/Library/PrivateFrameworks/iTunesStore.framework/iTunesStore
+1628: (135.60.2.0.0)       /System/Library/PrivateFrameworks/perfdata.framework/perfdata
+1629: (3846.300.54.0.0)    /System/Library/PrivateFrameworks/vCard.framework/vCard
+1630: (23.40.1.0.0)        /System/Library/SubFrameworks/RealityCoreDeformation.framework/RealityCoreDeformation
+1631: (24.40.1.0.0)        /System/Library/SubFrameworks/RealityCoreRenderer.framework/RealityCoreRenderer
+1632: (24.60.1.0.0)        /System/Library/SubFrameworks/RealityCoreTextureProcessing.framework/RealityCoreTextureProcessing
+1633: (453.60.2.0.2)       /System/Library/SubFrameworks/RealityFoundationCloth.framework/RealityFoundationCloth
+1634: (159.60.2.0.0)       /System/Library/SubFrameworks/ShaderGraph.framework/ShaderGraph
+1635: (9127.2.11.0.101)    /System/Library/SubFrameworks/UIUtilities.framework/UIUtilities
+1636: (998.0.0.0.0)        /usr/lib/libAWDSupport.dylib
+1637: (7019.0.0.0.0)       /usr/lib/libAWDSupportFramework.dylib
+1638: (3245.8.23.0.0)      /usr/lib/libAXSafeCategoryBundle.dylib
+1639: (469.60.2.0.0)       /usr/lib/libAppleArchive.dylib
+1640: (881.307.0.0.0)      /usr/lib/libAudioDSPCore.dylib
+1641: (300.304.0.0.0)      /usr/lib/libAudioStatistics.dylib
+1642: (279.60.2.0.0)       /usr/lib/libBASupport.dylib
+1643: (55.0.0.0.0)         /usr/lib/libCRFSuite.dylib
+1644: (13508.0.0.0.0)      /usr/lib/libCTGreenTeaLogger.dylib
+1645: (44.0.0.0.0)         /usr/lib/libChineseTokenizer.dylib
+1646: (94.0.0.0.0)         /usr/lib/libCoreEntitlements.dylib
+1647: (469.60.2.0.0)       /usr/lib/libParallelCompression.dylib
+1648: (113.0.0.0.0)        /usr/lib/libSpatial.dylib
+1649: (1359.40.3.0.0)      /usr/lib/libSystem.B.dylib
+1650: (94.0.0.0.0)         /usr/lib/libTLE.dylib
+1651: (28.0.0.0.0)         /usr/lib/libThaiTokenizer.dylib
+1652: (43.0.0.0.0)         /usr/lib/libapple_nghttp2.dylib
+1653: (182.60.2.0.0)       /usr/lib/libarchive.2.dylib
+1654: (3.0.11.0.0)         /usr/lib/libate.dylib
+1655: (8.3.1.0.0)          /usr/lib/libaxis.dylib
+1656: (91.40.2.0.0)        /usr/lib/libbsm.0.dylib
+1657: (49.0.0.0.0)         /usr/lib/libbz2.1.0.dylib
+1658: (2200.32.0.0.0)      /usr/lib/libc++abi.dylib
+1659: (123.0.0.0.0)        /usr/lib/libcharset.1.dylib
+1660: (1.29.0.19.0)        /usr/lib/libcmark-gfm.dylib
+1661: (9.0.0.0.0)          /usr/lib/libcmph.dylib
+1662: (212.60.3.0.1)       /usr/lib/libcompression.dylib
+1663: (189.40.2.0.0)       /usr/lib/libcoretls.dylib
+1664: (189.40.2.0.0)       /usr/lib/libcoretls_cfhelpers.dylib
+1665: (13508.0.0.0.0)      /usr/lib/libcupolicy.dylib
+1666: (3111.60.12.0.0)     /usr/lib/libdns_services.dylib
+1667: (65.0.0.0.0)         /usr/lib/libedit.3.dylib
+1668: (49.0.0.0.0)         /usr/lib/libexpat.1.dylib
+1669: (31.0.0.0.0)         /usr/lib/libgermantok.dylib
+1670: (725.60.2.0.0)       /usr/lib/libheimdal-asn1.dylib
+1671: (14.0.0.0.0)         /usr/lib/libhvf.dylib
+1672: (123.0.0.0.0)        /usr/lib/libiconv.2.dylib
+1673: (140.0.0.0.0)        /usr/lib/liblangid.dylib
+1674: (21.0.0.0.0)         /usr/lib/liblzma.5.dylib
+1675: (28.0.0.0.0)         /usr/lib/libmarisa.dylib
+1676: (1160.2.5.0.0)       /usr/lib/libmecab.dylib
+1677: (1160.2.5.0.0)       /usr/lib/libmecabra.dylib
+1678: (3600.36.1.0.0)      /usr/lib/libmorphun.dylib
+1679: (85.0.0.0.0)         /usr/lib/libncurses.5.4.dylib
+1680: (46.40.2.0.0)        /usr/lib/libperfcheck.dylib
+1681: (164.0.0.0.0)        /usr/lib/libprequelite.dylib
+1682: (7019.0.0.0.0)       /usr/lib/libprotobuf.dylib
+1683: (101.0.0.0.0)        /usr/lib/libresolv.9.dylib
+1684: (3600.15.2.0.0)      /usr/lib/libskit.dylib
+1685: (0.0.0.0.0)          /usr/lib/libswiftPrespecialized.dylib
+1686: (21.0.0.0.0)         /usr/lib/libtidy.A.dylib
+1687: (78.0.0.0.0)         /usr/lib/libutil.dylib
+1688: (22.1.0.0.0)         /usr/lib/libxslt.1.dylib
+1689: (105.0.0.0.0)        /usr/lib/libz.1.dylib
+1690: (781.60.1.0.1)       /usr/lib/swift/libswiftARKit.dylib
+1691: (469.60.2.0.0)       /usr/lib/swift/libswiftAppleArchive.dylib
+1692: (5.0.0.0.0)          /usr/lib/swift/libswiftCallKit.dylib
+1693: (553.14.1.0.0)       /usr/lib/swift/libswiftCarPlay.dylib
+1694: (18.0.0.0.0)         /usr/lib/swift/libswiftCompression.dylib
+1695: (482.303.0.0.0)      /usr/lib/swift/libswiftCoreAudio.dylib
+1696: (482.303.0.0.0)      /usr/lib/swift/libswiftCoreAudio_Private.dylib
+1697: (17.0.0.0.0)         /usr/lib/swift/libswiftCoreGraphics.dylib
+1698: (3.0.0.0.0)          /usr/lib/swift/libswiftCoreImage.dylib
+1699: (6.0.0.0.0)          /usr/lib/swift/libswiftCoreMIDI.dylib
+1700: (3395.8.1.0.0)       /usr/lib/swift/libswiftCoreMedia.dylib
+1701: (428.60.2.0.0)       /usr/lib/swift/libswiftDarwin.dylib
+1702: (6.4.4.3.15)         /usr/lib/swift/libswiftDemangle.dylib
+1703: (290.2.2.0.0)        /usr/lib/swift/libswiftExtensionFoundation.dylib
+1704: (2000.0.0.0.0)       /usr/lib/swift/libswiftFoundation.dylib
+1705: (1.2.0.0.0)          /usr/lib/swift/libswiftGLKit.dylib
+1706: (2.0.0.0.0)          /usr/lib/swift/libswiftGameplayKit.dylib
+1707: (12.0.0.0.0)         /usr/lib/swift/libswiftIntents.dylib
+1708: (384.7.0.0.0)        /usr/lib/swift/libswiftMetal.dylib
+1709: (1.3.0.0.0)          /usr/lib/swift/libswiftMetalKit.dylib
+1710: (2.0.0.0.0)          /usr/lib/swift/libswiftModelIO.dylib
+1711: (4.3.0.0.0)          /usr/lib/swift/libswiftNaturalLanguage.dylib
+1712: (10.0.0.0.0)         /usr/lib/swift/libswiftOSLog.dylib
+1713: (1696.3.5.4.0)       /usr/lib/swift/libswiftPassKit.dylib
+1714: (5.0.0.0.0)          /usr/lib/swift/libswiftQuartzCore.dylib
+1715: (1.2.0.0.0)          /usr/lib/swift/libswiftSceneKit.dylib
+1716: (113.0.0.0.0)        /usr/lib/swift/libswiftSpatial.dylib
+1717: (1.2.0.0.0)          /usr/lib/swift/libswiftSpriteKit.dylib
+1718: (6.4.4.3.15)         /usr/lib/swift/libswiftSwiftOnoneSupport.dylib
+1719: (8.0.0.0.0)          /usr/lib/swift/libswiftWatchKit.dylib
+1720: (6.4.4.3.15)         /usr/lib/swift/libswift_Builtin_float.dylib
+1721: (428.60.2.0.0)       /usr/lib/swift/libswift_DarwinFoundation1.dylib
+1722: (428.60.2.0.0)       /usr/lib/swift/libswift_DarwinFoundation2.dylib
+1723: (428.60.2.0.0)       /usr/lib/swift/libswift_DarwinFoundation3.dylib
+1724: (25.0.0.0.0)         /usr/lib/swift/libswiftsimd.dylib
+1725: (428.60.2.0.0)       /usr/lib/swift/libswiftsys_time.dylib
+1726: (95.0.0.0.0)         /usr/lib/system/libcache.dylib
+1727: (600041.60.3.0.0)    /usr/lib/system/libcommonCrypto.dylib
+1728: (103.4.0.0.0)        /usr/lib/system/libcompiler_rt.dylib
+1729: (260.40.4.0.0)       /usr/lib/system/libcopyfile.dylib
+1730: (27200.1.0.0.0)      /usr/lib/system/libmacho.dylib
+1731: (96.40.3.0.0)        /usr/lib/system/libremovefile.dylib
+1732: (98.0.0.0.0)         /usr/lib/system/libsystem_blocks.dylib
+1733: (1786.60.2.0.0)      /usr/lib/system/libsystem_collections.dylib
+1734: (1453.60.7.0.0)      /usr/lib/system/libsystem_configuration.dylib
+1735: (446.60.33.0.5)      /usr/lib/system/libsystem_eligibility.dylib
+1736: (3326.40.2.0.0)      /usr/lib/system/libsystem_m.dylib
+1737: (368.40.2.0.0)       /usr/lib/system/libsystem_notify.dylib
+1738: (3051.60.23.0.1)     /usr/lib/system/libsystem_sandbox.dylib
+1739: (32.0.0.0.0)         /usr/lib/system/libsystem_sanitizers.dylib
+1740: (511.2.4.0.0)        /usr/lib/system/libsystem_trial.dylib
+1741: (2200.5.0.0.0)       /usr/lib/system/libunwind.dylib
+1742: (24.3.2.0.0)         /usr/lib/usd/libusd_ms.dylib
+1743: (854.0.0.0.0)        /System/Library/Frameworks/_DataDetection_SwiftUI.framework/_DataDetection_SwiftUI
+1744: (2.2.12.2.0)         /System/Library/Frameworks/FoundationModelsCore.framework/FoundationModelsCore
+1745: (1491.300.74.0.0)    /System/Library/Frameworks/LinkSecurity.framework/LinkSecurity
+1746: (24.0.0.0.0)         /System/Library/PrivateFrameworks/_AppUserEvents_AppAnalytics.framework/_AppUserEvents_AppAnalytics
+1747: (24.0.0.0.0)         /System/Library/PrivateFrameworks/_AppUserEvents_ComputationalGraph.framework/_AppUserEvents_ComputationalGraph
+1748: (3610.19.2.1.2)      /System/Library/PrivateFrameworks/AgentCanvasModel.framework/AgentCanvasModel
+1749: (2.60.2.0.0)         /System/Library/PrivateFrameworks/ASRKit.framework/ASRKit
+1750: (3610.15.1.0.0)      /System/Library/PrivateFrameworks/DeviceSelectionAudioOrdering.framework/DeviceSelectionAudioOrdering
+1751: (3610.15.1.0.0)      /System/Library/PrivateFrameworks/DeviceSelectionTimeSync.framework/DeviceSelectionTimeSync
+1752: (7027.2.519.2.2)     /System/Library/PrivateFrameworks/HealthArchivableViews.framework/HealthArchivableViews
+1753: (60.12.0.0.0)        /System/Library/PrivateFrameworks/HybridDatabaseTokenizer.framework/HybridDatabaseTokenizer
+1754: (73.16.1.0.1)        /System/Library/PrivateFrameworks/HybridSearch.framework/HybridSearch
+1755: (73.16.1.0.1)        /System/Library/PrivateFrameworks/HybridSearchAdapter.framework/HybridSearchAdapter
+1756: (73.16.1.0.1)        /System/Library/PrivateFrameworks/HybridSearchResultRanker.framework/HybridSearchResultRanker
+1757: (2003.300.71.0.0)    /System/Library/PrivateFrameworks/IDSRegionStore.framework/IDSRegionStore
+1758: (34.100.2.0.0)       /System/Library/PrivateFrameworks/IDSSimulatorSupport.framework/IDSSimulatorSupport
+1759: (3610.18.2.0.0)      /System/Library/PrivateFrameworks/KnowledgeTracing.framework/KnowledgeTracing
+1760: (2.2.4.0.0)          /System/Library/PrivateFrameworks/ManagedBackgroundAssetsRelay.framework/ManagedBackgroundAssetsRelay
+1761: (3610.6.1.0.0)       /System/Library/PrivateFrameworks/MarketplaceIntents.framework/MarketplaceIntents
+1762: (6.2.2.0.0)          /System/Library/PrivateFrameworks/PommesRankingCore.framework/PommesRankingCore
+1763: (6.2.2.0.0)          /System/Library/PrivateFrameworks/QLens.framework/QLens
+1764: (3610.17.1.0.0)      /System/Library/PrivateFrameworks/SchemaTypesCore.framework/SchemaTypesCore
+1765: (2027.2.40.0.0)      /System/Library/PrivateFrameworks/SeymourAssetCore.framework/SeymourAssetCore
+1766: (1087.0.0.0.0)       /System/Library/PrivateFrameworks/SimFramebufferClient.framework/SimFramebufferClient
+1767: (819.0.0.0.0)        /System/Library/PrivateFrameworks/SimulatorClient.framework/SimulatorClient
+1768: (1.8.5.0.0)          /System/Library/PrivateFrameworks/SiriSignalsContract.framework/SiriSignalsContract
+1769: (341.60.13.0.0)      /System/Library/PrivateFrameworks/SwiftJOSE.framework/SwiftJOSE
+1770: (271.60.2.0.0)       /usr/lib/system/libsystem_sim_kernel.dylib
+1771: (271.60.2.0.0)       /usr/lib/system/libsystem_sim_kernel_host.dylib
+1772: (271.60.2.0.0)       /usr/lib/system/libsystem_sim_platform.dylib
+1773: (271.60.2.0.0)       /usr/lib/system/libsystem_sim_platform_host.dylib
+1774: (271.60.2.0.0)       /usr/lib/system/libsystem_sim_pthread.dylib
+1775: (271.60.2.0.0)       /usr/lib/system/libsystem_sim_pthread_host.dylib
+ipsw_dylibs_exit=0

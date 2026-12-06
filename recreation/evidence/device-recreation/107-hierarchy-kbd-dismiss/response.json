@@ -1,0 +1,9 @@
+{
+ "content": [
+  {
+   "text": "{\"type\":\"error\",\"data\":\"Invalid command: '200'. To recover, review again all available commands in device-interaction skill\"}",
+   "type": "text"
+  }
+ ],
+ "isError": true
+}

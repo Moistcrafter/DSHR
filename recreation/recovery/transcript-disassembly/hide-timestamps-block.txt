@@ -1,0 +1,85 @@
+
+___72-[CKTranscriptCollectionViewController hideTranscriptTimestampsIfNeeded]_block_invoke:
+0x1d0a8e11c:  ff 83 04 d1   sub	sp, sp, #0x120
+0x1d0a8e120:  fc 6f 0d a9   stp	x28, x27, [sp, #0xd0]
+0x1d0a8e124:  f8 5f 0e a9   stp	x24, x23, [sp, #0xe0]
+0x1d0a8e128:  f6 57 0f a9   stp	x22, x21, [sp, #0xf0]
+0x1d0a8e12c:  f4 4f 10 a9   stp	x20, x19, [sp, #0x100]
+0x1d0a8e130:  fd 7b 11 a9   stp	fp, lr, [sp, #0x110]
+0x1d0a8e134:  fd 43 04 91   add	fp, sp, #0x110
+0x1d0a8e138:  e8 81 28 90   adrp	x8, 0x221aca000
+0x1d0a8e13c:  08 75 46 f9   ldr	x8, [x8, #0xce8]
+0x1d0a8e140:  08 01 40 f9   ldr	x8, [x8]
+0x1d0a8e144:  a8 83 1b f8   stur	x8, [fp, #-0x48]
+0x1d0a8e148:  00 e4 00 6f   movi	v0.2d, #0
+0x1d0a8e14c:  e0 03 00 ad   stp	q0, q0, [sp]
+0x1d0a8e150:  e0 03 01 ad   stp	q0, q0, [sp, #0x20]
+0x1d0a8e154:  08 10 40 f9   ldr	x8, [x0, #0x20]
+0x1d0a8e158:  91 f7 2b 94   bl	0x1d158bf9c
+0x1d0a8e15c:  f3 03 00 aa   mov	x19, x0
+0x1d0a8e160:  e2 03 00 91   mov	x2, sp
+0x1d0a8e164:  e3 23 01 91   add	x3, sp, #0x48
+0x1d0a8e168:  04 02 80 52   mov	w4, #0x10
+0x1d0a8e16c:  55 e4 29 94   bl	_objc_msgSend$countByEnumeratingWithState:objects:count:
+0x1d0a8e170:  00 05 00 b4   cbz	x0, loc_1d0a8e210 ; ⤵ 0xa0
+0x1d0a8e174:  f4 03 00 aa   mov	x20, x0
+0x1d0a8e178:  e8 0b 40 f9   ldr	x8, [sp, #0x10]
+0x1d0a8e17c:  16 01 40 f9   ldr	x22, [x8]
+0x1d0a8e180:  f7 81 29 b0   adrp	x23, 0x223acb000
+0x1d0a8e184:  ; loc_1d0a8e184
+0x1d0a8e184:  18 00 80 d2   mov	x24, #0
+0x1d0a8e188:  ; loc_1d0a8e188
+0x1d0a8e188:  e8 0b 40 f9   ldr	x8, [sp, #0x10]
+0x1d0a8e18c:  08 01 40 f9   ldr	x8, [x8]
+0x1d0a8e190:  1f 01 16 eb   cmp	x8, x22
+0x1d0a8e194:  60 00 00 54   b.eq	loc_1d0a8e1a0 ; ⤵ 0xc
+0x1d0a8e198:  e0 03 13 aa   mov	x0, x19
+0x1d0a8e19c:  d5 f6 2b 94   bl	0x1d158bcf0
+0x1d0a8e1a0:  ; loc_1d0a8e1a0
+0x1d0a8e1a0:  e8 07 40 f9   ldr	x8, [sp, #0x8]
+0x1d0a8e1a4:  15 79 78 f8   ldr	x21, [x8, x24, lsl #0x3]
+0x1d0a8e1a8:  e0 d2 42 f9   ldr	x0, [x23, #0x5a0]
+0x1d0a8e1ac:  f2 f6 2b 94   bl	0x1d158bd74
+0x1d0a8e1b0:  e1 03 00 aa   mov	x1, x0
+0x1d0a8e1b4:  e0 03 15 aa   mov	x0, x21
+0x1d0a8e1b8:  f2 f6 2b 94   bl	0x1d158bd80
+0x1d0a8e1bc:  60 01 00 36   tbz	w0, #0, loc_1d0a8e1e8 ; ⤵ 0x2c
+0x1d0a8e1c0:  50 f7 2b 94   bl	0x1d158bf00
+0x1d0a8e1c4:  f5 03 00 aa   mov	x21, x0
+0x1d0a8e1c8:  02 00 80 52   mov	w2, #0
+0x1d0a8e1cc:  55 53 2b 94   bl	_objc_msgSend$setShouldFreezeReplyDecorationsForTimestampReveal:
+0x1d0a8e1d0:  00 e4 00 6f   movi	v0.2d, #0
+0x1d0a8e1d4:  e0 03 15 aa   mov	x0, x21
+0x1d0a8e1d8:  62 14 2b 94   bl	_objc_msgSend$setDrawerPercentRevealed:
+0x1d0a8e1dc:  e0 03 15 aa   mov	x0, x21
+0x1d0a8e1e0:  38 75 2a 94   bl	_objc_msgSend$layoutIfNeeded
+0x1d0a8e1e4:  05 f7 2b 94   bl	0x1d158bdf8
+0x1d0a8e1e8:  ; loc_1d0a8e1e8
+0x1d0a8e1e8:  18 07 00 91   add	x24, x24, #0x1
+0x1d0a8e1ec:  9f 02 18 eb   cmp	x20, x24
+0x1d0a8e1f0:  c1 fc ff 54   b.ne	loc_1d0a8e188 ; ⤴ -0x68
+0x1d0a8e1f4:  e2 03 00 91   mov	x2, sp
+0x1d0a8e1f8:  e3 23 01 91   add	x3, sp, #0x48
+0x1d0a8e1fc:  e0 03 13 aa   mov	x0, x19
+0x1d0a8e200:  04 02 80 52   mov	w4, #0x10
+0x1d0a8e204:  2f e4 29 94   bl	_objc_msgSend$countByEnumeratingWithState:objects:count:
+0x1d0a8e208:  f4 03 00 aa   mov	x20, x0
+0x1d0a8e20c:  c0 fb ff b5   cbnz	x0, loc_1d0a8e184 ; ⤴ -0x88
+0x1d0a8e210:  ; loc_1d0a8e210
+0x1d0a8e210:  f1 f6 2b 94   bl	0x1d158bdd4
+0x1d0a8e214:  a8 83 5b f8   ldur	x8, [fp, #-0x48]
+0x1d0a8e218:  e9 81 28 90   adrp	x9, 0x221aca000
+0x1d0a8e21c:  29 75 46 f9   ldr	x9, [x9, #0xce8]
+0x1d0a8e220:  29 01 40 f9   ldr	x9, [x9]
+0x1d0a8e224:  3f 01 08 eb   cmp	x9, x8
+0x1d0a8e228:  01 01 00 54   b.ne	loc_1d0a8e248 ; ⤵ 0x20
+0x1d0a8e22c:  fd 7b 51 a9   ldp	fp, lr, [sp, #0x110]
+0x1d0a8e230:  f4 4f 50 a9   ldp	x20, x19, [sp, #0x100]
+0x1d0a8e234:  f6 57 4f a9   ldp	x22, x21, [sp, #0xf0]
+0x1d0a8e238:  f8 5f 4e a9   ldp	x24, x23, [sp, #0xe0]
+0x1d0a8e23c:  fc 6f 4d a9   ldp	x28, x27, [sp, #0xd0]
+0x1d0a8e240:  ff 83 04 91   add	sp, sp, #0x120
+0x1d0a8e244:  c0 03 5f d6   ret
+0x1d0a8e248:  ; loc_1d0a8e248
+0x1d0a8e248:  57 f5 2b 94   bl	0x1d158b7a4
+

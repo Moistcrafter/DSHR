@@ -1,0 +1,7 @@
+
++[CKComposition(CKPhotoPicker) photoPickerCompositionWithMediaObjects:]:
+0x1d0d60d28:  48 6b 29 f0   adrp	x8, 0x223acb000
+0x1d0d60d2c:  00 31 44 f9   ldr	x0, [x8, #0x860] ; __got._OBJC_CLASS_$__CKQuickSendMediaComposition
+0x1d0d60d30:  03 00 80 d2   mov	x3, #0
+0x1d0d60d34:  a3 85 1e 14   b	_objc_msgSend$compositionWithMediaObjects:subject:
+

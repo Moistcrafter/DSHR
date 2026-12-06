@@ -1,0 +1,59 @@
+(lldb) process attach --pid 85504
+Process 85504 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000104290b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x104290b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x104290b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x104290b64 <+4>: svc    #0x80
+    0x104290b68 <+8>: ret    
+Target 0: (MessagesRecreation) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/0C4232A0-5AAC-46F9-83D6-D3F72DF0E377/MessagesRecreation.app/MessagesRecreation".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/tstree.lldb'
+Executing commands in '/tmp/tstree.lldb'.
+(lldb) expr -l objc -- id $cc = (id)activeChatController
+(lldb) expr -l objc -- id $t = (id)[(id)[$cc childViewControllers] firstObject]
+(lldb) expr -l objc -- id $cv = (id)[$t collectionView]
+(lldb) po (id)[$cv visibleCells]
+<__NSArrayM 0x11609af40>(
+<CKTranscriptMultilineLabelCell: 0x1158ad800; baseClass = UICollectionViewCell; frame = (0 13.3333; 402 26.3333); layer = <CALayer: 0x1158cc3f0>> contentAlignmentInsets:{0, 16, 0, 16},
+<CKTranscriptLabelCell: 0x1158ad000; baseClass = UICollectionViewCell; frame = (0 54.3333; 402 13.3333); layer = <CALayer: 0x1160b97d0>> contentAlignmentInsets:{0, 16, 0, 16},
+<CKTranscriptBalloonCell: 0x116250000; baseClass = UICollectionViewCell; frame = (0 74.6667; 402 60.3333); layer = <CALayer: 0x115a33f30>> contentAlignmentInsets:{0, 16, 0, 16} wantsContactImageLayout:0 failed:0 balloonView:[CKTextBalloonView textView:<CKBalloonTextView: 0x110720c00; frame = {{9.0000000000000142, 0}, {251.33333333333334, 60.333333333333336}}; clipsToBounds = NO; opaque = YES; userInteractionEnabled = YES; contentOffset = {0, 0}; contentSize = {251.33333333333334, 60.333333333333336}> [CKColoredBalloonView color:1 wantsGradient:1 [CKBalloonView balloon:CKBalloonDescriptor_t = Shape:CKBalloonShapeSkinnyRoundRect, HasTail:YES, TailShape:CKBalloonTailShapeGlyph, BalloonStyle:CKBalloonStyleFilled, BalloonOrientation:CKBalloonOrientationRight, BalloonColor:CKUIColorTypeBlue, BalloonStrokeColor:{R:0.000000 G:0.000000 B:0.000000 A:0.000000}, BallloonCorners:UIRectCornerAllCorners|UIRectCornerTopLeft|UIRectCornerTopRight|UIRectCornerBottomLeft|UIRectCornerBottomRight, useOpaqueMask:YES, interfaceStyle:2, interfaceLevel:0 delegate:<CKTranscriptCollectionViewController: 0x10561ce00> [UIImageView image:(null) [<CKTextBalloonView: 0x115b99f80; frame = (116.667 0; 269.333 67.1208); opaque = NO; gestureRecognizers = <NSArray: 0x11610ff60>; layer = <ChatKit.CKBalloonLayer: 0x11070f800>>]]]]],
+<CKTranscriptStatusCell: 0x1158ae400; baseClass = UICollectionViewCell; frame = (0 141; 402 13.3333); layer = <CALayer: 0x1106273f0>> contentAlignmentInsets:{0, 16, 0, 36}
+)
+
+(lldb) po (id)[(id)[$cv visibleCells] valueForKey:@"recursiveDescription"]
+<__NSArrayI 0x116099140>(
+<CKTranscriptMultilineLabelCell: 0x1158ad800; baseClass = UICollectionViewCell; frame = (0 13.3333; 402 26.3333); layer = <CALayer: 0x1158cc3f0>> contentAlignmentInsets:{0, 16, 0, 16}
+   | <UIView: 0x115b524c0; frame = (0 0; 402 26.3333); gestureRecognizers = <NSArray: 0x1160655a0>; layer = <CALayer: 0x1158ccba0>>
+   |    | <CKTranscriptLegibilityLabel: 0x115a19a00; frame = (16 0; 370 26.3333); layer = <CALayer: 0x1160dbf30>>
+   |    |    | <UILabel: 0x115a19c00; frame = (0 0; 370 26.3333); text = 'iMessage ￼ Encrypted'; userInteractionEnabled = NO; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <_UILabelLayer: 0x11611de80>>,
+<CKTranscriptLabelCell: 0x1158ad000; baseClass = UICollectionViewCell; frame = (0 54.3333; 402 13.3333); layer = <CALayer: 0x1160b97d0>> contentAlignmentInsets:{0, 16, 0, 16}
+   | <UIView: 0x115b52680; frame = (0 0; 402 13.3333); gestureRecognizers = <NSArray: 0x116065b40>; layer = <CALayer: 0x1160b96e0>>
+   |    | <CKTranscriptLegibilityLabel: 0x11062fc00; frame = (16 0; 370 13.3333); layer = <CALayer: 0x1160b9f80>>
+   |    |    | <UILabel: 0x116328000; frame = (0 0; 370 13.3333); text = 'Today 10:49 AM'; userInteractionEnabled = NO; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <_UILabelLayer: 0x11611de00>>,
+<CKTranscriptBalloonCell: 0x116250000; baseClass = UICollectionViewCell; frame = (0 74.6667; 402 60.3333); layer = <CALayer: 0x115a33f30>> contentAlignmentInsets:{0, 16, 0, 16} wantsContactImageLayout:0 failed:0 balloonView:[CKTextBalloonView textView:<CKBalloonTextView: 0x110720c00; frame = {{9.0000000000000142, 0}, {251.33333333333334, 60.333333333333336}}; clipsToBounds = NO; opaque = YES; userInteractionEnabled = YES; contentOffset = {0, 0}; contentSize = {251.33333333333334, 60.333333333333336}> [CKColoredBalloonView color:1 wantsGradient:1 [CKBalloonView balloon:CKBalloonDescriptor_t = Shape:CKBalloonShapeSkinnyRoundRect, HasTail:YES, TailShape:CKBalloonTailShapeGlyph, BalloonStyle:CKBalloonStyleFilled, BalloonOrientation:CKBalloonOrientationRight, BalloonColor:CKUIColorTypeBlue, BalloonStrokeColor:{R:0.000000 G:0.000000 B:0.000000 A:0.000000}, BallloonCorners:UIRectCornerAllCorners|UIRectCornerTopLeft|UIRectCornerTopRight|UIRectCornerBottomLeft|UIRectCornerBottomRight, useOpaqueMask:YES, interfaceStyle:2, interfaceLevel:0 delegate:<CKTranscriptCollectionViewController: 0x10561ce00> [UIImageView image:(null) [<CKTextBalloonView: 0x115b99f80; frame = (116.667 0; 269.333 67.1208); opaque = NO; gestureRecognizers = <NSArray: 0x11610ff60>; layer = <ChatKit.CKBalloonLayer: 0x11070f800>>]]]]]
+   | <UIView: 0x115b52840; frame = (-58.0693 0; 402 60.3333); gestureRecognizers = <NSArray: 0x116065490>; layer = <CALayer: 0x115a31170>>
+   |    | [CKTextBalloonView textView:<CKBalloonTextView: 0x110720c00; frame = {{9.0000000000000142, 0}, {251.33333333333334, 60.333333333333336}}; clipsToBounds = NO; opaque = YES; userInteractionEnabled = YES; contentOffset = {0, 0}; contentSize = {251.33333333333334, 60.333333333333336}> [CKColoredBalloonView color:1 wantsGradient:1 [CKBalloonView balloon:CKBalloonDescriptor_t = Shape:CKBalloonShapeSkinnyRoundRect, HasTail:YES, TailShape:CKBalloonTailShapeGlyph, BalloonStyle:CKBalloonStyleFilled, BalloonOrientation:CKBalloonOrientationRight, BalloonColor:CKUIColorTypeBlue, BalloonStrokeColor:{R:0.000000 G:0.000000 B:0.000000 A:0.000000}, BallloonCorners:UIRectCornerAllCorners|UIRectCornerTopLeft|UIRectCornerTopRight|UIRectCornerBottomLeft|UIRectCornerBottomRight, useOpaqueMask:YES, interfaceStyle:2, interfaceLevel:0 delegate:<CKTranscriptCollectionViewController: 0x10561ce00> [UIImageView image:(null) [<CKTextBalloonView: 0x115b99f80; frame = (116.667 0; 269.333 67.1208); opaque = NO; gestureRecognizers = <NSArray: 0x11610ff60>; layer = <ChatKit.CKBalloonLayer: 0x11070f800>>]]]]]
+   |    |    | <ChatKit.CKBalloonGradientLayer: 0x110467000> (layer)
+   |    |    |    | <ChatKit.CKBalloonGradientPositionTrackingLayer: 0x115b52140> (layer)
+   |    |    |    |    | <ChatKit.CKBalloonGradientContentLayer: 0x115b52300> (layer)
+   |    |    | <CKBalloonTextView: 0x110720c00; frame = {{9.0000000000000142, 0}, {251.33333333333334, 60.333333333333336}}; clipsToBounds = NO; opaque = YES; userInteractionEnabled = YES; contentOffset = {0, 0}; contentSize = {251.33333333333334, 60.333333333333336}>
+   |    |    |    | <_UITextLayoutView: 0x11062c000; frame = (0 0; 0 0); layer = <CALayer: 0x1160d9d10>>
+   |    |    |    | <<_UITextContainerView: 0x115b4ea80; frame = (0 0; 251.333 60.3333); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x1160dbab0>> minSize = {0, 60.333333333333336}, maxSize = {251.33333333333334, 60.333333333333336}, textContainer = <NSTextContainer: 0x116083780 size = (251.333328,40.333332); widthTracksTextView = YES; heightTracksTextView = YES>; exclusionPaths = 0x221e7f1a0; lineBreakMode = 0>
+   |    |    |    |    | <_UITextLayoutCanvasView: 0x115b4c280; frame = (0 0; 251.333 60.3333); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x1160dbed0>>
+   |    |    |    |    |    | <_UITextLayoutFragmentView: 0x11061f200; frame = (-6 9; 294 42); opaque = NO; layer = <CALayer: 0x115a322b0>>
+   | <CKTranscriptLegibilityLabel: 0x116328400; frame = (335.667 0; 50.3333 60.3333); layer = <CALayer: 0x115a31200>>
+   |    | <UILabel: 0x116328600; frame = (0 0; 50.3333 60.3333); text = '10:49 AM'; userInteractionEnabled = NO; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <_UILabelLayer: 0x11611d800>>,
+<CKTranscriptStatusCell: 0x1158ae400; baseClass = UICollectionViewCell; frame = (0 141; 402 13.3333); layer = <CALayer: 0x1106273f0>> contentAlignmentInsets:{0, 16, 0, 36}
+   | <UIView: 0x116005340; frame = (0 0; 402 13.3333); gestureRecognizers = <NSArray: 0x116064800>; layer = <CALayer: 0x1106241b0>>
+   |    | <CKTranscriptLegibilityLabel: 0x116329e00; frame = (314 0; 52 13.3333); layer = <CALayer: 0x110624c30>>
+   |    |    | <UILabel: 0x11632a800; frame = (0 0; 52 13.3333); text = 'Delivered'; userInteractionEnabled = NO; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <_UILabelLayer: 0x1160e7980>>
+)
+
+(lldb) detach
+Process 85504 detached
+(lldb) quit

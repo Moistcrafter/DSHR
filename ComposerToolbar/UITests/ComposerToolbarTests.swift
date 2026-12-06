@@ -126,6 +126,78 @@ final class ComposerToolbarTests: XCTestCase {
     }
 
     @MainActor
+    func testInsetMotionFixtureWindow() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchArguments = ["--fixture-context-message", "--inset-trace"]
+        app.launch()
+
+        let message = app.descendants(matching: .any).matching(identifier: "messageBodyField").firstMatch
+        XCTAssertTrue(message.waitForExistence(timeout: 5))
+        message.tap()
+        XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout: 5))
+        Thread.sleep(forTimeInterval: 6)
+        message.typeText("fixture motion")
+        let send = app.buttons["sendButton"]
+        XCTAssertTrue(send.waitForExistence(timeout: 3))
+        send.tap()
+        Thread.sleep(forTimeInterval: 3)
+    }
+
+    @MainActor
+    func testInsetMotionWindow() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchArguments = ["--inset-trace"]
+        app.launch()
+
+        let message = app.descendants(matching: .any).matching(identifier: "messageBodyField").firstMatch
+        XCTAssertTrue(message.waitForExistence(timeout: 5))
+        message.tap()
+        XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout: 5))
+        Thread.sleep(forTimeInterval: 10)
+        message.typeText("motion probe")
+        let send = app.buttons["sendButton"]
+        XCTAssertTrue(send.waitForExistence(timeout: 3))
+        send.tap()
+        Thread.sleep(forTimeInterval: 6)
+    }
+
+    @MainActor
+    func testInsetSeededAWithInvalidation() {
+        runSeededInset(disableInvalidation: false, label: "A-with")
+    }
+
+    @MainActor
+    func testInsetSeededBWithoutInvalidation() {
+        runSeededInset(disableInvalidation: true, label: "B-without")
+    }
+
+    @MainActor
+    private func runSeededInset(disableInvalidation: Bool, label: String) {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchArguments = ["--seed-inset-history", "--inset-trace"]
+        if disableInvalidation {
+            app.launchArguments.append("--disable-inset-layout-invalidation")
+        }
+        app.terminate()
+        app.launch()
+
+        let message = app.descendants(matching: .any).matching(identifier: "messageBodyField").firstMatch
+        XCTAssertTrue(message.waitForExistence(timeout: 5))
+        message.tap()
+        XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout: 5))
+        Thread.sleep(forTimeInterval: 10)
+        message.typeText("motion probe")
+        let send = app.buttons["sendButton"]
+        XCTAssertTrue(send.waitForExistence(timeout: 3))
+        send.tap()
+        Thread.sleep(forTimeInterval: 6)
+        capture(app, "seeded-(label)-settled")
+    }
+
+    @MainActor
     func testComposerFitsMultilineDraft() {
         continueAfterFailure = false
         let app = XCUIApplication()
@@ -152,6 +224,67 @@ final class ComposerToolbarTests: XCTestCase {
         XCTAssertTrue(send.waitForNonExistence(timeout: 5))
         XCTAssertEqual(message.value as? String, "")
         compare(message.frame, singleLine)
+    }
+
+    @MainActor
+    func testControlledSendParity() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchArguments = ["--fixture-parity-message", "--inset-trace"]
+        app.terminate()
+        app.launch()
+
+        let field = app.descendants(matching: .any).matching(identifier: "messageBodyField").firstMatch
+        XCTAssertTrue(field.waitForExistence(timeout: 5))
+        let firstBubble = app.cells.matching(identifier: "transcriptMessage").firstMatch
+        XCTAssertTrue(firstBubble.waitForExistence(timeout: 5))
+        XCTAssertEqual(firstBubble.frame.minY, 62, accuracy: 1.0 / 3)
+        capture(app, "controlled-initial")
+
+        field.tap()
+        let keyboard = app.keyboards.firstMatch
+        guard keyboard.waitForExistence(timeout: 5) else {
+            XCTFail("The controlled parity fixture requires the software keyboard")
+            return
+        }
+        XCTAssertEqual(firstBubble.frame.minY, 62, accuracy: 1.0 / 3)
+        capture(app, "controlled-keyboard-open")
+
+        field.typeText("tapback probe")
+        let send = app.buttons["sendButton"]
+        XCTAssertTrue(send.waitForExistence(timeout: 5))
+        capture(app, "controlled-typed")
+
+        send.tap()
+        capture(app, "controlled-sent-flight")
+        Thread.sleep(forTimeInterval: 0.35)
+        capture(app, "controlled-sent-mid")
+        Thread.sleep(forTimeInterval: 1.0)
+        capture(app, "controlled-sent-settled")
+
+        let cells = app.cells.matching(identifier: "transcriptMessage")
+            .matching(NSPredicate(format: "label CONTAINS %@", "tapback probe"))
+        XCTAssertEqual(cells.count, 2)
+        XCTAssertEqual(cells.element(boundBy: 0).frame.minY, 62, accuracy: 1.0 / 3)
+        XCTAssertEqual(cells.element(boundBy: 1).frame.minY, 110, accuracy: 1.0 / 3)
+        XCTAssertEqual(field.value as? String, "")
+        XCTAssertEqual(field.frame.minY, 489.7, accuracy: 1.0 / 3)
+        XCTAssertEqual(keyboard.frame.minY, 590, accuracy: 1.0 / 3)
+
+        // Second send: matched two-to-three sequence for the live native trace.
+        field.tap()
+        field.typeText("tapback probe")
+        XCTAssertTrue(send.waitForExistence(timeout: 5))
+        capture(app, "controlled-second-typed")
+        send.tap()
+        capture(app, "controlled-second-flight")
+        Thread.sleep(forTimeInterval: 0.35)
+        capture(app, "controlled-second-mid")
+        Thread.sleep(forTimeInterval: 1.0)
+        capture(app, "controlled-second-settled")
+        XCTAssertEqual(cells.count, 3)
+        XCTAssertEqual(cells.element(boundBy: 2).frame.minY, 158, accuracy: 1.0 / 3)
+        XCTAssertEqual(field.value as? String, "")
     }
 
     private func compare(_ actual: CGRect, _ expected: CGRect) {

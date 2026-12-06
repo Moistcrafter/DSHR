@@ -1,0 +1,8 @@
+
+-[CKUIBehavior swipeToReplyShowIndicatorThreshold].cold.1:
+0x1d128cf40:  c0 c2 2e 90   adrp	x0, 0x22eae4000
+0x1d128cf44:  00 e0 20 91   add	x0, x0, #0x838 ; _swipeToReplyShowIndicatorThreshold.once
+0x1d128cf48:  81 37 29 f0   adrp	x1, 0x22397f000
+0x1d128cf4c:  21 e0 3d 91   add	x1, x1, #0xf78 ; ___block_literal_global.905
+0x1d128cf50:  9c fa 0b 14   b	0x1d158b9c0
+

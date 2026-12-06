@@ -1,0 +1,90 @@
+IDB_INPUT=/private/tmp/sloplang-composer/ChatKit
+INPUT_SHA256=/private/tmp/sloplang-composer/ChatKit
+FUNC_START=0x1d0b79e98
+FUNC_NAME=-[CKMessageEntryView touchUpInsideSendButton:]
+HEXRAYS_BEGIN
+void __fastcall -[CKMessageEntryView touchUpInsideSendButton:](void *a1, __int64 a2, void *a3)
+{
+  void *v4; // x19
+  os_activity_s *v5; // x20
+  __int64 v6; // x0
+  os_log_s *v7; // x22
+  void *v8; // x22
+  void *v9; // x22
+  void *v10; // x22
+  void *v11; // x22
+  void *v12; // x22
+  void *v13; // x22
+  double v14; // d0
+  double v15; // d8
+  double v16; // d0
+  dispatch_time_t v17; // x0
+  void *v18; // x22
+  void *v19; // x21
+  _QWORD block[5]; // [xsp+8h] [xbp-78h] BYREF
+  uint8_t buf[16]; // [xsp+30h] [xbp-50h] BYREF
+  os_activity_scope_state_s state; // [xsp+40h] [xbp-40h] BYREF
+
+  v4 = objc_retain(a3);
+  v5 = _os_activity_create(
+         (void *)&_mh_dylib_header,
+         "com.apple.messages.SendButtonTapped",
+         MEMORY[0x221ACE2E8],
+         OS_ACTIVITY_FLAG_DEFAULT);
+  state.opaque[0] = 0;
+  state.opaque[1] = 0;
+  os_activity_scope_enter(v5, &state);
+  if ( (unsigned int)IMOSLoggingEnabled(v6) != 0 )
+  {
+    v7 = (os_log_s *)objc_claimAutoreleasedReturnValue((id)OSLogHandleForIMFoundationCategory("EntryView"));
+    if ( os_log_type_enabled(v7, OS_LOG_TYPE_INFO) )
+    {
+      *(_WORD *)buf = 0;
+      _os_log_impl((void *)&_mh_dylib_header, v7, OS_LOG_TYPE_INFO, "Send button pressed", buf, 2u);
+    }
+    objc_release(v7);
+  }
+  v8 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221954A98], "defaultCenter"));
+  objc_msgSend(v8, "postNotificationName:object:", CFSTR("CKMessageEntryViewSendButtonPressedNotification"), 0);
+  objc_release(v8);
+  v9 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "contentView"));
+  objc_msgSend(v9, "collapseTextFieldsIfInPencilMode");
+  objc_release(v9);
+  v10 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "delegate"));
+  objc_msgSend(v10, "messageEntryViewSendButtonHit:", a1);
+  objc_release(v10);
+  v11 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "audioButton"));
+  objc_msgSend(v11, "setUserInteractionEnabled:", 0);
+  objc_release(v11);
+  v12 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "dictationButton"));
+  objc_msgSend(v12, "setUserInteractionEnabled:", 0);
+  objc_release(v12);
+  v13 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221937DE8], "standardUserDefaults"));
+  objc_msgSend(v13, "doubleForKey:", CFSTR("CKEntryViewEmptyActionDebounceDuration"));
+  v15 = v14;
+  objc_release(v13);
+  v16 = v15 * 1000000000.0;
+  if ( v15 <= 0.0 )
+    v16 = 600000000.0;
+  v17 = dispatch_time(0, (__int64)v16);
+  block[0] = MEMORY[0x221ACAC10];
+  block[1] = 3221225472LL;
+  block[2] = __46-[CKMessageEntryView touchUpInsideSendButton:]_block_invoke;
+  block[3] = &unk_2239713E0;
+  block[4] = a1;
+  dispatch_after(v17, MEMORY[0x221AC9F30], block);
+  v18 = objc_claimAutoreleasedReturnValue(objc_msgSend(MEMORY[0x221A99030], "activeKeyboard"));
+  objc_msgSend(v18, "updateLayout");
+  objc_release(v18);
+  if ( (unsigned int)objc_msgSend(a1, "_isRunningInMVS") != 0 )
+  {
+    v19 = objc_claimAutoreleasedReturnValue(objc_msgSend(a1, "glassSendButton"));
+    objc_msgSend(v19, "setEnabled:", 0);
+    objc_release(v19);
+  }
+  os_activity_scope_leave(&state);
+  objc_release(v5);
+  objc_release(v4);
+}
+
+HEXRAYS_END

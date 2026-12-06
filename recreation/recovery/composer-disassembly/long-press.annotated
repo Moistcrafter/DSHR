@@ -1,0 +1,91 @@
+0x1d0b79920:  f8 5f bc a9   stp	x24, x23, [sp, #-0x40]!
+0x1d0b79924:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1d0b79928:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0b7992c:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0b79930:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0b79934:  f4 03 00 aa   mov	x20, x0
+0x1d0b79938:  6c 49 28 94   bl	0x1d158bee8
+0x1d0b7993c:  f3 03 00 aa   mov	x19, x0
+0x1d0b79940:  60 40 00 90   adrp	x0, 0x1d1385000
+0x1d0b79944:  00 14 03 91   add	x0, x0, #0xc5
+0x1d0b79948:  85 44 28 94   bl	0x1d158ab5c
+0x1d0b7994c:  da 48 28 94   bl	0x1d158bcb4
+0x1d0b79950:  f5 03 00 aa   mov	x21, x0
+0x1d0b79954:  41 00 80 52   mov	w1, #0x2
+0x1d0b79958:  c4 49 28 94   bl	0x1d158c068
+0x1d0b7995c:  a0 0a 00 35   cbnz	w0, 0x1d0b79ab0
+0x1d0b79960:  26 49 28 94   bl	0x1d158bdf8
+0x1d0b79964:  e0 03 13 aa   mov	x0, x19
+0x1d0b79968:  46 db 27 94   bl	0x1d1570680 ; _objc_msgSend$state
+0x1d0b7996c:  1f 04 00 f1   cmp	x0, #0x1
+0x1d0b79970:  a1 06 00 54   b.ne	0x1d0b79a44
+0x1d0b79974:  c8 f7 2e f0   adrp	x8, 0x22ea74000
+0x1d0b79978:  18 81 86 b9   ldrsw	x24, [x8, #0x680]
+0x1d0b7997c:  80 02 18 8b   add	x0, x20, x24
+0x1d0b79980:  f1 48 28 94   bl	0x1d158bd44
+0x1d0b79984:  f5 03 00 aa   mov	x21, x0
+0x1d0b79988:  a8 d0 33 f0   adrp	x8, 0x238590000
+0x1d0b7998c:  01 cd 08 91   add	x1, x8, #0x233
+0x1d0b79990:  02 49 28 94   bl	0x1d158bd98
+0x1d0b79994:  f6 03 00 aa   mov	x22, x0
+0x1d0b79998:  18 49 28 94   bl	0x1d158bdf8
+0x1d0b7999c:  36 01 00 36   tbz	w22, #0, 0x1d0b799c0
+0x1d0b799a0:  80 02 18 8b   add	x0, x20, x24
+0x1d0b799a4:  e8 48 28 94   bl	0x1d158bd44
+0x1d0b799a8:  f5 03 00 aa   mov	x21, x0
+0x1d0b799ac:  e2 03 14 aa   mov	x2, x20
+0x1d0b799b0:  34 c6 27 94   bl	0x1d156b280 ; _objc_msgSend$shouldLaunchPhotosAppForPlusButtonLongPressInMessageEntryView:
+0x1d0b799b4:  f6 03 00 aa   mov	x22, x0
+0x1d0b799b8:  10 49 28 94   bl	0x1d158bdf8
+0x1d0b799bc:  56 06 00 34   cbz	w22, 0x1d0b79a84
+0x1d0b799c0:  e0 03 13 aa   mov	x0, x19
+0x1d0b799c4:  17 1b 28 94   bl	0x1d1580620 ; _objc_msgSend$view
+0x1d0b799c8:  bb 48 28 94   bl	0x1d158bcb4
+0x1d0b799cc:  f5 03 00 aa   mov	x21, x0
+0x1d0b799d0:  80 02 18 8b   add	x0, x20, x24
+0x1d0b799d4:  dc 48 28 94   bl	0x1d158bd44
+0x1d0b799d8:  f6 03 00 aa   mov	x22, x0
+0x1d0b799dc:  28 cf 33 d0   adrp	x8, 0x23855f000
+0x1d0b799e0:  01 81 0a 91   add	x1, x8, #0x2a0
+0x1d0b799e4:  ed 48 28 94   bl	0x1d158bd98
+0x1d0b799e8:  f7 03 00 aa   mov	x23, x0
+0x1d0b799ec:  06 49 28 94   bl	0x1d158be04
+0x1d0b799f0:  17 01 00 36   tbz	w23, #0, 0x1d0b79a10
+0x1d0b799f4:  80 02 18 8b   add	x0, x20, x24
+0x1d0b799f8:  d3 48 28 94   bl	0x1d158bd44
+0x1d0b799fc:  f6 03 00 aa   mov	x22, x0
+0x1d0b79a00:  e2 03 14 aa   mov	x2, x20
+0x1d0b79a04:  e3 03 15 aa   mov	x3, x21
+0x1d0b79a08:  d6 df 26 94   bl	0x1d1531960 ; _objc_msgSend$messageEntryView:didLongPressPlusButton:
+0x1d0b79a0c:  fe 48 28 94   bl	0x1d158be04
+0x1d0b79a10:  c8 f7 2e f0   adrp	x8, 0x22ea74000
+0x1d0b79a14:  16 85 86 b9   ldrsw	x22, [x8, #0x684]
+0x1d0b79a18:  88 6a 76 38   ldrb	w8, [x20, x22]
+0x1d0b79a1c:  1f 05 00 71   cmp	w8, #0x1
+0x1d0b79a20:  41 02 00 54   b.ne	0x1d0b79a68
+0x1d0b79a24:  c8 f7 2e f0   adrp	x8, 0x22ea74000
+0x1d0b79a28:  17 5d 86 b9   ldrsw	x23, [x8, #0x65c]
+0x1d0b79a2c:  80 6a 77 f8   ldr	x0, [x20, x23]
+0x1d0b79a30:  64 3f 27 94   bl	0x1d15497c0 ; _objc_msgSend$selectionChanged
+0x1d0b79a34:  9f 6a 36 38   strb	wzr, [x20, x22]
+0x1d0b79a38:  80 6a 77 f8   ldr	x0, [x20, x23]
+0x1d0b79a3c:  e9 17 28 94   bl	0x1d157f9e0 ; _objc_msgSend$userInteractionEnded
+0x1d0b79a40:  0a 00 00 14   b	0x1d0b79a68
+0x1d0b79a44:  f6 03 00 aa   mov	x22, x0
+0x1d0b79a48:  60 40 00 90   adrp	x0, 0x1d1385000
+0x1d0b79a4c:  00 14 03 91   add	x0, x0, #0xc5
+0x1d0b79a50:  43 44 28 94   bl	0x1d158ab5c
+0x1d0b79a54:  98 48 28 94   bl	0x1d158bcb4
+0x1d0b79a58:  f5 03 00 aa   mov	x21, x0
+0x1d0b79a5c:  41 00 80 52   mov	w1, #0x2
+0x1d0b79a60:  82 49 28 94   bl	0x1d158c068
+0x1d0b79a64:  c0 02 00 35   cbnz	w0, 0x1d0b79abc
+0x1d0b79a68:  e4 48 28 94   bl	0x1d158bdf8
+0x1d0b79a6c:  da 48 28 94   bl	0x1d158bdd4
+0x1d0b79a70:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0b79a74:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0b79a78:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0x1d0b79a7c:  f8 5f c4 a8   ldp	x24, x23, [sp], #0x40
+0x1d0b79a80:  c0 03 5f d6   ret
+0x1d0b79a84:  60 40 00 90   adrp	x0, 0x1d1385000
+

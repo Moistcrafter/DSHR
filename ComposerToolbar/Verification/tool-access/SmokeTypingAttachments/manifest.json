@@ -1,0 +1,26 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "EBFC47AC-B6C3-4C67-BCC6-A9709A82CF38.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "multiline-screenshot_0_B2CFD41F-DDB2-40F6-AFD4-9079FDF3D56B.png",
+        "timestamp" : 1796543928.13
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "DD5544A9-8A32-4FE2-8C6B-89FDD568DED7.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "multiline-accessibility_0_C1A6DDA8-A6C0-49CF-B97B-B047C61A763D.txt",
+        "timestamp" : 1796543928.01
+      }
+    ],
+    "testIdentifier" : "ComposerToolbarTests/testComposerFitsMultilineDraft()",
+    "testIdentifierURL" : "test://com.apple.xcode/ComposerToolbar/ComposerToolbarUITests/ComposerToolbarTests/testComposerFitsMultilineDraft"
+  }
+]

@@ -1,0 +1,28 @@
+
++[CKTypingIndicatorLayer(PrivateAppearance) largeBubbleFrame]:
+0x1d0ae0284:  eb 2b bc 6d   stp	d11, d10, [sp, #-0x40]!
+0x1d0ae0288:  e9 23 01 6d   stp	d9, d8, [sp, #0x10]
+0x1d0ae028c:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0ae0290:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0ae0294:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0ae0298:  48 7f 29 f0   adrp	x8, 0x223acb000
+0x1d0ae029c:  00 65 44 f9   ldr	x0, [x8, #0x8c8] ; __got._OBJC_CLASS_$__TtC7ChatKit36CKTypingIndicatorVisualConfiguration
+0x1d0ae02a0:  20 69 29 94   bl	_objc_msgSend$platformConfiguration
+0x1d0ae02a4:  84 ae 2a 94   bl	0x1d158bcb4
+0x1d0ae02a8:  f3 03 00 aa   mov	x19, x0
+0x1d0ae02ac:  35 29 29 94   bl	_objc_msgSend$largeBubbleFrame
+0x1d0ae02b0:  08 1c a0 4e   mov	v8.16b, v0.16b
+0x1d0ae02b4:  29 1c a1 4e   mov	v9.16b, v1.16b
+0x1d0ae02b8:  4a 1c a2 4e   mov	v10.16b, v2.16b
+0x1d0ae02bc:  6b 1c a3 4e   mov	v11.16b, v3.16b
+0x1d0ae02c0:  c5 ae 2a 94   bl	0x1d158bdd4
+0x1d0ae02c4:  00 1d a8 4e   mov	v0.16b, v8.16b
+0x1d0ae02c8:  21 1d a9 4e   mov	v1.16b, v9.16b
+0x1d0ae02cc:  42 1d aa 4e   mov	v2.16b, v10.16b
+0x1d0ae02d0:  63 1d ab 4e   mov	v3.16b, v11.16b
+0x1d0ae02d4:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0ae02d8:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0ae02dc:  e9 23 41 6d   ldp	d9, d8, [sp, #0x10]
+0x1d0ae02e0:  eb 2b c4 6c   ldp	d11, d10, [sp], #0x40
+0x1d0ae02e4:  c0 03 5f d6   ret
+

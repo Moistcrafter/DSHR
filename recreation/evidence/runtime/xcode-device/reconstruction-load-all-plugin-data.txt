@@ -1,0 +1,31 @@
+(lldb) process attach --pid 40604
+Process 40604 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x000000010139cb5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x10139cb5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x10139cb60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x10139cb64 <+4>: svc    #0x80
+    0x10139cb68 <+8>: ret    
+Target 0: (MessagesReconstruction) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/A98F8589-10B0-4C5D-9DD7-E2ADE0DE825A/MessagesReconstruction.app/MessagesReconstruction".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) expr -l objc++ -- id $m = ((id (*)(id, SEL))objc_msgSend)((id)NSClassFromString(@"IMBalloonPluginManager"), @selector(sharedInstance))
+(lldb) expr -l objc++ -- ((void (*)(id, SEL))objc_msgSend)($m, @selector(_loadAllDataSources))
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($m, @selector(allPlugins))
+<__NSArrayI_Transfer 0x116247aa0>(
+IMBalloonAppExtension<0x114ca95e0> : com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.AnimojiCameraApp,
+IMBalloonAppExtension<0x114ca8b40> : com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.AskToMessagesHost.AskToMessagesExtension,
+IMBalloonAppExtension<0x114cab5c0> : com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.messages.Polls,
+IMBalloonPlugin<0x116331000> : com.apple.Handwriting.HandwritingProvider,
+IMBalloonPlugin<0x116331080> : com.apple.messages.URLBalloonProvider,
+IMBalloonPlugin<0x116331a80> : com.apple.messages.SendLaterProvider,
+IMBalloonPlugin<0x116330e00> : com.apple.DigitalTouchBalloonProvider,
+IMBalloonAppExtension<0x114cab3e0> : com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.SafetyMonitorApp.SafetyMonitorMessages,
+IMBalloonPlugin<0x116330f00> : com.apple.messages.MSMessageExtensionBalloonPlugin
+)
+
+(lldb) process detach
+Process 40604 detached

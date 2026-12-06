@@ -1,0 +1,101 @@
+0x1d0c257ac:  f6 57 bd a9   stp	x22, x21, [sp, #-0x30]!
+0x1d0c257b0:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0c257b4:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0c257b8:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0c257bc:  f4 03 00 aa   mov	x20, x0
+0x1d0c257c0:  48 6f 28 f0   adrp	x8, 0x221a10000
+0x1d0c257c4:  08 05 40 f9   ldr	x8, [x8, #0x8]
+0x1d0c257c8:  00 01 40 f9   ldr	x0, [x8]
+0x1d0c257cc:  94 93 25 94   bl	0x1d158a61c
+0x1d0c257d0:  39 99 25 94   bl	0x1d158bcb4
+0x1d0c257d4:  f3 03 00 aa   mov	x19, x0
+0x1d0c257d8:  e0 03 14 aa   mov	x0, x20
+0x1d0c257dc:  e2 03 13 aa   mov	x2, x19
+0x1d0c257e0:  b0 0a 24 94   bl	0x1d15282a0 ; _objc_msgSend$isShowingAppCardForExtensionIdentifier:
+0x1d0c257e4:  f4 03 00 aa   mov	x20, x0
+0x1d0c257e8:  40 01 00 34   cbz	w0, 0x1d0c25810
+0x1d0c257ec:  a0 3a 00 b0   adrp	x0, 0x1d137a000
+0x1d0c257f0:  00 04 28 91   add	x0, x0, #0xa01
+0x1d0c257f4:  da 94 25 94   bl	0x1d158ab5c
+0x1d0c257f8:  2f 99 25 94   bl	0x1d158bcb4
+0x1d0c257fc:  f5 03 00 aa   mov	x21, x0
+0x1d0c25800:  41 00 80 52   mov	w1, #0x2
+0x1d0c25804:  19 9a 25 94   bl	0x1d158c068
+0x1d0c25808:  00 01 00 35   cbnz	w0, 0x1d0c25828
+0x1d0c2580c:  7b 99 25 94   bl	0x1d158bdf8
+0x1d0c25810:  71 99 25 94   bl	0x1d158bdd4
+0x1d0c25814:  80 02 00 52   eor	w0, w20, #0x1
+0x1d0c25818:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0c2581c:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0c25820:  f6 57 c3 a8   ldp	x22, x21, [sp], #0x30
+0x1d0c25824:  c0 03 5f d6   ret
+0x1d0c25828:  e0 03 15 aa   mov	x0, x21
+0x1d0c2582c:  4b c9 19 94   bl	0x1d1297d58 ; -[CKChatInputController shouldLaunchPhotosAppForPlusButtonLongPressInMessageEntryView:].cold.1
+0x1d0c25830:  f7 ff ff 17   b	0x1d0c2580c
+0x1d0c25834:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1d0c25838:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d0c2583c:  fd 43 00 91   add	fp, sp, #0x10
+0x1d0c25840:  f3 03 00 aa   mov	x19, x0
+0x1d0c25844:  00 c0 00 91   add	x0, x0, #0x30
+0x1d0c25848:  3f 99 25 94   bl	0x1d158bd44
+0x1d0c2584c:  f4 03 00 aa   mov	x20, x0
+0x1d0c25850:  e2 03 13 aa   mov	x2, x19
+0x1d0c25854:  b3 56 23 94   bl	0x1d14fb320 ; _objc_msgSend$chatInputControllerShouldEndDeferringSystemNavigationPopGestureForPlusButton:
+0x1d0c25858:  65 99 25 94   bl	0x1d158bdec
+0x1d0c2585c:  e0 03 13 aa   mov	x0, x19
+0x1d0c25860:  02 00 80 d2   mov	x2, #0
+0x1d0c25864:  03 00 80 d2   mov	x3, #0
+0x1d0c25868:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d0c2586c:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d0c25870:  84 f2 22 14   b	0x1d14e2280 ; _objc_msgSend$_presentSendMenuForAppCardContentViewController:appCardPresentationStyle:
+0x1d0c25874:  ff 43 02 d1   sub	sp, sp, #0x90
+0x1d0c25878:  fc 6f 03 a9   stp	x28, x27, [sp, #0x30]
+0x1d0c2587c:  fa 67 04 a9   stp	x26, x25, [sp, #0x40]
+0x1d0c25880:  f8 5f 05 a9   stp	x24, x23, [sp, #0x50]
+0x1d0c25884:  f6 57 06 a9   stp	x22, x21, [sp, #0x60]
+0x1d0c25888:  f4 4f 07 a9   stp	x20, x19, [sp, #0x70]
+0x1d0c2588c:  fd 7b 08 a9   stp	fp, lr, [sp, #0x80]
+0x1d0c25890:  fd 03 02 91   add	fp, sp, #0x80
+0x1d0c25894:  f5 03 03 aa   mov	x21, x3
+0x1d0c25898:  f4 03 00 aa   mov	x20, x0
+0x1d0c2589c:  93 99 25 94   bl	0x1d158bee8
+0x1d0c258a0:  f3 03 00 aa   mov	x19, x0
+0x1d0c258a4:  20 01 00 b5   cbnz	x0, 0x1d0c258c8
+0x1d0c258a8:  e0 03 14 aa   mov	x0, x20
+0x1d0c258ac:  fd 2b 23 94   bl	0x1d14f08a0 ; _objc_msgSend$appCardPresentationOverseer
+0x1d0c258b0:  01 99 25 94   bl	0x1d158bcb4
+0x1d0c258b4:  f6 03 00 aa   mov	x22, x0
+0x1d0c258b8:  92 f8 23 94   bl	0x1d1523b00 ; _objc_msgSend$isAnimatingAppCardPresentation
+0x1d0c258bc:  f7 03 00 aa   mov	x23, x0
+0x1d0c258c0:  51 99 25 94   bl	0x1d158be04
+0x1d0c258c4:  57 17 00 37   tbnz	w23, #0, 0x1d0c25bac
+0x1d0c258c8:  88 73 28 f0   adrp	x8, 0x221a98000
+0x1d0c258cc:  00 bd 46 f9   ldr	x0, [x8, #0xd78]
+0x1d0c258d0:  4c 8a 23 94   bl	0x1d1508200 ; _objc_msgSend$currentDevice
+0x1d0c258d4:  f8 98 25 94   bl	0x1d158bcb4
+0x1d0c258d8:  f7 03 00 aa   mov	x23, x0
+0x1d0c258dc:  51 68 25 94   bl	0x1d157fa20 ; _objc_msgSend$userInterfaceIdiom
+0x1d0c258e0:  f6 03 00 aa   mov	x22, x0
+0x1d0c258e4:  4b 99 25 94   bl	0x1d158be10
+0x1d0c258e8:  68 6f 28 b0   adrp	x8, 0x221a12000
+0x1d0c258ec:  00 81 41 f9   ldr	x0, [x8, #0x300]
+0x1d0c258f0:  14 11 25 94   bl	0x1d1569d40 ; _objc_msgSend$sharedFeatureFlags
+0x1d0c258f4:  f0 98 25 94   bl	0x1d158bcb4
+0x1d0c258f8:  f7 03 00 aa   mov	x23, x0
+0x1d0c258fc:  01 fe 23 94   bl	0x1d1525100 ; _objc_msgSend$isEnhancedLandscapeEnabled
+0x1d0c25900:  f8 03 00 aa   mov	x24, x0
+0x1d0c25904:  43 99 25 94   bl	0x1d158be10
+0x1d0c25908:  df 06 00 f1   cmp	x22, #0x1
+0x1d0c2590c:  58 02 00 34   cbz	w24, 0x1d0c25954
+0x1d0c25910:  40 02 00 54   b.eq	0x1d0c25958
+0x1d0c25914:  e0 03 14 aa   mov	x0, x20
+0x1d0c25918:  0a 93 24 94   bl	0x1d154a540 ; _objc_msgSend$sendMenuPresentationStyleProvider
+0x1d0c2591c:  e6 98 25 94   bl	0x1d158bcb4
+0x1d0c25920:  f6 03 00 aa   mov	x22, x0
+0x1d0c25924:  38 99 25 94   bl	0x1d158be04
+0x1d0c25928:  b6 0b 00 b4   cbz	x22, 0x1d0c25a9c
+0x1d0c2592c:  e0 03 14 aa   mov	x0, x20
+0x1d0c25930:  04 93 24 94   bl	0x1d154a540 ; _objc_msgSend$sendMenuPresentationStyleProvider
+0x1d0c25934:  e0 98 25 94   bl	0x1d158bcb4
+0x1d0c25938:  f6 03 00 aa   mov	x22, x0
+

@@ -1,0 +1,29 @@
+
+sub_1d0e2ed48:
+0x1d0e2ed48:  ff 03 01 d1   sub	sp, sp, #0x40
+0x1d0e2ed4c:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1d0e2ed50:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0e2ed54:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0e2ed58:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0e2ed5c:  f3 03 03 aa   mov	x19, x3
+0x1d0e2ed60:  f4 03 00 aa   mov	x20, x0
+0x1d0e2ed64:  61 74 1d 94   bl	0x1d158bee8
+0x1d0e2ed68:  f5 03 00 aa   mov	x21, x0
+0x1d0e2ed6c:  5c 74 1d 94   bl	0x1d158bedc
+0x1d0e2ed70:  f3 03 00 aa   mov	x19, x0
+0x1d0e2ed74:  60 74 1d 94   bl	0x1d158bef4
+0x1d0e2ed78:  e2 03 00 aa   mov	x2, x0
+0x1d0e2ed7c:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d0e2ed80:  e0 03 15 aa   mov	x0, x21
+0x1d0e2ed84:  e1 03 13 aa   mov	x1, x19
+0x1d0e2ed88:  f4 03 02 aa   mov	x20, x2
+0x1d0e2ed8c:  bc ff ff 97   bl	0x1d0e2ec7c
+0x1d0e2ed90:  1a 74 1d 94   bl	0x1d158bdf8
+0x1d0e2ed94:  10 74 1d 94   bl	0x1d158bdd4
+0x1d0e2ed98:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d0e2ed9c:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0e2eda0:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0e2eda4:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0x1d0e2eda8:  ff 03 01 91   add	sp, sp, #0x40
+0x1d0e2edac:  01 74 1d 14   b	0x1d158bdb0
+

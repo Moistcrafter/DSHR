@@ -1,0 +1,155 @@
+(lldb) process attach --pid 40045
+Process 40045 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x00000001047e4b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x1047e4b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x1047e4b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x1047e4b64 <+4>: svc    #0x80
+    0x1047e4b68 <+8>: ret    
+Target 0: (MessagesRecreation) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/5FF89378-87F5-4D27-BADD-9CC9B236891B/MessagesRecreation.app/MessagesRecreation".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/typingflag.lldb'
+Executing commands in '/tmp/typingflag.lldb'.
+(lldb) disassemble -s 0x1df281b1c -c 24
+IMSharedUtilities`___lldb_unnamed_symbol_1df281b1c:
+    0x1df281b1c <+0>:  mov    x2, x0
+    0x1df281b20 <+4>:  adrp   x8, 285184
+    0x1df281b24 <+8>:  ldr    x0, [x8, #0xf40]
+    0x1df281b28 <+12>: mov    x3, #0x0                  ; =0 
+    0x1df281b2c <+16>: b      0x1df5fdc00
+
+IMSharedUtilities`___lldb_unnamed_symbol_1df281b30:
+    0x1df281b30 <+0>:  mov    x2, x0
+    0x1df281b34 <+4>:  adrp   x8, 285184
+    0x1df281b38 <+8>:  ldr    x0, [x8, #0xf40]
+    0x1df281b3c <+12>: mov    w3, #0x1                  ; =1 
+    0x1df281b40 <+16>: b      0x1df5fdc00
+
+IMSharedUtilities`___lldb_unnamed_symbol_1df281b44:
+    0x1df281b44 <+0>:  mov    x2, x0
+    0x1df281b48 <+4>:  adrp   x8, 285184
+    0x1df281b4c <+8>:  ldr    x0, [x8, #0xf40]
+    0x1df281b50 <+12>: mov    w3, #0x2                  ; =2 
+    0x1df281b54 <+16>: b      0x1df5fdc00
+
+IMSharedUtilities`___lldb_unnamed_symbol_1df281b58:
+    0x1df281b58 <+0>:  mov    x2, x0
+    0x1df281b5c <+4>:  adrp   x8, 285184
+    0x1df281b60 <+8>:  ldr    x0, [x8, #0xf40]
+    0x1df281b64 <+12>: mov    w3, #0x3                  ; =3 
+    0x1df281b68 <+16>: b      0x1df5fdc00
+
+IMSharedUtilities`___lldb_unnamed_symbol_1df281b6c:
+    0x1df281b6c <+0>:  sub    sp, sp, #0x90
+    0x1df281b70 <+4>:  stp    x22, x21, [sp, #0x60]
+    0x1df281b74 <+8>:  stp    x20, x19, [sp, #0x70]
+    0x1df281b78 <+12>: stp    x29, x30, [sp, #0x80]
+(lldb) disassemble -s 0x1df281b30 -c 24
+IMSharedUtilities`___lldb_unnamed_symbol_1df281b30:
+    0x1df281b30 <+0>:  mov    x2, x0
+    0x1df281b34 <+4>:  adrp   x8, 285184
+    0x1df281b38 <+8>:  ldr    x0, [x8, #0xf40]
+    0x1df281b3c <+12>: mov    w3, #0x1                  ; =1 
+    0x1df281b40 <+16>: b      0x1df5fdc00
+
+IMSharedUtilities`___lldb_unnamed_symbol_1df281b44:
+    0x1df281b44 <+0>:  mov    x2, x0
+    0x1df281b48 <+4>:  adrp   x8, 285184
+    0x1df281b4c <+8>:  ldr    x0, [x8, #0xf40]
+    0x1df281b50 <+12>: mov    w3, #0x2                  ; =2 
+    0x1df281b54 <+16>: b      0x1df5fdc00
+
+IMSharedUtilities`___lldb_unnamed_symbol_1df281b58:
+    0x1df281b58 <+0>:  mov    x2, x0
+    0x1df281b5c <+4>:  adrp   x8, 285184
+    0x1df281b60 <+8>:  ldr    x0, [x8, #0xf40]
+    0x1df281b64 <+12>: mov    w3, #0x3                  ; =3 
+    0x1df281b68 <+16>: b      0x1df5fdc00
+
+IMSharedUtilities`___lldb_unnamed_symbol_1df281b6c:
+    0x1df281b6c <+0>:  sub    sp, sp, #0x90
+    0x1df281b70 <+4>:  stp    x22, x21, [sp, #0x60]
+    0x1df281b74 <+8>:  stp    x20, x19, [sp, #0x70]
+    0x1df281b78 <+12>: stp    x29, x30, [sp, #0x80]
+    0x1df281b7c <+16>: add    x29, sp, #0x80
+    0x1df281b80 <+20>: mov    x19, x0
+    0x1df281b84 <+24>: add    x8, sp, #0x30
+    0x1df281b88 <+28>: stp    xzr, x8, [sp, #0x30]
+    0x1df281b8c <+32>: adrp   x8, 700
+(lldb) disassemble -s 0x1df281b44 -c 30
+IMSharedUtilities`___lldb_unnamed_symbol_1df281b44:
+    0x1df281b44 <+0>:  mov    x2, x0
+    0x1df281b48 <+4>:  adrp   x8, 285184
+    0x1df281b4c <+8>:  ldr    x0, [x8, #0xf40]
+    0x1df281b50 <+12>: mov    w3, #0x2                  ; =2 
+    0x1df281b54 <+16>: b      0x1df5fdc00
+
+IMSharedUtilities`___lldb_unnamed_symbol_1df281b58:
+    0x1df281b58 <+0>:  mov    x2, x0
+    0x1df281b5c <+4>:  adrp   x8, 285184
+    0x1df281b60 <+8>:  ldr    x0, [x8, #0xf40]
+    0x1df281b64 <+12>: mov    w3, #0x3                  ; =3 
+    0x1df281b68 <+16>: b      0x1df5fdc00
+
+IMSharedUtilities`___lldb_unnamed_symbol_1df281b6c:
+    0x1df281b6c <+0>:  sub    sp, sp, #0x90
+    0x1df281b70 <+4>:  stp    x22, x21, [sp, #0x60]
+    0x1df281b74 <+8>:  stp    x20, x19, [sp, #0x70]
+    0x1df281b78 <+12>: stp    x29, x30, [sp, #0x80]
+    0x1df281b7c <+16>: add    x29, sp, #0x80
+    0x1df281b80 <+20>: mov    x19, x0
+    0x1df281b84 <+24>: add    x8, sp, #0x30
+    0x1df281b88 <+28>: stp    xzr, x8, [sp, #0x30]
+    0x1df281b8c <+32>: adrp   x8, 700
+    0x1df281b90 <+36>: ldr    d0, [x8, #0x670]
+    0x1df281b94 <+40>: str    d0, [sp, #0x40]
+    0x1df281b98 <+44>: adrp   x8, 763
+    0x1df281b9c <+48>: add    x8, x8, #0x360            ; ""
+    0x1df281ba0 <+52>: stp    xzr, xzr, [sp, #0x50]
+    0x1df281ba4 <+56>: str    x8, [sp, #0x48]
+    0x1df281ba8 <+60>: bl     0x1df601860
+    0x1df281bac <+64>: bl     0x1df60f06c               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1df281bb0 <+68>: mov    x20, x0
+    0x1df281bb4 <+72>: cbz    x0, 0x1df281bfc           ; <+144>
+    0x1df281bb8 <+76>: mov    x0, x19
+(lldb) disassemble -s 0x1df281b58 -c 30
+IMSharedUtilities`___lldb_unnamed_symbol_1df281b58:
+    0x1df281b58 <+0>:  mov    x2, x0
+    0x1df281b5c <+4>:  adrp   x8, 285184
+    0x1df281b60 <+8>:  ldr    x0, [x8, #0xf40]
+    0x1df281b64 <+12>: mov    w3, #0x3                  ; =3 
+    0x1df281b68 <+16>: b      0x1df5fdc00
+
+IMSharedUtilities`___lldb_unnamed_symbol_1df281b6c:
+    0x1df281b6c <+0>:  sub    sp, sp, #0x90
+    0x1df281b70 <+4>:  stp    x22, x21, [sp, #0x60]
+    0x1df281b74 <+8>:  stp    x20, x19, [sp, #0x70]
+    0x1df281b78 <+12>: stp    x29, x30, [sp, #0x80]
+    0x1df281b7c <+16>: add    x29, sp, #0x80
+    0x1df281b80 <+20>: mov    x19, x0
+    0x1df281b84 <+24>: add    x8, sp, #0x30
+    0x1df281b88 <+28>: stp    xzr, x8, [sp, #0x30]
+    0x1df281b8c <+32>: adrp   x8, 700
+    0x1df281b90 <+36>: ldr    d0, [x8, #0x670]
+    0x1df281b94 <+40>: str    d0, [sp, #0x40]
+    0x1df281b98 <+44>: adrp   x8, 763
+    0x1df281b9c <+48>: add    x8, x8, #0x360            ; ""
+    0x1df281ba0 <+52>: stp    xzr, xzr, [sp, #0x50]
+    0x1df281ba4 <+56>: str    x8, [sp, #0x48]
+    0x1df281ba8 <+60>: bl     0x1df601860
+    0x1df281bac <+64>: bl     0x1df60f06c               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1df281bb0 <+68>: mov    x20, x0
+    0x1df281bb4 <+72>: cbz    x0, 0x1df281bfc           ; <+144>
+    0x1df281bb8 <+76>: mov    x0, x19
+    0x1df281bbc <+80>: bl     0x1df601860
+    0x1df281bc0 <+84>: bl     0x1df60f06c               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1df281bc4 <+88>: mov    x21, x0
+    0x1df281bc8 <+92>: bl     0x1df5fe660
+    0x1df281bcc <+96>: mov    x22, x0
+(lldb) detach
+Process 40045 detached
+(lldb) quit

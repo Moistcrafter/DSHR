@@ -1,0 +1,22 @@
+(lldb) process attach --pid 42081
+Process 42081 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000100948b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x100948b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x100948b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x100948b64 <+4>: svc    #0x80
+    0x100948b68 <+8>: ret    
+Target 0: (MobileSMS) stopped.
+Executable binary set to "/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.Qzgy2c/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/Applications/MobileSMS.app/MobileSMS".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/sloplang-composer/native-presentation-live.lldb'
+Executing commands in '/tmp/sloplang-composer/native-presentation-live.lldb'.
+(lldb) expression -l objc++ -O -- @import UIKit; @import QuartzCore; @import Foundation; ({ UIApplication *pbApp=[UIApplication sharedApplication]; __block UIView *pbCV=nil,*pbBubble=nil,*pbEntry=nil; for(UIWindow *pbW in pbApp.windows){ __block void (^pbWalk)(UIView*); pbWalk=^(UIView *v){ NSString *c=NSStringFromClass(v.class); if([c containsString:@"CKTranscriptCollectionView"]) pbCV=v; if([c isEqualToString:@"CKTranscriptBalloonCell"]) pbBubble=v; if([c isEqualToString:@"CKMessageEntryView"]) pbEntry=v; for(UIView *s in v.subviews) pbWalk(s); }; pbWalk(pbW); } CALayer *pbCL=pbEntry.layer.superlayer; CALayer *pbBL=pbBubble.layer; UICollectionView *pbCV2=(UICollectionView*)pbCV; NSString *pbDocs=[NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, YES) objectAtIndex:0]; NSString *pbPath=[pbDocs stringByAppendingPathComponent:@"presentation-native-open2.txt"]; __block BOOL pbDone=NO; NSThread *pbThread=[[NSThread alloc] initWithBlock:^{ const char *pbC=(const char*)[pbPath UTF8String]; FILE *pbF=fopen(pbC,"w"); double pbBase=(double)CACurrentMediaTime(); while((double)CACurrentMediaTime()-pbBase<40.0){ @autoreleasepool { CALayer *pbP=[pbCL presentationLayer] ?: pbCL; CALayer *pbB=[pbBL presentationLayer] ?: pbBL; CGPoint pbOff=pbCV2.contentOffset; fprintf(pbF,"%.6f clipY=%.3f clipH=%.3f bubbleY=%.3f bubbleH=%.3f offY=%.3f\n", (double)CACurrentMediaTime()-pbBase, pbP.frame.origin.y, pbP.frame.size.height, pbB.frame.origin.y, pbB.frame.size.height, pbOff.y); } [NSThread sleepForTimeInterval:0.006]; } fclose(pbF); pbDone=YES; }]; [pbThread start]; NSDate *pbStop=[NSDate dateWithTimeIntervalSinceNow:40.2]; while(!pbDone && [pbStop timeIntervalSinceNow]>0){ [[NSRunLoop currentRunLoop] runMode:NSDefaultRunLoopMode beforeDate:[NSDate dateWithTimeIntervalSinceNow:0.01]]; } (id)[NSString stringWithFormat:@"path=%@", pbPath]; })
+path=/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Data/Application/B6373E8A-8130-4F49-9C53-3BFBB11E7B75/Documents/presentation-native-open2.txt
+
+(lldb) detach
+Process 42081 detached
+(lldb) quit

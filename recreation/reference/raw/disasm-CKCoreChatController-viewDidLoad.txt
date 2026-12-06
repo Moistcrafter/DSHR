@@ -1,0 +1,552 @@
+
+-[CKCoreChatController viewDidLoad]
+0x1d0bcbfbc:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1d0bcbfc0:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0bcbfc4:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0bcbfc8:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0bcbfcc:  f3 03 00 aa   mov	x19, x0
+0x1d0bcbfd0:  c8 77 29 b0   adrp	x8, 0x223ac4000
+0x1d0bcbfd4:  08 0d 47 f9   ldr	x8, [x8, #0xe18] ; _ptr.CKCoreChatController
+0x1d0bcbfd8:  e0 23 00 a9   stp	x0, x8, [sp]
+0x1d0bcbfdc:  e8 b4 33 b0   adrp	x8, 0x238268000
+0x1d0bcbfe0:  01 25 10 91   add	x1, x8, #0x409 ; viewDidLoad
+0x1d0bcbfe4:  e0 03 00 91   mov	x0, sp
+0x1d0bcbfe8:  60 ff 26 94   bl	j__objc_msgSendSuper2
+0x1d0bcbfec:  e0 03 13 aa   mov	x0, x19
+0x1d0bcbff0:  ec e4 24 94   bl	_objc_msgSend$conversation
+0x1d0bcbff4:  30 ff 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcbff8:  f4 03 00 aa   mov	x20, x0
+0x1d0bcbffc:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc000:  e2 03 14 aa   mov	x2, x20
+0x1d0bcc004:  7f 14 26 94   bl	_objc_msgSend$setConversation:
+0x1d0bcc008:  79 ff 26 94   bl	j__objc_release_x20
+0x1d0bcc00c:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc010:  44 5c 24 94   bl	_objc_msgSend$_registerForChatItemTraitCollectionChanges
+0x1d0bcc014:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0bcc018:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0bcc01c:  ff c3 00 91   add	sp, sp, #0x30
+0x1d0bcc020:  c0 03 5f d6   ret
+
+-[CKCoreChatController viewWillAppear:]
+0x1d0bcc024:  ff 03 01 d1   sub	sp, sp, #0x40
+0x1d0bcc028:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1d0bcc02c:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0bcc030:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0bcc034:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0bcc038:  f3 03 00 aa   mov	x19, x0
+0x1d0bcc03c:  c8 77 29 90   adrp	x8, 0x223ac4000
+0x1d0bcc040:  08 0d 47 f9   ldr	x8, [x8, #0xe18] ; _ptr.CKCoreChatController
+0x1d0bcc044:  e0 23 00 a9   stp	x0, x8, [sp]
+0x1d0bcc048:  68 a4 33 b0   adrp	x8, 0x238059000
+0x1d0bcc04c:  01 9d 2f 91   add	x1, x8, #0xbe7 ; viewWillAppear:
+0x1d0bcc050:  e0 03 00 91   mov	x0, sp
+0x1d0bcc054:  45 ff 26 94   bl	j__objc_msgSendSuper2
+0x1d0bcc058:  1e 89 f6 97   bl	_CKIsRunningInMacCatalyst
+0x1d0bcc05c:  80 02 00 34   cbz	w0, loc_1d0bcc0ac ; ⤵ 0x50
+0x1d0bcc060:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc064:  57 88 25 94   bl	_objc_msgSend$macToolbarController
+0x1d0bcc068:  13 ff 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc06c:  00 02 00 b4   cbz	x0, loc_1d0bcc0ac ; ⤵ 0x40
+0x1d0bcc070:  f4 03 00 aa   mov	x20, x0
+0x1d0bcc074:  a8 77 29 f0   adrp	x8, 0x223ac3000
+0x1d0bcc078:  02 c1 44 f9   ldr	x2, [x8, #0x980] ; __OBJC_PROTOCOL_REFERENCE_$_CKMacToolbarItemProvider
+0x1d0bcc07c:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc080:  f0 dd 24 94   bl	_objc_msgSend$conformsToProtocol:
+0x1d0bcc084:  f5 03 00 aa   mov	x21, x0
+0x1d0bcc088:  59 ff 26 94   bl	j__objc_release_x20
+0x1d0bcc08c:  15 01 00 34   cbz	w21, loc_1d0bcc0ac ; ⤵ 0x20
+0x1d0bcc090:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc094:  4b 88 25 94   bl	_objc_msgSend$macToolbarController
+0x1d0bcc098:  07 ff 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc09c:  f4 03 00 aa   mov	x20, x0
+0x1d0bcc0a0:  e2 03 13 aa   mov	x2, x19
+0x1d0bcc0a4:  df 55 26 94   bl	_objc_msgSend$setSecondaryItemProvider:
+0x1d0bcc0a8:  51 ff 26 94   bl	j__objc_release_x20
+0x1d0bcc0ac:  ; loc_1d0bcc0ac
+0x1d0bcc0ac:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc0b0:  5c 5c 24 94   bl	_objc_msgSend$_registerSendProgressDelegate
+0x1d0bcc0b4:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0bcc0b8:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0bcc0bc:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0x1d0bcc0c0:  ff 03 01 91   add	sp, sp, #0x40
+0x1d0bcc0c4:  c0 03 5f d6   ret
+
+-[CKCoreChatController viewDidAppear:]
+0x1d0bcc0c8:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1d0bcc0cc:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0bcc0d0:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0bcc0d4:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0bcc0d8:  f3 03 00 aa   mov	x19, x0
+0x1d0bcc0dc:  c8 77 29 90   adrp	x8, 0x223ac4000
+0x1d0bcc0e0:  08 0d 47 f9   ldr	x8, [x8, #0xe18] ; _ptr.CKCoreChatController
+0x1d0bcc0e4:  e0 23 00 a9   stp	x0, x8, [sp]
+0x1d0bcc0e8:  e8 b4 33 90   adrp	x8, 0x238268000
+0x1d0bcc0ec:  01 b1 0e 91   add	x1, x8, #0x3ac ; viewDidAppear:
+0x1d0bcc0f0:  e0 03 00 91   mov	x0, sp
+0x1d0bcc0f4:  1d ff 26 94   bl	j__objc_msgSendSuper2
+0x1d0bcc0f8:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc0fc:  22 00 80 52   mov	w2, #0x1
+0x1d0bcc100:  a0 71 26 94   bl	_objc_msgSend$setViewIsVisible:
+0x1d0bcc104:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0bcc108:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0bcc10c:  ff c3 00 91   add	sp, sp, #0x30
+0x1d0bcc110:  c0 03 5f d6   ret
+
+-[CKCoreChatController viewDidAppearDeferredSetup]
+0x1d0bcc114:  ff 03 01 d1   sub	sp, sp, #0x40
+0x1d0bcc118:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1d0bcc11c:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0bcc120:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0bcc124:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0bcc128:  f3 03 00 aa   mov	x19, x0
+0x1d0bcc12c:  c8 77 29 90   adrp	x8, 0x223ac4000
+0x1d0bcc130:  08 0d 47 f9   ldr	x8, [x8, #0xe18] ; _ptr.CKCoreChatController
+0x1d0bcc134:  e0 23 00 a9   stp	x0, x8, [sp]
+0x1d0bcc138:  c8 ce 33 f0   adrp	x8, 0x2385a7000
+0x1d0bcc13c:  01 d5 22 91   add	x1, x8, #0x8b5 ; viewDidAppearDeferredSetup
+0x1d0bcc140:  e0 03 00 91   mov	x0, sp
+0x1d0bcc144:  09 ff 26 94   bl	j__objc_msgSendSuper2
+0x1d0bcc148:  51 a0 f6 97   bl	_CKIsRunningInMessages
+0x1d0bcc14c:  40 00 00 34   cbz	w0, loc_1d0bcc154 ; ⤵ 0x8
+0x1d0bcc150:  47 bc 01 94   bl	_CKPrewarmPluginBalloonCacheIfNeeded
+0x1d0bcc154:  ; loc_1d0bcc154
+0x1d0bcc154:  f5 77 29 f0   adrp	x21, 0x223acb000
+0x1d0bcc158:  a0 9a 40 f9   ldr	x0, [x21, #0x130] ; _ptr.CKPreviewDispatchCache
+0x1d0bcc15c:  39 2a 25 94   bl	_objc_msgSend$genmojiPreviewCache
+0x1d0bcc160:  d5 fe 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc164:  f4 03 00 aa   mov	x20, x0
+0x1d0bcc168:  fe e6 25 94   bl	_objc_msgSend$resume
+0x1d0bcc16c:  20 ff 26 94   bl	j__objc_release_x20
+0x1d0bcc170:  a0 9a 40 f9   ldr	x0, [x21, #0x130]
+0x1d0bcc174:  5b b7 26 94   bl	_objc_msgSend$transcriptPreviewCache
+0x1d0bcc178:  cf fe 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc17c:  f4 03 00 aa   mov	x20, x0
+0x1d0bcc180:  f8 e6 25 94   bl	_objc_msgSend$resume
+0x1d0bcc184:  1a ff 26 94   bl	j__objc_release_x20
+0x1d0bcc188:  a0 9a 40 f9   ldr	x0, [x21, #0x130]
+0x1d0bcc18c:  5d 8b 26 94   bl	_objc_msgSend$snapshotCache
+0x1d0bcc190:  c9 fe 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc194:  f4 03 00 aa   mov	x20, x0
+0x1d0bcc198:  f2 e6 25 94   bl	_objc_msgSend$resume
+0x1d0bcc19c:  14 ff 26 94   bl	j__objc_release_x20
+0x1d0bcc1a0:  28 f6 2e b0   adrp	x8, 0x22ea91000
+0x1d0bcc1a4:  00 a1 23 91   add	x0, x8, #0x8e8 ; CKEmojiRecencyCache
+0x1d0bcc1a8:  5e 76 26 94   bl	_objc_msgSend$shared
+0x1d0bcc1ac:  c2 fe 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc1b0:  f4 03 00 aa   mov	x20, x0
+0x1d0bcc1b4:  e2 6d 29 d0   adrp	x2, 0x22398a000
+0x1d0bcc1b8:  42 60 12 91   add	x2, x2, #0x498 ; ___block_literal_global.524
+0x1d0bcc1bc:  f1 d5 25 94   bl	_objc_msgSend$refreshWithCompletionHandler:
+0x1d0bcc1c0:  0b ff 26 94   bl	j__objc_release_x20
+0x1d0bcc1c4:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc1c8:  b6 4e 24 94   bl	_objc_msgSend$_markAsReadIfNecessary
+0x1d0bcc1cc:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc1d0:  24 48 24 94   bl	_objc_msgSend$_inviteToViewStatusesIfNeeded
+0x1d0bcc1d4:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0bcc1d8:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0bcc1dc:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0x1d0bcc1e0:  ff 03 01 91   add	sp, sp, #0x40
+0x1d0bcc1e4:  c0 03 5f d6   ret
+
+___50-[CKCoreChatController viewDidAppearDeferredSetup]_block_invoke
+0x1d0bcc1e8:  c0 03 5f d6   ret
+
+-[CKCoreChatController viewWillDisappear:]
+0x1d0bcc1ec:  ff 43 01 d1   sub	sp, sp, #0x50
+0x1d0bcc1f0:  f8 5f 01 a9   stp	x24, x23, [sp, #0x10]
+0x1d0bcc1f4:  f6 57 02 a9   stp	x22, x21, [sp, #0x20]
+0x1d0bcc1f8:  f4 4f 03 a9   stp	x20, x19, [sp, #0x30]
+0x1d0bcc1fc:  fd 7b 04 a9   stp	fp, lr, [sp, #0x40]
+0x1d0bcc200:  fd 03 01 91   add	fp, sp, #0x40
+0x1d0bcc204:  f4 03 02 aa   mov	x20, x2
+0x1d0bcc208:  f3 03 00 aa   mov	x19, x0
+0x1d0bcc20c:  c8 77 29 90   adrp	x8, 0x223ac4000
+0x1d0bcc210:  08 0d 47 f9   ldr	x8, [x8, #0xe18] ; _ptr.CKCoreChatController
+0x1d0bcc214:  e0 23 00 a9   stp	x0, x8, [sp]
+0x1d0bcc218:  e8 b4 33 90   adrp	x8, 0x238268000
+0x1d0bcc21c:  01 6d 2e 91   add	x1, x8, #0xb9b ; viewWillDisappear:
+0x1d0bcc220:  e0 03 00 91   mov	x0, sp
+0x1d0bcc224:  d1 fe 26 94   bl	j__objc_msgSendSuper2
+0x1d0bcc228:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc22c:  02 00 80 d2   mov	x2, #0
+0x1d0bcc230:  f4 26 26 94   bl	_objc_msgSend$setHandleStatusAssertion:
+0x1d0bcc234:  e8 77 29 f0   adrp	x8, 0x223acb000
+0x1d0bcc238:  00 8d 43 f9   ldr	x0, [x8, #0x718] ; _ptr.CKUIBehavior
+0x1d0bcc23c:  61 76 26 94   bl	_objc_msgSend$sharedBehaviors
+0x1d0bcc240:  9d fe 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc244:  f5 03 00 aa   mov	x21, x0
+0x1d0bcc248:  06 cd 26 94   bl	_objc_msgSend$useMacToolbar
+0x1d0bcc24c:  80 02 00 34   cbz	w0, loc_1d0bcc29c ; ⤵ 0x50
+0x1d0bcc250:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc254:  db 87 25 94   bl	_objc_msgSend$macToolbarController
+0x1d0bcc258:  97 fe 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc25c:  00 02 00 b4   cbz	x0, loc_1d0bcc29c ; ⤵ 0x40
+0x1d0bcc260:  f6 03 00 aa   mov	x22, x0
+0x1d0bcc264:  a8 77 29 f0   adrp	x8, 0x223ac3000
+0x1d0bcc268:  02 c1 44 f9   ldr	x2, [x8, #0x980] ; __OBJC_PROTOCOL_REFERENCE_$_CKMacToolbarItemProvider
+0x1d0bcc26c:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc270:  74 dd 24 94   bl	_objc_msgSend$conformsToProtocol:
+0x1d0bcc274:  f7 03 00 aa   mov	x23, x0
+0x1d0bcc278:  e3 fe 26 94   bl	j__objc_release_x22
+0x1d0bcc27c:  df fe 26 94   bl	j__objc_release_x21
+0x1d0bcc280:  17 01 00 34   cbz	w23, loc_1d0bcc2a0 ; ⤵ 0x20
+0x1d0bcc284:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc288:  ce 87 25 94   bl	_objc_msgSend$macToolbarController
+0x1d0bcc28c:  8a fe 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc290:  f5 03 00 aa   mov	x21, x0
+0x1d0bcc294:  e2 03 13 aa   mov	x2, x19
+0x1d0bcc298:  f2 da 25 94   bl	_objc_msgSend$removeItemProvider:
+0x1d0bcc29c:  ; loc_1d0bcc29c
+0x1d0bcc29c:  d7 fe 26 94   bl	j__objc_release_x21
+0x1d0bcc2a0:  ; loc_1d0bcc2a0
+0x1d0bcc2a0:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc2a4:  af 39 24 94   bl	_objc_msgSend$_deregisterSendProgressDelegate
+0x1d0bcc2a8:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc2ac:  8d 25 25 94   bl	_objc_msgSend$fullScreenBalloonViewController
+0x1d0bcc2b0:  81 fe 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc2b4:  f5 03 00 aa   mov	x21, x0
+0x1d0bcc2b8:  d0 fe 26 94   bl	j__objc_release_x21
+0x1d0bcc2bc:  55 02 00 b4   cbz	x21, loc_1d0bcc304 ; ⤵ 0x48
+0x1d0bcc2c0:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc2c4:  87 25 25 94   bl	_objc_msgSend$fullScreenBalloonViewController
+0x1d0bcc2c8:  7b fe 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc2cc:  f5 03 00 aa   mov	x21, x0
+0x1d0bcc2d0:  2c 05 25 94   bl	_objc_msgSend$displayConfiguration
+0x1d0bcc2d4:  78 fe 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc2d8:  f6 03 00 aa   mov	x22, x0
+0x1d0bcc2dc:  c9 7f 26 94   bl	_objc_msgSend$shouldShowStickers
+0x1d0bcc2e0:  f7 03 00 aa   mov	x23, x0
+0x1d0bcc2e4:  c8 fe 26 94   bl	j__objc_release_x22
+0x1d0bcc2e8:  c4 fe 26 94   bl	j__objc_release_x21
+0x1d0bcc2ec:  d7 00 00 37   tbnz	w23, #0, loc_1d0bcc304 ; ⤵ 0x18
+0x1d0bcc2f0:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc2f4:  e2 03 14 aa   mov	x2, x20
+0x1d0bcc2f8:  03 00 80 52   mov	w3, #0
+0x1d0bcc2fc:  04 00 80 d2   mov	x4, #0
+0x1d0bcc300:  08 3b 24 94   bl	_objc_msgSend$_dismissFullScreenBubbleViewControllerAnimated:withSendAnimation:completion:
+0x1d0bcc304:  ; loc_1d0bcc304
+0x1d0bcc304:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc308:  02 00 80 52   mov	w2, #0
+0x1d0bcc30c:  1d 71 26 94   bl	_objc_msgSend$setViewIsVisible:
+0x1d0bcc310:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc314:  eb 2e 24 94   bl	_objc_msgSend$_cancelSatelliteFetch
+0x1d0bcc318:  fd 7b 44 a9   ldp	fp, lr, [sp, #0x40]
+0x1d0bcc31c:  f4 4f 43 a9   ldp	x20, x19, [sp, #0x30]
+0x1d0bcc320:  f6 57 42 a9   ldp	x22, x21, [sp, #0x20]
+0x1d0bcc324:  f8 5f 41 a9   ldp	x24, x23, [sp, #0x10]
+0x1d0bcc328:  ff 43 01 91   add	sp, sp, #0x50
+0x1d0bcc32c:  c0 03 5f d6   ret
+
+-[CKCoreChatController viewDidLayoutSubviews]
+0x1d0bcc330:  ff c3 01 d1   sub	sp, sp, #0x70
+0x1d0bcc334:  f6 57 04 a9   stp	x22, x21, [sp, #0x40]
+0x1d0bcc338:  f4 4f 05 a9   stp	x20, x19, [sp, #0x50]
+0x1d0bcc33c:  fd 7b 06 a9   stp	fp, lr, [sp, #0x60]
+0x1d0bcc340:  fd 83 01 91   add	fp, sp, #0x60
+0x1d0bcc344:  f3 03 00 aa   mov	x19, x0
+0x1d0bcc348:  c8 77 29 90   adrp	x8, 0x223ac4000
+0x1d0bcc34c:  08 0d 47 f9   ldr	x8, [x8, #0xe18] ; _ptr.CKCoreChatController
+0x1d0bcc350:  e0 23 03 a9   stp	x0, x8, [sp, #0x30]
+0x1d0bcc354:  e8 b4 33 90   adrp	x8, 0x238268000
+0x1d0bcc358:  01 cd 0f 91   add	x1, x8, #0x3f3 ; viewDidLayoutSubviews
+0x1d0bcc35c:  e0 c3 00 91   add	x0, sp, #0x30
+0x1d0bcc360:  82 fe 26 94   bl	j__objc_msgSendSuper2
+0x1d0bcc364:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc368:  a6 7b 24 94   bl	_objc_msgSend$_updateTranscriptDockingStateIfNeeded
+0x1d0bcc36c:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc370:  4c 55 25 94   bl	_objc_msgSend$initialLayoutComplete
+0x1d0bcc374:  e0 03 00 37   tbnz	w0, #0, loc_1d0bcc3f0 ; ⤵ 0x7c
+0x1d0bcc378:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc37c:  22 00 80 52   mov	w2, #0x1
+0x1d0bcc380:  70 2c 26 94   bl	_objc_msgSend$setInitialLayoutComplete:
+0x1d0bcc384:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc388:  2e 7d 24 94   bl	_objc_msgSend$_viewDidInitialLayoutSubviews
+0x1d0bcc38c:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc390:  44 d2 24 94   bl	_objc_msgSend$collectionView
+0x1d0bcc394:  48 fe 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc398:  68 76 28 b0   adrp	x8, 0x221a99000
+0x1d0bcc39c:  14 d9 43 f9   ldr	x20, [x8, #0x7b0] ; _ptr.UIView
+0x1d0bcc3a0:  e8 77 28 d0   adrp	x8, 0x221aca000
+0x1d0bcc3a4:  08 09 46 f9   ldr	x8, [x8, #0xc10] ; _ptr.__NSStackBlock__
+0x1d0bcc3a8:  e8 07 00 f9   str	x8, [sp, #0x8]
+0x1d0bcc3ac:  28 3a 00 b0   adrp	x8, 0x1d1311000
+0x1d0bcc3b0:  00 f5 44 fd   ldr	d0, [x8, #0x9e8]
+0x1d0bcc3b4:  e0 0b 00 fd   str	d0, [sp, #0x10]
+0x1d0bcc3b8:  08 00 00 90   adrp	x8, 0x1d0bcc000
+0x1d0bcc3bc:  08 d1 10 91   add	x8, x8, #0x434 ; ___45-[CKCoreChatController viewDidLayoutSubviews]_block_invoke
+0x1d0bcc3c0:  29 6d 29 b0   adrp	x9, 0x223971000
+0x1d0bcc3c4:  29 81 0f 91   add	x9, x9, #0x3e0 ; data_2239713e0 (ChatKit/__DATA_CONST.__const)
+0x1d0bcc3c8:  e8 a7 01 a9   stp	x8, x9, [sp, #0x18]
+0x1d0bcc3cc:  e0 17 00 f9   str	x0, [sp, #0x28]
+0x1d0bcc3d0:  ab fe 26 94   bl	j__objc_retain
+0x1d0bcc3d4:  f5 03 00 aa   mov	x21, x0
+0x1d0bcc3d8:  e2 23 00 91   add	x2, sp, #0x8
+0x1d0bcc3dc:  e0 03 14 aa   mov	x0, x20
+0x1d0bcc3e0:  40 b3 25 94   bl	_objc_msgSend$performWithoutAnimation:
+0x1d0bcc3e4:  e8 17 40 f9   ldr	x8, [sp, #0x28]
+0x1d0bcc3e8:  9f fe 26 94   bl	j__objc_release_x8
+0x1d0bcc3ec:  83 fe 26 94   bl	j__objc_release_x21
+0x1d0bcc3f0:  ; loc_1d0bcc3f0
+0x1d0bcc3f0:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc3f4:  eb af 26 94   bl	_objc_msgSend$transcriptBackground
+0x1d0bcc3f8:  2f fe 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc3fc:  f4 03 00 aa   mov	x20, x0
+0x1d0bcc400:  58 e8 25 94   bl	_objc_msgSend$rootViewController
+0x1d0bcc404:  2c fe 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc408:  f5 03 00 aa   mov	x21, x0
+0x1d0bcc40c:  7b fe 26 94   bl	j__objc_release_x21
+0x1d0bcc410:  77 fe 26 94   bl	j__objc_release_x20
+0x1d0bcc414:  75 00 00 b4   cbz	x21, loc_1d0bcc420 ; ⤵ 0xc
+0x1d0bcc418:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc41c:  59 7b 24 94   bl	_objc_msgSend$_updateTranscriptBackgroundFrame
+0x1d0bcc420:  ; loc_1d0bcc420
+0x1d0bcc420:  fd 7b 46 a9   ldp	fp, lr, [sp, #0x60]
+0x1d0bcc424:  f4 4f 45 a9   ldp	x20, x19, [sp, #0x50]
+0x1d0bcc428:  f6 57 44 a9   ldp	x22, x21, [sp, #0x40]
+0x1d0bcc42c:  ff c3 01 91   add	sp, sp, #0x70
+0x1d0bcc430:  c0 03 5f d6   ret
+
+___45-[CKCoreChatController viewDidLayoutSubviews]_block_invoke
+0x1d0bcc434:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1d0bcc438:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0bcc43c:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0bcc440:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0bcc444:  f3 03 00 aa   mov	x19, x0
+0x1d0bcc448:  e8 77 29 f0   adrp	x8, 0x223acb000
+0x1d0bcc44c:  00 4d 41 f9   ldr	x0, [x8, #0x298] ; _ptr.CKScrollViewAnimationProperties
+0x1d0bcc450:  bc bd 26 94   bl	_objc_msgSend$unanimated
+0x1d0bcc454:  18 fe 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc458:  e2 03 00 aa   mov	x2, x0
+0x1d0bcc45c:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d0bcc460:  60 12 40 f9   ldr	x0, [x19, #0x20]
+0x1d0bcc464:  87 11 25 94   bl	_objc_msgSend$enforceTranscriptScrollIntentWithAnimationProperties:
+0x1d0bcc468:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d0bcc46c:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0bcc470:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0bcc474:  ff c3 00 91   add	sp, sp, #0x30
+0x1d0bcc478:  4e fe 26 14   b	j__objc_release
+
+-[CKCoreChatController _viewDidInitialLayoutSubviews]
+0x1d0bcc47c:  c0 03 5f d6   ret
+
+-[CKCoreChatController parentControllerDidBecomeActive]
+0x1d0bcc480:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1d0bcc484:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0bcc488:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0bcc48c:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0bcc490:  f3 03 00 aa   mov	x19, x0
+0x1d0bcc494:  e8 f9 26 94   bl	j__IMOSLoggingEnabled
+0x1d0bcc498:  80 02 00 34   cbz	w0, loc_1d0bcc4e8 ; ⤵ 0x50
+0x1d0bcc49c:  00 3d 00 f0   adrp	x0, 0x1d136f000
+0x1d0bcc4a0:  00 64 2f 91   add	x0, x0, #0xbd9 ; "CKCoreChatController"
+0x1d0bcc4a4:  6d fb 26 94   bl	j__OSLogHandleForIMFoundationCategory
+0x1d0bcc4a8:  03 fe 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc4ac:  f4 03 00 aa   mov	x20, x0
+0x1d0bcc4b0:  21 00 80 52   mov	w1, #0x1
+0x1d0bcc4b4:  ed fe 26 94   bl	j__os_log_type_enabled
+0x1d0bcc4b8:  60 01 00 34   cbz	w0, loc_1d0bcc4e4 ; ⤵ 0x2c
+0x1d0bcc4bc:  ff 03 00 79   strh	wzr, [sp]
+0x1d0bcc4c0:  20 e4 ff f0   adrp	x0, 0x1d0853000
+0x1d0bcc4c4:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d0bcc4c8:  43 40 00 b0   adrp	x3, 0x1d13d5000
+0x1d0bcc4cc:  63 cc 0d 91   add	x3, x3, #0x373 ; "MarkAsRead - parentControllerDidBecomeActive"
+0x1d0bcc4d0:  e4 03 00 91   mov	x4, sp
+0x1d0bcc4d4:  e1 03 14 aa   mov	x1, x20
+0x1d0bcc4d8:  22 00 80 52   mov	w2, #0x1
+0x1d0bcc4dc:  45 00 80 52   mov	w5, #0x2
+0x1d0bcc4e0:  cc fc 26 94   bl	j___os_log_impl
+0x1d0bcc4e4:  ; loc_1d0bcc4e4
+0x1d0bcc4e4:  42 fe 26 94   bl	j__objc_release_x20
+0x1d0bcc4e8:  ; loc_1d0bcc4e8
+0x1d0bcc4e8:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc4ec:  ed 4d 24 94   bl	_objc_msgSend$_markAsReadIfNecessary
+0x1d0bcc4f0:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0bcc4f4:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0bcc4f8:  ff c3 00 91   add	sp, sp, #0x30
+0x1d0bcc4fc:  c0 03 5f d6   ret
+0x1d0bcc500:  3f 04 00 71   cmp	w1, #0x1
+0x1d0bcc504:  81 00 00 54   b.ne	loc_1d0bcc514 ; ⤵ 0x10
+0x1d0bcc508:  e8 fd 26 94   bl	j__objc_begin_catch
+0x1d0bcc50c:  f6 fd 26 94   bl	j__objc_end_catch
+0x1d0bcc510:  f6 ff ff 17   b	loc_1d0bcc4e8 ; ⤴ -0x28
+0x1d0bcc514:  ; loc_1d0bcc514
+0x1d0bcc514:  8c fc 26 94   bl	j___Unwind_Resume
+
+-[CKCoreChatController _activeAppearanceTraitDidChange]
+0x1d0bcc518:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1d0bcc51c:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0bcc520:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0bcc524:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0bcc528:  f3 03 00 aa   mov	x19, x0
+0x1d0bcc52c:  c2 f9 26 94   bl	j__IMOSLoggingEnabled
+0x1d0bcc530:  80 02 00 34   cbz	w0, loc_1d0bcc580 ; ⤵ 0x50
+0x1d0bcc534:  00 3d 00 f0   adrp	x0, 0x1d136f000
+0x1d0bcc538:  00 64 2f 91   add	x0, x0, #0xbd9 ; "CKCoreChatController"
+0x1d0bcc53c:  47 fb 26 94   bl	j__OSLogHandleForIMFoundationCategory
+0x1d0bcc540:  dd fd 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc544:  f4 03 00 aa   mov	x20, x0
+0x1d0bcc548:  21 00 80 52   mov	w1, #0x1
+0x1d0bcc54c:  c7 fe 26 94   bl	j__os_log_type_enabled
+0x1d0bcc550:  60 01 00 34   cbz	w0, loc_1d0bcc57c ; ⤵ 0x2c
+0x1d0bcc554:  ff 03 00 79   strh	wzr, [sp]
+0x1d0bcc558:  20 e4 ff f0   adrp	x0, 0x1d0853000
+0x1d0bcc55c:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d0bcc560:  43 40 00 b0   adrp	x3, 0x1d13d5000
+0x1d0bcc564:  63 80 0e 91   add	x3, x3, #0x3a0 ; "MarkAsRead - activeAppearanceTraitDidChange"
+0x1d0bcc568:  e4 03 00 91   mov	x4, sp
+0x1d0bcc56c:  e1 03 14 aa   mov	x1, x20
+0x1d0bcc570:  22 00 80 52   mov	w2, #0x1
+0x1d0bcc574:  45 00 80 52   mov	w5, #0x2
+0x1d0bcc578:  a6 fc 26 94   bl	j___os_log_impl
+0x1d0bcc57c:  ; loc_1d0bcc57c
+0x1d0bcc57c:  1c fe 26 94   bl	j__objc_release_x20
+0x1d0bcc580:  ; loc_1d0bcc580
+0x1d0bcc580:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc584:  c7 4d 24 94   bl	_objc_msgSend$_markAsReadIfNecessary
+0x1d0bcc588:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0bcc58c:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0bcc590:  ff c3 00 91   add	sp, sp, #0x30
+0x1d0bcc594:  c0 03 5f d6   ret
+0x1d0bcc598:  3f 04 00 71   cmp	w1, #0x1
+0x1d0bcc59c:  81 00 00 54   b.ne	loc_1d0bcc5ac ; ⤵ 0x10
+0x1d0bcc5a0:  c2 fd 26 94   bl	j__objc_begin_catch
+0x1d0bcc5a4:  d0 fd 26 94   bl	j__objc_end_catch
+0x1d0bcc5a8:  f6 ff ff 17   b	loc_1d0bcc580 ; ⤴ -0x28
+0x1d0bcc5ac:  ; loc_1d0bcc5ac
+0x1d0bcc5ac:  66 fc 26 94   bl	j___Unwind_Resume
+
+-[CKCoreChatController systemApplicationWillEnterForeground]
+0x1d0bcc5b0:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1d0bcc5b4:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0bcc5b8:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0bcc5bc:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0bcc5c0:  f3 03 00 aa   mov	x19, x0
+0x1d0bcc5c4:  c8 77 29 90   adrp	x8, 0x223ac4000
+0x1d0bcc5c8:  08 0d 47 f9   ldr	x8, [x8, #0xe18] ; _ptr.CKCoreChatController
+0x1d0bcc5cc:  e0 23 00 a9   stp	x0, x8, [sp]
+0x1d0bcc5d0:  68 ce 33 b0   adrp	x8, 0x238599000
+0x1d0bcc5d4:  01 a1 1b 91   add	x1, x8, #0x6e8 ; systemApplicationWillEnterForeground
+0x1d0bcc5d8:  e0 03 00 91   mov	x0, sp
+0x1d0bcc5dc:  e3 fd 26 94   bl	j__objc_msgSendSuper2
+0x1d0bcc5e0:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc5e4:  07 d2 24 94   bl	_objc_msgSend$collectionViewController
+0x1d0bcc5e8:  b3 fd 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc5ec:  f3 03 00 aa   mov	x19, x0
+0x1d0bcc5f0:  4c 9e 26 94   bl	_objc_msgSend$systemApplicationWillEnterForeground
+0x1d0bcc5f4:  f8 fd 26 94   bl	j__objc_release_x19
+0x1d0bcc5f8:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0bcc5fc:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0bcc600:  ff c3 00 91   add	sp, sp, #0x30
+0x1d0bcc604:  c0 03 5f d6   ret
+
+-[CKCoreChatController parentControllerDidResume:animating:]
+0x1d0bcc608:  ff 03 01 d1   sub	sp, sp, #0x40
+0x1d0bcc60c:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1d0bcc610:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0bcc614:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0bcc618:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0bcc61c:  f3 03 03 aa   mov	x19, x3
+0x1d0bcc620:  f4 03 02 aa   mov	x20, x2
+0x1d0bcc624:  f5 03 00 aa   mov	x21, x0
+0x1d0bcc628:  c8 77 29 90   adrp	x8, 0x223ac4000
+0x1d0bcc62c:  08 0d 47 f9   ldr	x8, [x8, #0xe18] ; _ptr.CKCoreChatController
+0x1d0bcc630:  e0 23 00 a9   stp	x0, x8, [sp]
+0x1d0bcc634:  c8 cc 33 b0   adrp	x8, 0x238565000
+0x1d0bcc638:  01 6d 13 91   add	x1, x8, #0x4db ; parentControllerDidResume:animating:
+0x1d0bcc63c:  e0 03 00 91   mov	x0, sp
+0x1d0bcc640:  ca fd 26 94   bl	j__objc_msgSendSuper2
+0x1d0bcc644:  e0 03 15 aa   mov	x0, x21
+0x1d0bcc648:  ee d1 24 94   bl	_objc_msgSend$collectionViewController
+0x1d0bcc64c:  9a fd 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc650:  f6 03 00 aa   mov	x22, x0
+0x1d0bcc654:  e2 03 14 aa   mov	x2, x20
+0x1d0bcc658:  e3 03 13 aa   mov	x3, x19
+0x1d0bcc65c:  c1 ac 25 94   bl	_objc_msgSend$parentControllerDidResume:animating:
+0x1d0bcc660:  e9 fd 26 94   bl	j__objc_release_x22
+0x1d0bcc664:  e0 03 15 aa   mov	x0, x21
+0x1d0bcc668:  de 52 24 94   bl	_objc_msgSend$_performResume
+0x1d0bcc66c:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0bcc670:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0bcc674:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0x1d0bcc678:  ff 03 01 91   add	sp, sp, #0x40
+0x1d0bcc67c:  c0 03 5f d6   ret
+
+-[CKCoreChatController _performResume]
+0x1d0bcc680:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1d0bcc684:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d0bcc688:  fd 43 00 91   add	fp, sp, #0x10
+0x1d0bcc68c:  f3 03 00 aa   mov	x19, x0
+0x1d0bcc690:  e4 5a 24 94   bl	_objc_msgSend$_registerSendProgressDelegate
+0x1d0bcc694:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc698:  82 4d 24 94   bl	_objc_msgSend$_markAsReadIfNecessary
+0x1d0bcc69c:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc6a0:  d8 d1 24 94   bl	_objc_msgSend$collectionViewController
+0x1d0bcc6a4:  84 fd 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc6a8:  f4 03 00 aa   mov	x20, x0
+0x1d0bcc6ac:  1d c1 25 94   bl	_objc_msgSend$prepareForResume
+0x1d0bcc6b0:  cf fd 26 94   bl	j__objc_release_x20
+0x1d0bcc6b4:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc6b8:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d0bcc6bc:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d0bcc6c0:  78 d4 25 14   b	_objc_msgSend$refreshServiceForSending
+
+-[CKCoreChatController prepareForSuspend]
+0x1d0bcc6c4:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1d0bcc6c8:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0bcc6cc:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0bcc6d0:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0bcc6d4:  f3 03 00 aa   mov	x19, x0
+0x1d0bcc6d8:  c8 77 29 90   adrp	x8, 0x223ac4000
+0x1d0bcc6dc:  08 0d 47 f9   ldr	x8, [x8, #0xe18] ; _ptr.CKCoreChatController
+0x1d0bcc6e0:  e0 23 00 a9   stp	x0, x8, [sp]
+0x1d0bcc6e4:  e8 cc 33 d0   adrp	x8, 0x23856a000
+0x1d0bcc6e8:  01 c5 27 91   add	x1, x8, #0x9f1 ; prepareForSuspend
+0x1d0bcc6ec:  e0 03 00 91   mov	x0, sp
+0x1d0bcc6f0:  9e fd 26 94   bl	j__objc_msgSendSuper2
+0x1d0bcc6f4:  e0 03 13 aa   mov	x0, x19
+0x1d0bcc6f8:  9a 38 24 94   bl	_objc_msgSend$_deregisterSendProgressDelegate
+0x1d0bcc6fc:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0bcc700:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0bcc704:  ff c3 00 91   add	sp, sp, #0x30
+0x1d0bcc708:  c0 03 5f d6   ret
+
++[CKCoreChatController transcriptControllerClass]
+0x1d0bcc70c:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1d0bcc710:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d0bcc714:  fd 43 00 91   add	fp, sp, #0x10
+0x1d0bcc718:  e8 77 29 f0   adrp	x8, 0x223acb000
+0x1d0bcc71c:  00 8d 43 f9   ldr	x0, [x8, #0x718] ; _ptr.CKUIBehavior
+0x1d0bcc720:  28 75 26 94   bl	_objc_msgSend$sharedBehaviors
+0x1d0bcc724:  64 fd 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc728:  f3 03 00 aa   mov	x19, x0
+0x1d0bcc72c:  9d b2 26 94   bl	_objc_msgSend$transcriptCollectionViewControllerClass
+0x1d0bcc730:  61 fd 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc734:  f4 03 00 aa   mov	x20, x0
+0x1d0bcc738:  a7 fd 26 94   bl	j__objc_release_x19
+0x1d0bcc73c:  e0 03 14 aa   mov	x0, x20
+0x1d0bcc740:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d0bcc744:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d0bcc748:  55 fd 26 14   b	j__objc_autoreleaseReturnValue
+
+-[CKCoreChatController sendComposition:]
+0x1d0bcc74c:  c0 03 5f d6   ret
+
+-[CKCoreChatController setupStateForLaunchURL:]
+0x1d0bcc750:  c0 03 5f d6   ret
+
+-[CKCoreChatController collectionView]
+0x1d0bcc754:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1d0bcc758:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d0bcc75c:  fd 43 00 91   add	fp, sp, #0x10
+0x1d0bcc760:  a8 d1 24 94   bl	_objc_msgSend$collectionViewController
+0x1d0bcc764:  54 fd 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc768:  f3 03 00 aa   mov	x19, x0
+0x1d0bcc76c:  4d d1 24 94   bl	_objc_msgSend$collectionView
+0x1d0bcc770:  51 fd 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bcc774:  f4 03 00 aa   mov	x20, x0
+0x1d0bcc778:  97 fd 26 94   bl	j__objc_release_x19
+0x1d0bcc77c:  e0 03 14 aa   mov	x0, x20
+0x1d0bcc780:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d0bcc784:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d0bcc788:  45 fd 26 14   b	j__objc_autoreleaseReturnValue
+

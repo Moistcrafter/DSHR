@@ -1,0 +1,78 @@
+
+-[CKAttachmentMessagePartChatItem balloonViewClass]:
+0x1d0bf9b1c:  e9 23 bc 6d   stp	d9, d8, [sp, #-0x40]!
+0x1d0bf9b20:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1d0bf9b24:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0bf9b28:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0bf9b2c:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0bf9b30:  f4 03 00 aa   mov	x20, x0
+0x1d0bf9b34:  5b 65 23 94   bl	_objc_msgSend$IMChatItem
+0x1d0bf9b38:  5f 48 26 94   bl	0x1d158bcb4
+0x1d0bf9b3c:  f3 03 00 aa   mov	x19, x0
+0x1d0bf9b40:  a8 70 28 b0   adrp	x8, 0x221a0e000
+0x1d0bf9b44:  00 39 40 f9   ldr	x0, [x8, #0x70]
+0x1d0bf9b48:  8b 48 26 94   bl	0x1d158bd74
+0x1d0bf9b4c:  e1 03 00 aa   mov	x1, x0
+0x1d0bf9b50:  e0 03 13 aa   mov	x0, x19
+0x1d0bf9b54:  8b 48 26 94   bl	0x1d158bd80
+0x1d0bf9b58:  80 00 00 36   tbz	w0, #0, loc_1d0bf9b68 ; ⤵ 0x10
+0x1d0bf9b5c:  88 76 29 b0   adrp	x8, 0x223aca000
+0x1d0bf9b60:  00 d1 47 f9   ldr	x0, [x8, #0xfa0] ; __got._OBJC_CLASS_$_CKPendingMomentSharePhotoStackBalloonView
+0x1d0bf9b64:  14 00 00 14   b	loc_1d0bf9bb4 ; ⤵ 0x50
+0x1d0bf9b68:  ; loc_1d0bf9b68
+0x1d0bf9b68:  a8 70 28 90   adrp	x8, 0x221a0d000
+0x1d0bf9b6c:  00 bd 47 f9   ldr	x0, [x8, #0xf78]
+0x1d0bf9b70:  81 48 26 94   bl	0x1d158bd74
+0x1d0bf9b74:  e1 03 00 aa   mov	x1, x0
+0x1d0bf9b78:  e0 03 13 aa   mov	x0, x19
+0x1d0bf9b7c:  81 48 26 94   bl	0x1d158bd80
+0x1d0bf9b80:  80 00 00 36   tbz	w0, #0, loc_1d0bf9b90 ; ⤵ 0x10
+0x1d0bf9b84:  28 f4 2e f0   adrp	x8, 0x22ea80000
+0x1d0bf9b88:  00 81 0a 91   add	x0, x8, #0x2a0 ; _OBJC_CLASS_$_CKDeletedMomentShareBalloonView
+0x1d0bf9b8c:  0a 00 00 14   b	loc_1d0bf9bb4 ; ⤵ 0x28
+0x1d0bf9b90:  ; loc_1d0bf9b90
+0x1d0bf9b90:  a8 70 28 b0   adrp	x8, 0x221a0e000
+0x1d0bf9b94:  00 bd 40 f9   ldr	x0, [x8, #0x178]
+0x1d0bf9b98:  77 48 26 94   bl	0x1d158bd74
+0x1d0bf9b9c:  e1 03 00 aa   mov	x1, x0
+0x1d0bf9ba0:  e0 03 13 aa   mov	x0, x19
+0x1d0bf9ba4:  77 48 26 94   bl	0x1d158bd80
+0x1d0bf9ba8:  a0 01 00 36   tbz	w0, #0, loc_1d0bf9bdc ; ⤵ 0x34
+0x1d0bf9bac:  28 f4 2e f0   adrp	x8, 0x22ea80000
+0x1d0bf9bb0:  00 21 0b 91   add	x0, x8, #0x2c8 ; _OBJC_CLASS_$_CKUnavailableMomentShareBalloonView
+0x1d0bf9bb4:  ; loc_1d0bf9bb4
+0x1d0bf9bb4:  70 48 26 94   bl	0x1d158bd74
+0x1d0bf9bb8:  3f 48 26 94   bl	0x1d158bcb4
+0x1d0bf9bbc:  f4 03 00 aa   mov	x20, x0
+0x1d0bf9bc0:  ; loc_1d0bf9bc0
+0x1d0bf9bc0:  85 48 26 94   bl	0x1d158bdd4
+0x1d0bf9bc4:  e0 03 14 aa   mov	x0, x20
+0x1d0bf9bc8:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0bf9bcc:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0bf9bd0:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0x1d0bf9bd4:  e9 23 c4 6c   ldp	d9, d8, [sp], #0x40
+0x1d0bf9bd8:  31 48 26 14   b	0x1d158bc9c
+0x1d0bf9bdc:  ; loc_1d0bf9bdc
+0x1d0bf9bdc:  e0 03 14 aa   mov	x0, x20
+0x1d0bf9be0:  f0 d6 24 94   bl	_objc_msgSend$mediaObject
+0x1d0bf9be4:  34 48 26 94   bl	0x1d158bcb4
+0x1d0bf9be8:  f5 03 00 aa   mov	x21, x0
+0x1d0bf9bec:  88 76 29 d0   adrp	x8, 0x223acb000
+0x1d0bf9bf0:  00 8d 43 f9   ldr	x0, [x8, #0x718] ; __got._OBJC_CLASS_$_CKUIBehavior
+0x1d0bf9bf4:  f3 bf 25 94   bl	_objc_msgSend$sharedBehaviors
+0x1d0bf9bf8:  2f 48 26 94   bl	0x1d158bcb4
+0x1d0bf9bfc:  f6 03 00 aa   mov	x22, x0
+0x1d0bf9c00:  08 12 25 94   bl	_objc_msgSend$previewMaxWidth
+0x1d0bf9c04:  08 1c a0 4e   mov	v8.16b, v0.16b
+0x1d0bf9c08:  e0 03 14 aa   mov	x0, x20
+0x1d0bf9c0c:  dd eb 23 94   bl	_objc_msgSend$balloonOrientation
+0x1d0bf9c10:  e2 03 00 aa   mov	x2, x0
+0x1d0bf9c14:  e0 03 15 aa   mov	x0, x21
+0x1d0bf9c18:  00 1d a8 4e   mov	v0.16b, v8.16b
+0x1d0bf9c1c:  99 ed 23 94   bl	_objc_msgSend$balloonViewClassForWidth:orientation:
+0x1d0bf9c20:  25 48 26 94   bl	0x1d158bcb4
+0x1d0bf9c24:  f4 03 00 aa   mov	x20, x0
+0x1d0bf9c28:  77 48 26 94   bl	0x1d158be04
+0x1d0bf9c2c:  73 48 26 94   bl	0x1d158bdf8
+0x1d0bf9c30:  e4 ff ff 17   b	loc_1d0bf9bc0 ; ⤴ -0x70
+

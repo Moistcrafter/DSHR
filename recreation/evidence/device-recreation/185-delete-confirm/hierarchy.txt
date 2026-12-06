@@ -1,0 +1,48 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: local.sloplang.MessagesRecreation
+Application UI orientation: Portrait
+Application, pid: 95553, label: 'Messages Recreation'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Alert, {{41.0, 324.0}, {320.0, 254.0}}, label: 'Deleted messages are moved to Recently Deleted.', hitPoint: {201.0, 451.0}
+    Other, {{41.0, 324.0}, {320.0, 254.0}}, hitPoint: {201.0, 451.0}
+     Other, {{41.0, 324.0}, {320.0, 254.0}}, hitPoint: {201.0, 451.0}
+      Other, {{41.0, 324.0}, {320.0, 254.0}}, hitPoint: {201.0, 451.0}
+      Other, {{41.0, 324.0}, {320.0, 254.0}}, hitPoint: {201.0, 451.0}
+       ScrollView, {{41.0, 324.0}, {320.0, 174.0}}, hitPoint: {201.0, 411.0}
+        Other, {{41.0, 324.0}, {320.0, 174.0}}, hitPoint: {201.0, 411.0}
+         StaticText, {{71.0, 346.0}, {260.0, 42.3}}, label: 'Deleted messages are moved to Recently Deleted.', hitPoint: {201.0, 367.2}
+         StaticText, {{71.0, 395.7}, {260.0, 98.0}}, label: 'Recently deleted messages will automatically be deleted after 30 days. You can find these conversations by filtering to Recently Deleted.', hitPoint: {201.0, 444.7}
+        Other, {{41.0, 496.0}, {320.0, 2.0}}, hitPoint: {201.0, 497.0}
+        Other, {{328.0, 324.0}, {30.0, 174.0}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {343.0, 411.0}
+         Other, {{355.0, 285.0}, {3.0, 36.0}}, hitPoint: {356.5, 303.0}
+        Other, {{41.0, 465.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {201.0, 480.0}
+         Other, {{2.0, 492.0}, {36.0, 3.0}}, hitPoint: {20.0, 493.5}
+        Other, {{328.0, 324.0}, {30.0, 174.0}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {343.0, 411.0}
+         Other, {{355.0, 285.0}, {3.0, 36.0}}, hitPoint: {356.5, 303.0}
+        Other, {{41.0, 465.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {201.0, 480.0}
+         Other, {{2.0, 492.0}, {36.0, 3.0}}, hitPoint: {20.0, 493.5}
+       ScrollView, {{41.0, 498.0}, {320.0, 80.0}}, hitPoint: {201.0, 538.0}
+        Other, {{41.0, 498.0}, {320.0, 80.0}}, hitPoint: {201.0, 538.0}
+         Other, {{57.0, 514.0}, {288.0, 48.0}}, hitPoint: {201.0, 538.0}
+          Button, {{57.0, 514.0}, {288.0, 48.0}}, label: 'OK', hitPoint: {201.0, 538.0}
+        Other, {{328.0, 498.0}, {30.0, 80.0}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {343.0, 538.0}
+         Other, {{355.0, 588.0}, {3.0, 7.0}}, hitPoint: {356.5, 591.5}
+        Other, {{41.0, 545.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {201.0, 560.0}
+         Other, {{131.0, 572.0}, {7.0, 3.0}}, hitPoint: {134.5, 573.5}
+        Other, {{328.0, 498.0}, {30.0, 80.0}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {343.0, 538.0}
+         Other, {{355.0, 588.0}, {3.0, 7.0}}, hitPoint: {356.5, 591.5}
+        Other, {{41.0, 545.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {201.0, 560.0}
+         Other, {{131.0, 572.0}, {7.0, 3.0}}, hitPoint: {134.5, 573.5}
+    Other, {{41.0, 324.0}, {320.0, 254.0}}, hitPoint: {201.0, 451.0}
+     Other, {{41.0, 324.0}, {320.0, 254.0}}, hitPoint: {201.0, 451.0}
+      Other, {{41.0, 324.0}, {320.0, 254.0}}, hitPoint: {201.0, 451.0}
+       Other, {{41.0, 324.0}, {320.0, 254.0}}, hitPoint: {201.0, 451.0}
+        Other, {{41.0, 324.0}, {320.0, 254.0}}, hitPoint: {201.0, 451.0}
+         Other, {{41.0, 324.0}, {402.0, 874.0}}, hitPoint: {221.5, 599.0}
+       Other, {{41.0, 324.0}, {320.0, 254.0}}, hitPoint: {201.0, 451.0}
+        Other, {{41.0, 324.0}, {402.0, 874.0}}, hitPoint: {221.5, 599.0}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}

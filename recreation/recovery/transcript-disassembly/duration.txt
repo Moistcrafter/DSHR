@@ -1,0 +1,48 @@
+
+-[CKTranscriptBalloonCell insertionDurationForInsertionType:]:
+0x1d08e1248:  f6 57 bd a9   stp	x22, x21, [sp, #-0x30]!
+0x1d08e124c:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d08e1250:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d08e1254:  fd 83 00 91   add	fp, sp, #0x20
+0x1d08e1258:  f4 03 02 aa   mov	x20, x2
+0x1d08e125c:  f3 03 00 aa   mov	x19, x0
+0x1d08e1260:  c0 19 31 94   bl	_objc_msgSend$isReplyContextPreview
+0x1d08e1264:  95 51 00 90   adrp	x21, 0x1d1311000
+0x1d08e1268:  a0 da 45 fd   ldr	d0, [x21, #0xbb0]
+0x1d08e126c:  a0 00 00 36   tbz	w0, #0, loc_1d08e1280 ; ⤵ 0x14
+0x1d08e1270:  ; loc_1d08e1270
+0x1d08e1270:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d08e1274:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d08e1278:  f6 57 c3 a8   ldp	x22, x21, [sp], #0x30
+0x1d08e127c:  c0 03 5f d6   ret
+0x1d08e1280:  ; loc_1d08e1280
+0x1d08e1280:  9f 06 00 f1   cmp	x20, #0x1
+0x1d08e1284:  60 ff ff 54   b.eq	loc_1d08e1270 ; ⤴ -0x14
+0x1d08e1288:  9f 0e 00 f1   cmp	x20, #0x3
+0x1d08e128c:  60 02 00 54   b.eq	loc_1d08e12d8 ; ⤵ 0x4c
+0x1d08e1290:  9f 0a 00 f1   cmp	x20, #0x2
+0x1d08e1294:  81 02 00 54   b.ne	loc_1d08e12e4 ; ⤵ 0x50
+0x1d08e1298:  88 0c 2f b0   adrp	x8, 0x22ea72000
+0x1d08e129c:  08 b1 85 b9   ldrsw	x8, [x8, #0x5b0] ; _OBJC_IVAR_$_CKTranscriptBalloonCell._threadGroupLayoutAttributes
+0x1d08e12a0:  62 6a 68 f8   ldr	x2, [x19, x8]
+0x1d08e12a4:  e0 03 13 aa   mov	x0, x19
+0x1d08e12a8:  56 e3 2f 94   bl	_objc_msgSend$_createLineViewFrameForThreadGroupLayoutAttributes:
+0x1d08e12ac:  88 51 00 b0   adrp	x8, 0x1d1312000
+0x1d08e12b0:  00 85 40 fd   ldr	d0, [x8, #0x108]
+0x1d08e12b4:  88 51 00 b0   adrp	x8, 0x1d1312000
+0x1d08e12b8:  01 89 40 fd   ldr	d1, [x8, #0x110]
+0x1d08e12bc:  60 00 41 1f   fmadd	d0, d3, d1, d0
+0x1d08e12c0:  a1 da 45 fd   ldr	d1, [x21, #0xbb0]
+0x1d08e12c4:  00 78 61 1e   fminnm	d0, d0, d1
+0x1d08e12c8:  88 51 00 b0   adrp	x8, 0x1d1312000
+0x1d08e12cc:  01 8d 40 fd   ldr	d1, [x8, #0x118] ; "\x9a\x99\x99\x99\x99\x99\xb9?"
+0x1d08e12d0:  00 68 61 1e   fmaxnm	d0, d0, d1
+0x1d08e12d4:  e7 ff ff 17   b	loc_1d08e1270 ; ⤴ -0x64
+0x1d08e12d8:  ; loc_1d08e12d8
+0x1d08e12d8:  88 51 00 b0   adrp	x8, 0x1d1312000
+0x1d08e12dc:  00 81 40 fd   ldr	d0, [x8, #0x100]
+0x1d08e12e0:  e4 ff ff 17   b	loc_1d08e1270 ; ⤴ -0x70
+0x1d08e12e4:  ; loc_1d08e12e4
+0x1d08e12e4:  00 e4 00 6f   movi	v0.2d, #0
+0x1d08e12e8:  e2 ff ff 17   b	loc_1d08e1270 ; ⤴ -0x78
+

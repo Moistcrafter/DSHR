@@ -1,0 +1,132 @@
+1d0a57000: d10203ff    	sub	sp, sp, #0x80
+1d0a57004: 6d0123e9    	stp	d9, d8, [sp, #0x10]
+1d0a57008: a9026ffc    	stp	x28, x27, [sp, #0x20]
+1d0a5700c: a90367fa    	stp	x26, x25, [sp, #0x30]
+1d0a57010: a9045ff8    	stp	x24, x23, [sp, #0x40]
+1d0a57014: a90557f6    	stp	x22, x21, [sp, #0x50]
+1d0a57018: a9064ff4    	stp	x20, x19, [sp, #0x60]
+1d0a5701c: a9077bfd    	stp	x29, x30, [sp, #0x70]
+1d0a57020: 9101c3fd    	add	x29, sp, #0x70
+1d0a57024: aa0003f9    	mov	x25, x0
+1d0a57028: 97fca2ae    	bl	0x1d097fae0 <_CKPreferredContentSizeCategory>
+1d0a5702c: 942cd322    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a57030: aa0003f8    	mov	x24, x0
+1d0a57034: 942cd0d4    	bl	0x1d158b384 <_usleep+0x1d158b384>
+1d0a57038: aa0003f5    	mov	x21, x0
+1d0a5703c: 942cd0d5    	bl	0x1d158b390 <_usleep+0x1d158b390>
+1d0a57040: aa0003f6    	mov	x22, x0
+1d0a57044: 97fc7207    	bl	0x1d0973860 <_CKUserPreferenceFontSize>
+1d0a57048: 4ea01c08    	mov.16b	v8, v0
+1d0a5704c: 97fca2bb    	bl	0x1d097fb38 <_CKAccessibilityCustomTextFontSize>
+1d0a57050: 4ea01c09    	mov.16b	v9, v0
+1d0a57054: 97fca2bb    	bl	0x1d097fb40 <_CKAccessibilityCustomTextFontName>
+1d0a57058: 942cd317    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a5705c: aa0003f4    	mov	x20, x0
+1d0a57060: 942b53c0    	bl	0x1d152bf60 <_objc_msgSend$length>
+1d0a57064: b0297c08    	adrp	x8, 0x2239d8000 <_usleep+0x2239d8000>
+1d0a57068: 9135c108    	add	x8, x8, #0xd70
+1d0a5706c: f100001f    	cmp	x0, #0x0
+1d0a57070: 9a940113    	csel	x19, x8, x20, eq
+1d0a57074: 942cd39a    	bl	0x1d158bedc <_usleep+0x1d158bedc>
+1d0a57078: aa0003f7    	mov	x23, x0
+1d0a5707c: b02f0468    	adrp	x8, 0x22eae4000 <_scheduledSectionDateChatItemTopSpacingConstant.once>
+1d0a57080: f9417900    	ldr	x0, [x8, #0x2f0]
+1d0a57084: f90007f8    	str	x24, [sp, #0x8]
+1d0a57088: aa1803e1    	mov	x1, x24
+1d0a5708c: 942cd0dc    	bl	0x1d158b3fc <_usleep+0x1d158b3fc>
+1d0a57090: aa0003fa    	mov	x26, x0
+1d0a57094: aa1903e0    	mov	x0, x25
+1d0a57098: 942a98da    	bl	0x1d14fd400 <_objc_msgSend$ckShouldUpdateencryptedServiceIcon>
+1d0a5709c: b02f0468    	adrp	x8, 0x22eae4000 <_scheduledSectionDateChatItemTopSpacingConstant.once>
+1d0a570a0: b02f047c    	adrp	x28, 0x22eae4000 <_scheduledSectionDateChatItemTopSpacingConstant.once>
+1d0a570a4: d02f02ab    	adrp	x11, 0x22eaad000 <_extraSmallTranscriptSpace.sCustomTextFontName_extraSmallTranscriptSpace>
+1d0a570a8: d02f02aa    	adrp	x10, 0x22eaad000 <_extraSmallTranscriptSpace.sCustomTextFontName_extraSmallTranscriptSpace>
+1d0a570ac: 350002a0    	cbnz	w0, 0x1d0a57100 <-[CKUIBehavior encryptedServiceIcon]+0x100>
+1d0a570b0: b500029a    	cbnz	x26, 0x1d0a57100 <-[CKUIBehavior encryptedServiceIcon]+0x100>
+1d0a570b4: 394be508    	ldrb	w8, [x8, #0x2f9]
+1d0a570b8: 6b15011f    	cmp	w8, w21
+1d0a570bc: 54000221    	b.ne	0x1d0a57100 <-[CKUIBehavior encryptedServiceIcon]+0x100>
+1d0a570c0: 394be388    	ldrb	w8, [x28, #0x2f8]
+1d0a570c4: 6b16011f    	cmp	w8, w22
+1d0a570c8: 540001c1    	b.ne	0x1d0a57100 <-[CKUIBehavior encryptedServiceIcon]+0x100>
+1d0a570cc: fd438960    	ldr	d0, [x11, #0x710]
+1d0a570d0: 1e682000    	fcmp	d0, d8
+1d0a570d4: 54000161    	b.ne	0x1d0a57100 <-[CKUIBehavior encryptedServiceIcon]+0x100>
+1d0a570d8: fd438d40    	ldr	d0, [x10, #0x718]
+1d0a570dc: 1e692000    	fcmp	d0, d9
+1d0a570e0: 54000101    	b.ne	0x1d0a57100 <-[CKUIBehavior encryptedServiceIcon]+0x100>
+1d0a570e4: d02f02a8    	adrp	x8, 0x22eaad000 <_extraSmallTranscriptSpace.sCustomTextFontName_extraSmallTranscriptSpace>
+1d0a570e8: f9439100    	ldr	x0, [x8, #0x720]
+1d0a570ec: aa1703e2    	mov	x2, x23
+1d0a570f0: aa0a03fa    	mov	x26, x10
+1d0a570f4: 942b38bb    	bl	0x1d15253e0 <_objc_msgSend$isEqualToString:>
+1d0a570f8: aa1a03ea    	mov	x10, x26
+1d0a570fc: 37000620    	tbnz	w0, #0x0, 0x1d0a571c0 <-[CKUIBehavior encryptedServiceIcon]+0x1c0>
+1d0a57100: b0288208    	adrp	x8, 0x221a98000 <_usleep+0x221a98000>
+1d0a57104: f9478900    	ldr	x0, [x8, #0xf10]
+1d0a57108: d0297c02    	adrp	x2, 0x2239d9000 <_usleep+0x2239d9000>
+1d0a5710c: 91004042    	add	x2, x2, #0x10
+1d0a57110: aa1703f8    	mov	x24, x23
+1d0a57114: aa0a03f7    	mov	x23, x10
+1d0a57118: 942c7432    	bl	0x1d15741e0 <_objc_msgSend$systemImageNamed:>
+1d0a5711c: 942cd2e6    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a57120: aa0003fa    	mov	x26, x0
+1d0a57124: b0288208    	adrp	x8, 0x221a98000 <_usleep+0x221a98000>
+1d0a57128: f947991b    	ldr	x27, [x8, #0xf30]
+1d0a5712c: aa1903e0    	mov	x0, x25
+1d0a57130: 942c8b8c    	bl	0x1d1579f60 <_objc_msgSend$transcriptRegularFont>
+1d0a57134: 942cd2e0    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a57138: aa0003f9    	mov	x25, x0
+1d0a5713c: aa1b03e0    	mov	x0, x27
+1d0a57140: aa1903e2    	mov	x2, x25
+1d0a57144: 52800023    	mov	w3, #0x1                ; =1
+1d0a57148: 942aad6e    	bl	0x1d1502700 <_objc_msgSend$configurationWithFont:scale:>
+1d0a5714c: 942cd2da    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a57150: aa0003fb    	mov	x27, x0
+1d0a57154: 942cd335    	bl	0x1d158be28 <_usleep+0x1d158be28>
+1d0a57158: aa1a03e0    	mov	x0, x26
+1d0a5715c: aa1b03e2    	mov	x2, x27
+1d0a57160: 942b1238    	bl	0x1d151ba40 <_objc_msgSend$imageWithSymbolConfiguration:>
+1d0a57164: 942cd2d4    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a57168: aa0003f9    	mov	x25, x0
+1d0a5716c: 942cd332    	bl	0x1d158be34 <_usleep+0x1d158be34>
+1d0a57170: 942cd334    	bl	0x1d158be40 <_usleep+0x1d158be40>
+1d0a57174: b02f0469    	adrp	x9, 0x22eae4000 <_scheduledSectionDateChatItemTopSpacingConstant.once>
+1d0a57178: f9418128    	ldr	x8, [x9, #0x300]
+1d0a5717c: f9018139    	str	x25, [x9, #0x300]
+1d0a57180: 942cd339    	bl	0x1d158be64 <_usleep+0x1d158be64>
+1d0a57184: b02f0460    	adrp	x0, 0x22eae4000 <_scheduledSectionDateChatItemTopSpacingConstant.once>
+1d0a57188: 910bc000    	add	x0, x0, #0x2f0
+1d0a5718c: f94007e1    	ldr	x1, [sp, #0x8]
+1d0a57190: 942cd392    	bl	0x1d158bfd8 <_usleep+0x1d158bfd8>
+1d0a57194: b02f0468    	adrp	x8, 0x22eae4000 <_scheduledSectionDateChatItemTopSpacingConstant.once>
+1d0a57198: 390be515    	strb	w21, [x8, #0x2f9]
+1d0a5719c: 390be396    	strb	w22, [x28, #0x2f8]
+1d0a571a0: d02f02a8    	adrp	x8, 0x22eaad000 <_extraSmallTranscriptSpace.sCustomTextFontName_extraSmallTranscriptSpace>
+1d0a571a4: fd038908    	str	d8, [x8, #0x710]
+1d0a571a8: fd038ee9    	str	d9, [x23, #0x718]
+1d0a571ac: aa1803f7    	mov	x23, x24
+1d0a571b0: d02f02a0    	adrp	x0, 0x22eaad000 <_extraSmallTranscriptSpace.sCustomTextFontName_extraSmallTranscriptSpace>
+1d0a571b4: 911c8000    	add	x0, x0, #0x720
+1d0a571b8: aa1303e1    	mov	x1, x19
+1d0a571bc: 942cd387    	bl	0x1d158bfd8 <_usleep+0x1d158bfd8>
+1d0a571c0: b02f0468    	adrp	x8, 0x22eae4000 <_scheduledSectionDateChatItemTopSpacingConstant.once>
+1d0a571c4: f9418115    	ldr	x21, [x8, #0x300]
+1d0a571c8: aa1503e0    	mov	x0, x21
+1d0a571cc: 942cd332    	bl	0x1d158be94 <_usleep+0x1d158be94>
+1d0a571d0: 942cd310    	bl	0x1d158be10 <_usleep+0x1d158be10>
+1d0a571d4: 942cd306    	bl	0x1d158bdec <_usleep+0x1d158bdec>
+1d0a571d8: f94007e8    	ldr	x8, [sp, #0x8]
+1d0a571dc: 942cd322    	bl	0x1d158be64 <_usleep+0x1d158be64>
+1d0a571e0: aa1503e0    	mov	x0, x21
+1d0a571e4: a9477bfd    	ldp	x29, x30, [sp, #0x70]
+1d0a571e8: a9464ff4    	ldp	x20, x19, [sp, #0x60]
+1d0a571ec: a94557f6    	ldp	x22, x21, [sp, #0x50]
+1d0a571f0: a9445ff8    	ldp	x24, x23, [sp, #0x40]
+1d0a571f4: a94367fa    	ldp	x26, x25, [sp, #0x30]
+1d0a571f8: a9426ffc    	ldp	x28, x27, [sp, #0x20]
+1d0a571fc: 6d4123e9    	ldp	d9, d8, [sp, #0x10]
+1d0a57200: 910203ff    	add	sp, sp, #0x80
+1d0a57204: d65f03c0    	ret
+
+00000001d0a57208 <-[CKUIBehavior ckShouldUpdatelocationShareActionIcon]>:

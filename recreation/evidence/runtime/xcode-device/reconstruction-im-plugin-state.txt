@@ -1,0 +1,34 @@
+(lldb) process attach --pid 40604
+Process 40604 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x000000010139cb5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x10139cb5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x10139cb60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x10139cb64 <+4>: svc    #0x80
+    0x10139cb68 <+8>: ret    
+Target 0: (MessagesReconstruction) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/A98F8589-10B0-4C5D-9DD7-E2ADE0DE825A/MessagesReconstruction.app/MessagesReconstruction".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) expr -l objc++ -- id $m = ((id (*)(id, SEL))objc_msgSend)((id)NSClassFromString(@"IMBalloonPluginManager"), @selector(sharedInstance))
+(lldb) expr -l objc++ -- id $model = ((id (*)(id, SEL))objc_msgSend)($m, @selector(model))
+(lldb) po $m
+<IMBalloonPluginManager: 0x112b810b0>
+
+(lldb) po $model
+<IMBalloonPluginManagerModel: 0x114e0d9d0>
+
+(lldb) p ((BOOL (*)(id, SEL))objc_msgSend)($model, @selector(hasCompletedInitialization))
+(BOOL) YES
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($m, @selector(allPlugins))
+<__NSArrayI_Transfer 0x116247c20>(
+
+)
+
+(lldb) po ((BOOL (*)(id, SEL, SEL))objc_msgSend)($m, @selector(respondsToSelector:), @selector(_loadAllDataSources))
+warning: `po` was unsuccessful, running `p` instead
+(BOOL) YES
+(lldb) process detach
+Process 40604 detached

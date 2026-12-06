@@ -1,0 +1,196 @@
+
+-[CKBalloonSwipeController _gestureChanged:forCell:]:
+0x1d0d726c8:  ff 03 02 d1   sub	sp, sp, #0x80
+0x1d0d726cc:  ef 3b 01 6d   stp	d15, d14, [sp, #0x10]
+0x1d0d726d0:  ed 33 02 6d   stp	d13, d12, [sp, #0x20]
+0x1d0d726d4:  eb 2b 03 6d   stp	d11, d10, [sp, #0x30]
+0x1d0d726d8:  e9 23 04 6d   stp	d9, d8, [sp, #0x40]
+0x1d0d726dc:  f6 57 05 a9   stp	x22, x21, [sp, #0x50]
+0x1d0d726e0:  f4 4f 06 a9   stp	x20, x19, [sp, #0x60]
+0x1d0d726e4:  fd 7b 07 a9   stp	fp, lr, [sp, #0x70]
+0x1d0d726e8:  fd c3 01 91   add	fp, sp, #0x70
+0x1d0d726ec:  f4 03 02 aa   mov	x20, x2
+0x1d0d726f0:  f3 03 00 aa   mov	x19, x0
+0x1d0d726f4:  1b 66 20 94   bl	0x1d158bf60
+0x1d0d726f8:  f5 03 00 aa   mov	x21, x0
+0x1d0d726fc:  fe 65 20 94   bl	0x1d158bef4
+0x1d0d72700:  f4 03 00 aa   mov	x20, x0
+0x1d0d72704:  e0 03 15 aa   mov	x0, x21
+0x1d0d72708:  86 49 1e 94   bl	_objc_msgSend$contentView
+0x1d0d7270c:  6a 65 20 94   bl	0x1d158bcb4
+0x1d0d72710:  f6 03 00 aa   mov	x22, x0
+0x1d0d72714:  e0 03 14 aa   mov	x0, x20
+0x1d0d72718:  e2 03 16 aa   mov	x2, x22
+0x1d0d7271c:  89 36 20 94   bl	_objc_msgSend$velocityInView:
+0x1d0d72720:  08 1c a0 4e   mov	v8.16b, v0.16b
+0x1d0d72724:  b8 65 20 94   bl	0x1d158be04
+0x1d0d72728:  e0 03 15 aa   mov	x0, x21
+0x1d0d7272c:  7d 49 1e 94   bl	_objc_msgSend$contentView
+0x1d0d72730:  61 65 20 94   bl	0x1d158bcb4
+0x1d0d72734:  f6 03 00 aa   mov	x22, x0
+0x1d0d72738:  b0 65 20 94   bl	0x1d158bdf8
+0x1d0d7273c:  e0 03 14 aa   mov	x0, x20
+0x1d0d72740:  e2 03 16 aa   mov	x2, x22
+0x1d0d72744:  a7 21 20 94   bl	_objc_msgSend$translationInView:
+0x1d0d72748:  0a 1c a0 4e   mov	v10.16b, v0.16b
+0x1d0d7274c:  a8 65 20 94   bl	0x1d158bdec
+0x1d0d72750:  ad 65 20 94   bl	0x1d158be04
+0x1d0d72754:  d6 6a 29 b0   adrp	x22, 0x223acb000
+0x1d0d72758:  c0 8e 43 f9   ldr	x0, [x22, #0x718] ; __got._OBJC_CLASS_$_CKUIBehavior
+0x1d0d7275c:  19 dd 1f 94   bl	_objc_msgSend$sharedBehaviors
+0x1d0d72760:  55 65 20 94   bl	0x1d158bcb4
+0x1d0d72764:  f4 03 00 aa   mov	x20, x0
+0x1d0d72768:  26 04 20 94   bl	_objc_msgSend$swipeToReplyShowIndicatorThreshold
+0x1d0d7276c:  0b 1c a0 4e   mov	v11.16b, v0.16b
+0x1d0d72770:  9f 65 20 94   bl	0x1d158bdec
+0x1d0d72774:  c0 8e 43 f9   ldr	x0, [x22, #0x718]
+0x1d0d72778:  12 dd 1f 94   bl	_objc_msgSend$sharedBehaviors
+0x1d0d7277c:  4e 65 20 94   bl	0x1d158bcb4
+0x1d0d72780:  f4 03 00 aa   mov	x20, x0
+0x1d0d72784:  ff 03 20 94   bl	_objc_msgSend$swipeToReplyConfirmThreshold
+0x1d0d72788:  09 1c a0 4e   mov	v9.16b, v0.16b
+0x1d0d7278c:  98 65 20 94   bl	0x1d158bdec
+0x1d0d72790:  40 21 69 1e   fcmp	d10, d9
+0x1d0d72794:  0b 01 00 54   b.lt	loc_1d0d727b4 ; ⤵ 0x20
+0x1d0d72798:  40 19 69 1e   fdiv	d0, d10, d9
+0x1d0d7279c:  f8 64 20 94   bl	0x1d158bb7c
+0x1d0d727a0:  e8 2c 00 f0   adrp	x8, 0x1d1311000
+0x1d0d727a4:  01 6d 45 fd   ldr	d1, [x8, #0xad8]
+0x1d0d727a8:  02 10 6e 1e   fmov	d2, #1.00000000
+0x1d0d727ac:  00 08 41 1f   fmadd	d0, d0, d1, d2
+0x1d0d727b0:  2a 09 60 1e   fmul	d10, d9, d0
+0x1d0d727b4:  ; loc_1d0d727b4
+0x1d0d727b4:  48 21 60 1e   fcmp	d10, #0.00000000
+0x1d0d727b8:  0c e4 00 6f   movi	v12.2d, #0
+0x1d0d727bc:  8a 4d 6a 1e   fcsel	d10, d12, d10, mi
+0x1d0d727c0:  e0 03 13 aa   mov	x0, x19
+0x1d0d727c4:  40 1d aa 4e   mov	v0.16b, v10.16b
+0x1d0d727c8:  86 a9 1f 94   bl	_objc_msgSend$setOffsetDelta:
+0x1d0d727cc:  e0 03 13 aa   mov	x0, x19
+0x1d0d727d0:  40 1d aa 4e   mov	v0.16b, v10.16b
+0x1d0d727d4:  8b d7 1d 94   bl	_objc_msgSend$_swipeValueChanged:
+0x1d0d727d8:  e0 03 13 aa   mov	x0, x19
+0x1d0d727dc:  89 cc 1e 94   bl	_objc_msgSend$isGestureCommittedToAction
+0x1d0d727e0:  60 08 00 37   tbnz	w0, #0, loc_1d0d728ec ; ⤵ 0x10c
+0x1d0d727e4:  e8 07 00 fd   str	d8, [sp, #0x8]
+0x1d0d727e8:  40 39 6b 1e   fsub	d0, d10, d11
+0x1d0d727ec:  00 68 6c 1e   fmaxnm	d0, d0, d12
+0x1d0d727f0:  21 39 6b 1e   fsub	d1, d9, d11
+0x1d0d727f4:  0e 18 61 1e   fdiv	d14, d0, d1
+0x1d0d727f8:  c0 69 6c 1e   fmaxnm	d0, d14, d12
+0x1d0d727fc:  01 10 6e 1e   fmov	d1, #1.00000000
+0x1d0d72800:  0f 78 61 1e   fminnm	d15, d0, d1
+0x1d0d72804:  e0 03 13 aa   mov	x0, x19
+0x1d0d72808:  06 1e 1e 94   bl	_objc_msgSend$cell
+0x1d0d7280c:  2a 65 20 94   bl	0x1d158bcb4
+0x1d0d72810:  f4 03 00 aa   mov	x20, x0
+0x1d0d72814:  33 11 1f 94   bl	_objc_msgSend$orientation
+0x1d0d72818:  f5 03 00 aa   mov	x21, x0
+0x1d0d7281c:  74 65 20 94   bl	0x1d158bdec
+0x1d0d72820:  bf 0a 00 71   cmp	w21, #0x2
+0x1d0d72824:  21 01 00 54   b.ne	loc_1d0d72848 ; ⤵ 0x24
+0x1d0d72828:  c0 8e 43 f9   ldr	x0, [x22, #0x718]
+0x1d0d7282c:  e5 dc 1f 94   bl	_objc_msgSend$sharedBehaviors
+0x1d0d72830:  21 65 20 94   bl	0x1d158bcb4
+0x1d0d72834:  f4 03 00 aa   mov	x20, x0
+0x1d0d72838:  52 46 1f 94   bl	_objc_msgSend$replyToSelfButtonOffset
+0x1d0d7283c:  01 e4 00 6f   movi	v1.2d, #0
+0x1d0d72840:  2c 38 60 1e   fsub	d12, d1, d0
+0x1d0d72844:  6a 65 20 94   bl	0x1d158bdec
+0x1d0d72848:  ; loc_1d0d72848
+0x1d0d72848:  c0 8e 43 f9   ldr	x0, [x22, #0x718]
+0x1d0d7284c:  dd dc 1f 94   bl	_objc_msgSend$sharedBehaviors
+0x1d0d72850:  19 65 20 94   bl	0x1d158bcb4
+0x1d0d72854:  f4 03 00 aa   mov	x20, x0
+0x1d0d72858:  2a bc 1e 94   bl	_objc_msgSend$initialReplyIndicatorScale
+0x1d0d7285c:  0b 1c a0 4e   mov	v11.16b, v0.16b
+0x1d0d72860:  c0 8e 43 f9   ldr	x0, [x22, #0x718]
+0x1d0d72864:  d7 dc 1f 94   bl	_objc_msgSend$sharedBehaviors
+0x1d0d72868:  13 65 20 94   bl	0x1d158bcb4
+0x1d0d7286c:  f5 03 00 aa   mov	x21, x0
+0x1d0d72870:  94 85 1e 94   bl	_objc_msgSend$finalReplyIndicatorScale
+0x1d0d72874:  00 38 6b 1e   fsub	d0, d0, d11
+0x1d0d72878:  0b 2c 4f 1f   fmadd	d11, d0, d15, d11
+0x1d0d7287c:  5f 65 20 94   bl	0x1d158bdf8
+0x1d0d72880:  5b 65 20 94   bl	0x1d158bdec
+0x1d0d72884:  08 e4 00 6f   movi	v8.2d, #0
+0x1d0d72888:  8c 21 4f 1f   fmadd	d12, d12, d15, d8
+0x1d0d7288c:  c0 8e 43 f9   ldr	x0, [x22, #0x718]
+0x1d0d72890:  cc dc 1f 94   bl	_objc_msgSend$sharedBehaviors
+0x1d0d72894:  08 65 20 94   bl	0x1d158bcb4
+0x1d0d72898:  f4 03 00 aa   mov	x20, x0
+0x1d0d7289c:  11 bc 1e 94   bl	_objc_msgSend$initialReplyIndicatorBlurRadius
+0x1d0d728a0:  01 39 60 1e   fsub	d1, d8, d0
+0x1d0d728a4:  2d 00 4f 1f   fmadd	d13, d1, d15, d0
+0x1d0d728a8:  51 65 20 94   bl	0x1d158bdec
+0x1d0d728ac:  60 16 40 f9   ldr	x0, [x19, #0x28]
+0x1d0d728b0:  60 1d ab 4e   mov	v0.16b, v11.16b
+0x1d0d728b4:  81 1d ac 4e   mov	v1.16b, v12.16b
+0x1d0d728b8:  52 d2 1f 94   bl	_objc_msgSend$setTransformForScale:horizontalTranslation:
+0x1d0d728bc:  60 16 40 f9   ldr	x0, [x19, #0x28]
+0x1d0d728c0:  a0 1d ad 4e   mov	v0.16b, v13.16b
+0x1d0d728c4:  ff 6e 1f 94   bl	_objc_msgSend$setBlurRadius:
+0x1d0d728c8:  e0 03 13 aa   mov	x0, x19
+0x1d0d728cc:  2d 45 1f 94   bl	_objc_msgSend$replyIndicator
+0x1d0d728d0:  f9 64 20 94   bl	0x1d158bcb4
+0x1d0d728d4:  f4 03 00 aa   mov	x20, x0
+0x1d0d728d8:  c8 21 60 1e   fcmp	d14, #0.00000000
+0x1d0d728dc:  00 0d 6f 1e   fcsel	d0, d8, d15, eq
+0x1d0d728e0:  30 28 20 94   bl	_objc_msgSend$updateAlpha:
+0x1d0d728e4:  42 65 20 94   bl	0x1d158bdec
+0x1d0d728e8:  e8 07 40 fd   ldr	d8, [sp, #0x8]
+0x1d0d728ec:  ; loc_1d0d728ec
+0x1d0d728ec:  40 21 69 1e   fcmp	d10, d9
+0x1d0d728f0:  cd 00 00 54   b.le	loc_1d0d72908 ; ⤵ 0x18
+0x1d0d728f4:  08 21 60 1e   fcmp	d8, #0.00000000
+0x1d0d728f8:  8d 00 00 54   b.le	loc_1d0d72908 ; ⤵ 0x10
+0x1d0d728fc:  e0 03 13 aa   mov	x0, x19
+0x1d0d72900:  40 cc 1e 94   bl	_objc_msgSend$isGestureCommittedToAction
+0x1d0d72904:  c0 03 00 36   tbz	w0, #0, loc_1d0d7297c ; ⤵ 0x78
+0x1d0d72908:  ; loc_1d0d72908
+0x1d0d72908:  e0 03 13 aa   mov	x0, x19
+0x1d0d7290c:  3d cc 1e 94   bl	_objc_msgSend$isGestureCommittedToAction
+0x1d0d72910:  40 02 00 34   cbz	w0, loc_1d0d72958 ; ⤵ 0x48
+0x1d0d72914:  40 21 69 1e   fcmp	d10, d9
+0x1d0d72918:  05 02 00 54   b.pl	loc_1d0d72958 ; ⤵ 0x40
+0x1d0d7291c:  08 21 60 1e   fcmp	d8, #0.00000000
+0x1d0d72920:  c5 01 00 54   b.pl	loc_1d0d72958 ; ⤵ 0x38
+0x1d0d72924:  e0 03 13 aa   mov	x0, x19
+0x1d0d72928:  56 bb 1d 94   bl	_objc_msgSend$_playHaptic
+0x1d0d7292c:  e0 03 13 aa   mov	x0, x19
+0x1d0d72930:  02 00 80 52   mov	w2, #0
+0x1d0d72934:  fd 7b 47 a9   ldp	fp, lr, [sp, #0x70]
+0x1d0d72938:  f4 4f 46 a9   ldp	x20, x19, [sp, #0x60]
+0x1d0d7293c:  f6 57 45 a9   ldp	x22, x21, [sp, #0x50]
+0x1d0d72940:  e9 23 44 6d   ldp	d9, d8, [sp, #0x40]
+0x1d0d72944:  eb 2b 43 6d   ldp	d11, d10, [sp, #0x30]
+0x1d0d72948:  ed 33 42 6d   ldp	d13, d12, [sp, #0x20]
+0x1d0d7294c:  ef 3b 41 6d   ldp	d15, d14, [sp, #0x10]
+0x1d0d72950:  ff 03 02 91   add	sp, sp, #0x80
+0x1d0d72954:  e3 96 1f 14   b	_objc_msgSend$setIsGestureCommittedToAction:
+0x1d0d72958:  ; loc_1d0d72958
+0x1d0d72958:  fd 7b 47 a9   ldp	fp, lr, [sp, #0x70]
+0x1d0d7295c:  f4 4f 46 a9   ldp	x20, x19, [sp, #0x60]
+0x1d0d72960:  f6 57 45 a9   ldp	x22, x21, [sp, #0x50]
+0x1d0d72964:  e9 23 44 6d   ldp	d9, d8, [sp, #0x40]
+0x1d0d72968:  eb 2b 43 6d   ldp	d11, d10, [sp, #0x30]
+0x1d0d7296c:  ed 33 42 6d   ldp	d13, d12, [sp, #0x20]
+0x1d0d72970:  ef 3b 41 6d   ldp	d15, d14, [sp, #0x10]
+0x1d0d72974:  ff 03 02 91   add	sp, sp, #0x80
+0x1d0d72978:  c0 03 5f d6   ret
+0x1d0d7297c:  ; loc_1d0d7297c
+0x1d0d7297c:  e0 03 13 aa   mov	x0, x19
+0x1d0d72980:  22 00 80 52   mov	w2, #0x1
+0x1d0d72984:  d7 96 1f 94   bl	_objc_msgSend$setIsGestureCommittedToAction:
+0x1d0d72988:  e0 03 13 aa   mov	x0, x19
+0x1d0d7298c:  22 00 80 52   mov	w2, #0x1
+0x1d0d72990:  fd 7b 47 a9   ldp	fp, lr, [sp, #0x70]
+0x1d0d72994:  f4 4f 46 a9   ldp	x20, x19, [sp, #0x60]
+0x1d0d72998:  f6 57 45 a9   ldp	x22, x21, [sp, #0x50]
+0x1d0d7299c:  e9 23 44 6d   ldp	d9, d8, [sp, #0x40]
+0x1d0d729a0:  eb 2b 43 6d   ldp	d11, d10, [sp, #0x30]
+0x1d0d729a4:  ed 33 42 6d   ldp	d13, d12, [sp, #0x20]
+0x1d0d729a8:  ef 3b 41 6d   ldp	d15, d14, [sp, #0x10]
+0x1d0d729ac:  ff 03 02 91   add	sp, sp, #0x80
+0x1d0d729b0:  0c a2 1d 14   b	_objc_msgSend$_doPulseAnimationWithHaptic:
+

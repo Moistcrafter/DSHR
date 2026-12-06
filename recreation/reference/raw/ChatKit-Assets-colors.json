@@ -1,0 +1,1898 @@
+[
+ {
+  "name": "AppStripCoverFillColor",
+  "(light/default)": {
+   "rgba": [
+    0.9599999785423279,
+    0.9599999785423279,
+    0.9599999785423279,
+    1
+   ],
+   "hex": "#F5F5F5FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "BrowserCloseButtonColor",
+  "(light/default)": {
+   "rgba": [
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    1
+   ],
+   "hex": "#AAAAAAFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "BrowserGrabberPillColor",
+  "(light/default)": {
+   "rgba": [
+    1,
+    1,
+    1,
+    0.30000001192092896
+   ],
+   "hex": "#FFFFFF4D",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "Business_SendButtonColor",
+  "(light/default)": {
+   "rgba": [
+    0.5294117647058824,
+    0.5568627450980392,
+    0.592156862745098,
+    1
+   ],
+   "hex": "#878E97FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKBlueBalloonColor0",
+  "(light/default)": {
+   "rgba": [
+    0.35294117647058826,
+    0.7843137254901961,
+    0.9803921568627451,
+    1
+   ],
+   "hex": "#5AC8FAFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.25098039215686274,
+    0.611764705882353,
+    1,
+    1
+   ],
+   "hex": "#409CFFFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0,
+    0.44313725490196076,
+    0.9215686274509803,
+    1
+   ],
+   "hex": "#0071EBFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastDark": {
+   "rgba": [
+    0,
+    0.4117647058823529,
+    0.8588235294117647,
+    1
+   ],
+   "hex": "#0069DBFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKBlueBalloonColor1",
+  "(light/default)": {
+   "rgba": [
+    0,
+    0.5333333333333333,
+    1,
+    1
+   ],
+   "hex": "#0088FFFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0,
+    0.5686274509803921,
+    1,
+    1
+   ],
+   "hex": "#0091FFFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0,
+    0.25098039215686274,
+    0.8666666666666667,
+    1
+   ],
+   "hex": "#0040DDFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastDark": {
+   "rgba": [
+    0,
+    0.25098039215686274,
+    0.8666666666666667,
+    1
+   ],
+   "hex": "#0040DDFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKBusinessGrayBalloonColor0",
+  "(light/default)": {
+   "rgba": [
+    0.6235294117647059,
+    0.6784313725490196,
+    0.7333333333333333,
+    1
+   ],
+   "hex": "#9FADBBFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.38823529411764707,
+    0.41568627450980394,
+    0.45098039215686275,
+    1
+   ],
+   "hex": "#636A73FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0.43137254901960786,
+    0.4627450980392157,
+    0.5019607843137255,
+    1
+   ],
+   "hex": "#6E7680FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastDark": {
+   "rgba": [
+    0.35294117647058826,
+    0.3764705882352941,
+    0.4,
+    1
+   ],
+   "hex": "#5A6066FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKBusinessGrayBalloonColor1",
+  "(light/default)": {
+   "rgba": [
+    0.5607843137254902,
+    0.611764705882353,
+    0.6627450980392157,
+    1
+   ],
+   "hex": "#8F9CA9FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.3333333333333333,
+    0.3568627450980392,
+    0.3803921568627451,
+    1
+   ],
+   "hex": "#555B61FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0.38823529411764707,
+    0.41568627450980394,
+    0.45098039215686275,
+    1
+   ],
+   "hex": "#636A73FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastDark": {
+   "rgba": [
+    0.3176470588235294,
+    0.33725490196078434,
+    0.3607843137254902,
+    1
+   ],
+   "hex": "#51565CFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKCatalystComposeButtonBackgroundColor",
+  "(light/default)": {
+   "rgba": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "hex": "#FFFFFFFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.40400001406669617,
+    0.40400001406669617,
+    0.41600000858306885,
+    1
+   ],
+   "hex": "#67676AFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKEmergencyGrayBalloonColor0",
+  "(light/default)": {
+   "rgba": [
+    0.5609999895095825,
+    0.6039999723434448,
+    0.6510000228881836,
+    1
+   ],
+   "hex": "#8F9AA6FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.3880000114440918,
+    0.41600000858306885,
+    0.45100000500679016,
+    1
+   ],
+   "hex": "#636A73FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0.4309999942779541,
+    0.46299999952316284,
+    0.5019999742507935,
+    1
+   ],
+   "hex": "#6E7680FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastDark": {
+   "rgba": [
+    0.3529999852180481,
+    0.37599998712539673,
+    0.4000000059604645,
+    1
+   ],
+   "hex": "#5A6066FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKEmergencyGrayBalloonColor1",
+  "(light/default)": {
+   "rgba": [
+    0.5180000066757202,
+    0.5569999814033508,
+    0.6000000238418579,
+    1
+   ],
+   "hex": "#848E99FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.3330000042915344,
+    0.3569999933242798,
+    0.3799999952316284,
+    1
+   ],
+   "hex": "#555B61FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0.3880000114440918,
+    0.41600000858306885,
+    0.45100000500679016,
+    1
+   ],
+   "hex": "#636A73FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastDark": {
+   "rgba": [
+    0.3179999887943268,
+    0.3370000123977661,
+    0.3610000014305115,
+    1
+   ],
+   "hex": "#51565CFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerBackgroundViewColor",
+  "(light/default)": {
+   "rgba": [
+    1,
+    0.15000000596046448
+   ],
+   "hex": "#FF26FFFF",
+   "colorspace": "gray gamma 22",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0,
+    0.5
+   ],
+   "hex": "#0080FFFF",
+   "colorspace": "gray gamma 22",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerBlueLayerBackgroundColor",
+  "(light/default)": {
+   "rgba": [
+    0.17647058823529413,
+    0.25882352941176473,
+    0.37254901960784315,
+    0.07999999821186066
+   ],
+   "hex": "#2D425F14",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerCloseButtonColor0",
+  "(light/default)": {
+   "rgba": [
+    0.36470588235294116,
+    0.36470588235294116,
+    0.38823529411764707,
+    1
+   ],
+   "hex": "#5D5D63FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerCloseButtonColor1",
+  "(light/default)": {
+   "rgba": [
+    0.42745098039215684,
+    0.42745098039215684,
+    0.4470588235294118,
+    1
+   ],
+   "hex": "#6D6D72FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerCloseButtonColor2",
+  "(light/default)": {
+   "rgba": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "hex": "#FFFFFFFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.699999988079071,
+    1
+   ],
+   "hex": "#B2FFFFFF",
+   "colorspace": "gray gamma 22",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerCurrentPageIndicatorColor2",
+  "(light/default)": {
+   "rgba": [
+    0.15000000596046448,
+    1
+   ],
+   "hex": "#26FFFFFF",
+   "colorspace": "gray gamma 22",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.800000011920929,
+    1
+   ],
+   "hex": "#CCFFFFFF",
+   "colorspace": "gray gamma 22",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerDotColor",
+  "(light/default)": {
+   "rgba": [
+    0.6,
+    1
+   ],
+   "hex": "#99FFFFFF",
+   "colorspace": "gray gamma 22",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.20000000298023224,
+    1
+   ],
+   "hex": "#33FFFFFF",
+   "colorspace": "gray gamma 22",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerPageIndicatorColor0",
+  "(light/default)": {
+   "rgba": [
+    0.36470588235294116,
+    0.36470588235294116,
+    0.38823529411764707,
+    1
+   ],
+   "hex": "#5D5D63FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerPageIndicatorColor1",
+  "(light/default)": {
+   "rgba": [
+    0.42745098039215684,
+    0.42745098039215684,
+    0.4470588235294118,
+    1
+   ],
+   "hex": "#6D6D72FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerPageIndicatorColor2",
+  "(light/default)": {
+   "rgba": [
+    0.3137254901960784,
+    0.4000000059604645
+   ],
+   "hex": "#5066FFFF",
+   "colorspace": "gray gamma 22",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.7549999952316284,
+    0.30000001192092896
+   ],
+   "hex": "#C14DFFFF",
+   "colorspace": "gray gamma 22",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerPrimaryColor0",
+  "(light/default)": {
+   "rgba": [
+    0.2901960784313726,
+    0.2901960784313726,
+    0.30980392156862746,
+    1
+   ],
+   "hex": "#4A4A4FFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerPrimaryColor1",
+  "(light/default)": {
+   "rgba": [
+    0.42745098039215684,
+    0.42745098039215684,
+    0.4470588235294118,
+    1
+   ],
+   "hex": "#6D6D72FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerPrimaryColor2",
+  "(light/default)": {
+   "rgba": [
+    0.35294117647058826,
+    0.35294117647058826,
+    0.35294117647058826,
+    1
+   ],
+   "hex": "#5A5A5AFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    1,
+    0.800000011920929
+   ],
+   "hex": "#FFCCFFFF",
+   "colorspace": "gray gamma 22",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerPrimaryTintColor0",
+  "(light/default)": {
+   "rgba": [
+    0.36470588235294116,
+    0.36470588235294116,
+    0.38823529411764707,
+    1
+   ],
+   "hex": "#5D5D63FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerPrimaryTintColor1",
+  "(light/default)": {
+   "rgba": [
+    0.42745098039215684,
+    0.42745098039215684,
+    0.4470588235294118,
+    1
+   ],
+   "hex": "#6D6D72FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerPrimaryTintColor2",
+  "(light/default)": {
+   "rgba": [
+    0.35294117647058826,
+    0.35294117647058826,
+    0.35294117647058826,
+    1
+   ],
+   "hex": "#5A5A5AFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerRoundedViewColor0",
+  "(light/default)": {
+   "rgba": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "hex": "#FFFFFFFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerRoundedViewColor1",
+  "(light/default)": {
+   "rgba": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "hex": "#FFFFFFFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerRoundedViewColor2",
+  "(light/default)": {
+   "rgba": [
+    0.2823529411764706,
+    0.2823529411764706,
+    0.2823529411764706,
+    1
+   ],
+   "hex": "#484848FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.1568627450980392,
+    1
+   ],
+   "hex": "#28FFFFFF",
+   "colorspace": "gray gamma 22",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerSendButtonColor0",
+  "(light/default)": {
+   "rgba": [
+    0.36470588235294116,
+    0.36470588235294116,
+    0.38823529411764707,
+    1
+   ],
+   "hex": "#5D5D63FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKFSMPickerSendButtonColor1",
+  "(light/default)": {
+   "rgba": [
+    0.42745098039215684,
+    0.42745098039215684,
+    0.4470588235294118,
+    1
+   ],
+   "hex": "#6D6D72FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKGrayBalloonColorLightMode",
+  "(light/default)": {
+   "rgba": [
+    0.8980392156862745,
+    0.8980392156862745,
+    0.9176470588235294,
+    1
+   ],
+   "hex": "#E5E5EAFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKGreenBalloonColor0",
+  "(light/default)": {
+   "rgba": [
+    0.3254901960784314,
+    0.9019607843137255,
+    0.47058823529411764,
+    1
+   ],
+   "hex": "#53E678FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.18823529411764706,
+    0.8588235294117647,
+    0.3568627450980392,
+    1
+   ],
+   "hex": "#30DB5BFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0,
+    0.5333333333333333,
+    0.17647058823529413,
+    1
+   ],
+   "hex": "#00882DFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastDark": {
+   "rgba": [
+    0,
+    0.49019607843137253,
+    0.1607843137254902,
+    1
+   ],
+   "hex": "#007D29FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKGreenBalloonColor1",
+  "(light/default)": {
+   "rgba": [
+    0.20392156862745098,
+    0.7803921568627451,
+    0.34901960784313724,
+    1
+   ],
+   "hex": "#34C759FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.20392156862745098,
+    0.7803921568627451,
+    0.34901960784313724,
+    1
+   ],
+   "hex": "#34C759FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0,
+    0.4117647058823529,
+    0.13725490196078433,
+    1
+   ],
+   "hex": "#006923FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastDark": {
+   "rgba": [
+    0,
+    0.4117647058823529,
+    0.13725490196078433,
+    1
+   ],
+   "hex": "#006923FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKInlineReplyButtonBorderColor",
+  "(light/default)": {
+   "rgba": [
+    0,
+    0,
+    0,
+    0.07000000029802322
+   ],
+   "hex": "#00000012",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    1,
+    1,
+    1,
+    0.07000000029802322
+   ],
+   "hex": "#FFFFFF12",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKInlineReplyButtonColor",
+  "(light/default)": {
+   "rgba": [
+    1,
+    1,
+    1,
+    0.8999999761581421
+   ],
+   "hex": "#FFFFFFE5",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.3607843137254902,
+    0.3607843137254902,
+    0.3607843137254902,
+    0.699999988079071
+   ],
+   "hex": "#5C5C5CB2",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKInlineReplyButtonShadowColor",
+  "(light/default)": {
+   "rgba": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "hex": "#000000FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKInlineReplyTranscriptBackgroundColor",
+  "(light/default)": {
+   "rgba": [
+    1,
+    1,
+    1,
+    0.6000000238418579
+   ],
+   "hex": "#FFFFFF99",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0,
+    0,
+    0,
+    0.4000000059604645
+   ],
+   "hex": "#00000066",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKMapAnnotationMarkerColor",
+  "(light/default)": {
+   "rgba": [
+    0.996078431372549,
+    0.3607843137254902,
+    0.2784313725490196,
+    1
+   ],
+   "hex": "#FE5C47FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKMessageAcknowledgmentGrayColor",
+  "(light/default)": {
+   "rgba": [
+    0.5,
+    1
+   ],
+   "hex": "#80FFFFFF",
+   "colorspace": "gray gamma 22",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKMessageAcknowledgmentPickerBackgroundColor",
+  "(light/default)": {
+   "rgba": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "hex": "#FFFFFFFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKMessageAcknowledgmentRedColor",
+  "(light/default)": {
+   "rgba": [
+    0.9803921568627451,
+    0.3686274509803922,
+    0.5882352941176471,
+    1
+   ],
+   "hex": "#FA5E96FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKMessageEditingTranscriptOverlayBackgroundColor",
+  "(light/default)": {
+   "rgba": [
+    1,
+    1,
+    1,
+    0.5
+   ],
+   "hex": "#FFFFFF80",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0,
+    0,
+    0,
+    0.5
+   ],
+   "hex": "#00000080",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKNavBarGrayColor",
+  "(light/default)": {
+   "rgba": [
+    0.5199999809265137,
+    0.5600000023841858,
+    0.6000000238418579,
+    1
+   ],
+   "hex": "#858F99FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKPendingBlueTextColor",
+  "(light/default)": {
+   "rgba": [
+    0,
+    0.47843137254901963,
+    1,
+    1
+   ],
+   "hex": "#007AFFFF",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.0392156862745098,
+    0.5176470588235295,
+    1,
+    1
+   ],
+   "hex": "#0A84FFFF",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0.11800000071525574,
+    0.4309999942779541,
+    0.9570000171661377,
+    1
+   ],
+   "hex": "#1E6EF4FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastDark": {
+   "rgba": [
+    0.3610000014305115,
+    0.722000002861023,
+    1,
+    1
+   ],
+   "hex": "#5CB8FFFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKReplyBlueBalloonColor",
+  "(light/default)": {
+   "rgba": [
+    0,
+    0.4779999852180481,
+    1,
+    0.4000000059604645
+   ],
+   "hex": "#007AFF66",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0,
+    0.4779999852180481,
+    1,
+    0.41999998688697815
+   ],
+   "hex": "#007AFF6B",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0,
+    0.25099998712539673,
+    0.8669999837875366,
+    0.699999988079071
+   ],
+   "hex": "#0040DDB2",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastDark": {
+   "rgba": [
+    0,
+    0.25099998712539673,
+    0.8669999837875366,
+    0.6200000047683716
+   ],
+   "hex": "#0040DD9E",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKReplyBlueTextColor",
+  "(light/default)": {
+   "rgba": [
+    0,
+    0.4779999852180481,
+    1,
+    0.800000011920929
+   ],
+   "hex": "#007AFFCC",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0.11800000071525574,
+    0.4309999942779541,
+    0.9570000171661377,
+    1
+   ],
+   "hex": "#1E6EF4FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKReplyBusinessGrayBalloonColor",
+  "(light/default)": {
+   "rgba": [
+    0.5180000066757202,
+    0.5569999814033508,
+    0.6000000238418579,
+    0.4000000059604645
+   ],
+   "hex": "#848E9966",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.5180000066757202,
+    0.5569999814033508,
+    0.6000000238418579,
+    0.41999998688697815
+   ],
+   "hex": "#848E996B",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0.3880000114440918,
+    0.41600000858306885,
+    0.45100000500679016,
+    0.699999988079071
+   ],
+   "hex": "#636A73B2",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastDark": {
+   "rgba": [
+    0.3880000114440918,
+    0.41600000858306885,
+    0.45100000500679016,
+    0.6200000047683716
+   ],
+   "hex": "#636A739E",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKReplyGrayBalloonColor",
+  "(light/default)": {
+   "rgba": [
+    0,
+    0,
+    0,
+    0.20000000298023224
+   ],
+   "hex": "#00000033",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    1,
+    1,
+    1,
+    0.2199999988079071
+   ],
+   "hex": "#FFFFFF38",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0,
+    0,
+    0,
+    0.5
+   ],
+   "hex": "#00000080",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastDark": {
+   "rgba": [
+    1,
+    1,
+    1,
+    0.5199999809265137
+   ],
+   "hex": "#FFFFFF85",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKReplyGrayTextColor",
+  "(light/default)": {
+   "rgba": [
+    0,
+    0,
+    0,
+    0.4399999976158142
+   ],
+   "hex": "#00000070",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    1,
+    1,
+    1,
+    0.4399999976158142
+   ],
+   "hex": "#FFFFFF70",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0,
+    0,
+    0,
+    0.7400000095367432
+   ],
+   "hex": "#000000BD",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastDark": {
+   "rgba": [
+    1,
+    1,
+    1,
+    0.7400000095367432
+   ],
+   "hex": "#FFFFFFBD",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKReplyGreenBalloonColor",
+  "(light/default)": {
+   "rgba": [
+    0.6389999985694885,
+    0.906000018119812,
+    0.7059999704360962,
+    1
+   ],
+   "hex": "#A3E7B4FF",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.050999999046325684,
+    0.32199999690055847,
+    0.0860000029206276,
+    1
+   ],
+   "hex": "#0D5216FF",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0.6119999885559082,
+    0.8859999775886536,
+    0.7059999704360962,
+    1
+   ],
+   "hex": "#9CE2B4FF",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastDark": {
+   "rgba": [
+    0.18400000035762787,
+    0.37299999594688416,
+    0.20000000298023224,
+    1
+   ],
+   "hex": "#2F5F33FF",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKReplyGreenTextColor",
+  "(light/default)": {
+   "rgba": [
+    0,
+    0.7839999794960022,
+    0.20000000298023224,
+    1
+   ],
+   "hex": "#00C833FF",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.11800000071525574,
+    0.6039999723434448,
+    0.18000000715255737,
+    1
+   ],
+   "hex": "#1E9A2EFF",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0,
+    0.4779999852180481,
+    0.16099999845027924,
+    1
+   ],
+   "hex": "#007A29FF",
+   "colorspace": "extended linear srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastDark": {
+   "rgba": [
+    0.47099998593330383,
+    0.7689999938011169,
+    0.5059999823570251,
+    1
+   ],
+   "hex": "#78C481FF",
+   "colorspace": "extended linear srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKReplyLineColor",
+  "(light/default)": {
+   "rgba": [
+    0,
+    0,
+    0,
+    0.07999999821186066
+   ],
+   "hex": "#00000014",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.996078431372549,
+    1,
+    1,
+    0.1599999964237213
+   ],
+   "hex": "#FEFFFF29",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0,
+    0,
+    0,
+    0.3799999952316284
+   ],
+   "hex": "#00000061",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastDark": {
+   "rgba": [
+    1,
+    1,
+    1,
+    0.46000000834465027
+   ],
+   "hex": "#FFFFFF75",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKStatusFailureTextColor",
+  "(light/default)": {
+   "rgba": [
+    1,
+    0.2199999988079071,
+    0.23499999940395355,
+    1
+   ],
+   "hex": "#FF383CFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKStatusTextColor",
+  "(light/default)": {
+   "rgba": [
+    0.23499999940395355,
+    0.23499999940395355,
+    0.2630000114440918,
+    0.6000000238418579
+   ],
+   "hex": "#3C3C4399",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKSystemBlueColor",
+  "(light/default)": {
+   "rgba": [
+    0,
+    0.5329999923706055,
+    1,
+    1
+   ],
+   "hex": "#0088FFFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0.11800000071525574,
+    0.4309999942779541,
+    0.9570000171661377,
+    1
+   ],
+   "hex": "#1E6EF4FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKSystemGrayColor",
+  "(light/default)": {
+   "rgba": [
+    0.5569999814033508,
+    0.5569999814033508,
+    0.5759999752044678,
+    1
+   ],
+   "hex": "#8E8E93FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0.42399999499320984,
+    0.42399999499320984,
+    0.4390000104904175,
+    1
+   ],
+   "hex": "#6C6C70FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKSystemGreenColor",
+  "(light/default)": {
+   "rgba": [
+    0.20399999618530273,
+    0.7799999713897705,
+    0.3490000069141388,
+    1
+   ],
+   "hex": "#34C759FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0,
+    0.5370000004768372,
+    0.19599999487400055,
+    1
+   ],
+   "hex": "#008932FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKSystemRedColor",
+  "(light/default)": {
+   "rgba": [
+    1,
+    0.2199999988079071,
+    0.23499999940395355,
+    1
+   ],
+   "hex": "#FF383CFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceHighContrastAny": {
+   "rgba": [
+    0.9139999747276306,
+    0.0820000022649765,
+    0.17599999904632568,
+    1
+   ],
+   "hex": "#E9152DFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKWolfAttachmentDragPreviewBackgroundColor",
+  "(light/default)": {
+   "rgba": [
+    0.6274509803921569,
+    0.6274509803921569,
+    0.6274509803921569,
+    1
+   ],
+   "hex": "#A0A0A0FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKWolfCKStatusFailureTextColor",
+  "(light/default)": {
+   "rgba": [
+    1,
+    0.27058823529411763,
+    0.22745098039215686,
+    1
+   ],
+   "hex": "#FF453AFF",
+   "colorspace": "extended srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "CKWolfGrayDragPreviewBackgroundColor",
+  "(light/default)": {
+   "rgba": [
+    0.5176470588235295,
+    0.5176470588235295,
+    0.5176470588235295,
+    1
+   ],
+   "hex": "#848484FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "DashedEntryFieldBorderColor",
+  "(light/default)": {
+   "rgba": [
+    0.7647058823529411,
+    0.7725490196078432,
+    0.792156862745098,
+    0.75
+   ],
+   "hex": "#C3C5CABF",
+   "colorspace": "p3",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.9411764705882353,
+    0.9725490196078431,
+    1,
+    0.20000000298023224
+   ],
+   "hex": "#F0F8FF33",
+   "colorspace": "p3",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "EntryFieldAudioRecordingBalloonColor",
+  "(light/default)": {
+   "rgba": [
+    0.6745098039215687,
+    0.7019607843137254,
+    0.7411764705882353,
+    1
+   ],
+   "hex": "#ACB3BDFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "EntryFieldButtonColor",
+  "(light/default)": {
+   "rgba": [
+    0.5215686274509804,
+    0.5568627450980392,
+    0.6,
+    1
+   ],
+   "hex": "#858E99FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "EntryFieldDarkEffectButtonColor",
+  "(light/default)": {
+   "rgba": [
+    1,
+    1,
+    1,
+    0.30000001192092896
+   ],
+   "hex": "#FFFFFF4D",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "EntryFieldDividerColor",
+  "(light/default)": {
+   "rgba": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "hex": "#FFFFFFFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "hex": "#FFFFFF00",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "EntryFieldGrayColor",
+  "(light/default)": {
+   "rgba": [
+    0.7803921568627451,
+    0.7803921568627451,
+    0.8,
+    1
+   ],
+   "hex": "#C7C7CCFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "EntryFieldSendLaterBalloonColor",
+  "(light/default)": {
+   "rgba": [
+    0.9254901960784314,
+    0.9607843137254902,
+    1,
+    1
+   ],
+   "hex": "#ECF5FFFF",
+   "colorspace": "p3",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.054901960784313725,
+    0.12156862745098039,
+    0.22745098039215686,
+    1
+   ],
+   "hex": "#0E1F3AFF",
+   "colorspace": "p3",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "EntryFieldSendLaterPressedBalloonColor",
+  "(light/default)": {
+   "rgba": [
+    0.8392156862745098,
+    0.9176470588235294,
+    1,
+    1
+   ],
+   "hex": "#D6EAFFFF",
+   "colorspace": "p3",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.07450980392156863,
+    0.16470588235294117,
+    0.30980392156862746,
+    1
+   ],
+   "hex": "#132A4FFF",
+   "colorspace": "p3",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "MarzipanDetailButtonColor",
+  "(light/default)": {
+   "rgba": [
+    0.19215686274509805,
+    0.5686274509803921,
+    1,
+    1
+   ],
+   "hex": "#3191FFFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "MarzipanEntryViewBackgroundColor",
+  "(light/default)": {
+   "rgba": [
+    0.7058823529411765,
+    0.7058823529411765,
+    0.7058823529411765,
+    1
+   ],
+   "hex": "#B4B4B4FF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "MentionsPaddleInnerGlow",
+  "(light/default)": {
+   "rgba": [
+    1,
+    1,
+    1,
+    0.10000000149011612
+   ],
+   "hex": "#FFFFFF1A",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    1,
+    1,
+    1,
+    0.20000000298023224
+   ],
+   "hex": "#FFFFFF33",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "MentionsPaddleOuterGlow",
+  "(light/default)": {
+   "rgba": [
+    0,
+    0,
+    0,
+    0.6000000238418579
+   ],
+   "hex": "#00000099",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0,
+    0,
+    0,
+    0.949999988079071
+   ],
+   "hex": "#000000F2",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "MentionsPaddleShadow",
+  "(light/default)": {
+   "rgba": [
+    0,
+    0,
+    0,
+    0.25
+   ],
+   "hex": "#00000040",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0,
+    0,
+    0,
+    0.30000001192092896
+   ],
+   "hex": "#0000004D",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "SendLater_SendButtonColor",
+  "(light/default)": {
+   "rgba": [
+    0,
+    0.47843137254901963,
+    1,
+    0.07999999821186066
+   ],
+   "hex": "#007AFF14",
+   "colorspace": "p3",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.0392156862745098,
+    0.5176470588235295,
+    1,
+    0.23999999463558197
+   ],
+   "hex": "#0A84FF3D",
+   "colorspace": "p3",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "SwitcherBorderColor",
+  "(light/default)": {
+   "rgba": [
+    0,
+    0,
+    0,
+    0.17000000178813934
+   ],
+   "hex": "#0000002B",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ },
+ {
+  "name": "message-highlight-color",
+  "(light/default)": {
+   "rgba": [
+    0.9882352941176471,
+    0.8431372549019608,
+    0.4823529411764706,
+    1
+   ],
+   "hex": "#FCD77BFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  },
+  "UIAppearanceDark": {
+   "rgba": [
+    0.9882352941176471,
+    0.8431372549019608,
+    0.4823529411764706,
+    1
+   ],
+   "hex": "#FCD77BFF",
+   "colorspace": "srgb",
+   "idiom": "universal"
+  }
+ }
+]

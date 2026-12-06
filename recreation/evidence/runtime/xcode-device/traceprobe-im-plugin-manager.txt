@@ -1,0 +1,22 @@
+(lldb) process attach --pid 40069
+Process 40069 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000104ec8b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x104ec8b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x104ec8b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x104ec8b64 <+4>: svc    #0x80
+    0x104ec8b68 <+8>: ret    
+Target 0: (TraceProbe) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/50A8EC52-B3C7-484A-8CB9-19D159FBDB42/TraceProbe.app/TraceProbe".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) expr -l objc++ -- id $m = ((id (*)(id, SEL))objc_msgSend)((id)NSClassFromString(@"IMBalloonPluginManager"), @selector(sharedInstance))
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($m, @selector(allPlugins))
+<__NSArrayI_Transfer 0x116b2ed00>(
+
+)
+
+(lldb) process detach
+Process 40069 detached

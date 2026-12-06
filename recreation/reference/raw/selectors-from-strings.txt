@@ -1,0 +1,767 @@
+Am:B'
+AudioSessionController: Failed setting activation context:%@
+AudioSessionController: Failed setting the category:%@
+AudioSessionController: Failed setting the mode:%@
+AudioSessionController: Failed to activate audio session: %@
+AudioSessionController: Failed to deactivate audio session: %@
+AudioSessionController: configureAudioSession using speaker = %d, %@
+C:Y8
+C:Z8
+C:jPy
+CKAnimatedImageMediaObject: Invalid preview metadata file: %@
+CKAssociatedStickerTranscriptCell: Finished wobble for %@
+CKAssociatedStickerTranscriptCell: Starting wobble for %@
+CKAssociatedStickerTranscriptCell: did not remove dropped sticker because sticker changed!:  %@ vs %@
+CKAssociatedStickerTranscriptCell: removeDroppedSticker:  %@
+CKAttachmentMessagePartChatItem_Init: Created %@ with mediaObject type: %@ for transferGUID: %@ imChatItem.guid: %@
+CKAttachmentMessagePartChatItem_Setter: Setting mediaObject of type %@ on %@ for transferGUID: %@ imChatItem.guid: %@
+CKBackgroundSettingsPeriodicAnalytics: 24+ hours since last report, sending now
+CKBackgroundSettingsPeriodicAnalytics: Failed to get UTC timezone
+CKBackgroundSettingsPeriodicAnalytics: Force sending periodic background settings report
+CKBackgroundSettingsPeriodicAnalytics: No previous report found, sending first report
+CKBackgroundSettingsPeriodicAnalytics: Not enough time since last report: %f hours
+CKBackgroundSettingsPeriodicAnalytics: Periodic report not needed at this time
+CKBackgroundSettingsPeriodicAnalytics: Sending periodic background settings report
+CKBackgroundSettingsPeriodicAnalytics: Sent periodic report - admReady: %{bool}d, currentlyEnabled: %{bool}d, everEnabled: %{bool}d
+CKBackgroundSettingsPeriodicAnalytics: Updated last report date to %@ (hour: %ld
+CKBackgroundSettingsPeriodicAnalytics: checkAndSendPeriodicReportIfNeeded called
+CKBalloonPluginManager_SelectionController: index %lu is greater than visibleFavoritePlugins count %lu
+CKBalloonViewReuse: skipping push, app is backgrounded (class=%@)
+CKBrowserItem_EmbedAsTextAttachment: Payload URL is nil. Do not stage plugin as text attachment.
+CKBrowserItem_EmbedAsTextAttachment: Payload cloudKitShare indicates that we should not stage as a text attachment.
+CKBrowserItem_EmbedAsTextAttachment: Payload collaborationMetadata indicates collaboration context. Do not stage plugin as text attachment.
+CKBrowserItem_EmbedAsTextAttachment: Payload is not a rich link. Do not stage plugin as text attachment.
+CKBrowserItem_EmbedAsTextAttachment: Payload payloadCollaborationType (%ld) is indicative of collaboration. Do not stage plugin as text attachment.
+CKBrowserItem_EmbedAsTextAttachment: Payload should send as text. Do not stage plugin as text attachment.
+CKBrowserSwitcherViewController: unexpectedly removing live browser for plugin %@
+CKBrowserTransitionCoordinator: FullScreenModal presentation: appWindow unexpected not nil. We didn't cleanup correctly.
+CKChatControllerDummyAnimator: Unexpectedly nil view - containerThrowBalloonView: %@ quickReplySnapshot: %@ whiteFadeSupplementaryView: %@
+CKChatControllerDummyAnimator: Unsupported balloon type
+CKChatController_Collaboration: Couldn't get handle from recipient: %@
+CKChatController_MenuBar: Unable to identify a visible cell that's eligible for reply
+CKChatController_Nicknames: unable to update contact %@ with nickname update %@
+CKChatEagerUploadController: IMFileTransfer is nil for GUID %@
+CKChatEagerUploadController: IMFileTransfer is nil, nothing to upload
+CKChatEagerUploadController: auxVideoTransfer is nil for GUID %@
+CKChatEagerUploadController: auxVideoTransferGUID is nil
+CKChatEagerUploadController: transferGUID is nil
+CKChatItemSizeCache: Failed to inflate due to %@
+CKChatItemSizeCache: Failed to purge corrupt cache on disk with error %@
+CKChatItemSizeCache: Failed to purge legacy cache at path %@ with error %@
+CKChatItemSizeCache: Failed to unarchive with error %@
+CKChatItemSizeCache: failed serializing or persisting serialized cache %@ %@
+CKChatItem_Layout: %@ (%@) shouldn't follow %@ (%@)
+CKChatItem_Layout: %@ shouldn't follow %@
+CKChatItem_Layout: %{public}@ shouldn't follow %{public}@
+CKChatItem_Layout: Reply Context Preview Spacing: %@ (%@) shouldn't follow %@ (%@)
+CKChatItem_Layout: Reply Item Spacing: %@ (%@) shouldn't follow %@ (%@)
+CKChatItem_Layout: Reply Thread Originator Spacing: %@ (%@) shouldn't follow %@ (%@)
+CKChatItem_Layout: Returning default spacing for %@, should be implemented in subclass!!
+CKChatSceneDelegate: Warning - nil notification for _handleMovedMessagesInChatsWithGUIDsToRecentlyDeletedNotification
+CKComposeChatController: Failed fetching anisette data with error [%@]
+CKComposition_UIPasteboard_Collaboration: We're running on a build without SWCollaborationMetadataForDocumentURL, or the dependent FileProvider change from rdar://89285840. Falling back to the legacy SPI flow to retrieve collaboration metadata
+CKContactController_Nicknames: invalid presentation mode for updating contact!
+CKContextMenuGenerator: Attempt to open relay phone call request URL failed.
+CKContextMenuGenerator: Relay phone call: Couldn't get URL from dial request %@
+CKConversationListCollectionViewController: Warning: expected conversation to create context menu for indexPath: %@, itemIdentifier: %@, returning nil context menu
+CKConversationListCollectionViewController: processing didSelectItemAtIndexPath on an unexpected collectionView: %@. Expected: %@
+CKCoreChatController_Nicknames: Trying to update contact avatar with nil image from nickname %@
+CKCoreChatController_Nicknames: error saving contact: %@
+CKDetailsController_KT: There are no handles in the chat
+CKDetailsSearchViewController: Transfer guid is nil. Transfer deletion will not continue.
+CKDetailsSearchViewController: messageItem not provided. Transfer deletion will not continue for guid: %@
+CKFunCameraViewController: Unable to load plugin or view controller for fun camera, plugin id %@
+CKIsForceUnknownFilteringEnabled: CKMessageFilteringIsModified: %d, CKMessageSpamFilteringIsModified: %d
+CKIsForceUnknownFilteringEnabled: CKMessageForceFilteringIsExpected: %d
+CKIsForceUnknownFilteringEnabled: userIsEligibleForFilterUnknownSenders: %d
+CKMediaObjectAddToLibraryAssetActionPerformer: Failed to present save alert
+CKMediaObjectAddToLibraryAssetActionPerformer: No items selected for add to library action
+CKMediaObjectDeleteAssetActionPerformer: No items selected for delete action
+CKMediaObjectDeleteAssetActionPerformer: Selected items are not media objects
+CKMediaObjectDeleteAssetActionPerformer: attachment part item doesn't have a media object
+CKMediaObjectDeleteAssetActionPerformer: mediaObject has no transferGUID. attachmentChatItem.IMChatItem.guid: %@
+CKMediaObjectShareAssetActionPerformer: No items to share
+CKMediaObject_Display: no generated preview constraints dictionary found for media object %@
+CKMediaObject_Display: no generated preview size value found for media object %@
+CKMessagesController: Old chatController (%@) is still in chatNavigationController.viewControllers
+CKMessagesController: was asked to show the selection view controller but we're collapsed so this shouldn't happen in the first place.
+CKModalTranscriptController: %lu entitledMessageExtensionBundleIDs found, using %@ by default. May lead to incorrect Messages being staged if this is not the expected bundle ID. See rdar://182465264 for more details.
+CKMomentShareURLForMediaObjects: media objects have different moment URLs
+CKMovieBalloonView: Failed to create AVAsset
+CKMovieBalloonView: Failed to create AVAsset and/or validate codec
+CKMovieBalloonView: Unsupported FileType: %@
+CKMovieBalloonView: Video CodecType '%c%c%c%c' is not allowed
+CKOrderMediaObject: Attempting to generate preview in MobileSMS. transcoderPreviewGenerationFailed = YES
+CKOrderMediaObject: Attempting to load FKOrderMessagesPreviewMetadata. transcoderPreviewGenerationFailed = YES
+CKOrderMediaObject: Failed to load preview metadata in-process: %@
+CKPassPreviewMediaObject: Attempting to generate preview in MobileSMS. transcoderPreviewGenerationFailed = YES
+CKPassPreviewMediaObject: Attempting to load PKPassSecurePreviewContext. transcoderPreviewGenerationFailed = YES
+CKPassPreviewMediaObject: Failed to create temp directory: %@
+CKSOSMessage: recipients %@ useStandalone %@ location present? %@ location URL present? %@  handles %@ 
+CKWaveformProgressView: Attempting to setImage to object that is not an image - %@
+CRITICAL: CloudKit framework not available - cannot construct optionsGroups. Returning empty array which may cause downstream issues.
+CRITICAL: Failed to construct hardcoded default optionsGroups. Returning empty array which may cause downstream issues.
+Chat: %@
+ChatGUID: %@
+ContactsManagerViewModelsDidChange: new count = %ld
+Conversation: %@ cannot send composition: %@ error: %@
+ConversationListController: %s, notification.name: %@
+ConversationListController: _multiWayCallStateChanged
+Count: %lu group: %d
+D:}]a
+DEBUG: Plugin:  message %@ isCorrupt %@
+DEBUG: message %@ isCorrupt %@
+DISABLE: Content Offset changes for Reason: %{public}@
+Description: %@
+Docking: Scroll view finished decelerating after a mid-scroll paging enablement change, recalculating scroll intent.
+Docking: Scroll view finished programatic scroll animation after a mid-scroll paging enablement change, recalculating scroll intent.
+Docking: disabled paging (suppressed=%{BOOL}d belowThreshold=%{BOOL}d offBoundary=%{BOOL}d offset=%.2f bottom=%.2f)
+Docking: enabled paging
+Docking: metrics padding=%.2f (insetsFallback=%{BOOL}d) contentHeight=%.2f height=%.2f origin=%.2f
+Docking: paging was enabled, but docking is disabled, so disabling paging
+Docking: skipping paging metrics update, bottom padding is %.2f
+Downgraded: %{BOOL}d
+Downtime: Tearing down currently displayed MessageApp with bundleID: %@
+E9h:
+E:hP_G
+ENABLE: Content Offset changes for Reason: %{public}@
+Error: %@
+Error: %@ (%llu)
+Error: Unexpected conversation list class type. Expecting CKConversationListCollectionViewController
+Error: Unhandled state: 
+F:SPy
+FATAL: Attempting to apply snapshot even though another snapshot application is already in flight. This is unexpected and would have caused a crash in UIKit. Blocking this snapshot application until the current one completes.
+FindAccountsForPrompt: lastSIM %@ lastHandle %@ found context %@
+FindMyLocationDetailsViewModel: FindMyLocationDetailsViewModelWrapper class does not respond to init. FindMyUICore API may have changed.
+FindMyLocationDetailsViewModel: FindMyLocationDetailsViewModelWrapper does not respond to onListAppear. FindMyUICore API may have changed.
+FindMyLocationDetailsViewModel: FindMyLocationDetailsViewModelWrapper does not respond to onListDisappear. FindMyUICore API may have changed.
+FindMyLocationDetailsViewModel: FindMyLocationDetailsViewModelWrapper does not respond to setOnStageMessageHandler:. FindMyUICore API may have changed.
+FindMyLocationDetailsViewModel: FindMyLocationDetailsViewModelWrapper does not respond to setOnStopSharingHandler:. FindMyUICore API may have changed.
+FindMyLocationDetailsViewModel: FindMyLocationDetailsViewModelWrapper does not respond to setParticipants:displayName:callerHandle:. FindMyUICore API may have changed.
+FindMyLocationDetailsViewModel: FindMyLocationDetailsViewModelWrapper does not respond to swiftUIView. FindMyUICore API may have changed.
+FindMyLocationDetailsViewModel: FindMyUICore framework is not currently available. Location sharing features will be disabled.
+FindMyLocationDetailsViewModel: Invalid message object from FindMy. Expected FindMyMSMessageContentWrapper protocol conformance. Actual class: %@
+G:SPG
+GUID: %@
+H:S8
+Hawking: Can't downgrade to SMS, showing non-cellular blackhole message.
+Hawking: Found blackholed message that hasn't been prompted
+Hawking: Original message blackholed, sending message as SMS. %@
+Hawking: Sending user to Hawking KB article
+Hawking: Showing non-cellular blackhole prompt for message (%@)
+I:TPy
+IMPORTANT: Message content will be captured. Please remove any personal or confidential information below.
+INSERTION: Label: Begin:%f, StartTime:%f, Duration:%f, Total:%f
+INSERTION: Line Extension: Begin:%f, Duration:%f, Fade:%f, Total:%f
+INSERTION: Reply Preview: Begin:%f
+INSERTION: Upper Bracket: Begin:%f, Duration:%f, Fade:%f, Total:%f
+InlineReplyPath: [CKInlineReplyCollectionViewController] fetchEarlierMessagesForConversation - chatGUID: %@
+InlineReplyPath: [CKInlineReplyCollectionViewController] fetchRecentMessagesForConversation - chatGUID: %@
+InlineReplyPath: [CKInlineReplyCollectionViewController] loadEarlierMessagesForConversation - chatGUID: %@
+InlineReplyPath: [CKInlineReplyCollectionViewController] loadRecentMessagesForConversation - chatGUID: %@
+InvalidateChatItems: old number of cached size = %lu, number of invalidated sizes = %lu, number of new chaches size = %lu, reason: %@
+J:SPyAGG_Qo_AOG_A_A1_QPGGG
+L:V8
+L:zR
+L:}]i
+L:}]y
+LegacyStoragePluginCounts:
+LivePhotoInfo: photoCount=
+MessageGUID: %@
+N1:
+N2:)
+N:>2
+N:B#
+N:N3
+N:Y(
+N:\$
+N:\1
+N:])
+N:c"
+N:m*
+N:~&
+NI:)
+NOTE: FOR BUGS IN WHICH A TITLE HAS BEEN PRE-DESCRIBED, PLEASE DO NOT CHANGE THE TITLE.
+NOTE: If you are reproducing this in both Messages and FaceTime, you do not need to file an additional radar.
+NZ:'
+No:"
+Note: The content of this message will be captured.
+O:P8
+Onboarding: OnBoardingKit classes not linked!
+Onboarding: nil avatar store %@ or fetch request %@. Going to memoji creation flow.
+Onboarding: no presenting view controller!
+Onboarding: sharedWithYouKey does not exist, skipping onboarding collaboration apps
+P:}]
+Plugin: INTERNAL POISON PILL PLUGIN TEST DETECTED - Crashing
+Plugin: Marked %@ as safe
+Plugin: Storing attempt guid %@
+Plugin: We are corrupt already, not crashing
+PopRenderView: skipping render because no drawable available
+Prewarm: %@
+Prewarm: %@ already in cache
+Prewarm: %@ preview %@, welf %@
+Prewarm: Asked to prewarm preview for key %@
+Prewarm: Async fetching %@ at path %@
+Prewarm: No %@ preview on disk for %@
+Prewarm: No preview on disk for %@
+Prewarm: No valid preview exists at %@
+Prewarm: Not prewarming %@, not previewable
+Prewarm: Not prewarming %@, shouldSuppressPreview is YES
+Prewarm: Not prewarming %@, transcode generation failed
+Prewarm: Successfully prewarmed %@
+Prewarm: preview %@, welf %@
+Prewarm: returned value is %@
+PrioritizeAttachment: No metadata found for syndicationIdentifier=%{public}s
+PrioritizedTextEffectIdentifiers: count: 
+Q:UPGAAyAH
+R1:&
+R3:0
+R4:4
+R5:*
+R8: 
+R9:,
+R:%2
+R:)/
+R:+!
+R:.%
+R:6)
+R:71
+R::-
+R:A*
+R:C2
+R:J/
+R:Q0
+R:T 
+R:U-
+R:Y!
+R:Z8
+R:c-
+R:f$
+R:h)
+R:j!
+R:n 
+R:u-
+R:u0
+R:v1
+R:y0
+RA:$
+RD:0
+RH:+
+RO:$
+RQ: 
+RY:+
+Rb:"
+Rc:)
+Rf:&
+Rg:&
+Rg:*
+Ri:!
+Rm:4
+Ru:)
+S:X8
+SMS: Media has duration:%f   max: %f
+SMS: Not generating NSError for message content error: %ld
+Self: %@
+Service: %@
+ServiceTypeForRecipient: Handle is nil for recipient address: %@
+Session: %@
+SiriCanLearnFromMessages: %{BOOL}d
+Staging: Items should not appear in shelf, not staging package
+Staging: No packages to try to stage, no staging
+Staging: browser is nil, no staging
+StoragePluginCounts:
+Suggestions: Adding %ld available photo suggestions.
+Suggestions: Adding %ld fallback suggestions.
+T3:4
+T::
+T::0
+T:A2
+T:C!
+T:TPy
+T:U8
+T:Z+
+T:{x
+T:}]
+T:}]d
+TO:+
+TT:+
+TU:(
+Ta:(
+Ti:@
+Tm2Amo:@m
+Tm:4
+Tp:!
+Transcript: %@ shouldn't follow %@
+Transcript: enumerating [self chatItems] (%@) with indexSet (removed):%@ in _indicesOfTranscriptPluginChatItemRemoveAndInsertedWithoutFading Exception: %@
+Transcript: enumerating imChatItems (%@) with indexSet (inserted):%@ in _indicesOfReplyChatItemsToInsertWithoutFading Exception: %@
+Transcript: enumerating imChatItems (%@) with indexSet (inserted):%@ in _indicesOfTranscriptPluginChatItemRemoveAndInsertedWithoutFading Exception: %@
+Translation: %@
+Tu:!
+U:TPyAAyAAy
+U:jPy
+Uc:9h
+Unexpected: could not determine chatItem for indexPath: %s
+Unexpected: could not determine imChatItem.guid for indexPath: %s
+Unexpected: currentAssetReference is nil. Cannot generate region of interest
+Unexpected: currentAssetReference.asset not recognized as CKMediaObjectBackedAsset
+Unexpected: currentAssetRegionOfInterest is nil. Cannot generate snapshot
+Unexpected: did not find emojiImageMediaObject
+Unexpected: did not find mediaObject for transferGUID: %@
+Unexpected: did not find pluginDisplayContainer for pluginGUID: %@
+Unexpected: did not find richLinkConfiguration for textAttachmentUUID: %@
+Unexpected: no chatItem to present from
+Unexpected: placeholderViewFactory undefined
+Unexpected: requested presentation of tapback picker but no window present
+V:R8
+Warning: Browser is nil!
+Warning: bookmark is stale for URL: %@
+Warning: unable to obtain preview image at this time
+X:W8
+Y:T8
+Y:UPGG_
+YR:9
+YRv:
+ZR:d
+_:TPy
+_:U8
+_:VPyAAyAAyAAyAAyAAy
+___invalidateSizeCacheMetrics: Current cache count: %ld 
+_attributedTextWithTextColor: textColor is nil.
+_chatRegistryDidUpdateMessagesWithPriority: called with notification.name: %@
+_commitSticker: %@, coordinate: %@, initialSize: %@ repositioning: %@
+_conversationListDidRecoverJunkConversations: called with notification.name: %@
+_delegateDidFinishMentionAnimationWithIdentifier: %@
+_didSendCompositionInConversation: %@
+_dismissFullScreenBubbleViewControllerAnimated: %@, withSendAnimation: %d, completion %@
+_dismissFullScreenBubbleViewControllerAnimated:withSendAnimation:dismissViewController
+_fallbackCorruptMessageTextWithTextColor: textColor is nil.
+_handleDaemonConnected: [%@]
+_handleTranscriptBackgroundChangedNotification: %@ failed because chat is nil.
+_handleTranscriptBackgroundChangedNotification: %@ failed because chat.guid is nil.
+_handleTranscriptBackgroundChangedNotification: %@ failed because conversation is nil.
+_junkConversationsRecovered: Moving back from catalyst filters.
+_junkConversationsRecovered: Not showing any conversation. State not changed.
+_junkConversationsRecovered: currently shown conversation is still junk. State not changed.
+_makeAlternativeObscuringView: should only be called when using our own Alternative shield
+_makeUnknownSenderObscuringView: should only be called when using unknown sender shield
+_presentFullScreenModalBrowserForPlugin: dismissing Send Menu presentation for outgoing plugin: %@, new plugin: %@
+_reassignConversationWithDeferredReload: %{BOOL}d
+_saveMomentShareWithContext: Data source snapshot is not of PXAssetsDataSource type: %{public}@
+_saveMomentShareWithContext: Didn't find indexes for assets %{public}@
+_sendLaterSelectedFromSendMenuWithPresentation: Date Picker already presented. Not changing input mode.
+_sendMessageAndReturnGUIDs:%@, handle %@, chat guid %@.
+_sendNewStickerFromDropSession: Aborting the sticker drop because there was no valid target balloon sufficiently close to the drop preview for item: %@, drop session: %@.
+_sendNewStickerFromDropSession: got dropProposal for session: %@, dragItem: %@, previewCenter: %@, targetBalloonIndex: %@
+_sendStickerForDragItem: dragItem: %@, dropLocation %@
+_setDraft: %@, %@
+_setPreferredAxis:
+_shouldAutoPlay: NO because media object of view has context with unauthenticated sender.
+_shouldAutoPlay: NO because media object of view has context with unknown sender.
+_shouldAutoPlay: NO because view has no media object at all.
+_shouldAutoPlay: NO because view is not in a window.
+_shouldAutoPlay: YES because everything seems to be fine.
+_startEditingPayload: Plugin bundle ID (%@) not supported for Send Later. Presenting alert and aborting.
+_stickerDragPreviewForDragItem: Not returning a UITargetedDragPreview which will abort the stick animation. There was no valid target balloon sufficiently close to the drop preview for item: %@, drop session: %@.
+_stickerDragPreviewForDragItem: got dropProposal for item: %@, session: %@, dragItem: %@, previewCenter: %@, targetBalloonIndex: %@
+_stickerDropProposalForItem:inSession: checking view geometry
+_stickerDropProposalForItem:inSession: no view geometry; trying touch rect
+_stickerDropProposalForItem:inSession: no view geometry; will try touch rect
+_updatedMessageTintColor: Did not find a CKTranscriptPluginChatItem object
+_updatedMessageTintColor: Found a CKTranscriptPluginChatItem object using messageGUID
+_updatedMessageTintColor: Found a CKTranscriptPluginChatItem object using transient identifier
+_updatedMessageTintColor: Received an update for a cell that is not visible
+a9h:D
+a:X8
+a:e;
+activeFilterModes: 
+addressbook://
+aggregateContentType: %@
+aggregateNoticeType: %@
+askToShareScreenFromBuddyMenu:
+audioSessionInterruption: %@
+audioSessionMediaServicesWereLost: %@
+audioSessionMediaServicesWereReset: %@
+audioSessionRouteChange: %@
+blockUserFromBuddyMenu:
+bp:%@
+c:UPyACyAAyAByACyAAy
+c:jPy
+canActivateForTargetContentIdentifierPredicate: %@
+canEditGroupIdentity: isGroupConversation=false 
+canEditGroupIdentity: isGroupConversation=true, hasLeftGroupChat=false, supportsMutatingGroupIdentity=%{bool}d 
+canEditGroupIdentity: isGroupConversation=true, hasLeftGroupChat=true 
+cell: %@, found non-zero layout offset: %f
+chat: %@
+chat: %@ allowedByScreenTime state changed to: %@
+chat: %@ received IMChatAllowedByScreenTimeChangedNotification notification, allowed = %@
+chat: %s > changed primary filter modes from %s to %s for reason: %s.
+chatInputControllerDidSelectFunCamera: Not attempting to present Camera. Camera restriction in effect.
+chatInputControllerWillSelectFunCamera: Not attempting to present Camera. Camera restriction in effect.
+chatItemsDidChange: DROPPED 
+checking: %s
+classSupported: %{BOOL}d balloonViewClass: %@
+clickyOrbConformance: found chatItem:%@ at indexPath:%@
+collectionView: %@ items
+commitViewController: Setting showing preview to YES
+composeOptions:%@ -> transcodeUserInfo:%@
+configureAdaptivePopover: popoverPresentationController was nil; falling back to the standard sheet path
+contact://show?id=
+contact://show?id=%@
+contentViewControllerForPlugin: Called with nil plugin
+conversationToSet: %@, oldConversation: %@
+createCompositionBlock: setting collaborationMetadata hasNew=%{BOOL}d hadExisting=%{BOOL}d
+d::
+d:WPy
+d:}]
+didDeselectTapback: nil guid on captured chatItem; skipping send during orb
+didInsertTapback: Cannot send tapback on nil ckChatItem from tapbackPickerBalloonParentView during orb
+didInsertTapback: Tapback not already sent. Will begin sending Tapback during orb
+didInsertTapback: completed during orb
+didSelectFilterFromViewMenu:
+didSelectFilterSettingsFromViewMenu:
+didSelectTapback: nil guid on captured chatItem; skipping send during orb
+didShow: %@ unread conversations with last conversation: %@ firstUnreadConversation: %@
+displayModeForExpandingToProposedDisplayMode:
+draftForConversation: %@
+e:OP
+e:R8
+e:Z8
+entryView: Removed from super view
+entryView: addOrRemoveEntryViewIfNeeded
+entryView: added to view
+entryView: heightConstraint.constant: %@
+entryView: not in view hierarchy
+entryView: not using layout constraints
+entryView: set entry view to keyboard top anchor: %@
+entryView: setting entry view frame: %@
+entryView: shouldRemoveEntryView: %@
+escButtonPressed:
+f:P8
+f:SPG
+faceTimeAudioFromBuddyMenu:
+faceTimeVideoFromBuddyMenu:
+find:
+findNext:
+findPrevious:
+fullScreenBalloonViewController: %@ verticallyScrollTranscriptByAmount: %.2f animated: %@ completion:
+fullScreenBalloonViewController:didAppearAnimated
+fullScreenBalloonViewController:replyButtonPressedForChatItem: 
+fullScreenBalloonViewController:willAppearAnimated
+fullScreenBalloonViewController:willAppearAnimated:
+fullScreenBalloonViewControllerHandleDismissTap:
+gR8:
+gRH:
+gRt:
+gRx:
+generateAssetPackageFromPXUnfinishedAssetInfo: Items should not appear in shelf, not generating a package
+generatePackageFromAssetURL: Items should not appear in shelf, not generating a package
+handleExpandButton: is a no-op. Bailing.
+handleGroupIdentityChange: committing display name '%s' to chat [%s]
+handleGroupIdentityChange: display name unchanged, not committing [%s]
+handleGroupIdentityChange: group photo unchanged, not updating [%s]
+handleGroupIdentityChange: incoming name '%s', current name '%s' [%s]
+handleGroupIdentityChange: not a group conversation, ignoring [%s]
+hasInvalidRecipientsForService: %@, %d
+hasPhoneNumberAccount: %@, hasRegisteredAccount: %@, all accounts: %@
+http://
+http://%@/?%@=%f,%f
+http://ns.apple.com/Messages/1.0/
+http://www.
+https://
+https://maps.apple.com
+https://music
+https://music.apple.com/us/album/green-eyes/1534718812?i=1534719300
+https://podcasts
+https://podcasts.apple.com/us/podcast/eight-we-go-all/id1507423923?i=1000476834241
+https://support.apple.com/104972
+https://support.apple.com/ht213465
+https://support.apple.com/ht213478
+https://tv
+https://tv.apple.com/us/show/mythic-quest/umc.cmc.1nfdfd5zlk05fo1bwwetzldy3?ctx_brand=tvs.sbd.4000
+https://www.
+https://www.azuremagazine.com/article/atelier-schwimmer-completes-a-lake-cabin-for-two-fun-loving-brothers/
+iMessage: Not handing back error for too many attachments: %ld
+iMessage: Not handing back error with: %ld
+im://
+indicator: %lu, currentBytes: %llu, totalBytes: %llu, error: %@
+initWithSearchText:completionBlock: [searchText: %@]
+insertFileURL: copied %{public}@ to %{public}@
+insertFileURL: detected live photo bundle, using bundleURL=%{public}@, filename=%{public}@
+insertRichLinkWithURL: %@, data: %lu
+inserted: %@
+inviteToShareScreenFromBuddyMenu:
+isAnyMentionAnimationActive: %{BOOL}d
+isCheckingForSensitivity: %@, isCompositionEligibleForAnalysis: %@
+isForegroundActive: %ld - isActivationStateForegroundActive %ld, viewControllerHasActiveAppearance %ld
+isMainWindowForegroundActive: %@
+isPendingRecipient: %@
+isPhotosPluginPayload: %@, photoShelfVC: %@
+isScrambledForTest: 
+isShowingDictationPlaceholder: %@
+isSummarizationEnabled: %{bool}d
+j:8(
+j:8h
+k:8h
+k:VPyAAy
+k:hP_pG
+keyCommandApplyTextEffect:
+keyCommandApplyTextStyle:
+keyCommandCompose:
+keyCommandDeleteConversation:
+keyCommandEditMessage:
+keyCommandFind:
+keyCommandMarkAllAsRead:
+keyCommandNextConversation:
+keyCommandOpenConversationInNewWindow:
+keyCommandPreviousConversation:
+keyCommandPrint:
+keyCommandReply:
+keyCommandReplyAlternate:
+keyCommandSelectPinnedConversation:
+keyCommandSend:
+keyCommandSendLater:
+keyCommandTapback:
+keyCommandToggleTimeStamp:
+keyCommandToggleUnreadState:
+keyboardDidHide: called
+keyboardDidShow: called
+kh8:
+l:VPG
+l:zR
+l:}]
+lA:%
+lY:#
+lastMessageServiceIsActive: %{bool}d, readReceiptSettingsNotConfirmed: %{bool}d, readReceiptSettingsNotEnabled: %{bool}d, lastSupportsReadReceipts: %{bool}d, lastMessageNotRead: %{bool}d
+loadTranscriptDrawerText: nil timestamp for time: %@, IMChatItem guid: %@
+m:>%
+m:[m`S
+m:gRGGG
+mailto:%@
+maxTrimDurationForMediaType: %d
+messageEntryViewDidChange:isTextChange:isShelfChange:isTranslationChange:
+messageEntryViewRecordingDidChange: 
+messageEntryViewSendButtonHit:
+messageSent: %@
+messages:%@
+messages://
+messages://open
+messages://open?addresses=%@
+messages://open?groupid=
+messages://open?message-guid=
+messages://open?message-guid=%@
+messages://open?message-guid=%@&overlay=1
+messages:msgTintColor
+nameProviderForAccount: called with nil account
+nameProviderForContact: called with nil contact
+nameProviderForNickname: called with nil contact
+navigationController: %@, setting view controllers: %@, animated: %{BOOL}d
+nonPurgableFileTypeToSizeMap: 
+nonPurgeableFileCount:
+nonPurgeableLivePhotoInfo:
+nonPurgeableLivePhotoInfo: 
+numerOfChats: %ld, chatNumber: %ld
+originator: %@
+p:%ld/%@
+p:}]
+performAfterDropAnimation: callback for sticker: %@
+photos://asset?uuid=
+positioningGuideToActivate: %lu
+prefersToActivateForTargetContentIdentifierPredicate: %@
+prefs:root=APPLE_ACCOUNT
+prefs:root=APPLE_ACCOUNT&path=APPLE_ACCOUNT_CONTACT
+prefs:root=APPLE_ACCOUNT&path=ICLOUD_SERVICE/com.apple.Dataclass.Messages
+prefs:root=APPLE_ACCOUNT&path=PASSWORD_AND_SECURITY
+prefs:root=APPLE_ACCOUNT&path=TRANSPARENCY
+prefs:root=INTERNAL_SETTINGS&path=Feature%20Flags/Messages
+prefs:root=INTERNAL_SETTINGS&path=Messages/Processes
+prefs:root=MESSAGES
+prefs:root=MESSAGES&path=MMS_EMAIL
+prefs:root=MESSAGES&path=SHARED_WITH_YOU_BUTTON
+prefs:root=Phone&path=MY_NUMBER
+prefs:root=Privacy&path=FOCUS
+prefs:root=Privacy&path=LOCATION
+presentModernCardForPlugin: completion (after) restored preventResignFirstResponder=%{BOOL}d
+presentModernCardForPlugin: completion (alongside) restored preventResignFirstResponder=%{BOOL}d, ck_disallowBecomeFirstResponder=NO
+presentModernCardForPlugin: locking ck_disallowBecomeFirstResponder=YES for alongside present
+presentModernCardForPlugin: pinning first responder (preventResignFirstResponder=YES) for keyboardDismissal=%ld
+presentationControllerWillDismiss: Dismissing kb snapshot for id={%@}
+presentationControllerWillDismiss: Scheduling kb snapshot removal for id={%@}
+previewForDroppingItem:withDefault
+primaryBrandColorForBrand: Got nil color for brand %@ associated with %@
+primaryBrandColorForBrand: Successfully fetched primary business color for brand %@ associated with %@
+purgableFileCount:
+purgeAttachmentsForChat:
+purgeableLivePhotoInfo:
+purgeableLivePhotoInfo: 
+q:R8
+q:T8
+quickSaveButtonWasTapped: Chat item can't be quicked saved: %@
+quickSaveButtonWasTapped: Didn't find media objects in organic chat item
+quickSaveButtonWasTapped: Fail to shave momentShareURL.
+quickSaveButtonWasTapped: Invalid indexPath %@
+r:U8
+r:Y8
+rdar://172852166
+rdar://172852166 transcript batch update inconsistency 
+reachedConversation: date=%@ filterModes=%@ filterModeNum=%@ earliestFetchedDate=%@ (from dict: %@) earliestReachedDate=%@ remainingRows=%ld allFetchedDates=%@
+refreshStatusForAddresses: for New Compose received non-final & non-server result so will not set service %@ as encrypted=%{BOOL}d
+refreshStatusForAddresses: for New Compose will set service %@ as encrypted=%{BOOL}d
+regenerate: %@
+relayPhoneCallFromBuddyMenu:
+reload: %@
+removed: %@
+repositionSticker: [%@]
+resetStyle: %{BOOL}d traitCollectionChanged: %{BOOL}d styleChange: %{BOOL}d
+restoreEntryViewAfterPreview: Setting showing preview to NO
+resumeToConversation: toConvo: %@ currentConversation: %@
+retractChatItem: can't retract a chat item that is not a IMMessagePartChatItem
+retractScheduledChatItems: can't retract chat items unless their IMChatItems are all of type IMMessagePartChatItem
+retractScheduledChatItems: can't retract chat items without target message parts or an aggregate chat item
+retractScheduledChatItems: can't retract from a chat item that is not a IMAggregateMessagePartChatItem
+s:VPy
+sCheckForceUnknownFilteringCompleted: %{BOOL}d, shouldForceForNewlyListedRegion: %{BOOL}d, isUnitTesting: %{BOOL}d
+saveMomentShareURL: didn't find assetUUID for media object: %@
+secondaryBrandColorForBrand: Got nil color for brand %@ associated with %@
+secondaryBrandColorForBrand: Successfully fetched secondary business color for brand %@ associated with %@
+selectedLastAddressedHandle: %@ hasiMessageableContext: %@ selectedSenderIdentity: %@
+sendCommLimitsQuestionForHandles:withReply:
+sendEmailFromBuddyMenu:
+sendFileFromBuddyMenu:
+sendMessage: Waiting for registration check before sending
+sendMessage:onService:newComposition: [%@] [%@] [%@]
+sessionDidConnect: %s
+setActive:%d shouldUseSpeaker:%d completion:%p
+setApplication:
+setApplicationBundleIdentifier:
+setContentSize: insert op adjusting contentOffset y by %.2f
+setContentSize: insert op using stashed insert scroll delta to adjust to %.2f
+setCurrentConversation: %@   old: %@
+setDraft: %@ forConversation: %@
+setIcon:
+setTitle:
+shouldDismissCardOnKeyboardAppearance: presentingCard? %{BOOL}d presentingInSendMenuPopover? %{BOOL}d expanded? %{BOOL}d entryViewFirstResponder? %{BOOL}d proposal? %{BOOL}d (no delegate override)
+shouldDismissCardOnKeyboardAppearance: presentingCard? %{BOOL}d presentingInSendMenuPopover? %{BOOL}d expanded? %{BOOL}d entryViewFirstResponder? %{BOOL}d proposal? %{BOOL}d result? %{BOOL}d
+shouldDisplayGroupIdentity: groupIdentityProtectionsDisabled=YES 
+shouldDisplayGroupIdentity: groupNameAndPhotoEnabled=NO 
+shouldDisplayGroupIdentity: requiresParticipantContact=NO, isKnownSender=%{BOOL}d 
+shouldDisplayGroupIdentity: requiresParticipantContact=YES, hasKnownParticipantsCache=NO, containsMessageFromContact=%{BOOL}d 
+shouldDisplayGroupIdentity: requiresParticipantContact=YES, hasKnownParticipantsCache=YES 
+shouldFilter: %{BOOL}d
+shouldOnboard: %@ collaborationOnboardingVersion = %lu
+shouldRecordForService: %@
+shouldShowRegistration: result=%{BOOL}d iMessage=%{BOOL}d SMS=%{BOOL}d registrationBypass=%{BOOL}d demo=%{BOOL}d
+shouldShowRegistration: result=%{BOOL}d shouldShowAuthKitSignIn==%{BOOL}d inProgressRegisteringNonPhoneAccount=%{BOOL}d refreshAccountKeyCDPSyncingOrWaitingForUser=%{BOOL}d
+shouldShowRegistration: shouldShowRegistrationOverride=YES
+showBrowserForPlugin: User selected send later, but the currently staged plugin payload (%@) does not allow presentation alongside Send Later. Presenting unsupported item alert and aborting.
+showContactCardFromBuddyMenu:
+showConversation: %@ (_currentConversation = %@), forceToTranscript: %@, keepAllCurrentlyLoadedMessages: %@, animate: %@
+showConversation: dismissing details view on push because conversation does not allow showing details. conversation=%@
+showConversation: restoring details view on push. inspectorWasPresented=%{BOOL}d, hasRedesignedDetailsNavController=%{BOOL}d, allowsShowingDetailsView=%{BOOL}d, conversation=%@
+showConversation:animate:
+showDebugMenu:
+showFullScreenBalloonFocusForChatItem: _fullScreenBalloonViewController has been presented
+showNewMessageCompositionPanelWithRecipients: (%@) with composition (%@), conversation: (%@)
+showResponderChainWindow:
+sip:
+sms:%@
+sms://open?groupid=
+sms://open?message-guid=
+softlink:o:path:/System/Library/PrivateFrameworks/FindMyUICore.framework/FindMyUICore
+softlink:o:path:/System/Library/PrivateFrameworks/PassKitUI.framework/PassKitUI
+softlink:o:path:/System/Library/PrivateFrameworks/Stickers.framework/Stickers
+softlink:r:path:/System/Library/Frameworks/CloudKit.framework/CloudKit
+softlink:r:path:/System/Library/Frameworks/CoreServices.framework/CoreServices
+softlink:r:path:/System/Library/Frameworks/FinanceKit.framework/FinanceKit
+softlink:r:path:/System/Library/Frameworks/FinanceKitUI.framework/FinanceKitUI
+softlink:r:path:/System/Library/Frameworks/Messages.framework/Messages
+softlink:r:path:/System/Library/Frameworks/Photos.framework/Photos
+softlink:r:path:/System/Library/PrivateFrameworks/AssetExplorer.framework/AssetExplorer
+softlink:r:path:/System/Library/PrivateFrameworks/AssistantServices.framework/AssistantServices
+softlink:r:path:/System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices
+softlink:r:path:/System/Library/PrivateFrameworks/CoreDuet.framework/CoreDuet
+softlink:r:path:/System/Library/PrivateFrameworks/DataDetectorsUI.framework/DataDetectorsUI
+softlink:r:path:/System/Library/PrivateFrameworks/FindMyUICore.framework/FindMyUICore
+softlink:r:path:/System/Library/PrivateFrameworks/PhotoLibraryServicesCore.framework/PhotoLibraryServicesCore
+softlink:r:path:/System/Library/PrivateFrameworks/TelephonyUtilities.framework/TelephonyUtilities
+softlink:r:path:/System/Library/PrivateFrameworks/TextInputUI.framework/TextInputUI
+softlink:r:path:/System/Library/PrivateFrameworks/ToneLibrary.framework/ToneLibrary
+softlink:r:path:/System/Library/PrivateFrameworks/Transparency.framework/Transparency
+softlink:r:path:/System/Library/PrivateFrameworks/TransparencyUI.framework/TransparencyUI
+softlink:r:path:/System/Library/PrivateFrameworks/WorkoutKitServices.framework/WorkoutKitServices
+softlink:r:path:/System/Library/PrivateFrameworks/WorkoutKitUI.framework/WorkoutKitUI
+startRecordingForRaiseGesture: %d
+startTime: %s endTime: %s
+statusChanged: %lu
+sticker:///emoji/
+sticker:///emoji/identifier/
+sticker:///emoji/identifier/%@
+sticker:///memoji/
+sticker:///third_party/
+sticker:///user/
+stopRecordingAndPlaySound: %d completion: %@ (cancelled: %d isRecording: %d)
+stopTimerRemovingAttribute: %{BOOL}d
+superBecomeFirstResponder: %{bool}d
+superResignFirstResponder: %{bool}d
+supportsMutatingGroupIdentity: supportsCapabilities=NO 
+supportsMutatingGroupIdentity: supportsCapabilities=YES, shouldDisplayGroupIdentity=%{BOOL}d 
+t:V8
+t:}]
+targetFirstResponder: %@, didBecomeFirstResponder: %@
+textDroppableView:dropSessionDidEnd: %@
+textDroppableView:dropSessionDidEnter: %@ %lu
+thermalState: %ld is acceptable: %{BOOL}d.
+threadIdentifier: %@
+thumbnail: %@
+tick: %llu 
+toggleDetailsFromConversationsMenu:
+toggleHideAlerts:
+togglePluginAtIndex: called with invalid index %lu. Count of plugins is %lu
+topColumnForCollapsingToProposedTopColumn:
+topColumnForCollapsingToProposedTopColumn: accepting proposed column %@
+topColumnForCollapsingToProposedTopColumn: choosing Primary because selection VC is showing with no active compose.
+topColumnForCollapsingToProposedTopColumn: choosing Primary because user is composing a message.
+topColumnForCollapsingToProposedTopColumn: proposed=%@ isComposingMessage=%{BOOL}d, currentConversation=%@ - skipping rebuild 
+topColumnForCollapsingToProposedTopColumn: proposed=%@, isComposingMessage=%{BOOL}d, currentConversation=%@
+totalFileCount: 
+totalSpaceOfFiles:
+totalSpaceOfFiles: 
+totalSpaceOfNonPurgeableFiles:
+totalSpaceOfPurgeableAttachmentsNotAttributedToMessages:
+totalSpaceOfPurgeableFiles:
+totalSpaceOfPurgeableFilesAttributedToMessages:
+transcoderPreviewGenerationFailed: Already retried recoverable failure for %@, treating as failed
+transcoderPreviewGenerationFailed: Failed to generate preview OOP from CKMediaObject
+transcoderPreviewGenerationFailed: Preview in recoverable failure state for %@, allowing retry
+transcoderPreviewGenerationFailed: Preview not allowed for transfer %@ due to failure
+transcoderPreviewGenerationFailed: Transfer Rejected for preview
+transcoderPreviewGenerationFailed: preview generation skipped for unknown sender. Current unknown sender status: %{BOOL}d
+uG:9VC:9(o
+unexpected: No contextMenuInteraction available. No contextMenuConfiguration available
+unexpected: No indexPaths for contextMenuConfiguration. No contextMenuConfiguration available
+unexpected: cell for stickerChatItem is not CKStickerTranscriptCell
+unexpected: collectionView is not a CKTranscriptCollectionView. No contextMenuConfiguration available
+unexpected: stickerCell for stickerChatItem contained nil associatedItemView
+unloadCachedSizeAndReloadChatItemAtIndexPaths: could not resolve GUID for index %tu chatItems.count: %tu
+updateDisplayForMentionGlyphRangeRemovingAttribute: %{BOOL}d
+updateEntryView: entryViewEmptyAction=%ld, dictationButtonHidden=YES
+updateEntryView: entryViewEmptyAction=CKEntryViewEmptyActionStartDictation, sendButtonHidden=%d, isDictationEnabled=%d
+updateEntryView: entryViewEmptyAction=CKEntryViewEmptyActionStartDictation, sendButtonHidden=%d, isDictationEnabled=%d = dictationButtonHidden:%d
+updateSnapshotForViewController:
+url: %s, attachmentPath: %s
+v:X8
+viewDidAppear: 
+viewWillAppear: 
+viewWillDisappear: 
+voiceControllerDidFinishRecording:successfully: %d
+voiceControllerDidStartRecording:successfully: %d
+voiceControllerDidStartRecording:successfully:..., about to start updating power
+voiceControllerDidStopRecording:forReason: %d
+voiceControllerDidStopRecording:forReason: block run
+w:W8
+willPerformPreviewActionForMenuWithConfiguration: Setting showing preview to YES
+willTransitionToTraitCollection: dismissing app card presented over new compose before collapse (rdar://178594118)
+x:UPGARG
+xxD338xD:xx
+y:Q8
+y:UPGG
+y:WPSgGG_Qo_

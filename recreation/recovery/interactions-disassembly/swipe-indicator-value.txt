@@ -1,0 +1,7 @@
+
+___50-[CKUIBehavior swipeToReplyShowIndicatorThreshold]_block_invoke:
+0x1d0a5b638:  c8 06 e8 d2   mov	x8, #0x4036000000000000
+0x1d0a5b63c:  49 04 2f b0   adrp	x9, 0x22eae4000
+0x1d0a5b640:  28 19 04 f9   str	x8, [x9, #0x830]
+0x1d0a5b644:  c0 03 5f d6   ret
+

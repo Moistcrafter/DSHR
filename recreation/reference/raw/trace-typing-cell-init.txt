@@ -1,0 +1,73 @@
+(lldb) process attach --pid 81792
+Process 81792 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x00000001044a4b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x1044a4b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x1044a4b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x1044a4b64 <+4>: svc    #0x80
+    0x1044a4b68 <+8>: ret    
+Target 0: (MessagesRecreation) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/ACF84970-650D-4146-8646-7BF1DB3160AA/MessagesRecreation.app/MessagesRecreation".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/initcell.lldb'
+Executing commands in '/tmp/initcell.lldb'.
+(lldb) disassemble -n "-[CKTranscriptTypingIndicatorCell initWithFrame:]"
+ChatKit`-[CKTranscriptTypingIndicatorCell initWithFrame:]:
+    0x1d0cea880 <+0>:   sub    sp, sp, #0x40
+    0x1d0cea884 <+4>:   stp    x20, x19, [sp, #0x20]
+    0x1d0cea888 <+8>:   stp    x29, x30, [sp, #0x30]
+    0x1d0cea88c <+12>:  add    x29, sp, #0x30
+    0x1d0cea890 <+16>:  adrp   x8, 331232
+    0x1d0cea894 <+20>:  ldr    x8, [x8, #0xce8]
+    0x1d0cea898 <+24>:  ldr    x8, [x8]
+    0x1d0cea89c <+28>:  str    x8, [sp, #0x18]
+    0x1d0cea8a0 <+32>:  adrp   x8, 339419
+    0x1d0cea8a4 <+36>:  ldr    x8, [x8, #0x458]
+    0x1d0cea8a8 <+40>:  stp    x0, x8, [sp]
+    0x1d0cea8ac <+44>:  adrp   x8, 423090
+    0x1d0cea8b0 <+48>:  add    x1, x8, #0x55f
+    0x1d0cea8b4 <+52>:  mov    x0, sp
+    0x1d0cea8b8 <+56>:  bl     0x1d158bd68               ; symbol stub for: objc_msgSendSuper2
+    0x1d0cea8bc <+60>:  mov    x19, x0
+    0x1d0cea8c0 <+64>:  cbz    x0, 0x1d0cea920           ; <+160>
+    0x1d0cea8c4 <+68>:  mov    x0, x19
+    0x1d0cea8c8 <+72>:  bl     0x1d1545660               ; objc_msgSend$resetTypingView
+    0x1d0cea8cc <+76>:  adrp   x8, 339425
+    0x1d0cea8d0 <+80>:  ldr    x0, [x8, #0x570]
+    0x1d0cea8d4 <+84>:  bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0cea8d8 <+88>:  adrp   x8, 330829
+    0x1d0cea8dc <+92>:  ldr    x8, [x8, #0xce8]
+    0x1d0cea8e0 <+96>:  str    x0, [sp, #0x10]
+    0x1d0cea8e4 <+100>: add    x2, sp, #0x10
+    0x1d0cea8e8 <+104>: mov    x0, x8
+    0x1d0cea8ec <+108>: mov    w3, #0x1                  ; =1 
+    0x1d0cea8f0 <+112>: bl     0x1d14f19e0               ; objc_msgSend$arrayWithObjects:count:
+    0x1d0cea8f4 <+116>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0cea8f8 <+120>: mov    x20, x0
+    0x1d0cea8fc <+124>: adrp   x8, 423983
+    0x1d0cea900 <+128>: add    x4, x8, #0x878
+    0x1d0cea904 <+132>: mov    x0, x19
+    0x1d0cea908 <+136>: mov    x2, x20
+    0x1d0cea90c <+140>: mov    x3, x19
+    0x1d0cea910 <+144>: bl     0x1d1541d40               ; objc_msgSend$registerForTraitChanges:withTarget:action:
+    0x1d0cea914 <+148>: mov    x29, x29
+    0x1d0cea918 <+152>: bl     0x1d158c014               ; symbol stub for: objc_unsafeClaimAutoreleasedReturnValue
+    0x1d0cea91c <+156>: bl     0x1d158bdec               ; symbol stub for: objc_release_x20
+    0x1d0cea920 <+160>: ldr    x8, [sp, #0x18]
+    0x1d0cea924 <+164>: adrp   x9, 331232
+    0x1d0cea928 <+168>: ldr    x9, [x9, #0xce8]
+    0x1d0cea92c <+172>: ldr    x9, [x9]
+    0x1d0cea930 <+176>: cmp    x9, x8
+    0x1d0cea934 <+180>: b.ne   0x1d0cea94c               ; <+204>
+    0x1d0cea938 <+184>: mov    x0, x19
+    0x1d0cea93c <+188>: ldp    x29, x30, [sp, #0x30]
+    0x1d0cea940 <+192>: ldp    x20, x19, [sp, #0x20]
+    0x1d0cea944 <+196>: add    sp, sp, #0x40
+    0x1d0cea948 <+200>: ret    
+    0x1d0cea94c <+204>: bl     0x1d158b7a4               ; symbol stub for: __stack_chk_fail
+(lldb) detach
+Process 81792 detached
+(lldb) quit

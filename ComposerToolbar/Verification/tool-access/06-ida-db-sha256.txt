@@ -1,0 +1,2 @@
+ae85f5e08f43ef57a28a38c541fbb2745115ab9609b8588401ecc8a38c347a85  /tmp/sloplang-composer/ChatKit.i64
+ae85f5e08f43ef57a28a38c541fbb2745115ab9609b8588401ecc8a38c347a85  /tmp/sloplang-composer/ChatKit-scratch.i64

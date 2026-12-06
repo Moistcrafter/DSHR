@@ -1,0 +1,129 @@
+
+sub_1d0e2cdec:
+0x1d0e2cdec:  ff 83 02 d1   sub	sp, sp, #0xa0
+0x1d0e2cdf0:  e9 23 03 6d   stp	d9, d8, [sp, #0x30]
+0x1d0e2cdf4:  fc 6f 04 a9   stp	x28, x27, [sp, #0x40]
+0x1d0e2cdf8:  fa 67 05 a9   stp	x26, x25, [sp, #0x50]
+0x1d0e2cdfc:  f8 5f 06 a9   stp	x24, x23, [sp, #0x60]
+0x1d0e2ce00:  f6 57 07 a9   stp	x22, x21, [sp, #0x70]
+0x1d0e2ce04:  f4 4f 08 a9   stp	x20, x19, [sp, #0x80]
+0x1d0e2ce08:  fd 7b 09 a9   stp	fp, lr, [sp, #0x90]
+0x1d0e2ce0c:  fd 43 02 91   add	fp, sp, #0x90
+0x1d0e2ce10:  f7 03 14 aa   mov	x23, x20
+0x1d0e2ce14:  f6 03 00 aa   mov	x22, x0
+0x1d0e2ce18:  75 5b 29 90   adrp	x21, 0x223998000
+0x1d0e2ce1c:  b5 82 1f 91   add	x21, x21, #0x7e0 ; data_2239987e0 (__DATA_CONST.__const)
+0x1d0e2ce20:  e0 03 15 aa   mov	x0, x21
+0x1d0e2ce24:  01 03 80 52   mov	w1, #0x18
+0x1d0e2ce28:  e2 00 80 52   mov	w2, #0x7
+0x1d0e2ce2c:  e3 7c 1d 94   bl	0x1d158c1b8
+0x1d0e2ce30:  f3 03 00 aa   mov	x19, x0
+0x1d0e2ce34:  00 40 00 91   add	x0, x0, #0x10
+0x1d0e2ce38:  e1 03 14 aa   mov	x1, x20
+0x1d0e2ce3c:  92 7e 1d 94   bl	0x1d158c884
+0x1d0e2ce40:  e0 03 15 aa   mov	x0, x21
+0x1d0e2ce44:  01 03 80 52   mov	w1, #0x18
+0x1d0e2ce48:  e2 00 80 52   mov	w2, #0x7
+0x1d0e2ce4c:  db 7c 1d 94   bl	0x1d158c1b8
+0x1d0e2ce50:  f4 03 00 aa   mov	x20, x0
+0x1d0e2ce54:  00 40 00 91   add	x0, x0, #0x10
+0x1d0e2ce58:  e1 03 17 aa   mov	x1, x23
+0x1d0e2ce5c:  8a 7e 1d 94   bl	0x1d158c884
+0x1d0e2ce60:  e0 03 15 aa   mov	x0, x21
+0x1d0e2ce64:  01 03 80 52   mov	w1, #0x18
+0x1d0e2ce68:  e2 00 80 52   mov	w2, #0x7
+0x1d0e2ce6c:  d3 7c 1d 94   bl	0x1d158c1b8
+0x1d0e2ce70:  f5 03 00 aa   mov	x21, x0
+0x1d0e2ce74:  00 40 00 91   add	x0, x0, #0x10
+0x1d0e2ce78:  e1 03 17 aa   mov	x1, x23
+0x1d0e2ce7c:  82 7e 1d 94   bl	0x1d158c884
+0x1d0e2ce80:  08 00 00 f0   adrp	x8, 0x1d0e2f000
+0x1d0e2ce84:  08 d1 10 91   add	x8, x8, #0x434
+0x1d0e2ce88:  e8 4f 02 a9   stp	x8, x19, [sp, #0x20]
+0x1d0e2ce8c:  fa 64 28 d0   adrp	x26, 0x221aca000
+0x1d0e2ce90:  5a 0b 46 f9   ldr	x26, [x26, #0xc10]
+0x1d0e2ce94:  fa 03 00 f9   str	x26, [sp]
+0x1d0e2ce98:  48 27 00 f0   adrp	x8, 0x1d1317000
+0x1d0e2ce9c:  08 c5 46 fd   ldr	d8, [x8, #0xd88]
+0x1d0e2cea0:  e8 07 00 fd   str	d8, [sp, #0x8]
+0x1d0e2cea4:  08 00 00 b0   adrp	x8, 0x1d0e2d000
+0x1d0e2cea8:  08 81 0e 91   add	x8, x8, #0x3a0
+0x1d0e2ceac:  69 5b 29 90   adrp	x9, 0x223998000
+0x1d0e2ceb0:  29 e1 1f 91   add	x9, x9, #0x7f8 ; _block_descriptor
+0x1d0e2ceb4:  e8 27 01 a9   stp	x8, x9, [sp, #0x10]
+0x1d0e2ceb8:  e0 03 00 91   mov	x0, sp
+0x1d0e2cebc:  cb 79 1d 94   bl	0x1d158b5e8
+0x1d0e2cec0:  f8 03 00 aa   mov	x24, x0
+0x1d0e2cec4:  f9 17 40 f9   ldr	x25, [sp, #0x28]
+0x1d0e2cec8:  ee 7d 1d 94   bl	0x1d158c680
+0x1d0e2cecc:  cc 7d 1d 94   bl	0x1d158c5fc
+0x1d0e2ced0:  08 00 00 f0   adrp	x8, 0x1d0e2f000
+0x1d0e2ced4:  08 f1 10 91   add	x8, x8, #0x43c
+0x1d0e2ced8:  e8 53 02 a9   stp	x8, x20, [sp, #0x20]
+0x1d0e2cedc:  fa 03 00 f9   str	x26, [sp]
+0x1d0e2cee0:  e8 07 00 fd   str	d8, [sp, #0x8]
+0x1d0e2cee4:  3b fc ff d0   adrp	x27, 0x1d0db2000
+0x1d0e2cee8:  7b c3 1d 91   add	x27, x27, #0x770
+0x1d0e2ceec:  68 5b 29 90   adrp	x8, 0x223998000
+0x1d0e2cef0:  08 81 20 91   add	x8, x8, #0x820 ; _block_descriptor.29
+0x1d0e2cef4:  fb 23 01 a9   stp	x27, x8, [sp, #0x10]
+0x1d0e2cef8:  e0 03 00 91   mov	x0, sp
+0x1d0e2cefc:  bb 79 1d 94   bl	0x1d158b5e8
+0x1d0e2cf00:  f9 03 00 aa   mov	x25, x0
+0x1d0e2cf04:  fc 17 40 f9   ldr	x28, [sp, #0x28]
+0x1d0e2cf08:  e4 7d 1d 94   bl	0x1d158c698
+0x1d0e2cf0c:  c5 7d 1d 94   bl	0x1d158c620
+0x1d0e2cf10:  08 00 00 f0   adrp	x8, 0x1d0e2f000
+0x1d0e2cf14:  08 11 11 91   add	x8, x8, #0x444
+0x1d0e2cf18:  e8 57 02 a9   stp	x8, x21, [sp, #0x20]
+0x1d0e2cf1c:  fa 03 00 f9   str	x26, [sp]
+0x1d0e2cf20:  e8 07 00 fd   str	d8, [sp, #0x8]
+0x1d0e2cf24:  68 5b 29 90   adrp	x8, 0x223998000
+0x1d0e2cf28:  08 21 21 91   add	x8, x8, #0x848 ; _block_descriptor.32
+0x1d0e2cf2c:  fb 23 01 a9   stp	x27, x8, [sp, #0x10]
+0x1d0e2cf30:  e0 03 00 91   mov	x0, sp
+0x1d0e2cf34:  ad 79 1d 94   bl	0x1d158b5e8
+0x1d0e2cf38:  fa 03 00 aa   mov	x26, x0
+0x1d0e2cf3c:  fb 17 40 f9   ldr	x27, [sp, #0x28]
+0x1d0e2cf40:  d9 7d 1d 94   bl	0x1d158c6a4
+0x1d0e2cf44:  b4 7d 1d 94   bl	0x1d158c614
+0x1d0e2cf48:  e0 03 17 aa   mov	x0, x23
+0x1d0e2cf4c:  e2 03 16 aa   mov	x2, x22
+0x1d0e2cf50:  e3 03 18 aa   mov	x3, x24
+0x1d0e2cf54:  e4 03 19 aa   mov	x4, x25
+0x1d0e2cf58:  e5 03 1a aa   mov	x5, x26
+0x1d0e2cf5c:  e1 29 1b 94   bl	_objc_msgSend$buildTapbackMenuElementsForChatItem:sendHandler:emojiKeyboardHandler:detailsHandler:
+0x1d0e2cf60:  fd 03 1d aa   mov	fp, fp
+0x1d0e2cf64:  cf 7b 1d 94   bl	0x1d158bea0
+0x1d0e2cf68:  f6 03 00 aa   mov	x22, x0
+0x1d0e2cf6c:  e0 03 1a aa   mov	x0, x26
+0x1d0e2cf70:  a4 79 1d 94   bl	0x1d158b600
+0x1d0e2cf74:  e0 03 19 aa   mov	x0, x25
+0x1d0e2cf78:  a2 79 1d 94   bl	0x1d158b600
+0x1d0e2cf7c:  e0 03 18 aa   mov	x0, x24
+0x1d0e2cf80:  a0 79 1d 94   bl	0x1d158b600
+0x1d0e2cf84:  61 e4 2e f0   adrp	x1, 0x22eabb000
+0x1d0e2cf88:  21 c0 38 91   add	x1, x1, #0xe30 ; data_22eabbe30 (__DATA.__data)
+0x1d0e2cf8c:  62 63 28 b0   adrp	x2, 0x221a99000
+0x1d0e2cf90:  42 e0 03 91   add	x2, x2, #0xf8
+0x1d0e2cf94:  00 00 80 d2   mov	x0, #0
+0x1d0e2cf98:  8b 83 fd 97   bl	0x1d0d8ddc4
+0x1d0e2cf9c:  e1 03 00 aa   mov	x1, x0
+0x1d0e2cfa0:  e0 03 16 aa   mov	x0, x22
+0x1d0e2cfa4:  d3 6d 1d 94   bl	0x1d15886f0
+0x1d0e2cfa8:  f7 03 00 aa   mov	x23, x0
+0x1d0e2cfac:  82 7d 1d 94   bl	0x1d158c5b4
+0x1d0e2cfb0:  84 7d 1d 94   bl	0x1d158c5c0
+0x1d0e2cfb4:  86 7d 1d 94   bl	0x1d158c5cc
+0x1d0e2cfb8:  93 7b 1d 94   bl	0x1d158be04
+0x1d0e2cfbc:  e0 03 17 aa   mov	x0, x23
+0x1d0e2cfc0:  fd 7b 49 a9   ldp	fp, lr, [sp, #0x90]
+0x1d0e2cfc4:  f4 4f 48 a9   ldp	x20, x19, [sp, #0x80]
+0x1d0e2cfc8:  f6 57 47 a9   ldp	x22, x21, [sp, #0x70]
+0x1d0e2cfcc:  f8 5f 46 a9   ldp	x24, x23, [sp, #0x60]
+0x1d0e2cfd0:  fa 67 45 a9   ldp	x26, x25, [sp, #0x50]
+0x1d0e2cfd4:  fc 6f 44 a9   ldp	x28, x27, [sp, #0x40]
+0x1d0e2cfd8:  e9 23 43 6d   ldp	d9, d8, [sp, #0x30]
+0x1d0e2cfdc:  ff 83 02 91   add	sp, sp, #0xa0
+0x1d0e2cfe0:  c0 03 5f d6   ret
+

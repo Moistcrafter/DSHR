@@ -1,0 +1,97 @@
+
+-[CKAggregateAttachmentMessagePartChatItem mediaObjects]:
+0x1d0d4e224:  ff 03 02 d1   sub	sp, sp, #0x80
+0x1d0d4e228:  f8 5f 04 a9   stp	x24, x23, [sp, #0x40]
+0x1d0d4e22c:  f6 57 05 a9   stp	x22, x21, [sp, #0x50]
+0x1d0d4e230:  f4 4f 06 a9   stp	x20, x19, [sp, #0x60]
+0x1d0d4e234:  fd 7b 07 a9   stp	fp, lr, [sp, #0x70]
+0x1d0d4e238:  fd c3 01 91   add	fp, sp, #0x70
+0x1d0d4e23c:  f3 03 00 aa   mov	x19, x0
+0x1d0d4e240:  48 e9 2e 90   adrp	x8, 0x22ea76000
+0x1d0d4e244:  18 5d 85 b9   ldrsw	x24, [x8, #0x55c] ; _OBJC_IVAR_$_CKAggregateAttachmentMessagePartChatItem._mediaObjects
+0x1d0d4e248:  00 68 78 f8   ldr	x0, [x0, x24]
+0x1d0d4e24c:  a0 09 00 b5   cbnz	x0, loc_1d0d4e380 ; ⤵ 0x134
+0x1d0d4e250:  57 5f 28 b0   adrp	x23, 0x221937000
+0x1d0d4e254:  e0 ba 46 f9   ldr	x0, [x23, #0xd70]
+0x1d0d4e258:  7f f6 20 94   bl	0x1d158bc54
+0x1d0d4e25c:  f4 03 00 aa   mov	x20, x0
+0x1d0d4e260:  e0 03 13 aa   mov	x0, x19
+0x1d0d4e264:  77 82 1e 94   bl	_objc_msgSend$aggregateChatItems
+0x1d0d4e268:  93 f6 20 94   bl	0x1d158bcb4
+0x1d0d4e26c:  f5 03 00 aa   mov	x21, x0
+0x1d0d4e270:  0c e4 1e 94   bl	_objc_msgSend$count
+0x1d0d4e274:  e2 03 00 aa   mov	x2, x0
+0x1d0d4e278:  e0 03 14 aa   mov	x0, x20
+0x1d0d4e27c:  c9 3b 1f 94   bl	_objc_msgSend$initWithCapacity:
+0x1d0d4e280:  f6 03 00 aa   mov	x22, x0
+0x1d0d4e284:  dd f6 20 94   bl	0x1d158bdf8
+0x1d0d4e288:  e0 ba 46 f9   ldr	x0, [x23, #0xd70]
+0x1d0d4e28c:  78 f6 20 94   bl	0x1d158bc6c
+0x1d0d4e290:  f5 03 00 aa   mov	x21, x0
+0x1d0d4e294:  e0 ba 46 f9   ldr	x0, [x23, #0xd70]
+0x1d0d4e298:  75 f6 20 94   bl	0x1d158bc6c
+0x1d0d4e29c:  f4 03 00 aa   mov	x20, x0
+0x1d0d4e2a0:  e0 03 13 aa   mov	x0, x19
+0x1d0d4e2a4:  67 82 1e 94   bl	_objc_msgSend$aggregateChatItems
+0x1d0d4e2a8:  83 f6 20 94   bl	0x1d158bcb4
+0x1d0d4e2ac:  f7 03 00 aa   mov	x23, x0
+0x1d0d4e2b0:  08 2e 00 f0   adrp	x8, 0x1d1311000
+0x1d0d4e2b4:  00 f5 44 fd   ldr	d0, [x8, #0x9e8]
+0x1d0d4e2b8:  e8 6b 28 90   adrp	x8, 0x221aca000
+0x1d0d4e2bc:  08 09 46 f9   ldr	x8, [x8, #0xc10]
+0x1d0d4e2c0:  e8 07 00 f9   str	x8, [sp, #0x8]
+0x1d0d4e2c4:  e0 0b 00 fd   str	d0, [sp, #0x10]
+0x1d0d4e2c8:  08 00 00 90   adrp	x8, 0x1d0d4e000
+0x1d0d4e2cc:  08 61 0e 91   add	x8, x8, #0x398 ; ___56-[CKAggregateAttachmentMessagePartChatItem mediaObjects]_block_invoke
+0x1d0d4e2d0:  09 62 29 90   adrp	x9, 0x22398e000
+0x1d0d4e2d4:  29 41 38 91   add	x9, x9, #0xe10 ; data_22398ee10 (__DATA_CONST.__const)
+0x1d0d4e2d8:  e8 a7 01 a9   stp	x8, x9, [sp, #0x18]
+0x1d0d4e2dc:  f6 d7 02 a9   stp	x22, x21, [sp, #0x28]
+0x1d0d4e2e0:  f4 1f 00 f9   str	x20, [sp, #0x38]
+0x1d0d4e2e4:  04 f7 20 94   bl	0x1d158bef4
+0x1d0d4e2e8:  f4 03 00 aa   mov	x20, x0
+0x1d0d4e2ec:  05 f7 20 94   bl	0x1d158bf00
+0x1d0d4e2f0:  f5 03 00 aa   mov	x21, x0
+0x1d0d4e2f4:  06 f7 20 94   bl	0x1d158bf0c
+0x1d0d4e2f8:  f6 03 00 aa   mov	x22, x0
+0x1d0d4e2fc:  e2 23 00 91   add	x2, sp, #0x8
+0x1d0d4e300:  e0 03 17 aa   mov	x0, x23
+0x1d0d4e304:  2f 0e 1f 94   bl	_objc_msgSend$enumerateObjectsUsingBlock:
+0x1d0d4e308:  c2 f6 20 94   bl	0x1d158be10
+0x1d0d4e30c:  e0 03 16 aa   mov	x0, x22
+0x1d0d4e310:  64 e3 1e 94   bl	_objc_msgSend$copy
+0x1d0d4e314:  68 6a 78 f8   ldr	x8, [x19, x24]
+0x1d0d4e318:  60 6a 38 f8   str	x0, [x19, x24]
+0x1d0d4e31c:  d2 f6 20 94   bl	0x1d158be64
+0x1d0d4e320:  e0 03 15 aa   mov	x0, x21
+0x1d0d4e324:  5f e3 1e 94   bl	_objc_msgSend$copy
+0x1d0d4e328:  48 e9 2e 90   adrp	x8, 0x22ea76000
+0x1d0d4e32c:  08 61 85 b9   ldrsw	x8, [x8, #0x560] ; _OBJC_IVAR_$_CKAggregateAttachmentMessagePartChatItem._aggregatedVisibleAssociatedMessageChatItems
+0x1d0d4e330:  69 6a 68 f8   ldr	x9, [x19, x8]
+0x1d0d4e334:  60 6a 28 f8   str	x0, [x19, x8]
+0x1d0d4e338:  ce f6 20 94   bl	0x1d158be70
+0x1d0d4e33c:  e0 03 14 aa   mov	x0, x20
+0x1d0d4e340:  58 e3 1e 94   bl	_objc_msgSend$copy
+0x1d0d4e344:  48 e9 2e 90   adrp	x8, 0x22ea76000
+0x1d0d4e348:  08 65 85 b9   ldrsw	x8, [x8, #0x564] ; _OBJC_IVAR_$_CKAggregateAttachmentMessagePartChatItem._aggregatedNonTapbackVisibleAssociatedMessageChatItems
+0x1d0d4e34c:  69 6a 68 f8   ldr	x9, [x19, x8]
+0x1d0d4e350:  60 6a 28 f8   str	x0, [x19, x8]
+0x1d0d4e354:  c7 f6 20 94   bl	0x1d158be70
+0x1d0d4e358:  e8 1f 40 f9   ldr	x8, [sp, #0x38]
+0x1d0d4e35c:  c2 f6 20 94   bl	0x1d158be64
+0x1d0d4e360:  e8 1b 40 f9   ldr	x8, [sp, #0x30]
+0x1d0d4e364:  c0 f6 20 94   bl	0x1d158be64
+0x1d0d4e368:  e8 17 40 f9   ldr	x8, [sp, #0x28]
+0x1d0d4e36c:  be f6 20 94   bl	0x1d158be64
+0x1d0d4e370:  9f f6 20 94   bl	0x1d158bdec
+0x1d0d4e374:  a1 f6 20 94   bl	0x1d158bdf8
+0x1d0d4e378:  a3 f6 20 94   bl	0x1d158be04
+0x1d0d4e37c:  60 6a 78 f8   ldr	x0, [x19, x24]
+0x1d0d4e380:  ; loc_1d0d4e380
+0x1d0d4e380:  fd 7b 47 a9   ldp	fp, lr, [sp, #0x70]
+0x1d0d4e384:  f4 4f 46 a9   ldp	x20, x19, [sp, #0x60]
+0x1d0d4e388:  f6 57 45 a9   ldp	x22, x21, [sp, #0x50]
+0x1d0d4e38c:  f8 5f 44 a9   ldp	x24, x23, [sp, #0x40]
+0x1d0d4e390:  ff 03 02 91   add	sp, sp, #0x80
+0x1d0d4e394:  c0 f6 20 14   b	0x1d158be94
+

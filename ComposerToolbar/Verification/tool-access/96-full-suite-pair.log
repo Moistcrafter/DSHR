@@ -1,0 +1,684 @@
+^DCommand line invocation:
+    /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/usr/bin/xcodebuild test -project ComposerToolbar/ComposerToolbar.xcodeproj -scheme ComposerToolbar -destination id=64A86C9F-43BB-4879-97AD-AE2208A7DC11 -derivedDataPath /tmp/sloplang-composer/CapabilityBuild -parallel-testing-enabled NO -resultBundlePath /tmp/sloplang-composer/FullPair.xcresult
+
+Writing result bundle at path:
+	/tmp/sloplang-composer/FullPair.xcresult
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'ComposerToolbarUITests' in project 'ComposerToolbar'
+        ➜ Explicit dependency on target 'ComposerToolbar' in project 'ComposerToolbar'
+    Target 'ComposerToolbar' in project 'ComposerToolbar' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ClangStatCache /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk /tmp/sloplang-composer/CapabilityBuild/SDKStatCaches.noindex/iphonesimulator27.3-24C5049b-9839732bbbaeb55941afa31d70fd75bac2890442e4ccbce83ad7584db6c770c5.sdkstatcache
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/ComposerToolbar.xcodeproj
+    /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk -o /tmp/sloplang-composer/CapabilityBuild/SDKStatCaches.noindex/iphonesimulator27.3-24C5049b-9839732bbbaeb55941afa31d70fd75bac2890442e4ccbce83ad7584db6c770c5.sdkstatcache
+
+PruneExplicitPrecompiledModules /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/sloplang-composer/CapabilityBuild/SDKExplicitPrecompiledModules
+
+Testing started
+2026-12-06 08:37:55.598280-0700 ComposerToolbarUITests-Runner[57587:794636] [Default] Running tests...
+2026-12-06 08:37:55.656101-0700 ComposerToolbarUITests-Runner[57587:794636] [loading] Error loading /System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib (100):  dlopen(/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib, 0x0106): tried: '/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/IOHIDLib' (no such file), '/Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/IOHIDLib' (no such file), '/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/IOHIDLib' (no such file), '/Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/IOHIDLib' (no such file), '/private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.Qzgy2c/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (no such file), '/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (fat file, but missing compatible architecture (have 'x86_64,arm64e,arm64e.x1', need 'arm64, arm64'))
+2026-12-06 08:37:55.656649-0700 ComposerToolbarUITests-Runner[57587:794636] [plugin] Cannot find function pointer IOHIDLibFactory for factory <CFUUID 0x102a9b460> 13AA9C44-6F1B-11D4-907C-0005028F18D5 in CFBundle/CFPlugIn 0x1028d7aa0 </System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin> (bundle, not loaded)
+2026-12-06 08:37:55.657952-0700 ComposerToolbarUITests-Runner[57587:794636] [default] failed to create instance for plugin for <CFUUID 0x102a9b420> 7DDEECA8-A7B4-11DA-8A0E-0014519758EF
+2026-12-06 08:37:55.658043-0700 ComposerToolbarUITests-Runner[57587:794636] [default] IOCreatePlugInInterfaceForService:0xe00002be for serviceID:0x100000de1
+    t =      nans Interface orientation changed to Portrait
+2026-12-06 08:37:55.881892-0700 ComposerToolbarUITests-Runner[57587:794636] [loading] Error loading /System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib (100):  dlopen(/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib, 0x0106): tried: '/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/IOHIDLib' (no such file), '/Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/IOHIDLib' (no such file), '/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/IOHIDLib' (no such file), '/Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/IOHIDLib' (no such file), '/private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.Qzgy2c/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (no such file), '/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (fat file, but missing compatible architecture (have 'x86_64,arm64e,arm64e.x1', need 'arm64, arm64'))
+2026-12-06 08:37:55.884187-0700 ComposerToolbarUITests-Runner[57587:794636] [plugin] Cannot find function pointer IOHIDLibFactory for factory <CFUUID 0x102a9b460> 13AA9C44-6F1B-11D4-907C-0005028F18D5 in CFBundle/CFPlugIn 0x1028d7aa0 </System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin> (bundle, not loaded)
+2026-12-06 08:37:55.889163-0700 ComposerToolbarUITests-Runner[57587:794636] [default] failed to create instance for plugin for <CFUUID 0x102a9b420> 7DDEECA8-A7B4-11DA-8A0E-0014519758EF
+2026-12-06 08:37:55.889304-0700 ComposerToolbarUITests-Runner[57587:794636] [default] IOCreatePlugInInterfaceForService:0xe00002be for serviceID:0x100000de1
+objc[57587]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.Qzgy2c/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x105c28310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.Qzgy2c/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x105c5c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+Test Suite 'All tests' started at 2026-12-06 08:37:58.643.
+Test Suite 'ComposerToolbarUITests.xctest' started at 2026-12-06 08:37:58.644.
+Test Suite 'ComposerToolbarTests' started at 2026-12-06 08:37:58.644.
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testBubbleContextMenu]' started.
+    t =     0.00s Start Test at 2026-12-06 08:37:58.646
+    t =     0.03s Set Up
+    t =     0.04s Open local.recovery.ComposerToolbar
+    t =     0.04s     Launch local.recovery.ComposerToolbar
+2026-12-06 08:37:58.882 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 08:37:58.882 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     0.67s         Setting up automation session
+    t =     2.81s         Wait for local.recovery.ComposerToolbar to idle
+    t =     4.47s Waiting 5.0s for "transcriptMessage" Cell to exist
+    t =     5.54s     Checking `Expect predicate `existsNoRetry == 1` for object "transcriptMessage" Cell`
+    t =     5.54s         Checking existence of `"transcriptMessage" Cell`
+    t =     5.57s Press "transcriptMessage" Cell[0.80, 0.50] for 1.0 seconds
+    t =     5.57s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.57s     Find the "transcriptMessage" Cell
+    t =     5.58s     Check for interrupting elements affecting "transcriptMessage" Cell
+    t =     5.61s     Synthesize event
+    t =     5.61s         Find the "transcriptMessage" Cell
+    t =     5.62s         Find the "transcriptMessage" Cell
+    t =     5.63s         Find the "transcriptMessage" Cell
+    t =     6.86s     Wait for local.recovery.ComposerToolbar to idle
+    t =     6.86s Waiting 5.0s for "Copy" Button to exist
+    t =     7.94s     Checking `Expect predicate `existsNoRetry == 1` for object "Copy" Button`
+    t =     7.94s         Checking existence of `"Copy" Button`
+    t =     7.99s Checking existence of `"TapbackPickerBalloonView" Other`
+    t =     8.01s Find the "TapbackPickerBalloonView" Other
+    t =     8.03s Find the "TapbackPickerBalloonView" Other
+    t =     8.04s Find the "TapbackPickerBalloonView" Other
+    t =     8.06s Find the "TapbackPickerBalloonView" Other
+    t =     8.08s Find the "Copy" Button
+    t =     8.10s Find the "Copy" Button
+    t =     8.11s Checking existence of `"Translate" Button`
+    t =     8.13s Checking existence of `"Select" Button`
+    t =     8.14s Checking existence of `"More…" Button`
+    t =     8.16s Checking existence of `"heart" Button`
+    t =     8.17s Requesting snapshot of accessibility hierarchy for app with pid 57595
+    t =     8.28s Requesting snapshot of accessibility hierarchy for app with pid 57595
+    t =     8.30s Added attachment named 'bubble-context-menu-accessibility'
+    t =     8.30s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     8.41s Added attachment named 'bubble-context-menu-screenshot'
+    t =     8.41s Tap "Copy" Button
+    t =     8.41s     Wait for local.recovery.ComposerToolbar to idle
+    t =     8.41s     Find the "Copy" Button
+    t =     8.43s     Check for interrupting elements affecting "Copy" Button
+    t =     8.44s     Synthesize event
+    t =     8.73s     Wait for local.recovery.ComposerToolbar to idle
+    t =     8.75s Checking existence of `"Copy" Button`
+    t =     8.76s Checking existence of `"TapbackPickerBalloonView" Other`
+    t =     8.77s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testBubbleContextMenu]' passed (8.991 seconds).
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testComposer]' started.
+    t =     0.00s Start Test at 2026-12-06 08:38:07.638
+    t =     0.03s Set Up
+    t =     0.03s Open local.recovery.ComposerToolbar
+    t =     0.03s     Launch local.recovery.ComposerToolbar
+    t =     0.03s         Terminate local.recovery.ComposerToolbar:57595
+2026-12-06 08:38:08.744 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 08:38:08.744 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.31s         Setting up automation session
+    t =     2.43s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.72s Waiting 5.0s for "messageBodyField" Any to exist
+    t =     4.80s     Checking `Expect predicate `existsNoRetry == 1` for object "messageBodyField" Any`
+    t =     4.80s         Checking existence of `"messageBodyField" Any`
+    t =     4.84s Checking existence of `"add" Button`
+    t =     4.85s Checking existence of `"sendButton" Button`
+    t =     4.87s Find the "add" Button
+    t =     4.88s Find the "messageBodyField" Any
+    t =     4.89s Requesting snapshot of accessibility hierarchy for app with pid 57607
+    t =     4.97s Requesting snapshot of accessibility hierarchy for app with pid 57607
+    t =     4.98s Added attachment named 'empty-accessibility'
+    t =     4.98s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     5.08s Added attachment named 'empty-screenshot'
+    t =     5.08s Tap "messageBodyField" TextField[0.50, 0.50]
+    t =     5.08s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.08s     Find the "messageBodyField" TextField
+    t =     5.09s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     5.11s     Synthesize event
+    t =     5.12s         Find the "messageBodyField" TextField
+    t =     5.13s         Find the "messageBodyField" TextField
+    t =     5.14s         Find the "messageBodyField" TextField
+    t =     5.44s     Wait for local.recovery.ComposerToolbar to idle
+    t =     6.43s Checking existence of `Keyboard (First Match)`
+    t =     6.45s Find the Keyboard (First Match)
+    t =     6.46s Find the "messageBodyField" TextField
+    t =     6.50s Find the Keyboard at {{0.0, 590.0}, {402.0, 226.0}}
+    t =     6.50s Find the "add" Button
+    t =     6.55s Find the "messageBodyField" TextField
+    t =     6.59s Find the "messageBodyField" TextField
+    t =     6.62s Find the "messageBodyField" TextField
+    t =     6.65s Type 'hello from referen...' into "messageBodyField" TextField
+    t =     6.65s     Wait for local.recovery.ComposerToolbar to idle
+    t =     6.65s     Find the "messageBodyField" TextField
+    t =     6.69s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     6.73s     Synthesize event
+    t =     7.27s     Wait for local.recovery.ComposerToolbar to idle
+    t =     7.28s Checking existence of `"messageBodyField" TextField`
+    t =     7.33s Waiting 5.0s for "sendButton" Button to exist
+    t =     8.40s     Checking `Expect predicate `existsNoRetry == 1` for object "sendButton" Button`
+    t =     8.40s         Checking existence of `"sendButton" Button`
+    t =     8.45s Find the "sendButton" Button
+    t =     8.50s Find the "messageBodyField" TextField
+    t =     8.53s Find the "messageBodyField" TextField
+    t =     8.57s Requesting snapshot of accessibility hierarchy for app with pid 57607
+    t =     8.80s Requesting snapshot of accessibility hierarchy for app with pid 57607
+    t =     8.85s Added attachment named 'typed-accessibility'
+    t =     8.85s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     8.97s Added attachment named 'typed-screenshot'
+    t =     8.97s Tap "sendButton" Button
+    t =     8.97s     Wait for local.recovery.ComposerToolbar to idle
+    t =     8.97s     Find the "sendButton" Button
+    t =     9.01s     Check for interrupting elements affecting "sendButton" Button
+    t =     9.04s     Synthesize event
+    t =     9.34s     Wait for local.recovery.ComposerToolbar to idle
+    t =    10.07s Checking existence of `"sendButton" Button`
+    t =    10.12s Find the "messageBodyField" TextField
+    t =    10.15s Find the "messageBodyField" TextField
+    t =    10.18s Waiting 5.0s for "transcriptMessage" Cell to exist
+    t =    11.26s     Checking `Expect predicate `existsNoRetry == 1` for object "transcriptMessage" Cell`
+    t =    11.26s         Checking existence of `"transcriptMessage" Cell`
+    t =    11.28s Tap "add" Button
+    t =    11.28s     Wait for local.recovery.ComposerToolbar to idle
+    t =    11.28s     Find the "add" Button
+    t =    11.33s     Check for interrupting elements affecting "add" Button
+    t =    11.36s     Synthesize event
+    t =    11.65s     Wait for local.recovery.ComposerToolbar to idle
+    t =    12.53s Waiting 5.0s for Cell (First Match) to exist
+    t =    13.60s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (First Match)`
+    t =    13.60s         Checking existence of `Cell (First Match)`
+    t =    13.63s Checking existence of `Keyboard at {{0.0, 590.0}, {402.0, 226.0}}`
+    t =    13.64s Find the Cell (First Match)
+    t =    13.66s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =    13.69s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =    13.72s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =    13.74s Requesting snapshot of accessibility hierarchy for app with pid 57607
+    t =    14.03s Requesting snapshot of accessibility hierarchy for app with pid 57607
+    t =    14.09s Added attachment named 'menu-accessibility'
+    t =    14.09s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    14.22s Added attachment named 'menu-screenshot'
+    t =    14.22s Tap Target Application 'local.recovery.ComposerToolbar'[0.90, 0.20]
+    t =    14.22s     Wait for local.recovery.ComposerToolbar to idle
+    t =    14.22s     Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    14.25s     Check for interrupting elements affecting "ComposerToolbar" Application
+    t =    14.29s     Synthesize event
+    t =    14.29s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    14.32s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    14.36s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    14.67s     Wait for local.recovery.ComposerToolbar to idle
+    t =    15.73s Checking existence of `Cell at {{28.0, 302.0}, {320.0, 66.0}}`
+    t =    15.76s Tap "add" Button
+    t =    15.76s     Wait for local.recovery.ComposerToolbar to idle
+    t =    15.77s     Find the "add" Button
+    t =    15.81s     Check for interrupting elements affecting "add" Button
+    t =    15.84s     Synthesize event
+    t =    16.13s     Wait for local.recovery.ComposerToolbar to idle
+    t =    16.92s Waiting 5.0s for Cell at {{28.0, 302.0}, {320.0, 66.0}} to exist
+    t =    18.00s     Checking `Expect predicate `existsNoRetry == 1` for object Cell at {{28.0, 302.0}, {320.0, 66.0}}`
+    t =    18.00s         Checking existence of `Cell at {{28.0, 302.0}, {320.0, 66.0}}`
+    t =    18.03s Tap Cell at {{28.0, 302.0}, {320.0, 66.0}}
+    t =    18.03s     Wait for local.recovery.ComposerToolbar to idle
+    t =    18.03s     Find the Cell at {{28.0, 302.0}, {320.0, 66.0}}
+    t =    18.06s     Check for interrupting elements affecting "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =    18.10s     Synthesize event
+    t =    18.39s     Wait for local.recovery.ComposerToolbar to idle
+    t =    19.42s Waiting 5.0s for "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell to not exist
+    t =    20.49s     Checking `Expect predicate `existsNoRetry == 0` for object "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell`
+    t =    20.49s         Checking existence of `"com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell`
+    t =    20.53s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testComposer]' passed (20.775 seconds).
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testComposerFitsMultilineDraft]' started.
+    t =     0.00s Start Test at 2026-12-06 08:38:28.414
+    t =     0.02s Set Up
+    t =     0.02s Open local.recovery.ComposerToolbar
+    t =     0.02s     Launch local.recovery.ComposerToolbar
+    t =     0.02s         Terminate local.recovery.ComposerToolbar:57607
+2026-12-06 08:38:29.526 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 08:38:29.526 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.32s         Setting up automation session
+    t =     2.44s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.70s Waiting 5.0s for "messageBodyField" Any to exist
+    t =     4.76s     Checking `Expect predicate `existsNoRetry == 1` for object "messageBodyField" Any`
+    t =     4.76s         Checking existence of `"messageBodyField" Any`
+    t =     4.81s Tap "messageBodyField" Any
+    t =     4.81s     Wait for local.recovery.ComposerToolbar to idle
+    t =     4.81s     Find the "messageBodyField" Any
+    t =     4.82s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     4.85s     Synthesize event
+    t =     5.14s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.97s Type 'first line' into "messageBodyField" TextField
+    t =     5.97s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.98s     Find the "messageBodyField" TextField
+    t =     6.02s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     6.07s     Synthesize event
+    t =     6.44s     Wait for local.recovery.ComposerToolbar to idle
+    t =     6.44s Checking existence of `"sendButton" Button`
+    t =     6.49s Find the "messageBodyField" TextField
+    t =     6.53s Find the "add" Button
+    t =     6.57s Find the "sendButton" Button
+    t =     6.60s Type '
+second line
+third...' into "messageBodyField" TextField
+    t =     6.60s     Wait for local.recovery.ComposerToolbar to idle
+    t =     6.60s     Find the "messageBodyField" TextField
+    t =     6.64s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     6.67s     Synthesize event
+    t =     7.26s     Wait for local.recovery.ComposerToolbar to idle
+    t =     7.26s Find the "messageBodyField" TextField
+    t =     7.30s Find the "messageBodyField" TextField
+    t =     7.34s Find the "messageBodyField" TextField
+    t =     7.37s Find the "add" Button
+    t =     7.41s Find the "sendButton" Button
+    t =     7.45s Requesting snapshot of accessibility hierarchy for app with pid 57619
+    t =     7.67s Requesting snapshot of accessibility hierarchy for app with pid 57619
+    t =     7.73s Added attachment named 'multiline-accessibility'
+    t =     7.73s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.84s Added attachment named 'multiline-screenshot'
+    t =     7.84s Tap "sendButton" Button
+    t =     7.84s     Wait for local.recovery.ComposerToolbar to idle
+    t =     7.84s     Find the "sendButton" Button
+    t =     7.88s     Check for interrupting elements affecting "sendButton" Button
+    t =     7.91s     Synthesize event
+    t =     8.20s     Wait for local.recovery.ComposerToolbar to idle
+    t =     8.92s Waiting 5.0s for "sendButton" Button to not exist
+    t =     9.96s     Checking `Expect predicate `existsNoRetry == 0` for object "sendButton" Button`
+    t =     9.96s         Checking existence of `"sendButton" Button`
+    t =    10.01s Find the "messageBodyField" TextField
+    t =    10.04s Find the "messageBodyField" TextField
+    t =    10.07s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testComposerFitsMultilineDraft]' passed (10.305 seconds).
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testControlledSendParity]' started.
+    t =     0.00s Start Test at 2026-12-06 08:38:38.719
+    t =     0.03s Set Up
+    t =     0.03s Terminate local.recovery.ComposerToolbar:57619
+    t =     1.12s Open local.recovery.ComposerToolbar
+    t =     1.12s     Launch local.recovery.ComposerToolbar
+2026-12-06 08:38:39.844 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 08:38:39.844 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.33s         Setting up automation session
+    t =     2.42s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.59s Waiting 5.0s for "messageBodyField" Any to exist
+    t =     4.61s     Checking `Expect predicate `existsNoRetry == 1` for object "messageBodyField" Any`
+    t =     4.62s         Checking existence of `"messageBodyField" Any`
+    t =     4.66s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =     4.72s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =     4.73s Added attachment named 'controlled-initial-accessibility'
+    t =     4.73s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     4.82s Added attachment named 'controlled-initial-screenshot'
+    t =     4.82s Tap "messageBodyField" Any
+    t =     4.82s     Wait for local.recovery.ComposerToolbar to idle
+    t =     4.82s     Find the "messageBodyField" Any
+    t =     4.83s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     4.85s     Synthesize event
+    t =     5.14s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.95s Waiting 5.0s for Keyboard (First Match) to exist
+    t =     7.01s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+    t =     7.01s         Checking existence of `Keyboard (First Match)`
+    t =     8.03s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =     8.26s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =     8.29s Added attachment named 'controlled-keyboard-open-accessibility'
+    t =     8.29s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     8.38s Added attachment named 'controlled-keyboard-open-screenshot'
+    t =     8.38s Type 'tapback probe' into "messageBodyField" TextField
+    t =     8.38s     Wait for local.recovery.ComposerToolbar to idle
+    t =     8.39s     Find the "messageBodyField" TextField
+    t =     8.41s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     8.43s     Synthesize event
+    t =     8.86s     Wait for local.recovery.ComposerToolbar to idle
+    t =     8.86s Waiting 5.0s for "sendButton" Button to exist
+    t =     9.92s     Checking `Expect predicate `existsNoRetry == 1` for object "sendButton" Button`
+    t =     9.92s         Checking existence of `"sendButton" Button`
+    t =     9.96s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =    10.09s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =    10.12s Added attachment named 'controlled-typed-accessibility'
+    t =    10.12s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    10.21s Added attachment named 'controlled-typed-screenshot'
+    t =    10.21s Tap "sendButton" Button
+    t =    10.21s     Wait for local.recovery.ComposerToolbar to idle
+    t =    10.22s     Find the "sendButton" Button
+    t =    10.24s     Check for interrupting elements affecting "sendButton" Button
+    t =    10.26s     Synthesize event
+    t =    10.55s     Wait for local.recovery.ComposerToolbar to idle
+    t =    11.27s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =    11.42s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =    11.45s Added attachment named 'controlled-sent-flight-accessibility'
+    t =    11.45s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    11.54s Added attachment named 'controlled-sent-flight-screenshot'
+    t =    11.90s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =    12.05s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =    12.08s Added attachment named 'controlled-sent-mid-accessibility'
+    t =    12.08s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    12.18s Added attachment named 'controlled-sent-mid-screenshot'
+    t =    13.19s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =    13.34s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =    13.37s Added attachment named 'controlled-sent-settled-accessibility'
+    t =    13.37s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    13.46s Added attachment named 'controlled-sent-settled-screenshot'
+    t =    13.46s Get number of matches for: Elements matching predicate 'label CONTAINS "tapback probe"'
+    t =    13.49s Find the "transcriptMessage" Cell
+    t =    13.51s Find the "transcriptMessage" Cell
+    t =    13.53s Find the "messageBodyField" TextField
+    t =    13.56s Find the "messageBodyField" TextField
+    t =    13.59s Find the Keyboard (First Match)
+    t =    13.59s Tap "messageBodyField" TextField
+    t =    13.59s     Wait for local.recovery.ComposerToolbar to idle
+    t =    13.59s     Find the "messageBodyField" TextField
+    t =    13.62s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =    13.64s     Synthesize event
+    t =    14.05s     Wait for local.recovery.ComposerToolbar to idle
+    t =    14.77s Type 'tapback probe' into "messageBodyField" TextField
+    t =    14.77s     Wait for local.recovery.ComposerToolbar to idle
+    t =    14.77s     Find the "messageBodyField" TextField
+    t =    14.81s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =    14.84s     Synthesize event
+    t =    15.27s     Wait for local.recovery.ComposerToolbar to idle
+    t =    15.32s Waiting 5.0s for "sendButton" Button to exist
+    t =    16.39s     Checking `Expect predicate `existsNoRetry == 1` for object "sendButton" Button`
+    t =    16.39s         Checking existence of `"sendButton" Button`
+    t =    16.42s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =    16.56s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =    16.60s Added attachment named 'controlled-second-typed-accessibility'
+    t =    16.60s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    16.69s Added attachment named 'controlled-second-typed-screenshot'
+    t =    16.69s Tap "sendButton" Button
+    t =    16.70s     Wait for local.recovery.ComposerToolbar to idle
+    t =    16.70s     Find the "sendButton" Button
+    t =    16.72s     Check for interrupting elements affecting "sendButton" Button
+    t =    16.74s     Synthesize event
+    t =    17.03s     Wait for local.recovery.ComposerToolbar to idle
+    t =    17.75s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =    17.92s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =    17.96s Added attachment named 'controlled-second-flight-accessibility'
+    t =    17.96s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    18.06s Added attachment named 'controlled-second-flight-screenshot'
+    t =    18.41s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =    18.57s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =    18.60s Added attachment named 'controlled-second-mid-accessibility'
+    t =    18.60s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    18.70s Added attachment named 'controlled-second-mid-screenshot'
+    t =    19.71s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =    19.98s Requesting snapshot of accessibility hierarchy for app with pid 57628
+    t =    20.01s Added attachment named 'controlled-second-settled-accessibility'
+    t =    20.01s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    20.11s Added attachment named 'controlled-second-settled-screenshot'
+    t =    20.11s Get number of matches for: Elements matching predicate 'label CONTAINS "tapback probe"'
+    t =    20.13s Find the "transcriptMessage" Cell
+    t =    20.16s Find the "messageBodyField" TextField
+    t =    20.18s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testControlledSendParity]' passed (20.400 seconds).
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testInsetMotionFixtureWindow]' started.
+    t =     0.00s Start Test at 2026-12-06 08:38:59.120
+    t =     0.03s Set Up
+    t =     0.03s Open local.recovery.ComposerToolbar
+    t =     0.03s     Launch local.recovery.ComposerToolbar
+    t =     0.03s         Terminate local.recovery.ComposerToolbar:57628
+2026-12-06 08:39:00.235 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 08:39:00.235 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.33s         Setting up automation session
+    t =     2.44s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.66s Waiting 5.0s for "messageBodyField" Any to exist
+    t =     4.71s     Checking `Expect predicate `existsNoRetry == 1` for object "messageBodyField" Any`
+    t =     4.71s         Checking existence of `"messageBodyField" Any`
+    t =     4.76s Tap "messageBodyField" Any
+    t =     4.76s     Wait for local.recovery.ComposerToolbar to idle
+    t =     4.77s     Find the "messageBodyField" Any
+    t =     4.77s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     4.79s     Synthesize event
+    t =     5.08s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.92s Waiting 5.0s for Keyboard (First Match) to exist
+    t =     6.95s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+    t =     6.96s         Checking existence of `Keyboard (First Match)`
+    t =    12.98s Type 'fixture motion' into "messageBodyField" TextField
+    t =    12.98s     Wait for local.recovery.ComposerToolbar to idle
+    t =    12.99s     Find the "messageBodyField" TextField
+    t =    13.02s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =    13.06s     Synthesize event
+    t =    13.49s     Wait for local.recovery.ComposerToolbar to idle
+    t =    13.50s Waiting 3.0s for "sendButton" Button to exist
+    t =    14.55s     Checking `Expect predicate `existsNoRetry == 1` for object "sendButton" Button`
+    t =    14.56s         Checking existence of `"sendButton" Button`
+    t =    14.59s Tap "sendButton" Button
+    t =    14.59s     Wait for local.recovery.ComposerToolbar to idle
+    t =    14.59s     Find the "sendButton" Button
+    t =    14.62s     Check for interrupting elements affecting "sendButton" Button
+    t =    14.63s     Synthesize event
+    t =    14.93s     Wait for local.recovery.ComposerToolbar to idle
+    t =    18.67s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testInsetMotionFixtureWindow]' passed (18.899 seconds).
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testInsetMotionWindow]' started.
+    t =     0.00s Start Test at 2026-12-06 08:39:18.019
+    t =     0.03s Set Up
+    t =     0.03s Open local.recovery.ComposerToolbar
+    t =     0.03s     Launch local.recovery.ComposerToolbar
+    t =     0.03s         Terminate local.recovery.ComposerToolbar:57641
+2026-12-06 08:39:19.127 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 08:39:19.127 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.31s         Setting up automation session
+    t =     2.44s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.69s Waiting 5.0s for "messageBodyField" Any to exist
+    t =     4.70s     Checking `Expect predicate `existsNoRetry == 1` for object "messageBodyField" Any`
+    t =     4.70s         Checking existence of `"messageBodyField" Any`
+    t =     4.75s Tap "messageBodyField" Any
+    t =     4.75s     Wait for local.recovery.ComposerToolbar to idle
+    t =     4.75s     Find the "messageBodyField" Any
+    t =     4.76s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     4.78s     Synthesize event
+    t =     5.07s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.92s Waiting 5.0s for Keyboard (First Match) to exist
+    t =     6.97s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+    t =     6.97s         Checking existence of `Keyboard (First Match)`
+    t =    16.99s Type 'motion probe' into "messageBodyField" TextField
+    t =    16.99s     Wait for local.recovery.ComposerToolbar to idle
+    t =    17.00s     Find the "messageBodyField" TextField
+    t =    17.04s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =    17.08s     Synthesize event
+    t =    17.49s     Wait for local.recovery.ComposerToolbar to idle
+    t =    17.49s Waiting 3.0s for "sendButton" Button to exist
+    t =    18.55s     Checking `Expect predicate `existsNoRetry == 1` for object "sendButton" Button`
+    t =    18.55s         Checking existence of `"sendButton" Button`
+    t =    18.60s Tap "sendButton" Button
+    t =    18.60s     Wait for local.recovery.ComposerToolbar to idle
+    t =    18.60s     Find the "sendButton" Button
+    t =    18.64s     Check for interrupting elements affecting "sendButton" Button
+    t =    18.67s     Synthesize event
+    t =    18.95s     Wait for local.recovery.ComposerToolbar to idle
+    t =    25.69s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testInsetMotionWindow]' passed (25.930 seconds).
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testSendMenuPlacementKeyboardClosed]' started.
+    t =     0.00s Start Test at 2026-12-06 08:39:43.949
+    t =     0.02s Set Up
+    t =     0.02s Open local.recovery.ComposerToolbar
+    t =     0.02s     Launch local.recovery.ComposerToolbar
+    t =     0.02s         Terminate local.recovery.ComposerToolbar:57651
+2026-12-06 08:39:45.051 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 08:39:45.051 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.32s         Setting up automation session
+    t =     2.44s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.69s Waiting 5.0s for "add" Button to exist
+    t =     4.75s     Checking `Expect predicate `existsNoRetry == 1` for object "add" Button`
+    t =     4.75s         Checking existence of `"add" Button`
+    t =     4.81s Tap "add" Button
+    t =     4.81s     Wait for local.recovery.ComposerToolbar to idle
+    t =     4.81s     Find the "add" Button
+    t =     4.82s     Check for interrupting elements affecting "add" Button
+    t =     4.84s     Synthesize event
+    t =     5.12s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.96s Waiting 5.0s for Cell (First Match) to exist
+    t =     7.03s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (First Match)`
+    t =     7.04s         Checking existence of `Cell (First Match)`
+    t =     7.06s Checking existence of `Keyboard (First Match)`
+    t =     7.08s Find the Cell (First Match)
+    t =     7.10s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =     7.11s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =     7.13s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =     7.14s Requesting snapshot of accessibility hierarchy for app with pid 57664
+    t =     7.27s Requesting snapshot of accessibility hierarchy for app with pid 57664
+    t =     7.30s Added attachment named 'menu-closed-accessibility'
+    t =     7.30s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.40s Added attachment named 'menu-closed-screenshot'
+    t =     7.40s Tap Target Application 'local.recovery.ComposerToolbar'[0.90, 0.20]
+    t =     7.40s     Wait for local.recovery.ComposerToolbar to idle
+    t =     7.40s     Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.41s     Check for interrupting elements affecting "ComposerToolbar" Application
+    t =     7.43s     Synthesize event
+    t =     7.43s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.44s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.46s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.75s     Wait for local.recovery.ComposerToolbar to idle
+    t =     8.80s Checking existence of `Cell at {{28.0, 410.3}, {320.0, 66.0}}`
+    t =     8.81s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testSendMenuPlacementKeyboardClosed]' passed (9.045 seconds).
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testSendMenuPlacementKeyboardOpen]' started.
+    t =     0.00s Start Test at 2026-12-06 08:39:52.995
+    t =     0.02s Set Up
+    t =     0.02s Open local.recovery.ComposerToolbar
+    t =     0.02s     Launch local.recovery.ComposerToolbar
+    t =     0.02s         Terminate local.recovery.ComposerToolbar:57664
+2026-12-06 08:39:54.077 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 08:39:54.077 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.29s         Setting up automation session
+    t =     2.37s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.64s Waiting 5.0s for "messageBodyField" Any to exist
+    t =     4.68s     Checking `Expect predicate `existsNoRetry == 1` for object "messageBodyField" Any`
+    t =     4.68s         Checking existence of `"messageBodyField" Any`
+    t =     4.71s Tap "messageBodyField" Any
+    t =     4.71s     Wait for local.recovery.ComposerToolbar to idle
+    t =     4.71s     Find the "messageBodyField" Any
+    t =     4.72s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     4.75s     Synthesize event
+    t =     5.04s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.88s Waiting 5.0s for Keyboard (First Match) to exist
+    t =     6.95s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+    t =     6.95s         Checking existence of `Keyboard (First Match)`
+    t =     6.96s Find the "add" Button
+    t =     7.01s Tap "add" Button
+    t =     7.01s     Wait for local.recovery.ComposerToolbar to idle
+    t =     7.02s     Find the "add" Button
+    t =     7.05s     Check for interrupting elements affecting "add" Button
+    t =     7.08s     Synthesize event
+    t =     7.37s     Wait for local.recovery.ComposerToolbar to idle
+    t =     8.16s Waiting 5.0s for Cell (First Match) to exist
+    t =     9.21s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (First Match)`
+    t =     9.21s         Checking existence of `Cell (First Match)`
+    t =     9.25s Checking existence of `Keyboard (First Match)`
+    t =     9.26s Find the Cell (First Match)
+    t =     9.29s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =     9.31s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =     9.34s Find the "com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension" Cell
+    t =     9.37s Requesting snapshot of accessibility hierarchy for app with pid 57671
+    t =     9.64s Requesting snapshot of accessibility hierarchy for app with pid 57671
+    t =     9.70s Added attachment named 'menu-open-accessibility'
+    t =     9.70s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     9.82s Added attachment named 'menu-open-screenshot'
+    t =     9.82s Tap Target Application 'local.recovery.ComposerToolbar'[0.90, 0.20]
+    t =     9.82s     Wait for local.recovery.ComposerToolbar to idle
+    t =     9.82s     Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     9.85s     Check for interrupting elements affecting "ComposerToolbar" Application
+    t =     9.88s     Synthesize event
+    t =     9.88s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     9.91s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     9.93s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    10.24s     Wait for local.recovery.ComposerToolbar to idle
+    t =    11.28s Checking existence of `Cell at {{28.0, 302.0}, {320.0, 66.0}}`
+    t =    11.30s Checking existence of `Keyboard (First Match)`
+    t =    11.31s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testSendMenuPlacementKeyboardOpen]' passed (11.549 seconds).
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testTapbackHeartFixture]' started.
+    t =     0.00s Start Test at 2026-12-06 08:40:04.544
+    t =     0.02s Set Up
+    t =     0.02s Open local.recovery.ComposerToolbar
+    t =     0.02s     Launch local.recovery.ComposerToolbar
+    t =     0.02s         Terminate local.recovery.ComposerToolbar:57671
+2026-12-06 08:40:05.652 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 08:40:05.652 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.32s         Setting up automation session
+    t =     2.41s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.65s Waiting 5.0s for "transcriptMessage" Cell to exist
+    t =     4.71s     Checking `Expect predicate `existsNoRetry == 1` for object "transcriptMessage" Cell`
+    t =     4.71s         Checking existence of `"transcriptMessage" Cell`
+    t =     4.74s Press "transcriptMessage" Cell[0.80, 0.50] for 1.0 seconds
+    t =     4.74s     Wait for local.recovery.ComposerToolbar to idle
+    t =     4.74s     Find the "transcriptMessage" Cell
+    t =     4.74s     Check for interrupting elements affecting "transcriptMessage" Cell
+    t =     4.77s     Synthesize event
+    t =     4.77s         Find the "transcriptMessage" Cell
+    t =     4.78s         Find the "transcriptMessage" Cell
+    t =     4.78s         Find the "transcriptMessage" Cell
+    t =     6.01s     Wait for local.recovery.ComposerToolbar to idle
+    t =     6.01s Waiting 5.0s for "heart" Button to exist
+    t =     7.09s     Checking `Expect predicate `existsNoRetry == 1` for object "heart" Button`
+    t =     7.09s         Checking existence of `"heart" Button`
+    t =     7.13s Tap "heart" Button
+    t =     7.13s     Wait for local.recovery.ComposerToolbar to idle
+    t =     7.13s     Find the "heart" Button
+    t =     7.14s     Check for interrupting elements affecting "heart" Button
+    t =     7.16s     Synthesize event
+    t =     7.45s     Wait for local.recovery.ComposerToolbar to idle
+    t =     7.45s Waiting 5.0s for "transcriptMessage" Cell to exist
+    t =     8.51s     Checking `Expect predicate `existsNoRetry == 1` for object "transcriptMessage" Cell`
+    t =     8.51s         Checking existence of `"transcriptMessage" Cell`
+    t =     8.53s Find the "transcriptMessage" Cell
+    t =     8.53s Waiting 3.0s for "Sticker" Other to exist
+    t =     9.59s     Checking `Expect predicate `existsNoRetry == 1` for object "Sticker" Other`
+    t =     9.59s         Checking existence of `"Sticker" Other`
+    t =     9.61s Find the "Sticker" Other
+    t =     9.63s Find the "Sticker" Other
+    t =     9.64s Find the "Sticker" Other
+    t =     9.65s Find the "Sticker" Other
+    t =     9.67s Checking existence of `"heart_081" Image`
+    t =     9.68s Find the "heart_081" Image
+    t =     9.69s Find the "heart_081" Image
+    t =     9.70s Find the "heart_081" Image
+    t =     9.71s Find the "heart_081" Image
+    t =     9.72s Requesting snapshot of accessibility hierarchy for app with pid 57677
+    t =     9.78s Requesting snapshot of accessibility hierarchy for app with pid 57677
+    t =     9.79s Added attachment named 'tapback-heart-accessibility'
+    t =     9.79s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     9.91s Added attachment named 'tapback-heart-screenshot'
+    t =     9.91s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testTapbackHeartFixture]' passed (10.133 seconds).
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testTranscriptDragDismissesKeyboard]' started.
+    t =     0.00s Start Test at 2026-12-06 08:40:14.677
+    t =     0.02s Set Up
+    t =     0.03s Open local.recovery.ComposerToolbar
+    t =     0.03s     Launch local.recovery.ComposerToolbar
+    t =     0.03s         Terminate local.recovery.ComposerToolbar:57677
+2026-12-06 08:40:15.785 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 08:40:15.785 xcodebuild[57578:794267] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.32s         Setting up automation session
+    t =     2.40s         Wait for local.recovery.ComposerToolbar to idle
+    t =     3.67s Waiting 5.0s for "messageBodyField" Any to exist
+    t =     4.71s     Checking `Expect predicate `existsNoRetry == 1` for object "messageBodyField" Any`
+    t =     4.71s         Checking existence of `"messageBodyField" Any`
+    t =     4.76s Tap "messageBodyField" Any
+    t =     4.76s     Wait for local.recovery.ComposerToolbar to idle
+    t =     4.76s     Find the "messageBodyField" Any
+    t =     4.77s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     4.79s     Synthesize event
+    t =     5.09s     Wait for local.recovery.ComposerToolbar to idle
+    t =     5.90s Waiting 5.0s for Keyboard (First Match) to exist
+    t =     6.94s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+    t =     6.94s         Checking existence of `Keyboard (First Match)`
+    t =     6.96s Press Target Application 'local.recovery.ComposerToolbar'[0.50, 0.42] for 0.1 seconds, then drag to Target Application 'local.recovery.ComposerToolbar'[0.50, 0.98] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =     6.96s     Wait for local.recovery.ComposerToolbar to idle
+    t =     6.96s     Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     6.99s     Check for interrupting elements affecting "ComposerToolbar" Application
+    t =     7.02s     Synthesize event
+    t =     7.02s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.04s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.07s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.09s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     7.11s         Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     8.40s     Wait for local.recovery.ComposerToolbar to idle
+    t =     8.62s Waiting 5.0s for Keyboard (First Match) to not exist
+    t =     9.68s     Checking `Expect predicate `existsNoRetry == 0` for object Keyboard (First Match)`
+    t =     9.68s         Checking existence of `Keyboard (First Match)`
+    t =     9.72s Find the "messageBodyField" TextField
+    t =     9.74s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testTranscriptDragDismissesKeyboard]' passed (9.967 seconds).
+Test Suite 'ComposerToolbarTests' passed at 2026-12-06 08:40:24.644.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 145.993 (146.000) seconds
+Test Suite 'ComposerToolbarUITests.xctest' passed at 2026-12-06 08:40:24.651.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 145.993 (146.007) seconds
+Test Suite 'All tests' passed at 2026-12-06 08:40:24.652.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 145.993 (146.009) seconds
+2026-12-06 08:40:24.952 xcodebuild[57578:794267] [MT] IDETestOperationsObserverDebug: 153.558 elapsed -- Testing started completed.
+2026-12-06 08:40:24.952 xcodebuild[57578:794267] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-06 08:40:24.952 xcodebuild[57578:794267] [MT] IDETestOperationsObserverDebug: 153.558 sec, +153.558 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/sloplang-composer/FullPair.xcresult
+
+** TEST SUCCEEDED **
+

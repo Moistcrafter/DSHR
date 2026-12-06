@@ -1,0 +1,91 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: local.sloplang.TraceProbe
+Application UI orientation: Portrait
+Application, pid: 35977, label: 'TraceProbe'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+            Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+               Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                Other, {{0.0, 805.0}, {402.0, 69.0}}, identifier: 'entryView', hitPoint: {201.0, 839.5}
+                 Other, {{0.0, 805.0}, {402.0, 69.0}}, hitPoint: {201.0, 839.5}
+                  Button, {{28.0, 806.0}, {40.0, 40.0}}, label: 'add', hitPoint: {48.0, 826.0}
+                 Other, {{0.0, 805.0}, {402.0, 69.0}}, hitPoint: {201.0, 839.5}
+                  Other, {{0.0, 805.0}, {402.0, 69.0}}, hitPoint: {201.0, 839.5}
+                   Other, {{0.0, 805.0}, {402.0, 69.0}}, hitPoint: {201.0, 839.5}
+                    Other, {{0.0, 805.0}, {402.0, 69.0}}, hitPoint: {201.0, 839.5}
+                     Other, {{0.0, 805.0}, {402.0, 69.0}}, hitPoint: {201.0, 839.5}
+                    Other, {{0.0, 805.0}, {402.0, 69.0}}, hitPoint: {201.0, 839.5}
+                 Other, {{80.0, 805.7}, {294.0, 40.3}}, hitPoint: {227.0, 825.8}
+                  ScrollView, {{80.0, 805.7}, {294.0, 40.3}}, hitPoint: {227.0, 825.8}
+                   TextField, {{91.0, 805.7}, {238.7, 40.3}}, identifier: 'messageBodyField', label: 'Message', placeholderValue: 'iMessage', Keyboard Focused, hitPoint: {210.3, 825.8}
+                      Other, {{83.7, 792.2}, {16.5, 16.5}}, hitPoint: {92.0, 800.4}
+                      Other, {{83.7, 792.2}, {16.5, 16.5}}, hitPoint: {92.0, 800.4}
+                     Other, {{323.7, 807.0}, {3.0, 36.0}}, hitPoint: {325.2, 825.0}
+                     Other, {{94.0, 840.0}, {232.7, 3.0}}, hitPoint: {210.3, 841.5}
+                    Other, {{363.0, 784.0}, {3.0, 36.0}}, hitPoint: {364.5, 802.0}
+                    Other, {{83.2, 817.0}, {267.7, 3.0}}, hitPoint: {217.0, 818.5}
+                    Other, {{363.0, 784.0}, {3.0, 36.0}}, hitPoint: {364.5, 802.0}
+                    Other, {{83.2, 817.0}, {267.7, 3.0}}, hitPoint: {217.0, 818.5}
+               CollectionView, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'TranscriptCollectionView', label: 'Messages', hitPoint: {201.0, 437.0}
+                Other, {{0.0, -0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                 Other, {{0.0, 0.0}, {402.0, 197.3}}, hitPoint: {201.0, 98.7}
+                 Other, {{0.0, 765.0}, {402.0, 109.0}}, hitPoint: {201.0, 819.5}
+                Other, {{0.0, -0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                Cell, {{0.0, 173.0}, {402.0, 20.0}}, hitPoint: {201.0, 183.0}
+                 Other, {{0.0, 173.0}, {402.0, 20.0}}, hitPoint: {201.0, 183.0}
+                  ActivityIndicator, {{191.0, 173.0}, {20.0, 20.0}}, label: 'In progress', value: 1, hitPoint: {201.0, 183.0}
+                Cell, {{0.0, 216.3}, {402.0, 26.3}}, hitPoint: {201.0, 229.5}
+                 Other, {{0.0, 216.3}, {402.0, 26.3}}, hitPoint: {201.0, 229.5}
+                  Other, {{16.0, 216.3}, {370.0, 26.3}}, hitPoint: {201.0, 229.5}
+                   StaticText, {{16.0, 216.3}, {370.0, 26.3}}, label: 'iMessage  Encrypted', hitPoint: {201.0, 229.5}
+                Cell, {{0.0, 257.3}, {402.0, 13.3}}, hitPoint: {201.0, 264.0}
+                 Other, {{0.0, 257.3}, {402.0, 13.3}}, hitPoint: {201.0, 264.0}
+                  Other, {{16.0, 257.3}, {370.0, 13.3}}, hitPoint: {201.0, 264.0}
+                   StaticText, {{16.0, 257.3}, {370.0, 13.3}}, label: 'Today 5:23 PM', hitPoint: {201.0, 264.0}
+                Cell, {{0.0, 277.7}, {402.0, 40.3}}, label: '+1 (202) 555-0101, Trace probe bubble, 5:23 PM', hitPoint: {201.0, 297.8}
+                 Other, {{16.0, 277.7}, {176.7, 47.1}}, identifier: 'Sticker', label: '+1 (202) 555-0101, Trace probe bubble, 5:23 PM', hitPoint: {104.3, 301.2}
+                  TextView, {{25.0, 277.7}, {158.7, 40.3}}, identifier: 'CKBalloonTextView', value: Trace probe bubble, hitPoint: {104.3, 297.8}
+                   Other, {{25.0, 277.7}, {158.7, 40.3}}, hitPoint: {104.3, 297.8}
+                    Other, {{25.0, 277.7}, {158.7, 40.3}}, hitPoint: {104.3, 297.8}
+                     Other, {{19.0, 286.7}, {202.0, 22.0}}, hitPoint: {120.0, 297.7}
+                Cell, {{0.0, 334.0}, {402.0, 70.0}}, hitPoint: {201.0, 369.0}
+                 Other, {{0.0, 334.0}, {402.0, 70.0}}, hitPoint: {201.0, 369.0}
+                  Other, {{20.3, 334.0}, {360.8, 26.3}}, hitPoint: {200.8, 347.1}
+                   StaticText, {{20.3, 334.0}, {360.8, 26.3}}, label: 'If you did not expect this message from an unknown sender, it may be spam.', hitPoint: {200.8, 347.1}
+                  Button, {{155.3, 370.3}, {91.0, 23.3}}, label: 'Report Spam', hitPoint: {200.8, 381.9}
+                   StaticText, {{165.3, 375.3}, {71.0, 13.3}}, label: 'Report Spam', hitPoint: {200.8, 381.9}
+                 Other, {{396.0, 545.3}, {3.0, 256.7}}, hitPoint: {397.5, 673.7}
+                 Other, {{396.0, 545.3}, {3.0, 256.7}}, hitPoint: {397.5, 673.7}
+            Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         NavigationBar, {{0.0, 62.0}, {402.0, 95.3}}, identifier: 'CKChat', hitPoint: {201.0, 109.7}
+          Button, {{16.0, 62.0}, {44.0, 44.0}}, identifier: 'BackButton', label: 'Back', hitPoint: {38.0, 84.0}
+          Button, {{126.5, 117.0}, {149.0, 32.3}}, identifier: 'ConversationTitle', label: 'Trace Contact', value: Show Conversation ..., hitPoint: {201.0, 133.2}
+       Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 874.0}, {402.0, 270.0}}
+    Other, {{0.0, 874.0}, {402.0, 44.0}}, identifier: 'SystemInputAssistantView'
+     Other, {{0.0, 874.0}, {402.0, 44.0}}
+      Other, {{0.0, 874.0}, {402.0, 10.0}}, identifier: 'CenterPageView'
+       Other, {{0.0, 274.0}, {402.0, 1210.0}}, hitPoint: {201.0, 574.0}

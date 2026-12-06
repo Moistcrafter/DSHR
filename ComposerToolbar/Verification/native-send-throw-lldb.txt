@@ -23,3 +23,24 @@ NATIVE THRW -[CKChatControllerDummyAnimator beginAnimationWithSendAnimationConte
 NATIVE THRW -[CKChatControllerDummyAnimator __beginThrowAnimationWithThrowBalloonViewAttributesCollection:framesOfAddedChatItems:entryViewSize:] 0x1d0cc5320
 NATIVE SPRING +[CABasicAnimation(SendAnimation) ck_positionYAnimationWithBeginTime:initialPositionY:finalPositionY:delegate:] [6349.698672125001, 513.2270718180339, 440.2270718180339]
 NATIVE SPRING +[CABasicAnimation(SendAnimation) ck_positionXAnimationWithBeginTime:initialPositionX:finalPositionX:delegate:] [6349.698672125001, 386.0, 386.0]
+
+iOS 27.3 TraceProbe with its default send-animation configuration. LLDB reached
+CKChatControllerDummyAnimator __beginThrowAnimationWithThrowBalloonViewAttributesCollection:framesOfAddedChatItems:entryViewSize: (0x1d0cc5320).
+Software keyboard hidden:
+- Single line supplementary text container {{80,805.666666666667},{294,47.1208103027344}}, final balloon right edge 386.
+- Three explicit lines supplementary text container {{80,765.666666666667},{294,87.1208103027344}}, final balloon right edge 386.
+The supplementary container starts at the entry content view. The native throw
+setup at 0x1d0a7fde8 converts its bounds and subtracts its vertical content offset.
+At 0x1d0a7d61c ChatKit starts the entry layout spring with duration 0.63636 s,
+mass 2, stiffness 447, damping 49, and zero initial velocity.
+
+While the standalone multiline composer collapsed under Slow Animations, the
+flight's TextKit layers inherited additive bounds and position animations with
+duration 0.636362 and speed 0.1. A text layer was animated from a size offset
+of (-143, -81.2125) to zero, explaining the initially missing and clipped text.
+The native throw moves the supplementary container, with a separate bounds
+morph on its child balloon. Isolating the standalone flight setup from UIKit's
+composer animation and keeping the explicit Core Animation flight produced a
+full-width starting balloon and three visible lines in the recorded retest.
+The glass still refracts the overlapping text and the scroll interruption needs
+a new frame-by-frame comparison on this installed build.

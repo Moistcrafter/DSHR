@@ -1,0 +1,170 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: local.sloplang.MessagesRecreation
+Application UI orientation: Portrait
+Application, pid: 48881, label: 'Messages Recreation'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         NavigationBar, {{0.0, 62.0}, {402.0, 95.3}}, identifier: 'CKChat', hitPoint: {201.0, 109.7}
+          Button, {{16.0, 62.0}, {44.0, 44.0}}, identifier: 'BackButton', label: 'Back', hitPoint: {38.0, 84.0}
+          Button, {{171.0, 62.0}, {60.0, 60.0}}, label: 'Contact photo for Trace Contact', hitPoint: {201.0, 92.0}
+           Image, {{171.0, 62.0}, {60.0, 60.0}}, hitPoint: {201.0, 92.0}
+          Button, {{126.5, 117.0}, {149.0, 32.3}}, identifier: 'ConversationTitle', label: 'Trace Contact', value: Show Conversation ..., hitPoint: {201.0, 133.2}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+            Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+               Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                Other, {{0.0, 805.0}, {402.0, 69.0}}, identifier: 'MessageEntryView', hitPoint: {201.0, 839.5}
+                 Other, {{0.0, 805.0}, {402.0, 69.0}}, hitPoint: {201.0, 839.5}
+                  Button, {{28.0, 806.0}, {40.0, 40.0}}, label: 'add', hitPoint: {48.0, 826.0}
+                 Other, {{0.0, 805.0}, {402.0, 69.0}}, hitPoint: {201.0, 839.5}
+                  Other, {{0.0, 805.0}, {402.0, 69.0}}, hitPoint: {201.0, 839.5}
+                   Other, {{0.0, 805.0}, {402.0, 69.0}}, hitPoint: {201.0, 839.5}
+                    Other, {{0.0, 805.0}, {402.0, 69.0}}, hitPoint: {201.0, 839.5}
+                     Other, {{0.0, 805.0}, {402.0, 69.0}}, hitPoint: {201.0, 839.5}
+                    Other, {{0.0, 805.0}, {402.0, 69.0}}, hitPoint: {201.0, 839.5}
+                 Other, {{80.0, 805.7}, {294.0, 40.3}}, hitPoint: {227.0, 825.8}
+                  ScrollView, {{80.0, 805.7}, {294.0, 40.3}}, hitPoint: {227.0, 825.8}
+                   TextField, {{91.0, 805.7}, {238.7, 40.3}}, identifier: 'messageBodyField', label: 'Message', placeholderValue: 'iMessage', hitPoint: {210.3, 825.8}
+                      Other, {{83.7, 792.2}, {16.5, 16.5}}, hitPoint: {92.0, 800.4}
+                      Other, {{83.7, 792.2}, {16.5, 16.5}}, hitPoint: {92.0, 800.4}
+                    Other, {{296.7, 805.7}, {30.0, 40.3}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {311.7, 825.8}
+                     Other, {{323.7, 801.0}, {3.0, 36.0}}, hitPoint: {325.2, 819.0}
+                    Other, {{91.0, 816.8}, {238.7, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {210.3, 826.9}
+                     Other, {{94.0, 834.0}, {210.0, 3.0}}, hitPoint: {199.0, 835.5}
+                   Other, {{80.0, 799.8}, {273.8, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {216.9, 809.9}
+                    Other, {{83.0, 817.0}, {247.7, 3.0}}, hitPoint: {206.8, 818.5}
+                   Other, {{336.0, 822.7}, {30.0, 0.3}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {351.0, 822.8}
+                    Other, {{363.0, 784.0}, {3.0, 36.0}}, hitPoint: {364.5, 802.0}
+                   Other, {{336.0, 822.7}, {30.0, 0.3}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {351.0, 822.8}
+                    Other, {{363.0, 784.0}, {3.0, 36.0}}, hitPoint: {364.5, 802.0}
+                   Other, {{80.0, 799.8}, {273.8, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {216.9, 809.9}
+                    Other, {{83.0, 817.0}, {247.7, 3.0}}, hitPoint: {206.8, 818.5}
+               CollectionView, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'TranscriptCollectionView', label: 'Messages', hitPoint: {201.0, 437.0}
+                Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                 Other, {{0.0, 0.0}, {402.0, 197.3}}, hitPoint: {201.0, 98.7}
+                 Other, {{0.0, 765.0}, {402.0, 109.0}}, hitPoint: {201.0, 819.5}
+                Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                 Other, {{0.0, 765.0}, {402.0, 109.0}}, hitPoint: {201.0, 819.5}
+                Cell, {{0.0, 171.0}, {402.0, 26.3}}, hitPoint: {201.0, 184.2}
+                 Other, {{0.0, 171.0}, {402.0, 26.3}}, hitPoint: {201.0, 184.2}
+                  StaticText, {{16.0, 171.0}, {370.0, 26.3}}, hitPoint: {201.0, 184.2}
+                   StaticText, {{16.0, 171.0}, {370.0, 26.3}}, label: 'iMessage  Encrypted', hitPoint: {201.0, 184.2}
+                Cell, {{0.0, 212.0}, {402.0, 13.3}}, hitPoint: {201.0, 218.7}
+                 Other, {{0.0, 212.0}, {402.0, 13.3}}, hitPoint: {201.0, 218.7}
+                  StaticText, {{16.0, 212.0}, {370.0, 13.3}}, hitPoint: {201.0, 218.7}
+                   StaticText, {{16.0, 212.0}, {370.0, 13.3}}, label: 'Today 3:00 AM', hitPoint: {201.0, 218.7}
+                Cell, {{0.0, 232.3}, {402.0, 40.3}}, label: 'Your iMessage, Bulk message 1, 3:00 AM', hitPoint: {201.0, 252.5}
+                 Other, {{240.3, 232.3}, {145.7, 47.1}}, identifier: 'Sticker', label: 'Your iMessage, Bulk message 1, 3:00 AM', hitPoint: {313.2, 255.9}
+                  TextView, {{249.3, 232.3}, {127.7, 40.3}}, identifier: 'CKBalloonTextView', value: Bulk message 1, Disabled, hitPoint: {313.2, 252.5}
+                   Other, {{249.3, 232.3}, {127.7, 40.3}}, hitPoint: {313.2, 252.5}
+                    Other, {{249.3, 232.3}, {127.7, 40.3}}, hitPoint: {313.2, 252.5}
+                     Other, {{243.3, 241.3}, {171.0, 22.0}}, hitPoint: {322.7, 252.3}
+                Cell, {{0.0, 276.7}, {402.0, 40.3}}, label: 'Your iMessage, Bulk message 2, 3:00 AM', hitPoint: {201.0, 296.8}
+                 Other, {{238.0, 276.7}, {148.0, 47.1}}, identifier: 'Sticker', label: 'Your iMessage, Bulk message 2, 3:00 AM', hitPoint: {312.0, 300.2}
+                  TextView, {{247.0, 276.7}, {130.0, 40.3}}, identifier: 'CKBalloonTextView', value: Bulk message 2, Disabled, hitPoint: {312.0, 296.8}
+                   Other, {{247.0, 276.7}, {130.0, 40.3}}, hitPoint: {312.0, 296.8}
+                    Other, {{247.0, 276.7}, {130.0, 40.3}}, hitPoint: {312.0, 296.8}
+                     Other, {{241.0, 285.7}, {173.0, 22.0}}, hitPoint: {321.5, 296.7}
+                Cell, {{0.0, 321.0}, {402.0, 40.3}}, label: 'Your iMessage, Bulk message 3, 3:00 AM', hitPoint: {201.0, 341.2}
+                 Other, {{237.3, 321.0}, {148.7, 47.1}}, identifier: 'Sticker', label: 'Your iMessage, Bulk message 3, 3:00 AM', hitPoint: {311.7, 344.6}
+                  TextView, {{246.3, 321.0}, {130.7, 40.3}}, identifier: 'CKBalloonTextView', value: Bulk message 3, Disabled, hitPoint: {311.7, 341.2}
+                   Other, {{246.3, 321.0}, {130.7, 40.3}}, hitPoint: {311.7, 341.2}
+                    Other, {{246.3, 321.0}, {130.7, 40.3}}, hitPoint: {311.7, 341.2}
+                     Other, {{240.3, 330.0}, {174.0, 22.0}}, hitPoint: {321.2, 341.0}
+                Cell, {{0.0, 365.3}, {402.0, 40.3}}, label: 'Your iMessage, Bulk message 4, 3:00 AM', hitPoint: {201.0, 385.5}
+                 Other, {{237.0, 365.3}, {149.0, 47.1}}, identifier: 'Sticker', label: 'Your iMessage, Bulk message 4, 3:00 AM', hitPoint: {311.5, 388.9}
+                  TextView, {{246.0, 365.3}, {131.0, 40.3}}, identifier: 'CKBalloonTextView', value: Bulk message 4, hitPoint: {311.5, 385.5}
+                   Other, {{246.0, 365.3}, {131.0, 40.3}}, hitPoint: {311.5, 385.5}
+                    Other, {{246.0, 365.3}, {131.0, 40.3}}, hitPoint: {311.5, 385.5}
+                     Other, {{240.0, 374.3}, {174.0, 22.0}}, hitPoint: {321.0, 385.3}
+                Cell, {{0.0, 409.3}, {402.0, 40.3}}, label: 'Your iMessage, Bulk message 5, 3:00 AM', hitPoint: {201.0, 429.5}
+                 Other, {{237.7, 409.3}, {148.3, 47.1}}, identifier: 'Sticker', label: 'Your iMessage, Bulk message 5, 3:00 AM', hitPoint: {311.8, 432.9}
+                  TextView, {{246.7, 409.3}, {130.3, 40.3}}, identifier: 'CKBalloonTextView', value: Bulk message 5, hitPoint: {311.8, 429.5}
+                   Other, {{246.7, 409.3}, {130.3, 40.3}}, hitPoint: {311.8, 429.5}
+                    Other, {{246.7, 409.3}, {130.3, 40.3}}, hitPoint: {311.8, 429.5}
+                     Other, {{240.7, 418.3}, {174.0, 22.0}}, hitPoint: {321.3, 429.3}
+                Cell, {{0.0, 453.7}, {402.0, 40.3}}, label: 'Your iMessage, Bulk message 6, 3:00 AM', hitPoint: {201.0, 473.8}
+                 Other, {{237.3, 453.7}, {148.7, 47.1}}, identifier: 'Sticker', label: 'Your iMessage, Bulk message 6, 3:00 AM', hitPoint: {311.7, 477.2}
+                  TextView, {{246.3, 453.7}, {130.7, 40.3}}, identifier: 'CKBalloonTextView', value: Bulk message 6, hitPoint: {311.7, 473.8}
+                   Other, {{246.3, 453.7}, {130.7, 40.3}}, hitPoint: {311.7, 473.8}
+                    Other, {{246.3, 453.7}, {130.7, 40.3}}, hitPoint: {311.7, 473.8}
+                     Other, {{240.3, 462.7}, {174.0, 22.0}}, hitPoint: {321.2, 473.7}
+                Cell, {{0.0, 498.0}, {402.0, 40.3}}, label: 'Your iMessage, Bulk message 7, 3:00 AM', hitPoint: {201.0, 518.2}
+                 Other, {{238.3, 498.0}, {147.7, 47.1}}, identifier: 'Sticker', label: 'Your iMessage, Bulk message 7, 3:00 AM', hitPoint: {312.2, 521.6}
+                  TextView, {{247.3, 498.0}, {129.7, 40.3}}, identifier: 'CKBalloonTextView', value: Bulk message 7, hitPoint: {312.2, 518.2}
+                   Other, {{247.3, 498.0}, {129.7, 40.3}}, hitPoint: {312.2, 518.2}
+                    Other, {{247.3, 498.0}, {129.7, 40.3}}, hitPoint: {312.2, 518.2}
+                     Other, {{241.3, 507.0}, {173.0, 22.0}}, hitPoint: {321.7, 518.0}
+                Cell, {{0.0, 542.3}, {402.0, 40.3}}, label: 'Your iMessage, Bulk message 8, 3:00 AM', hitPoint: {201.0, 562.5}
+                 Other, {{237.3, 542.3}, {148.7, 47.1}}, identifier: 'Sticker', label: 'Your iMessage, Bulk message 8, 3:00 AM', hitPoint: {311.7, 565.9}
+                  TextView, {{246.3, 542.3}, {130.7, 40.3}}, identifier: 'CKBalloonTextView', value: Bulk message 8, hitPoint: {311.7, 562.5}
+                   Other, {{246.3, 542.3}, {130.7, 40.3}}, hitPoint: {311.7, 562.5}
+                    Other, {{246.3, 542.3}, {130.7, 40.3}}, hitPoint: {311.7, 562.5}
+                     Other, {{240.3, 551.3}, {174.0, 22.0}}, hitPoint: {321.2, 562.3}
+                Cell, {{0.0, 586.7}, {402.0, 40.3}}, label: 'Your iMessage, Bulk message 9, 3:00 AM', hitPoint: {201.0, 606.8}
+                 Other, {{237.3, 586.7}, {148.7, 47.1}}, identifier: 'Sticker', label: 'Your iMessage, Bulk message 9, 3:00 AM', hitPoint: {311.7, 610.2}
+                  TextView, {{246.3, 586.7}, {130.7, 40.3}}, identifier: 'CKBalloonTextView', value: Bulk message 9, hitPoint: {311.7, 606.8}
+                   Other, {{246.3, 586.7}, {130.7, 40.3}}, hitPoint: {311.7, 606.8}
+                    Other, {{246.3, 586.7}, {130.7, 40.3}}, hitPoint: {311.7, 606.8}
+                     Other, {{240.3, 595.7}, {174.0, 22.0}}, hitPoint: {321.2, 606.7}
+                Cell, {{0.0, 631.0}, {402.0, 40.3}}, label: 'Your iMessage, Bulk message 10, 3:00 AM', hitPoint: {201.0, 651.2}
+                 Other, {{230.0, 631.0}, {156.0, 47.1}}, identifier: 'Sticker', label: 'Your iMessage, Bulk message 10, 3:00 AM', hitPoint: {308.0, 654.6}
+                  TextView, {{239.0, 631.0}, {138.0, 40.3}}, identifier: 'CKBalloonTextView', value: Bulk message 10, hitPoint: {308.0, 651.2}
+                   Other, {{239.0, 631.0}, {138.0, 40.3}}, hitPoint: {308.0, 651.2}
+                    Other, {{239.0, 631.0}, {138.0, 40.3}}, hitPoint: {308.0, 651.2}
+                     Other, {{233.0, 640.0}, {181.0, 22.0}}, hitPoint: {317.5, 651.0}
+                Cell, {{0.0, 675.3}, {402.0, 40.3}}, label: 'Your iMessage, Bulk message 11, 3:00 AM', hitPoint: {201.0, 695.5}
+                 Other, {{232.7, 675.3}, {153.3, 47.1}}, identifier: 'Sticker', label: 'Your iMessage, Bulk message 11, 3:00 AM', hitPoint: {309.3, 698.9}
+                  TextView, {{241.7, 675.3}, {135.3, 40.3}}, identifier: 'CKBalloonTextView', value: Bulk message 11, hitPoint: {309.3, 695.5}
+                   Other, {{241.7, 675.3}, {135.3, 40.3}}, hitPoint: {309.3, 695.5}
+                    Other, {{241.7, 675.3}, {135.3, 40.3}}, hitPoint: {309.3, 695.5}
+                     Other, {{235.7, 684.3}, {178.0, 22.0}}, hitPoint: {318.8, 695.3}
+                Cell, {{0.0, 719.3}, {402.0, 40.3}}, label: 'Your iMessage, Bulk message 12, 3:00 AM', hitPoint: {201.0, 739.5}
+                 Other, {{230.3, 719.3}, {155.7, 47.1}}, identifier: 'Sticker', label: 'Your iMessage, Bulk message 12, 3:00 AM', hitPoint: {308.2, 742.9}
+                  TextView, {{239.3, 719.3}, {137.7, 40.3}}, identifier: 'CKBalloonTextView', value: Bulk message 12, hitPoint: {308.2, 739.5}
+                   Other, {{239.3, 719.3}, {137.7, 40.3}}, hitPoint: {308.2, 739.5}
+                    Other, {{239.3, 719.3}, {137.7, 40.3}}, hitPoint: {308.2, 739.5}
+                     Other, {{233.3, 728.3}, {181.0, 22.0}}, hitPoint: {317.7, 739.3}
+                Cell, {{0.0, 763.7}, {402.0, 40.3}}, label: 'Your iMessage, Bulk message 13, 3:00 AM', hitPoint: {201.0, 783.8}
+                 Other, {{230.0, 763.7}, {156.0, 47.1}}, identifier: 'Sticker', label: 'Your iMessage, Bulk message 13, 3:00 AM', hitPoint: {308.0, 787.2}
+                  TextView, {{239.0, 763.7}, {138.0, 40.3}}, identifier: 'CKBalloonTextView', value: Bulk message 13, hitPoint: {308.0, 783.8}
+                   Other, {{239.0, 763.7}, {138.0, 40.3}}, hitPoint: {308.0, 783.8}
+                    Other, {{239.0, 763.7}, {138.0, 40.3}}, hitPoint: {308.0, 783.8}
+                     Other, {{233.0, 772.7}, {181.0, 22.0}}, hitPoint: {317.5, 783.7}
+                Cell, {{0.0, 808.0}, {402.0, 40.3}}, label: 'Your iMessage, Bulk message 14, 3:00 AM', hitPoint: {201.0, 828.2}
+                 Other, {{229.7, 808.0}, {156.3, 47.1}}, identifier: 'Sticker', label: 'Your iMessage, Bulk message 14, 3:00 AM', hitPoint: {307.8, 831.6}
+                  TextView, {{238.7, 808.0}, {138.3, 40.3}}, identifier: 'CKBalloonTextView', value: Bulk message 14, hitPoint: {307.8, 828.2}
+                   Other, {{238.7, 808.0}, {138.3, 40.3}}, hitPoint: {307.8, 828.2}
+                    Other, {{238.7, 808.0}, {138.3, 40.3}}, hitPoint: {307.8, 828.2}
+                     Other, {{232.7, 817.0}, {182.0, 22.0}}, hitPoint: {317.3, 828.0}
+                Cell, {{0.0, 852.3}, {402.0, 40.3}}, label: 'Your iMessage, Bulk message 15, 3:00 AM', hitPoint: {201.0, 863.2}
+                 Other, {{230.0, 852.3}, {156.0, 47.1}}, identifier: 'Sticker', label: 'Your iMessage, Bulk message 15, 3:00 AM', hitPoint: {308.0, 863.2}
+                  TextView, {{239.0, 852.3}, {138.0, 40.3}}, identifier: 'CKBalloonTextView', value: Bulk message 15, hitPoint: {308.0, 863.2}
+                   Other, {{239.0, 852.3}, {138.0, 40.3}}, hitPoint: {308.0, 863.2}
+                    Other, {{239.0, 852.3}, {138.0, 40.3}}, hitPoint: {308.0, 863.2}
+                     Other, {{233.0, 861.3}, {181.0, 22.0}}, hitPoint: {317.5, 867.7}
+                Other, {{369.0, 157.3}, {30.0, 647.7}}, label: 'Vertical scroll bar, 2 pages', value: 0%, hitPoint: {384.0, 481.2}
+                 Other, {{396.0, 160.3}, {3.0, 401.7}}, hitPoint: {397.5, 361.2}
+                Other, {{369.0, 157.3}, {30.0, 647.7}}, label: 'Vertical scroll bar, 2 pages', value: 0%, hitPoint: {384.0, 481.2}
+                 Other, {{396.0, 160.3}, {3.0, 401.7}}, hitPoint: {397.5, 361.2}
+            Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}

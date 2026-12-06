@@ -1,0 +1,46 @@
+
+-[CKBalloonSwipeController _gestureBegan:forCell:]:
+0x1d0d7261c:  ff 03 01 d1   sub	sp, sp, #0x40
+0x1d0d72620:  e9 23 01 6d   stp	d9, d8, [sp, #0x10]
+0x1d0d72624:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0d72628:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0d7262c:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0d72630:  f3 03 00 aa   mov	x19, x0
+0x1d0d72634:  02 00 80 52   mov	w2, #0
+0x1d0d72638:  aa 97 1f 94   bl	_objc_msgSend$setIsGestureCommittedToAction:
+0x1d0d7263c:  e0 03 13 aa   mov	x0, x19
+0x1d0d72640:  d0 45 1f 94   bl	_objc_msgSend$replyIndicator
+0x1d0d72644:  9c 65 20 94   bl	0x1d158bcb4
+0x1d0d72648:  f4 03 00 aa   mov	x20, x0
+0x1d0d7264c:  00 e4 00 6f   movi	v0.2d, #0
+0x1d0d72650:  d4 28 20 94   bl	_objc_msgSend$updateAlpha:
+0x1d0d72654:  e6 65 20 94   bl	0x1d158bdec
+0x1d0d72658:  e0 03 13 aa   mov	x0, x19
+0x1d0d7265c:  c9 45 1f 94   bl	_objc_msgSend$replyIndicator
+0x1d0d72660:  95 65 20 94   bl	0x1d158bcb4
+0x1d0d72664:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d0d72668:  c8 6a 29 b0   adrp	x8, 0x223acb000
+0x1d0d7266c:  00 8d 43 f9   ldr	x0, [x8, #0x718] ; __got._OBJC_CLASS_$_CKUIBehavior
+0x1d0d72670:  54 dd 1f 94   bl	_objc_msgSend$sharedBehaviors
+0x1d0d72674:  90 65 20 94   bl	0x1d158bcb4
+0x1d0d72678:  f4 03 00 aa   mov	x20, x0
+0x1d0d7267c:  a1 bc 1e 94   bl	_objc_msgSend$initialReplyIndicatorScale
+0x1d0d72680:  08 1c a0 4e   mov	v8.16b, v0.16b
+0x1d0d72684:  e0 03 13 aa   mov	x0, x19
+0x1d0d72688:  be 45 1f 94   bl	_objc_msgSend$replyIndicator
+0x1d0d7268c:  8a 65 20 94   bl	0x1d158bcb4
+0x1d0d72690:  f3 03 00 aa   mov	x19, x0
+0x1d0d72694:  5b 57 1e 94   bl	_objc_msgSend$currentHorizontalTranslation
+0x1d0d72698:  01 1c a0 4e   mov	v1.16b, v0.16b
+0x1d0d7269c:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d0d726a0:  00 1d a8 4e   mov	v0.16b, v8.16b
+0x1d0d726a4:  d7 d2 1f 94   bl	_objc_msgSend$setTransformForScale:horizontalTranslation:
+0x1d0d726a8:  cb 65 20 94   bl	0x1d158bdd4
+0x1d0d726ac:  d0 65 20 94   bl	0x1d158bdec
+0x1d0d726b0:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d0d726b4:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0d726b8:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0d726bc:  e9 23 41 6d   ldp	d9, d8, [sp, #0x10]
+0x1d0d726c0:  ff 03 01 91   add	sp, sp, #0x40
+0x1d0d726c4:  bb 65 20 14   b	0x1d158bdb0
+

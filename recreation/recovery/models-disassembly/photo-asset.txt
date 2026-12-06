@@ -1,0 +1,244 @@
+
++[CKComposition(UIPasteboard) mediaObjectFromPhotosAsset:completion:]:
+0x1d0a29568:  ff 83 03 d1   sub	sp, sp, #0xe0
+0x1d0a2956c:  fc 6f 08 a9   stp	x28, x27, [sp, #0x80]
+0x1d0a29570:  fa 67 09 a9   stp	x26, x25, [sp, #0x90]
+0x1d0a29574:  f8 5f 0a a9   stp	x24, x23, [sp, #0xa0]
+0x1d0a29578:  f6 57 0b a9   stp	x22, x21, [sp, #0xb0]
+0x1d0a2957c:  f4 4f 0c a9   stp	x20, x19, [sp, #0xc0]
+0x1d0a29580:  fd 7b 0d a9   stp	fp, lr, [sp, #0xd0]
+0x1d0a29584:  fd 43 03 91   add	fp, sp, #0xd0
+0x1d0a29588:  f4 03 03 aa   mov	x20, x3
+0x1d0a2958c:  f7 03 00 aa   mov	x23, x0
+0x1d0a29590:  56 8a 2d 94   bl	0x1d158bee8
+0x1d0a29594:  f3 03 00 aa   mov	x19, x0
+0x1d0a29598:  57 8a 2d 94   bl	0x1d158bef4
+0x1d0a2959c:  f4 03 00 aa   mov	x20, x0
+0x1d0a295a0:  e8 83 01 91   add	x8, sp, #0x60
+0x1d0a295a4:  ff 23 06 a9   stp	xzr, x8, [sp, #0x60]
+0x1d0a295a8:  48 47 00 90   adrp	x8, 0x1d1311000
+0x1d0a295ac:  00 fd 44 fd   ldr	d0, [x8, #0x9f8]
+0x1d0a295b0:  e0 3b 00 fd   str	d0, [sp, #0x70]
+0x1d0a295b4:  e0 03 13 aa   mov	x0, x19
+0x1d0a295b8:  72 45 2c 94   bl	_objc_msgSend$playbackStyle
+0x1d0a295bc:  a2 d2 21 94   bl	_OBJC_CLASS_$_PHAssetExportRequest$loadHelper_x8
+0x1d0a295c0:  08 49 42 f9   ldr	x8, [x8, #0x490]
+0x1d0a295c4:  e0 3f 00 f9   str	x0, [sp, #0x78]
+0x1d0a295c8:  ff 2f 00 f9   str	xzr, [sp, #0x58]
+0x1d0a295cc:  e3 63 01 91   add	x3, sp, #0x58
+0x1d0a295d0:  e0 03 08 aa   mov	x0, x8
+0x1d0a295d4:  e2 03 13 aa   mov	x2, x19
+0x1d0a295d8:  1a a4 2b 94   bl	_objc_msgSend$exportRequestForAsset:error:
+0x1d0a295dc:  b6 89 2d 94   bl	0x1d158bcb4
+0x1d0a295e0:  f5 03 00 aa   mov	x21, x0
+0x1d0a295e4:  e8 2f 40 f9   ldr	x8, [sp, #0x58]
+0x1d0a295e8:  6d 8a 2d 94   bl	0x1d158bf9c
+0x1d0a295ec:  f6 03 00 aa   mov	x22, x0
+0x1d0a295f0:  80 04 00 b4   cbz	x0, loc_1d0a29680 ; ⤵ 0x90
+0x1d0a295f4:  90 85 2d 94   bl	0x1d158ac34
+0x1d0a295f8:  80 03 00 34   cbz	w0, loc_1d0a29668 ; ⤵ 0x70
+0x1d0a295fc:  20 4a 00 b0   adrp	x0, 0x1d136e000
+0x1d0a29600:  00 a0 1f 91   add	x0, x0, #0x7e8 ; "Warning"
+0x1d0a29604:  15 87 2d 94   bl	0x1d158b258
+0x1d0a29608:  ab 89 2d 94   bl	0x1d158bcb4
+0x1d0a2960c:  f7 03 00 aa   mov	x23, x0
+0x1d0a29610:  21 00 80 52   mov	w1, #0x1
+0x1d0a29614:  95 8a 2d 94   bl	0x1d158c068
+0x1d0a29618:  60 02 00 34   cbz	w0, loc_1d0a29664 ; ⤵ 0x4c
+0x1d0a2961c:  e0 03 16 aa   mov	x0, x22
+0x1d0a29620:  28 0f 2c 94   bl	_objc_msgSend$localizedDescription
+0x1d0a29624:  a4 89 2d 94   bl	0x1d158bcb4
+0x1d0a29628:  f8 03 00 aa   mov	x24, x0
+0x1d0a2962c:  48 47 00 90   adrp	x8, 0x1d1311000
+0x1d0a29630:  00 01 45 fd   ldr	d0, [x8, #0xa00]
+0x1d0a29634:  e0 43 00 bd   str	s0, [sp, #0x40]
+0x1d0a29638:  e0 43 04 f8   stur	x0, [sp, #0x44]
+0x1d0a2963c:  40 f1 ff d0   adrp	x0, 0x1d0853000
+0x1d0a29640:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d0a29644:  c3 4c 00 90   adrp	x3, 0x1d13c1000
+0x1d0a29648:  63 40 34 91   add	x3, x3, #0xd10 ; "Error creating PHAssetExportRequest: %@"
+0x1d0a2964c:  e4 03 01 91   add	x4, sp, #0x40
+0x1d0a29650:  e1 03 17 aa   mov	x1, x23
+0x1d0a29654:  22 00 80 52   mov	w2, #0x1
+0x1d0a29658:  85 01 80 52   mov	w5, #0xc
+0x1d0a2965c:  6d 88 2d 94   bl	0x1d158b810
+0x1d0a29660:  ef 89 2d 94   bl	0x1d158be1c
+0x1d0a29664:  ; loc_1d0a29664
+0x1d0a29664:  eb 89 2d 94   bl	0x1d158be10
+0x1d0a29668:  ; loc_1d0a29668
+0x1d0a29668:  88 0a 40 f9   ldr	x8, [x20, #0x10]
+0x1d0a2966c:  e0 03 14 aa   mov	x0, x20
+0x1d0a29670:  01 00 80 d2   mov	x1, #0
+0x1d0a29674:  e2 03 16 aa   mov	x2, x22
+0x1d0a29678:  00 01 3f d6   blr	x8
+0x1d0a2967c:  70 00 00 14   b	loc_1d0a2983c ; ⤵ 0x1c0
+0x1d0a29680:  ; loc_1d0a29680
+0x1d0a29680:  7a d2 21 94   bl	_OBJC_CLASS_$_PHAssetExportRequestOptions$loadHelper_x8
+0x1d0a29684:  00 4d 42 f9   ldr	x0, [x8, #0x498]
+0x1d0a29688:  79 89 2d 94   bl	0x1d158bc6c
+0x1d0a2968c:  f8 03 00 aa   mov	x24, x0
+0x1d0a29690:  22 00 80 52   mov	w2, #0x1
+0x1d0a29694:  cb fa 2c 94   bl	_objc_msgSend$setVariant:
+0x1d0a29698:  e0 03 18 aa   mov	x0, x24
+0x1d0a2969c:  22 00 80 52   mov	w2, #0x1
+0x1d0a296a0:  90 e5 2c 94   bl	_objc_msgSend$setShouldBundleComplexAssetResources:
+0x1d0a296a4:  68 78 28 d0   adrp	x8, 0x221937000
+0x1d0a296a8:  00 f5 46 f9   ldr	x0, [x8, #0xde8]
+0x1d0a296ac:  6a 89 2d 94   bl	0x1d158bc54
+0x1d0a296b0:  48 7f 28 b0   adrp	x8, 0x221a12000
+0x1d0a296b4:  08 39 44 f9   ldr	x8, [x8, #0x870]
+0x1d0a296b8:  19 01 40 f9   ldr	x25, [x8]
+0x1d0a296bc:  e2 03 19 aa   mov	x2, x25
+0x1d0a296c0:  70 dd 2b 94   bl	_objc_msgSend$initWithSuiteName:
+0x1d0a296c4:  fa 03 00 aa   mov	x26, x0
+0x1d0a296c8:  48 7f 28 b0   adrp	x8, 0x221a12000
+0x1d0a296cc:  08 35 44 f9   ldr	x8, [x8, #0x868]
+0x1d0a296d0:  02 01 40 f9   ldr	x2, [x8]
+0x1d0a296d4:  a3 34 2b 94   bl	_objc_msgSend$boolForKey:
+0x1d0a296d8:  fb 03 00 aa   mov	x27, x0
+0x1d0a296dc:  c0 02 00 34   cbz	w0, loc_1d0a29734 ; ⤵ 0x58
+0x1d0a296e0:  55 85 2d 94   bl	0x1d158ac34
+0x1d0a296e4:  80 02 00 34   cbz	w0, loc_1d0a29734 ; ⤵ 0x50
+0x1d0a296e8:  a0 4a 00 b0   adrp	x0, 0x1d137e000
+0x1d0a296ec:  00 08 3a 91   add	x0, x0, #0xe82 ; "CKPasteBoard"
+0x1d0a296f0:  da 86 2d 94   bl	0x1d158b258
+0x1d0a296f4:  70 89 2d 94   bl	0x1d158bcb4
+0x1d0a296f8:  fc 03 00 aa   mov	x28, x0
+0x1d0a296fc:  21 00 80 52   mov	w1, #0x1
+0x1d0a29700:  5a 8a 2d 94   bl	0x1d158c068
+0x1d0a29704:  60 01 00 34   cbz	w0, loc_1d0a29730 ; ⤵ 0x2c
+0x1d0a29708:  ff 83 00 79   strh	wzr, [sp, #0x40]
+0x1d0a2970c:  40 f1 ff d0   adrp	x0, 0x1d0853000
+0x1d0a29710:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d0a29714:  c3 4c 00 90   adrp	x3, 0x1d13c1000
+0x1d0a29718:  63 e0 34 91   add	x3, x3, #0xd38 ; "Photos prefs excludes location when sharing. Excluding location metadata by default."
+0x1d0a2971c:  e4 03 01 91   add	x4, sp, #0x40
+0x1d0a29720:  e1 03 1c aa   mov	x1, x28
+0x1d0a29724:  22 00 80 52   mov	w2, #0x1
+0x1d0a29728:  45 00 80 52   mov	w5, #0x2
+0x1d0a2972c:  39 88 2d 94   bl	0x1d158b810
+0x1d0a29730:  ; loc_1d0a29730
+0x1d0a29730:  c7 89 2d 94   bl	0x1d158be4c
+0x1d0a29734:  ; loc_1d0a29734
+0x1d0a29734:  c0 89 2d 94   bl	0x1d158be34
+0x1d0a29738:  e0 03 18 aa   mov	x0, x24
+0x1d0a2973c:  e2 03 1b aa   mov	x2, x27
+0x1d0a29740:  b8 e7 2c 94   bl	_objc_msgSend$setShouldStripLocation:
+0x1d0a29744:  e0 03 18 aa   mov	x0, x24
+0x1d0a29748:  02 00 80 52   mov	w2, #0
+0x1d0a2974c:  a5 e7 2c 94   bl	_objc_msgSend$setShouldStripCaption:
+0x1d0a29750:  68 78 28 d0   adrp	x8, 0x221937000
+0x1d0a29754:  00 f5 46 f9   ldr	x0, [x8, #0xde8]
+0x1d0a29758:  3f 89 2d 94   bl	0x1d158bc54
+0x1d0a2975c:  e2 03 19 aa   mov	x2, x25
+0x1d0a29760:  48 dd 2b 94   bl	_objc_msgSend$initWithSuiteName:
+0x1d0a29764:  f9 03 00 aa   mov	x25, x0
+0x1d0a29768:  48 7f 28 b0   adrp	x8, 0x221a12000
+0x1d0a2976c:  08 25 44 f9   ldr	x8, [x8, #0x848]
+0x1d0a29770:  02 01 40 f9   ldr	x2, [x8]
+0x1d0a29774:  7b 34 2b 94   bl	_objc_msgSend$boolForKey:
+0x1d0a29778:  fa 03 00 aa   mov	x26, x0
+0x1d0a2977c:  c0 02 00 37   tbnz	w0, #0, loc_1d0a297d4 ; ⤵ 0x58
+0x1d0a29780:  2d 85 2d 94   bl	0x1d158ac34
+0x1d0a29784:  80 02 00 34   cbz	w0, loc_1d0a297d4 ; ⤵ 0x50
+0x1d0a29788:  a0 4a 00 b0   adrp	x0, 0x1d137e000
+0x1d0a2978c:  00 08 3a 91   add	x0, x0, #0xe82 ; "CKPasteBoard"
+0x1d0a29790:  b2 86 2d 94   bl	0x1d158b258
+0x1d0a29794:  48 89 2d 94   bl	0x1d158bcb4
+0x1d0a29798:  fb 03 00 aa   mov	x27, x0
+0x1d0a2979c:  21 00 80 52   mov	w1, #0x1
+0x1d0a297a0:  32 8a 2d 94   bl	0x1d158c068
+0x1d0a297a4:  60 01 00 34   cbz	w0, loc_1d0a297d0 ; ⤵ 0x2c
+0x1d0a297a8:  ff 83 00 79   strh	wzr, [sp, #0x40]
+0x1d0a297ac:  40 f1 ff d0   adrp	x0, 0x1d0853000
+0x1d0a297b0:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d0a297b4:  c3 4c 00 90   adrp	x3, 0x1d13c1000
+0x1d0a297b8:  63 34 36 91   add	x3, x3, #0xd8d ; "Photos prefs excludes provenance when sharing. Stripping provenance metadata."
+0x1d0a297bc:  e4 03 01 91   add	x4, sp, #0x40
+0x1d0a297c0:  e1 03 1b aa   mov	x1, x27
+0x1d0a297c4:  22 00 80 52   mov	w2, #0x1
+0x1d0a297c8:  45 00 80 52   mov	w5, #0x2
+0x1d0a297cc:  11 88 2d 94   bl	0x1d158b810
+0x1d0a297d0:  ; loc_1d0a297d0
+0x1d0a297d0:  9c 89 2d 94   bl	0x1d158be40
+0x1d0a297d4:  ; loc_1d0a297d4
+0x1d0a297d4:  42 03 00 52   eor	w2, w26, #0x1
+0x1d0a297d8:  e0 03 18 aa   mov	x0, x24
+0x1d0a297dc:  99 e7 2c 94   bl	_objc_msgSend$setShouldStripProvenance:
+0x1d0a297e0:  08 85 28 b0   adrp	x8, 0x221aca000
+0x1d0a297e4:  08 09 46 f9   ldr	x8, [x8, #0xc10]
+0x1d0a297e8:  e8 07 00 f9   str	x8, [sp, #0x8]
+0x1d0a297ec:  48 47 00 90   adrp	x8, 0x1d1311000
+0x1d0a297f0:  00 f5 44 fd   ldr	d0, [x8, #0x9e8]
+0x1d0a297f4:  e0 0b 00 fd   str	d0, [sp, #0x10]
+0x1d0a297f8:  08 00 00 90   adrp	x8, 0x1d0a29000
+0x1d0a297fc:  08 01 24 91   add	x8, x8, #0x900 ; ___69+[CKComposition(UIPasteboard) mediaObjectFromPhotosAsset:completion:]_block_invoke
+0x1d0a29800:  89 7a 29 f0   adrp	x9, 0x22397c000
+0x1d0a29804:  29 c1 3d 91   add	x9, x9, #0xf70 ; data_22397cf70 (__DATA_CONST.__const)
+0x1d0a29808:  e8 a7 01 a9   stp	x8, x9, [sp, #0x18]
+0x1d0a2980c:  e8 83 01 91   add	x8, sp, #0x60
+0x1d0a29810:  e8 5f 03 a9   stp	x8, x23, [sp, #0x30]
+0x1d0a29814:  b8 89 2d 94   bl	0x1d158bef4
+0x1d0a29818:  e0 17 00 f9   str	x0, [sp, #0x28]
+0x1d0a2981c:  e3 23 00 91   add	x3, sp, #0x8
+0x1d0a29820:  e0 03 15 aa   mov	x0, x21
+0x1d0a29824:  e2 03 18 aa   mov	x2, x24
+0x1d0a29828:  8e a3 2b 94   bl	_objc_msgSend$exportWithOptions:completionHandler:
+0x1d0a2982c:  e8 17 40 f9   ldr	x8, [sp, #0x28]
+0x1d0a29830:  8d 89 2d 94   bl	0x1d158be64
+0x1d0a29834:  7d 89 2d 94   bl	0x1d158be28
+0x1d0a29838:  79 89 2d 94   bl	0x1d158be1c
+0x1d0a2983c:  ; loc_1d0a2983c
+0x1d0a2983c:  6f 89 2d 94   bl	0x1d158bdf8
+0x1d0a29840:  71 89 2d 94   bl	0x1d158be04
+0x1d0a29844:  e0 83 01 91   add	x0, sp, #0x60
+0x1d0a29848:  01 01 80 52   mov	w1, #0x8
+0x1d0a2984c:  6a 87 2d 94   bl	0x1d158b5f4
+0x1d0a29850:  67 89 2d 94   bl	0x1d158bdec
+0x1d0a29854:  60 89 2d 94   bl	0x1d158bdd4
+0x1d0a29858:  fd 7b 4d a9   ldp	fp, lr, [sp, #0xd0]
+0x1d0a2985c:  f4 4f 4c a9   ldp	x20, x19, [sp, #0xc0]
+0x1d0a29860:  f6 57 4b a9   ldp	x22, x21, [sp, #0xb0]
+0x1d0a29864:  f8 5f 4a a9   ldp	x24, x23, [sp, #0xa0]
+0x1d0a29868:  fa 67 49 a9   ldp	x26, x25, [sp, #0x90]
+0x1d0a2986c:  fc 6f 48 a9   ldp	x28, x27, [sp, #0x80]
+0x1d0a29870:  ff 83 03 91   add	sp, sp, #0xe0
+0x1d0a29874:  c0 03 5f d6   ret
+0x1d0a29878:  fc 03 00 aa   mov	x28, x0
+0x1d0a2987c:  3f 04 00 71   cmp	w1, #0x1
+0x1d0a29880:  61 03 00 54   b.ne	loc_1d0a298ec ; ⤵ 0x6c
+0x1d0a29884:  e0 03 1c aa   mov	x0, x28
+0x1d0a29888:  08 89 2d 94   bl	0x1d158bca8
+0x1d0a2988c:  16 89 2d 94   bl	0x1d158bce4
+0x1d0a29890:  d1 ff ff 17   b	loc_1d0a297d4 ; ⤴ -0xbc
+0x1d0a29894:  fc 03 00 aa   mov	x28, x0
+0x1d0a29898:  3f 04 00 71   cmp	w1, #0x1
+0x1d0a2989c:  81 02 00 54   b.ne	loc_1d0a298ec ; ⤵ 0x50
+0x1d0a298a0:  e0 03 1c aa   mov	x0, x28
+0x1d0a298a4:  01 89 2d 94   bl	0x1d158bca8
+0x1d0a298a8:  0f 89 2d 94   bl	0x1d158bce4
+0x1d0a298ac:  a2 ff ff 17   b	loc_1d0a29734 ; ⤴ -0x178
+0x1d0a298b0:  01 00 00 14   b	loc_1d0a298b4 ; ⤵ 0x4
+0x1d0a298b4:  ; loc_1d0a298b4
+0x1d0a298b4:  fc 03 00 aa   mov	x28, x0
+0x1d0a298b8:  3f 04 00 71   cmp	w1, #0x1
+0x1d0a298bc:  81 01 00 54   b.ne	loc_1d0a298ec ; ⤵ 0x30
+0x1d0a298c0:  e0 03 1c aa   mov	x0, x28
+0x1d0a298c4:  f9 88 2d 94   bl	0x1d158bca8
+0x1d0a298c8:  07 89 2d 94   bl	0x1d158bce4
+0x1d0a298cc:  67 ff ff 17   b	loc_1d0a29668 ; ⤴ -0x264
+0x1d0a298d0:  06 00 00 14   b	loc_1d0a298e8 ; ⤵ 0x18
+0x1d0a298d4:  05 00 00 14   b	loc_1d0a298e8 ; ⤵ 0x14
+0x1d0a298d8:  04 00 00 14   b	loc_1d0a298e8 ; ⤵ 0x10
+0x1d0a298dc:  03 00 00 14   b	loc_1d0a298e8 ; ⤵ 0xc
+0x1d0a298e0:  02 00 00 14   b	loc_1d0a298e8 ; ⤵ 0x8
+0x1d0a298e4:  01 00 00 14   b	loc_1d0a298e8 ; ⤵ 0x4
+0x1d0a298e8:  ; loc_1d0a298e8
+0x1d0a298e8:  fc 03 00 aa   mov	x28, x0
+0x1d0a298ec:  ; loc_1d0a298ec
+0x1d0a298ec:  e0 83 01 91   add	x0, sp, #0x60
+0x1d0a298f0:  01 01 80 52   mov	w1, #0x8
+0x1d0a298f4:  40 87 2d 94   bl	0x1d158b5f4
+0x1d0a298f8:  e0 03 1c aa   mov	x0, x28
+0x1d0a298fc:  92 87 2d 94   bl	0x1d158b744
+

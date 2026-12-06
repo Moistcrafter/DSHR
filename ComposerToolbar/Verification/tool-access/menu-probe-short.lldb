@@ -1,0 +1,108 @@
+expression -l objc++ -O -- ({
+  UIApplication *pbApp = [UIApplication sharedApplication];
+  NSString *pbMode = (NSString *)(NSProcessInfo.processInfo.environment[@"PROBE_KEYBOARD"] ?: @"closed");
+  __block UIView *pbEntry = nil, *pbPlus = nil, *pbField = nil;
+  for (UIWindow *pbW0 in pbApp.windows) {
+    __block void (^pbWalk)(UIView *);
+    pbWalk = ^(UIView *v) {
+      NSString *c = NSStringFromClass(v.class);
+      if ([c isEqualToString:@"CKMessageEntryView"]) pbEntry = v;
+      if ([v.accessibilityLabel isEqualToString:@"add"]) pbPlus = v;
+      if ([c containsString:@"CKMessageEntryRichTextView"]) pbField = v;
+      for (UIView *s in v.subviews) pbWalk(s);
+    };
+    pbWalk(pbW0);
+  }
+  if ([pbMode isEqualToString:@"open"] && pbField) {
+    [(UITextView *)pbField becomeFirstResponder];
+    [[NSRunLoop currentRunLoop] runUntilDate:[NSDate dateWithTimeIntervalSinceNow:1.0]];
+  } else if (pbField) {
+    [pbField resignFirstResponder];
+    [[NSRunLoop currentRunLoop] runUntilDate:[NSDate dateWithTimeIntervalSinceNow:0.3]];
+  }
+  NSMutableArray *pbSamples = [NSMutableArray new];
+  double pbBase = (double)CACurrentMediaTime();
+  __block int pbTick = 0;
+  NSString *pbPath = [NSTemporaryDirectory() stringByAppendingPathComponent:[NSString stringWithFormat:@"menu-probe-%@.txt", pbMode]];
+  NSTimer *pbTimer = [NSTimer scheduledTimerWithTimeInterval:0.016 repeats:YES block:^(NSTimer *timer) {
+    double pbNow = (double)CACurrentMediaTime() - pbBase;
+    __block UIViewController *pbMenu = nil, *pbPop = nil;
+    __block void (^pbWalkVC)(UIViewController *);
+    pbWalkVC = ^(UIViewController *vc) {
+      NSString *vcName = NSStringFromClass(vc.class);
+      if ([vcName containsString:@"CKSendMenuViewController"]) pbMenu = vc;
+      if ([vcName containsString:@"CKSendMenuPopoverContainerViewController"]) pbPop = vc;
+      for (UIViewController *ch in vc.childViewControllers) pbWalkVC(ch);
+      if (vc.presentedViewController) pbWalkVC(vc.presentedViewController);
+    };
+    pbWalkVC(pbApp.keyWindow.rootViewController);
+    NSMutableString *pbLine = [NSMutableString stringWithFormat:@"%.4f tick%d", pbNow, pbTick];
+    if (pbPlus) {
+      UIWindow *pbPW = pbPlus.window ?: pbApp.keyWindow;
+      CGRect pbPR = [pbPlus.superview convertRect:pbPlus.frame toView:nil];
+      [pbLine appendFormat:@" plusWin=%@ plusScreen=%@ plusAlpha=%.3f", NSStringFromCGRect(pbPW.frame), NSStringFromCGRect(pbPR), pbPlus.alpha];
+    }
+    [pbLine appendFormat:@" focused=%d", (int)[pbField isFirstResponder]];
+    if (pbMenu) {
+      UIView *pbMV = pbMenu.view;
+      [pbLine appendFormat:@" menu=%@ menuScreen=%@ menuAlpha=%.3f menuWin=%@ pref=%@", NSStringFromClass(pbMenu.class), NSStringFromCGRect([pbMV convertRect:pbMV.bounds toView:nil]), pbMV.alpha, NSStringFromCGRect(pbMV.window.frame), NSStringFromCGSize(pbMenu.preferredContentSize)];
+    }
+    if (pbPop) {
+      UIView *pbPV = pbPop.view;
+      [pbLine appendFormat:@" pop=%@ popScreen=%@ popAlpha=%.3f", NSStringFromClass(pbPop.class), NSStringFromCGRect([pbPV convertRect:pbPV.bounds toView:nil]), pbPV.alpha];
+      UIPopoverPresentationController *pbPC = pbPop.popoverPresentationController;
+      if (pbPC) {
+        [pbLine appendFormat:@" srcRect=%@ srcView=%@ srcFrame=%@ frameInContainer=%@ container=%@ margins=%@ arrow=%ld", NSStringFromCGRect(pbPC.sourceRect), NSStringFromClass(pbPC.sourceView.class), NSStringFromCGRect([pbPC.sourceView convertRect:pbPC.sourceView.bounds toView:nil]), NSStringFromCGRect([pbPC frameOfPresentedViewInContainerView]), NSStringFromCGRect(pbPC.containerView.frame), NSStringFromUIEdgeInsets(pbPC.popoverLayoutMargins), (long)pbPC.arrowDirection];
+      }
+      if (pbPop.presentedViewController && pbPop.presentedViewController.popoverPresentationController) {
+        UIPopoverPresentationController *pbP2 = pbPop.presentedViewController.popoverPresentationController;
+        [pbLine appendFormat:@" childSrc=%@", NSStringFromCGRect(pbP2.sourceRect)];
+      }
+    }
+    for (UIWindow *pbW1 in pbApp.windows) {
+      __block void (^pbDump)(CALayer *);
+      pbDump = ^(CALayer *l) {
+        NSString *lc = NSStringFromClass(l.class);
+        BOOL interesting = [lc containsString:@"Popover"] || [lc containsString:@"Transition"] || [lc containsString:@"Platter"] || [lc containsString:@"CKSendMenu"] || [lc containsString:@"UIPopover"];
+        if (interesting && l.animationKeys.count) {
+          for (NSString *key in l.animationKeys) {
+            CAAnimation *a = [l animationForKey:key];
+            [pbLine appendFormat:@" anim[%@ %@ key=%@ dur=%.4f tf=%@", lc, key, ((CAPropertyAnimation *)a).keyPath ?: @"-", a.duration, a.timingFunction.description];
+            if ([a isKindOfClass:[CASpringAnimation class]]) {
+              CASpringAnimation *sp = (CASpringAnimation *)a;
+              [pbLine appendFormat:@" mass=%.4f stiff=%.4f damp=%.4f", sp.mass, sp.stiffness, sp.damping];
+            }
+            [pbLine appendString:@"]"];
+          }
+        }
+        for (CALayer *sub in l.sublayers) pbDump(sub);
+      };
+      pbDump(pbW1.layer);
+    }
+    [pbSamples addObject:[pbLine copy]];
+    pbTick++;
+    if (pbNow > 2.35) {
+      [timer invalidate];
+      [pbSamples writeToFile:pbPath atomically:YES encoding:NSUTF8StringEncoding error:nil];
+    }
+  }];
+  dispatch_after(dispatch_time(DISPATCH_TIME_NOW, 200000000), dispatch_get_main_queue(), ^{ if (pbPlus) [pbPlus sendActionsForControlEvents:UIControlEventTouchUpInside]; });
+  dispatch_after(dispatch_time(DISPATCH_TIME_NOW, 1300000000), dispatch_get_main_queue(), ^{
+    __block UIViewController *pbMenu2 = nil, *pbPop2 = nil;
+    __block void (^pbWalk2)(UIViewController *);
+    pbWalk2 = ^(UIViewController *vc) {
+      NSString *vcName = NSStringFromClass(vc.class);
+      if ([vcName containsString:@"CKSendMenuViewController"]) pbMenu2 = vc;
+      if ([vcName containsString:@"CKSendMenuPopoverContainerViewController"]) pbPop2 = vc;
+      for (UIViewController *ch in vc.childViewControllers) pbWalk2(ch);
+      if (vc.presentedViewController) pbWalk2(vc.presentedViewController);
+    };
+    pbWalk2(pbApp.keyWindow.rootViewController);
+    if (pbMenu2 && pbMenu2.presentingViewController) [pbMenu2.presentingViewController dismissViewControllerAnimated:YES completion:nil];
+    else if (pbPop2) [pbPop2 dismissViewControllerAnimated:YES completion:nil];
+  });
+  [pbSamples writeToFile:pbPath atomically:YES encoding:NSUTF8StringEncoding error:nil];
+  (id)[NSString stringWithFormat:@"scheduled %@ %@ plus=%@ field=%@", pbMode, pbPath, pbPlus, pbField];
+})
+detach
+quit

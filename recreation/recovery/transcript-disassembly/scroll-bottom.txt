@@ -1,0 +1,164 @@
+
+-[CKTranscriptCollectionViewController scrollToBottomAnimated:withDuration:animationCurve:insertedUnreadMessage:insertedLocalUnsentChatItem:withCompletion:]:
+0x1d0aac3d8:  ff 83 03 d1   sub	sp, sp, #0xe0
+0x1d0aac3dc:  e9 23 07 6d   stp	d9, d8, [sp, #0x70]
+0x1d0aac3e0:  fc 6f 08 a9   stp	x28, x27, [sp, #0x80]
+0x1d0aac3e4:  fa 67 09 a9   stp	x26, x25, [sp, #0x90]
+0x1d0aac3e8:  f8 5f 0a a9   stp	x24, x23, [sp, #0xa0]
+0x1d0aac3ec:  f6 57 0b a9   stp	x22, x21, [sp, #0xb0]
+0x1d0aac3f0:  f4 4f 0c a9   stp	x20, x19, [sp, #0xc0]
+0x1d0aac3f4:  fd 7b 0d a9   stp	fp, lr, [sp, #0xd0]
+0x1d0aac3f8:  fd 43 03 91   add	fp, sp, #0xd0
+0x1d0aac3fc:  f5 03 06 aa   mov	x21, x6
+0x1d0aac400:  f4 03 05 aa   mov	x20, x5
+0x1d0aac404:  f6 03 03 aa   mov	x22, x3
+0x1d0aac408:  08 1c a0 4e   mov	v8.16b, v0.16b
+0x1d0aac40c:  f7 03 02 aa   mov	x23, x2
+0x1d0aac410:  f9 03 00 aa   mov	x25, x0
+0x1d0aac414:  d6 7e 2b 94   bl	0x1d158bf6c
+0x1d0aac418:  f3 03 00 aa   mov	x19, x0
+0x1d0aac41c:  b6 7e 2b 94   bl	0x1d158bef4
+0x1d0aac420:  f4 03 00 aa   mov	x20, x0
+0x1d0aac424:  b7 7e 2b 94   bl	0x1d158bf00
+0x1d0aac428:  f8 03 00 aa   mov	x24, x0
+0x1d0aac42c:  e0 03 19 aa   mov	x0, x25
+0x1d0aac430:  1c 52 29 94   bl	_objc_msgSend$collectionView
+0x1d0aac434:  20 7e 2b 94   bl	0x1d158bcb4
+0x1d0aac438:  f5 03 00 aa   mov	x21, x0
+0x1d0aac43c:  c2 00 80 52   mov	w2, #0x6
+0x1d0aac440:  00 eb 2a 94   bl	_objc_msgSend$setTranscriptScrollIntent:
+0x1d0aac444:  e0 03 19 aa   mov	x0, x25
+0x1d0aac448:  66 41 2b 94   bl	_objc_msgSend$updateAnimationGroup
+0x1d0aac44c:  1a 7e 2b 94   bl	0x1d158bcb4
+0x1d0aac450:  fa 03 00 aa   mov	x26, x0
+0x1d0aac454:  f8 79 2b 94   bl	0x1d158ac34
+0x1d0aac458:  e0 02 00 34   cbz	w0, loc_1d0aac4b4 ; ⤵ 0x5c
+0x1d0aac45c:  a0 46 00 b0   adrp	x0, 0x1d1381000
+0x1d0aac460:  00 f0 0d 91   add	x0, x0, #0x37c ; "Transcript_UpdateAnimationGroup"
+0x1d0aac464:  7d 7b 2b 94   bl	0x1d158b258
+0x1d0aac468:  13 7e 2b 94   bl	0x1d158bcb4
+0x1d0aac46c:  fb 03 00 aa   mov	x27, x0
+0x1d0aac470:  21 00 80 52   mov	w1, #0x1
+0x1d0aac474:  fd 7e 2b 94   bl	0x1d158c068
+0x1d0aac478:  c0 01 00 34   cbz	w0, loc_1d0aac4b0 ; ⤵ 0x38
+0x1d0aac47c:  28 43 00 b0   adrp	x8, 0x1d1311000
+0x1d0aac480:  00 35 45 fd   ldr	d0, [x8, #0xa68]
+0x1d0aac484:  e0 53 00 bd   str	s0, [sp, #0x50]
+0x1d0aac488:  f9 43 05 f8   stur	x25, [sp, #0x54]
+0x1d0aac48c:  20 ed ff f0   adrp	x0, 0x1d0853000
+0x1d0aac490:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d0aac494:  c3 48 00 f0   adrp	x3, 0x1d13c7000
+0x1d0aac498:  63 80 2b 91   add	x3, x3, #0xae0 ; "%p enter updateAnimationGroup: in scrollToBottomAnimated"
+0x1d0aac49c:  e4 43 01 91   add	x4, sp, #0x50
+0x1d0aac4a0:  e1 03 1b aa   mov	x1, x27
+0x1d0aac4a4:  22 00 80 52   mov	w2, #0x1
+0x1d0aac4a8:  85 01 80 52   mov	w5, #0xc
+0x1d0aac4ac:  d9 7c 2b 94   bl	0x1d158b810
+0x1d0aac4b0:  ; loc_1d0aac4b0
+0x1d0aac4b0:  64 7e 2b 94   bl	0x1d158be40
+0x1d0aac4b4:  ; loc_1d0aac4b4
+0x1d0aac4b4:  e0 03 1a aa   mov	x0, x26
+0x1d0aac4b8:  36 7d 2b 94   bl	0x1d158b990
+0x1d0aac4bc:  de 79 2b 94   bl	0x1d158ac34
+0x1d0aac4c0:  20 04 00 34   cbz	w0, loc_1d0aac544 ; ⤵ 0x84
+0x1d0aac4c4:  a0 46 00 90   adrp	x0, 0x1d1380000
+0x1d0aac4c8:  00 58 28 91   add	x0, x0, #0xa16 ; "CKTranscriptCollectionViewController"
+0x1d0aac4cc:  63 7b 2b 94   bl	0x1d158b258
+0x1d0aac4d0:  f9 7d 2b 94   bl	0x1d158bcb4
+0x1d0aac4d4:  fb 03 00 aa   mov	x27, x0
+0x1d0aac4d8:  21 00 80 52   mov	w1, #0x1
+0x1d0aac4dc:  e3 7e 2b 94   bl	0x1d158c068
+0x1d0aac4e0:  00 03 00 34   cbz	w0, loc_1d0aac540 ; ⤵ 0x60
+0x1d0aac4e4:  e0 03 15 aa   mov	x0, x21
+0x1d0aac4e8:  66 78 29 94   bl	_objc_msgSend$delegate
+0x1d0aac4ec:  f2 7d 2b 94   bl	0x1d158bcb4
+0x1d0aac4f0:  fc 03 00 aa   mov	x28, x0
+0x1d0aac4f4:  28 43 00 d0   adrp	x8, 0x1d1312000
+0x1d0aac4f8:  00 71 40 fd   ldr	d0, [x8, #0xe0]
+0x1d0aac4fc:  e0 53 00 bd   str	s0, [sp, #0x50]
+0x1d0aac500:  f9 43 05 f8   stur	x25, [sp, #0x54]
+0x1d0aac504:  08 00 81 52   mov	w8, #0x800
+0x1d0aac508:  e8 bb 00 79   strh	w8, [sp, #0x5c]
+0x1d0aac50c:  f5 e3 05 f8   stur	x21, [sp, #0x5e]
+0x1d0aac510:  e8 cf 00 79   strh	w8, [sp, #0x66]
+0x1d0aac514:  e0 37 00 f9   str	x0, [sp, #0x68]
+0x1d0aac518:  20 ed ff f0   adrp	x0, 0x1d0853000
+0x1d0aac51c:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d0aac520:  c3 48 00 f0   adrp	x3, 0x1d13c7000
+0x1d0aac524:  63 64 2c 91   add	x3, x3, #0xb19 ; "<%p> Creating async block for scrollToBottomAnimated. CollectionView: %p, delegate: %p"
+0x1d0aac528:  e4 43 01 91   add	x4, sp, #0x50
+0x1d0aac52c:  e1 03 1b aa   mov	x1, x27
+0x1d0aac530:  22 00 80 52   mov	w2, #0x1
+0x1d0aac534:  05 04 80 52   mov	w5, #0x20
+0x1d0aac538:  b6 7c 2b 94   bl	0x1d158b810
+0x1d0aac53c:  44 7e 2b 94   bl	0x1d158be4c
+0x1d0aac540:  ; loc_1d0aac540
+0x1d0aac540:  40 7e 2b 94   bl	0x1d158be40
+0x1d0aac544:  ; loc_1d0aac544
+0x1d0aac544:  e0 43 01 91   add	x0, sp, #0x50
+0x1d0aac548:  e1 03 19 aa   mov	x1, x25
+0x1d0aac54c:  fb 7d 2b 94   bl	0x1d158bd38
+0x1d0aac550:  e8 80 28 d0   adrp	x8, 0x221aca000
+0x1d0aac554:  08 09 46 f9   ldr	x8, [x8, #0xc10]
+0x1d0aac558:  e8 03 00 f9   str	x8, [sp]
+0x1d0aac55c:  28 43 00 b0   adrp	x8, 0x1d1311000
+0x1d0aac560:  00 f5 44 fd   ldr	d0, [x8, #0x9e8]
+0x1d0aac564:  e0 07 00 fd   str	d0, [sp, #0x8]
+0x1d0aac568:  08 00 00 90   adrp	x8, 0x1d0aac000
+0x1d0aac56c:  08 11 19 91   add	x8, x8, #0x644 ; ___156-[CKTranscriptCollectionViewController scrollToBottomAnimated:withDuration:animationCurve:insertedUnreadMessage:insertedLocalUnsentChatItem:withCompletion:]_block_invoke
+0x1d0aac570:  c9 76 29 90   adrp	x9, 0x223984000
+0x1d0aac574:  29 a1 3f 91   add	x9, x9, #0xfe8 ; data_223984fe8 (__DATA_CONST.__const)
+0x1d0aac578:  e8 27 01 a9   stp	x8, x9, [sp, #0x10]
+0x1d0aac57c:  f9 03 00 91   mov	x25, sp
+0x1d0aac580:  20 c3 00 91   add	x0, x25, #0x30
+0x1d0aac584:  e1 43 01 91   add	x1, sp, #0x50
+0x1d0aac588:  d1 7d 2b 94   bl	0x1d158bccc
+0x1d0aac58c:  fa 63 02 a9   stp	x26, x24, [sp, #0x20]
+0x1d0aac590:  f7 23 01 39   strb	w23, [sp, #0x48]
+0x1d0aac594:  e8 1f 00 fd   str	d8, [sp, #0x38]
+0x1d0aac598:  f6 23 00 f9   str	x22, [sp, #0x40]
+0x1d0aac59c:  68 7e 2b 94   bl	0x1d158bf3c
+0x1d0aac5a0:  f6 03 00 aa   mov	x22, x0
+0x1d0aac5a4:  60 7e 2b 94   bl	0x1d158bf24
+0x1d0aac5a8:  f7 03 00 aa   mov	x23, x0
+0x1d0aac5ac:  e0 80 28 b0   adrp	x0, 0x221ac9000
+0x1d0aac5b0:  00 98 47 f9   ldr	x0, [x0, #0xf30]
+0x1d0aac5b4:  e1 03 00 91   mov	x1, sp
+0x1d0aac5b8:  e1 7c 2b 94   bl	0x1d158b93c
+0x1d0aac5bc:  e8 13 40 f9   ldr	x8, [sp, #0x20]
+0x1d0aac5c0:  29 7e 2b 94   bl	0x1d158be64
+0x1d0aac5c4:  e8 17 40 f9   ldr	x8, [sp, #0x28]
+0x1d0aac5c8:  27 7e 2b 94   bl	0x1d158be64
+0x1d0aac5cc:  0e 7e 2b 94   bl	0x1d158be04
+0x1d0aac5d0:  10 7e 2b 94   bl	0x1d158be10
+0x1d0aac5d4:  20 c3 00 91   add	x0, x25, #0x30
+0x1d0aac5d8:  c0 7d 2b 94   bl	0x1d158bcd8
+0x1d0aac5dc:  e0 43 01 91   add	x0, sp, #0x50
+0x1d0aac5e0:  be 7d 2b 94   bl	0x1d158bcd8
+0x1d0aac5e4:  05 7e 2b 94   bl	0x1d158bdf8
+0x1d0aac5e8:  01 7e 2b 94   bl	0x1d158bdec
+0x1d0aac5ec:  fa 7d 2b 94   bl	0x1d158bdd4
+0x1d0aac5f0:  fd 7b 4d a9   ldp	fp, lr, [sp, #0xd0]
+0x1d0aac5f4:  f4 4f 4c a9   ldp	x20, x19, [sp, #0xc0]
+0x1d0aac5f8:  f6 57 4b a9   ldp	x22, x21, [sp, #0xb0]
+0x1d0aac5fc:  f8 5f 4a a9   ldp	x24, x23, [sp, #0xa0]
+0x1d0aac600:  fa 67 49 a9   ldp	x26, x25, [sp, #0x90]
+0x1d0aac604:  fc 6f 48 a9   ldp	x28, x27, [sp, #0x80]
+0x1d0aac608:  e9 23 47 6d   ldp	d9, d8, [sp, #0x70]
+0x1d0aac60c:  ff 83 03 91   add	sp, sp, #0xe0
+0x1d0aac610:  c0 03 5f d6   ret
+0x1d0aac614:  01 00 00 14   b	loc_1d0aac618 ; ⤵ 0x4
+0x1d0aac618:  ; loc_1d0aac618
+0x1d0aac618:  3f 04 00 71   cmp	w1, #0x1
+0x1d0aac61c:  21 01 00 54   b.ne	loc_1d0aac640 ; ⤵ 0x24
+0x1d0aac620:  a2 7d 2b 94   bl	0x1d158bca8
+0x1d0aac624:  b0 7d 2b 94   bl	0x1d158bce4
+0x1d0aac628:  c7 ff ff 17   b	loc_1d0aac544 ; ⤴ -0xe4
+0x1d0aac62c:  3f 04 00 71   cmp	w1, #0x1
+0x1d0aac630:  81 00 00 54   b.ne	loc_1d0aac640 ; ⤵ 0x10
+0x1d0aac634:  9d 7d 2b 94   bl	0x1d158bca8
+0x1d0aac638:  ab 7d 2b 94   bl	0x1d158bce4
+0x1d0aac63c:  9e ff ff 17   b	loc_1d0aac4b4 ; ⤴ -0x188
+0x1d0aac640:  ; loc_1d0aac640
+0x1d0aac640:  41 7c 2b 94   bl	0x1d158b744
+

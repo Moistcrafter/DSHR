@@ -1,0 +1,60 @@
+Attributes: Application, 0x106fe6f80, pid: 49753, label: 'ComposerToolbar'
+Element subtree:
+ →Application, 0x106fe6f80, pid: 49753, label: 'ComposerToolbar'
+    Window (Main), 0x106fe70c0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x106fe66c0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x106fe6580, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x106fe6800, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x106fe6940, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x106fe6bc0, {{0.0, 805.0}, {402.0, 69.0}}, identifier: 'MessageEntryView'
+                Other, 0x106fe6a80, {{0.0, 805.0}, {402.0, 69.0}}
+                  Button, 0x106fe6d00, {{28.0, 806.0}, {40.0, 40.0}}, label: 'add'
+                Other, 0x106fe6e40, {{0.0, 805.0}, {402.0, 69.0}}
+                  Other, 0x106fe7200, {{0.0, 805.0}, {402.0, 69.0}}
+                    Other, 0x106fe7480, {{0.0, 805.0}, {402.0, 69.0}}
+                      Other, 0x106fe75c0, {{0.0, 805.0}, {402.0, 69.0}}
+                        Other, 0x106fe7340, {{0.0, 805.0}, {402.0, 69.0}}
+                          Other, 0x106fe7700, {{0.0, 805.0}, {402.0, 69.0}}
+                      Other, 0x106fe7980, {{0.0, 805.0}, {402.0, 69.0}}
+                        Other, 0x106fe7ac0, {{0.0, 805.0}, {402.0, 69.0}}
+                Other, 0x106fe7840, {{80.0, 805.7}, {294.0, 40.3}}
+                  ScrollView, 0x106fe7d40, {{80.0, 805.7}, {294.0, 40.3}}
+                    TextField, 0x106fe7e80, {{91.0, 805.7}, {238.7, 40.3}}, identifier: 'messageBodyField', label: 'Message', placeholderValue: 'iMessage'
+                      Other, 0x106fe4640, {{296.7, 805.7}, {30.0, 40.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                        Other, 0x106fe4140, {{323.7, 836.0}, {3.0, 7.0}}
+                      Other, 0x106e23700, {{91.0, 822.8}, {238.7, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                        Other, 0x106e23480, {{319.7, 840.0}, {7.0, 3.0}}
+                    Other, 0x106e22a80, {{80.0, 799.8}, {273.8, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                      Other, 0x106e22e40, {{359.0, 817.0}, {7.0, 3.0}}
+                    Other, 0x106e230c0, {{336.0, 822.7}, {30.0, 0.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                      Other, 0x106e23200, {{363.0, 813.0}, {3.0, 7.0}}
+                    Other, 0x10a1cc000, {{336.0, 822.7}, {30.0, 0.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                      Other, 0x10a1cc140, {{363.0, 813.0}, {3.0, 7.0}}
+                    Other, 0x10a1cc280, {{80.0, 799.8}, {273.8, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                      Other, 0x10a1cc3c0, {{359.0, 817.0}, {7.0, 3.0}}
+            CollectionView, 0x10a1cc500, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x10a1cc640, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x10a1cc780, {{0.0, 0.0}, {402.0, 102.0}}
+              Other, 0x10a1cc8c0, {{0.0, 0.0}, {402.0, 874.0}}
+              Cell, 0x10a1cca00, {{0.0, 228.7}, {402.0, 48.0}}, identifier: 'transcriptMessage', label: 'Your iMessage, hello from reference, You loved this, 3:14 PM'
+                Other, 0x10a1ccb40, {{0.0, 228.7}, {402.0, 48.0}}
+                  Other, 0x10a1ccc80, {{187.0, 200.9}, {37.7, 43.7}}, identifier: 'Sticker'
+                    Image, 0x10a1ccdc0, {{198.3, 211.2}, {18.0, 15.0}}, identifier: 'TapbackHeart'
+                  Other, 0x10a1ccf00, {{204.0, 228.7}, {182.0, 48.0}}
+                    TextView, 0x10a1cd040, {{213.0, 228.7}, {164.0, 41.2}}, value: hello from reference
+                      TextView, 0x10a1cd180, {{218.0, 238.7}, {153.0, 20.3}}, label: 'hello from reference'
+                      Other, 0x10a1cd2c0, {{344.0, 228.7}, {30.0, 41.2}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                        Other, 0x10a1cd400, {{371.0, 189.7}, {3.0, 36.0}}
+                      Other, 0x10a1cd540, {{213.0, 246.1}, {164.0, 20.6}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                        Other, 0x10a1cd680, {{174.0, 263.7}, {36.0, 3.0}}
+              Other, 0x10a1cd7c0, {{369.0, 228.7}, {30.0, 576.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                Other, 0x10a1cd900, {{396.0, 760.0}, {3.0, 42.0}}
+              Other, 0x10a1cda40, {{369.0, 228.7}, {30.0, 576.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                Other, 0x10a1cdb80, {{396.0, 760.0}, {3.0, 42.0}}
+Path to element:
+ →Application, 0x106fe6f80, pid: 49753, label: 'ComposerToolbar'
+Query chain:
+ →Find: Target Application 'local.recovery.ComposerToolbar'
+  Output: {
+    Application, 0x10a1cdcc0, pid: 49753, label: 'ComposerToolbar'
+  }

@@ -1,0 +1,73 @@
+REFERENCE: recon/reference/capture/runtime/Messages-hierarchy-raw.txt
+LIVE MESSAGES: recreation/evidence/runtime/xcode-device/messages-live-runtime-hierarchy.txt
+Scope: UIKit class+frame lines from recursiveDescription; object addresses and dynamic attributes are excluded. Remote scene frame records and layers are not counted.
+Nodes: reference=210, live=156, exact=154
+Parity: 73.3% of reference class/frame nodes
+Reference only: 56
+Live only: 2
+The reference has transcript cells and the unknown-sender warning; the live Messages thread is empty. These content nodes account for the full-tree mismatch.
+REFERENCE-ONLY (first 40):
+  ('CKTextBalloonView', (16.0, 0.0, 181.33, 47.12))
+  ('CKTextBalloonView', (16.0, 0.0, 181.33, 47.12))
+  ('UIView', (0.0, 0.0, 2.0, 22.0))
+  ('UIView', (0.0, 0.0, 2.0, 22.0))
+  ('UIView', (0.0, 0.0, 0.0, 0.0))
+  ('UIView', (0.0, 0.0, 0.0, 0.0))
+  ('UIView', (0.0, 0.0, 402.0, 26.33))
+  ('CKTranscriptLegibilityLabel', (16.0, 0.0, 370.0, 26.33))
+  ('UILabel', (0.0, 0.0, 370.0, 26.33))
+  ('UIView', (0.0, 0.0, 402.0, 13.33))
+  ('CKTranscriptLegibilityLabel', (16.0, 0.0, 370.0, 13.33))
+  ('UILabel', (0.0, 0.0, 370.0, 13.33))
+  ('UIView', (0.0, 0.0, 402.0, 40.33))
+  ('_UITextLayoutView', (0.0, 0.0, 0.0, 0.0))
+  ('_UITextContainerView', (0.0, 0.0, 163.33, 40.33))
+  ('_UITextLayoutCanvasView', (0.0, 0.0, 163.33, 40.33))
+  ('UIView', (0.0, 0.0, 163.33, 40.33))
+  ('_UITextSelectionHighlightView', (0.0, 0.0, 163.33, 40.33))
+  ('_UITextSelectionRangeView', (0.0, 0.0, 163.33, 40.33))
+  ('_UITextUnderlineView', (0.0, 0.0, 0.0, 0.0))
+  ('_UITextSelectionRangeView', (0.0, 0.0, 0.0, 0.0))
+  ('_UITextCursorTrailingGlowView', (0.0, 0.0, 0.0, 0.0))
+  ('_UIShapeView', (0.0, 0.0, 0.0, 0.0))
+  ('_UITextLayoutFragmentView', (-6.0, 9.0, 206.0, 22.0))
+  ('UIStandardTextCursorView', (0.0, 0.0, 0.0, 0.0))
+  ('UIView', (-1.0, 0.0, 2.0, 0.0))
+  ('_UITextSelectionRangeAdjustmentContainerView', (0.0, 0.0, 163.33, 40.33))
+  ('_UITextSelectionLollipopView', (5.0, 9.0, 16.5, 22.0))
+  ('UIView', (-7.25, -13.5, 16.5, 16.5))
+  ('_UITextSelectionLollipopView', (157.0, 9.0, 16.5, 22.0))
+  ('UIView', (-7.25, 19.0, 16.5, 16.5))
+  ('_UICursorAccessoryHostView', (0.0, 0.0, 163.33, 40.33))
+  ('_UICursorAccessoryView', (0.0, 0.0, 0.0, 0.0))
+  ('_UIVisualEffectContentView', (0.0, 0.0, 0.0, 0.0))
+  ('UIView', (0.0, 0.0, 402.0, 70.0))
+  ('CKTranscriptLegibilityLabel', (20.33, 0.0, 360.84, 26.25))
+  ('UILabel', (0.0, 0.0, 360.84, 26.25))
+  ('UIButton', (155.33, 36.25, 91.0, 23.33))
+  ('_UISystemBackgroundView', (0.0, 0.0, 91.0, 23.33))
+  ('ChatKit.CKMaterialPlatterView', (0.0, 0.0, 91.0, 23.33))
+  ('UIView', (0.0, 0.0, 91.0, 23.33))
+  ('UILabel', (10.0, 5.0, 71.0, 13.33))
+  ('UIView', (0.0, 0.0, 402.0, 43.44))
+LIVE-ONLY (first 40):
+  ('_UIScrollViewScrollIndicator', (396.0, 314.67, 3.0, 7.0))
+  ('UIView', (0.0, 0.0, 3.0, 7.0))
+
+Photo-sheet runtime view subtree comparison (2nd UITransitionView onward; in-process class+frame lines only)
+reference nodes=19 current nodes=19
+exact class+frame nodes=19 (100.0% of reference)
+reference-only=0, current-only=0
+The Photos grid is rendered in a remote hosted scene. Its image tiles are not traversed as in-process UIKit views; this comparison covers the host/presentation subtree, while the screenshot covers visible content.
+Hosted Photos scene nodes:
+  UIDropShadowView frame=(0.0, 0.0, 402.0, 874.0) reference=1 current=1
+  _UIContextLayerHostView frame=(0.0, 0.0, 402.0, 874.0) reference=2 current=2
+  _UIDropShadowClippingView frame=(0.0, 0.0, 402.0, 874.0) reference=1 current=1
+  _UIGrabber frame=(171.0, 6.0, 60.0, 4.0) reference=1 current=1
+  _UIGrabber frame=(171.0, 864.0, 60.0, 4.0) reference=1 current=1
+  _UITouchPassthroughView frame=(0.0, 0.0, 402.0, 874.0) reference=1 current=1
+
+View-controller stack sequence comparison:
+reference: CKMessagesController > CKNavigationController > CKConversationListCollectionViewController > CKNavigationController > CKChatController > CKTranscriptCollectionViewController > CKAppCardContainerViewController > MSMessageExtensionBrowserViewController > _MSMessageExtensionRemoteViewController > _UISceneHostingViewController
+live:      CKMessagesController > CKNavigationController > CKConversationListCollectionViewController > CKNavigationController > CKChatController > CKTranscriptCollectionViewController > CKAppCardContainerViewController > MSMessageExtensionBrowserViewController > _MSMessageExtensionRemoteViewController > _UISceneHostingViewController
+exact sequence: True

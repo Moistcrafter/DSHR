@@ -1,0 +1,165 @@
+
+-[CKChatController updateTyping]
+0x1d091c2cc:  ff 43 01 d1   sub	sp, sp, #0x50
+0x1d091c2d0:  f8 5f 01 a9   stp	x24, x23, [sp, #0x10]
+0x1d091c2d4:  f6 57 02 a9   stp	x22, x21, [sp, #0x20]
+0x1d091c2d8:  f4 4f 03 a9   stp	x20, x19, [sp, #0x30]
+0x1d091c2dc:  fd 7b 04 a9   stp	fp, lr, [sp, #0x40]
+0x1d091c2e0:  fd 03 01 91   add	fp, sp, #0x40
+0x1d091c2e4:  f4 03 00 aa   mov	x20, x0
+0x1d091c2e8:  5e d3 2f 94   bl	_objc_msgSend$entryView
+0x1d091c2ec:  72 be 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c2f0:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d091c2f4:  5b 2d 30 94   bl	_objc_msgSend$isRecording
+0x1d091c2f8:  00 01 00 34   cbz	w0, loc_1d091c318 ; ⤵ 0x20
+0x1d091c2fc:  e0 03 14 aa   mov	x0, x20
+0x1d091c300:  28 a4 2f 94   bl	_objc_msgSend$conversation
+0x1d091c304:  6c be 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c308:  f3 03 00 aa   mov	x19, x0
+0x1d091c30c:  22 00 80 52   mov	w2, #0x1
+0x1d091c310:  f4 f8 30 94   bl	_objc_msgSend$setLocalUserIsRecording:
+0x1d091c314:  35 00 00 14   b	loc_1d091c3e8 ; ⤵ 0xd4
+0x1d091c318:  ; loc_1d091c318
+0x1d091c318:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d091c31c:  39 97 2f 94   bl	_objc_msgSend$composition
+0x1d091c320:  65 be 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c324:  f5 03 00 aa   mov	x21, x0
+0x1d091c328:  c6 37 31 94   bl	_objc_msgSend$shelfPluginPayload
+0x1d091c32c:  62 be 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c330:  f3 03 00 aa   mov	x19, x0
+0x1d091c334:  b1 be 31 94   bl	j__objc_release_x21
+0x1d091c338:  d3 03 00 b4   cbz	x19, loc_1d091c3b0 ; ⤵ 0x78
+0x1d091c33c:  e0 03 13 aa   mov	x0, x19
+0x1d091c340:  c0 7a 30 94   bl	_objc_msgSend$pluginBundleID
+0x1d091c344:  5c be 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c348:  f5 03 00 aa   mov	x21, x0
+0x1d091c34c:  a8 87 28 90   adrp	x8, 0x221a10000
+0x1d091c350:  08 01 40 f9   ldr	x8, [x8] ; _ptr._IMBalloonPluginIdentifierPhotos
+0x1d091c354:  02 01 40 f9   ldr	x2, [x8]
+0x1d091c358:  ea 23 30 94   bl	_objc_msgSend$isEqualToIgnoringCase:
+0x1d091c35c:  60 00 00 34   cbz	w0, loc_1d091c368 ; ⤵ 0xc
+0x1d091c360:  a6 be 31 94   bl	j__objc_release_x21
+0x1d091c364:  13 00 00 14   b	loc_1d091c3b0 ; ⤵ 0x4c
+0x1d091c368:  ; loc_1d091c368
+0x1d091c368:  e0 03 13 aa   mov	x0, x19
+0x1d091c36c:  b5 7a 30 94   bl	_objc_msgSend$pluginBundleID
+0x1d091c370:  51 be 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c374:  f6 03 00 aa   mov	x22, x0
+0x1d091c378:  a8 87 28 90   adrp	x8, 0x221a10000
+0x1d091c37c:  08 05 40 f9   ldr	x8, [x8, #0x8] ; _ptr._IMBalloonPluginIdentifierPhotosExtension
+0x1d091c380:  00 01 40 f9   ldr	x0, [x8]
+0x1d091c384:  a6 b8 31 94   bl	j__IMBalloonExtensionIDWithSuffix
+0x1d091c388:  4b be 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c38c:  f7 03 00 aa   mov	x23, x0
+0x1d091c390:  e0 03 16 aa   mov	x0, x22
+0x1d091c394:  e2 03 17 aa   mov	x2, x23
+0x1d091c398:  da 23 30 94   bl	_objc_msgSend$isEqualToIgnoringCase:
+0x1d091c39c:  f8 03 00 aa   mov	x24, x0
+0x1d091c3a0:  9c be 31 94   bl	j__objc_release_x23
+0x1d091c3a4:  98 be 31 94   bl	j__objc_release_x22
+0x1d091c3a8:  94 be 31 94   bl	j__objc_release_x21
+0x1d091c3ac:  f8 02 00 34   cbz	w24, loc_1d091c408 ; ⤵ 0x5c
+0x1d091c3b0:  ; loc_1d091c3b0
+0x1d091c3b0:  e0 03 14 aa   mov	x0, x20
+0x1d091c3b4:  fb a3 2f 94   bl	_objc_msgSend$conversation
+0x1d091c3b8:  3f be 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c3bc:  f5 03 00 aa   mov	x21, x0
+0x1d091c3c0:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d091c3c4:  0f 97 2f 94   bl	_objc_msgSend$composition
+0x1d091c3c8:  3b be 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c3cc:  f6 03 00 aa   mov	x22, x0
+0x1d091c3d0:  24 f2 2f 94   bl	_objc_msgSend$hasContent
+0x1d091c3d4:  e2 03 00 aa   mov	x2, x0
+0x1d091c3d8:  e0 03 15 aa   mov	x0, x21
+0x1d091c3dc:  c9 f8 30 94   bl	_objc_msgSend$setLocalUserIsTyping:
+0x1d091c3e0:  ; loc_1d091c3e0
+0x1d091c3e0:  89 be 31 94   bl	j__objc_release_x22
+0x1d091c3e4:  ; loc_1d091c3e4
+0x1d091c3e4:  85 be 31 94   bl	j__objc_release_x21
+0x1d091c3e8:  ; loc_1d091c3e8
+0x1d091c3e8:  7b be 31 94   bl	j__objc_release_x19
+0x1d091c3ec:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d091c3f0:  fd 7b 44 a9   ldp	fp, lr, [sp, #0x40]
+0x1d091c3f4:  f4 4f 43 a9   ldp	x20, x19, [sp, #0x30]
+0x1d091c3f8:  f6 57 42 a9   ldp	x22, x21, [sp, #0x20]
+0x1d091c3fc:  f8 5f 41 a9   ldp	x24, x23, [sp, #0x10]
+0x1d091c400:  ff 43 01 91   add	sp, sp, #0x50
+0x1d091c404:  6b be 31 14   b	j__objc_release
+0x1d091c408:  ; loc_1d091c408
+0x1d091c408:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d091c40c:  fd 96 2f 94   bl	_objc_msgSend$composition
+0x1d091c410:  29 be 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c414:  f6 03 00 aa   mov	x22, x0
+0x1d091c418:  8a 37 31 94   bl	_objc_msgSend$shelfPluginPayload
+0x1d091c41c:  26 be 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c420:  f7 03 00 aa   mov	x23, x0
+0x1d091c424:  87 7a 30 94   bl	_objc_msgSend$pluginBundleID
+0x1d091c428:  23 be 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c42c:  f5 03 00 aa   mov	x21, x0
+0x1d091c430:  78 be 31 94   bl	j__objc_release_x23
+0x1d091c434:  74 be 31 94   bl	j__objc_release_x22
+0x1d091c438:  75 fd ff b4   cbz	x21, loc_1d091c3e4 ; ⤴ -0x54
+0x1d091c43c:  88 87 28 f0   adrp	x8, 0x221a0f000
+0x1d091c440:  08 c9 47 f9   ldr	x8, [x8, #0xf90] ; _ptr._IMBalloonPluginIdentifierDT
+0x1d091c444:  02 01 40 f9   ldr	x2, [x8]
+0x1d091c448:  e0 03 15 aa   mov	x0, x21
+0x1d091c44c:  e5 23 30 94   bl	_objc_msgSend$isEqualToString:
+0x1d091c450:  a0 fc 07 37   tbnz	w0, #0, loc_1d091c3e4 ; ⤴ -0x6c
+0x1d091c454:  88 87 28 b0   adrp	x8, 0x221a0d000
+0x1d091c458:  00 7d 47 f9   ldr	x0, [x8, #0xef8] ; _ptr.IMBalloonPluginManager
+0x1d091c45c:  61 36 31 94   bl	_objc_msgSend$sharedInstance
+0x1d091c460:  15 be 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c464:  f7 03 00 aa   mov	x23, x0
+0x1d091c468:  e2 03 15 aa   mov	x2, x21
+0x1d091c46c:  0d 62 2f 94   bl	_objc_msgSend$balloonPluginForBundleID:
+0x1d091c470:  11 be 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c474:  f6 03 00 aa   mov	x22, x0
+0x1d091c478:  66 be 31 94   bl	j__objc_release_x23
+0x1d091c47c:  a8 4f 00 b0   adrp	x8, 0x1d1311000
+0x1d091c480:  00 81 45 fd   ldr	d0, [x8, #0xb00]
+0x1d091c484:  e0 03 16 aa   mov	x0, x22
+0x1d091c488:  96 e2 2e 94   bl	_objc_msgSend$__ck_statusJPEGImageDataForTransportWithCompressionFactor:
+0x1d091c48c:  0a be 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c490:  f7 03 00 aa   mov	x23, x0
+0x1d091c494:  20 01 00 b4   cbz	x0, loc_1d091c4b8 ; ⤵ 0x24
+0x1d091c498:  e0 03 14 aa   mov	x0, x20
+0x1d091c49c:  c1 a3 2f 94   bl	_objc_msgSend$conversation
+0x1d091c4a0:  05 be 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c4a4:  f4 03 00 aa   mov	x20, x0
+0x1d091c4a8:  e2 03 15 aa   mov	x2, x21
+0x1d091c4ac:  e3 03 17 aa   mov	x3, x23
+0x1d091c4b0:  7c f8 30 94   bl	_objc_msgSend$setLocalUserIsComposing:typingIndicatorIcon:
+0x1d091c4b4:  4e be 31 94   bl	j__objc_release_x20
+0x1d091c4b8:  ; loc_1d091c4b8
+0x1d091c4b8:  56 be 31 94   bl	j__objc_release_x23
+0x1d091c4bc:  c9 ff ff 17   b	loc_1d091c3e0 ; ⤴ -0xdc
+
+-[CKChatController sendCurrentLocationMessage:]
+0x1d091c4c0:  da 74 0f 14   b	_CKSendCurrentLocation
+
+-[CKChatController setEffectPickerIsPresented:]
+0x1d091c4c4:  49 00 00 52   eor	w9, w2, #0x1
+0x1d091c4c8:  a8 0a 2f d0   adrp	x8, 0x22ea72000
+0x1d091c4cc:  08 09 87 b9   ldrsw	x8, [x8, #0x708] ; _OBJC_IVAR_$_CKChatController._effectPickerIsPresented
+0x1d091c4d0:  0a 68 68 38   ldrb	w10, [x0, x8]
+0x1d091c4d4:  5f 01 09 6b   cmp	w10, w9
+0x1d091c4d8:  c1 03 00 54   b.ne	loc_1d091c550 ; ⤵ 0x78
+0x1d091c4dc:  ff 03 01 d1   sub	sp, sp, #0x40
+0x1d091c4e0:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1d091c4e4:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d091c4e8:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d091c4ec:  fd c3 00 91   add	fp, sp, #0x30
+0x1d091c4f0:  f4 03 02 aa   mov	x20, x2
+0x1d091c4f4:  f3 03 00 aa   mov	x19, x0
+0x1d091c4f8:  02 68 28 38   strb	w2, [x0, x8]
+0x1d091c4fc:  41 92 2f 94   bl	_objc_msgSend$collectionViewController
+0x1d091c500:  ed bd 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c504:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d091c508:  e0 03 13 aa   mov	x0, x19
+0x1d091c50c:  a5 a3 2f 94   bl	_objc_msgSend$conversation
+0x1d091c510:  e9 bd 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c514:  f5 03 00 aa   mov	x21, x0
+0x1d091c518:  e2 78 2f 94   bl	_objc_msgSend$chat
+0x1d091c51c:  e6 bd 31 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d091c520:  f3 03 00 aa   mov	x19, x0
+

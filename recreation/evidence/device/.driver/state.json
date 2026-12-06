@@ -1,0 +1,21 @@
+{
+ "pid": 25630,
+ "phase": "ready",
+ "sessionKey": "ChatKit Recovery 4",
+ "updated": "2026-12-05 00:00:14",
+ "start": {
+  "content": [
+   {
+    "text": "{\"deviceUUID\":\"062704A2-4077-460B-89AC-EA3EA22B094D\",\"interactionSessionKey\":\"ChatKit Recovery 4\",\"skillToTrigger\":\"device-interaction\",\"summary\":\"To interact with the session, you MUST spawn a SUBAGENT using the device-interaction skill. Your next step is to:\\n1. Load the device-interaction skill now (unless already loaded)\\n2. Spawn new subagent that has to load the device-interaction skill internally and independently perform interactions\\n3. Based on the subagent response, you may need to modify code in the project. If so, move to Step 2, otherwise continue to the next step\\n4. End the session with DeviceInteractionEndSession\\nImportant notes:\\n* All interaction events MUST be performed by a subagent\\n* Subagents MUST load the device-interaction first - include that in its initialization\"}",
+    "type": "text"
+   }
+  ],
+  "structuredContent": {
+   "deviceUUID": "062704A2-4077-460B-89AC-EA3EA22B094D",
+   "interactionSessionKey": "ChatKit Recovery 4",
+   "skillToTrigger": "device-interaction",
+   "summary": "To interact with the session, you MUST spawn a SUBAGENT using the device-interaction skill. Your next step is to:\n1. Load the device-interaction skill now (unless already loaded)\n2. Spawn new subagent that has to load the device-interaction skill internally and independently perform interactions\n3. Based on the subagent response, you may need to modify code in the project. If so, move to Step 2, otherwise continue to the next step\n4. End the session with DeviceInteractionEndSession\nImportant notes:\n* All interaction events MUST be performed by a subagent\n* Subagents MUST load the device-interaction first - include that in its initialization"
+  }
+ },
+ "last": "01b-baseline-check"
+}

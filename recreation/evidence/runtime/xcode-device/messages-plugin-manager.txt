@@ -1,0 +1,48 @@
+(lldb) process attach --pid 36462
+Process 36462 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000100bc0b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x100bc0b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x100bc0b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x100bc0b64 <+4>: svc    #0x80
+    0x100bc0b68 <+8>: ret    
+Target 0: (MobileSMS) stopped.
+Executable binary set to "/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.PwwoAF/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/Applications/MobileSMS.app/MobileSMS".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) expr -l objc++ -- id $m = ((id (*)(id, SEL))objc_msgSend)((id)NSClassFromString(@"IMBalloonPluginManager"), @selector(sharedInstance))
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($m, @selector(allPlugins))
+<__NSArrayI_Transfer 0x1168170c0>(
+IMBalloonAppExtension<0x1057f8280> : com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.AnimojiCameraApp,
+IMBalloonAppExtension<0x1057f95e0> : com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.Jellyfish.Animoji,
+IMBalloonAppExtension<0x1057f81e0> : com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.AskToMessagesHost.AskToMessagesExtension,
+IMBalloonPlugin<0x105432f00> : com.apple.DigitalTouchBalloonProvider,
+IMBalloonPlugin<0x105432d00> : com.apple.messages.URLBalloonProvider,
+IMBalloonAppExtension<0x1057f9fe0> : com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.CredentialSharingService.ShareableCredentialsMessagesExtension,
+IMBalloonAppExtension<0x1057f9ea0> : com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.family.InviteMessageBubbleExtension,
+IMBalloonAppExtension<0x1057fa120> : com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.ActivityMessagesApp.MessagesExtension,
+IMBalloonAppExtension<0x1057f9220> : com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.RemotePassUIService.RemotePaymentPassActionsMessagesExtension,
+IMBalloonPlugin<0x105432f80> : com.apple.Handwriting.HandwritingProvider,
+IMBalloonAppExtension<0x1057f9ae0> : com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.icloud.apps.messages.business.extension,
+IMBalloonAppExtension<0x1057f9360> : com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.SubcredentialUIService.SubcredentialInvitationMessagesExtension,
+IMBalloonAppExtension<0x1057fa260> : com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.PeopleMessageService.ScreenTime,
+IMBalloonAppExtension<0x1057f8140> : com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.messages.Polls,
+IMBalloonAppExtension<0x1057f80a0> : com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.SafetyMonitorApp.SafetyMonitorMessages,
+IMBalloonBrowserPlugin<0x116de2780> : com.apple.messages.browser.MorePlugin,
+IMBalloonAppExtension<0x1057f94a0> : com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.Stickers.UserGenerated.MessagesExtension,
+IMBalloonAppExtension<0x1057f8fa0> : com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.Animoji.StickersApp.MessagesExtension,
+IMBalloonAppExtension<0x1057f9d60> : com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.AppleCashStickerPackHost.AppleCashStickerPackExtension,
+IMBalloonAppExtension<0x1057f9a40> : com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.PeopleMessageService.AskToBuy,
+IMBalloonPlugin<0x105432c80> : com.apple.messages.SendLaterProvider,
+IMBalloonPlugin<0x105433200> : com.apple.messages.MSMessageExtensionBalloonPlugin,
+IMBalloonAppExtension<0x1057fa3a0> : com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.mobileslideshow.PhotosMessagesApp,
+IMBalloonAppExtension<0x1057f8f00> : com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.camera.CameraMessagesApp,
+IMBalloonAppExtension<0x1057fa580> : com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.PassbookUIService.PeerPaymentMessagesExtension,
+IMBalloonAppExtension<0x1057fa440> : com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.siri.parsec.HashtagImagesApp.HashtagImagesExtension,
+IMBalloonAppExtension<0x1057f9860> : com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.gamecenter.GameCenterUIService.GameCenterMessageExtension
+)
+
+(lldb) process detach
+Process 36462 detached

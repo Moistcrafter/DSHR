@@ -1,0 +1,62 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "BB482EF9-F840-4825-B01A-A68508F9F794.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "menu-screenshot_0_93B93BBE-FE91-497B-9AFF-C51E42DE2A42.png",
+        "timestamp" : 1796547027.553
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "FA23E95F-F7A3-41B0-93EC-91E0297B9AE8.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "menu-accessibility_0_B22DE942-1C61-4B9C-BEFC-3A92A211D24B.txt",
+        "timestamp" : 1796547027.433
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "1ED348DF-C4A6-4606-8E72-751F8A52F953.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "typed-screenshot_0_C35B8F3B-4AF9-4489-858C-9338161C0A89.png",
+        "timestamp" : 1796547022.472
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "0C77A3E8-47FA-4A73-9623-70E7BA4368DA.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "typed-accessibility_0_9A17ECF1-DEAE-42AC-BED1-C8AEED1D762E.txt",
+        "timestamp" : 1796547022.358
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "3445E1E4-7A99-4DFD-BB9B-3292EB38C4DC.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "empty-screenshot_0_67EB3DE4-2FF4-418A-91D4-4A5C2F8D0E26.png",
+        "timestamp" : 1796547018.465
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "97054F86-6D48-4AD8-A115-2D62C001EE32.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "empty-accessibility_0_249D3ADD-FD5F-470B-9B89-F4C3C5CE810A.txt",
+        "timestamp" : 1796547018.339
+      }
+    ],
+    "testIdentifier" : "ComposerToolbarTests/testComposer()",
+    "testIdentifierURL" : "test://com.apple.xcode/ComposerToolbar/ComposerToolbarUITests/ComposerToolbarTests/testComposer"
+  }
+]

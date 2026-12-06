@@ -1,0 +1,311 @@
+(lldb) process attach --pid 26079
+Process 26079 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x00000001026b4b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x1026b4b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x1026b4b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x1026b4b64 <+4>: svc    #0x80
+    0x1026b4b68 <+8>: ret    
+Target 0: (ComposerToolbar) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/EFA05E97-E4BF-489C-9222-6CFB97493B46/ComposerToolbar.app/ComposerToolbar".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/sloplang-composer/demo.lldb'
+Executing commands in '/tmp/sloplang-composer/demo.lldb'.
+(lldb) po (id)[[UIApplication sharedApplication] keyWindow]
+<UIWindow: 0x103d90000; frame = (0 0; 402 874); autoresize = W+H; gestureRecognizers = <NSArray: 0x10d469a60>; layer = <UIWindowLayer: 0x103e44480>>
+
+(lldb) po (id)[[[UIApplication sharedApplication] keyWindow] rootViewController]
+<ComposerToolbar.ComposerRootController: 0x103dac000>
+
+(lldb) po (id)[[[[UIApplication sharedApplication] keyWindow] rootViewController] view]
+<UIView: 0x103fcd880; frame = (0 0; 402 874); autoresize = W+H; backgroundColor = <UIDynamicSystemColor: 0x103e47bc0; name = systemBackgroundColor>; layer = <CALayer: 0x103fcb060>>
+
+(lldb) po (id)[[[[[UIApplication sharedApplication] keyWindow] rootViewController] view] recursiveDescription]
+<UIView: 0x103fcd880; frame = (0 0; 402 874); autoresize = W+H; backgroundColor = <UIDynamicSystemColor: 0x103e47bc0; name = systemBackgroundColor>; layer = <CALayer: 0x103fcb060>>
+   | <CKTranscriptCollectionView: 0x103f98e00; baseClass = UICollectionView; frame = (0 0; 402 874); clipsToBounds = YES; autoresize = W+H; gestureRecognizers = <NSArray: 0x10d468c00>; backgroundColor = <UIDynamicSystemColor: 0x103e47bc0; name = systemBackgroundColor>; layer = <CALayer: 0x103fcb120>; contentOffset: {0, 1875.3333333333333}; contentSize: {402, 1999.2953957519519}; adjustedContentInset: {62, 0, 874, 0} topEdge=<style=automatic backgroundCapture=color<<UIDynamicSystemColor: 0x103e47bc0; name = systemBackgroundColor>>>; layout: <CKTranscriptCompositionalLayout: 0x10d43cc80>; dataSource: <CKTranscriptCollectionViewController: 0x103dac500>>
+   |    | <_UITouchPassthroughView: 0x103fcdc00; frame = (0 1875.33; 402 874); layer = <CALayer: 0x103fcb1b0>>
+   |    |    | <_TtCC5UIKit20ScrollEdgeEffectView12BackdropView: 0x10d6bea00; identifier = 'Background source for 0x000000010d732300'; frame = (0 2.27374e-13; 402 102); userInteractionEnabled = NO; layer = <CABackdropLayer: 0x10d671e00>>
+   |    | <CKTranscriptBalloonCell: 0x102fb0000; baseClass = UICollectionViewCell; frame = (0 48; 402 88); hidden = YES; layer = <CALayer: 0x10d4fd290>>
+   |    |    | <UIView: 0x103fcf640; frame = (0 0; 402 88); gestureRecognizers = <NSArray: 0x103e21140>; layer = <CALayer: 0x10d4feb50>>
+   |    |    |    | <CKTextBalloonView: 0x103fbf800; frame = (271 0; 115 88); layer = <CALayer: 0x10d4ff210>>
+   |    |    |    |    | <CALayer: 0x10d4ff1e0> (layer)
+   |    |    |    |    | <CKBalloonTextView: 0x103d11800; baseClass = UITextView; frame = (9 0; 97 81.2125); text = 'first line second line th...'; gestureRecognizers = <NSArray: 0x10d4fd530>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d4fd440>; contentOffset: {0, 0}; contentSize: {97, 81.212523030598959}; adjustedContentInset: {0, 0, 0, 0}>
+   |    |    |    |    |    | <_UITextLayoutView: 0x10d4b3000; frame = (0 0; 0 0); layer = <CALayer: 0x10d4fe5b0>>
+   |    |    |    |    |    | <<_UITextContainerView: 0x10d43f480; frame = (0 0; 97 81.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d4fd680>> minSize = {0, 81.212523030598959}, maxSize = {97, 81.212523030598959}, textContainer = <NSTextContainer: 0x10d578540 size = (97.000000,61.212524); widthTracksTextView = YES; heightTracksTextView = YES>; exclusionPaths = 0x221e7f1a0; lineBreakMode = 0>
+   |    |    |    |    |    |    | <_UITextLayoutCanvasView: 0x10d43f700; frame = (0 0; 97 81.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d4fd380>>
+   |    |    |    |    |    |    |    | <UIView: 0x103fcf480; frame = (0 0; 97 81.2125); layer = <CALayer: 0x10d4fe5e0>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d6dd400; frame = (-6 49; 110 22); opaque = NO; layer = <CALayer: 0x10d67bbd0>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d6dd180; frame = (-6 29; 131 22); opaque = NO; layer = <CALayer: 0x10d67bb70>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d6dcf00; frame = (-6 9; 104 22); opaque = NO; layer = <CALayer: 0x10d67bba0>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d5c8800; frame = (91 71.2125; 3 7); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x103e65740>; layer = <CALayer: 0x10d4ff000>>
+   |    |    |    |    |    |    | <UIView: 0x10d5cc000; frame = (0 0; 3 7); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d4ff360>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d5c8400; frame = (87 75.2125; 7 3); alpha = 0; autoresize = TM; gestureRecognizers = <NSArray: 0x103e67200>; layer = <CALayer: 0x10d4ff090>>
+   |    |    |    |    |    |    | <UIView: 0x103fcf800; frame = (0 0; 7 3); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d4feee0>>
+   |    | <CKTranscriptBalloonCell: 0x10d5d0000; baseClass = UICollectionViewCell; frame = (0 136; 402 48); hidden = YES; layer = <CALayer: 0x10d4fedc0>>
+   |    |    | <UIView: 0x10d5cc700; frame = (0 0; 402 48); gestureRecognizers = <NSArray: 0x103e21ad0>; layer = <CALayer: 0x103e00510>>
+   |    |    |    | <CKTextBalloonView: 0x10d5c8000; frame = (204 0; 182 48); layer = <CALayer: 0x10d4ffc30>>
+   |    |    |    |    | <CALayer: 0x10d4ffe10> (layer)
+   |    |    |    |    | <CKBalloonTextView: 0x103d12400; baseClass = UITextView; frame = (9 0; 164 41.2125); text = 'hello from reference'; gestureRecognizers = <NSArray: 0x103e00480>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d4fcde0>; contentOffset: {0, 0}; contentSize: {164, 41.212523030598959}; adjustedContentInset: {0, 0, 0, 0}>
+   |    |    |    |    |    | <_UITextLayoutView: 0x10d5c9600; frame = (0 0; 0 0); layer = <CALayer: 0x10d4ff810>>
+   |    |    |    |    |    | <<_UITextContainerView: 0x10d43ed00; frame = (0 0; 164 41.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d4ff6f0>> minSize = {0, 41.212523030598959}, maxSize = {164, 41.212523030598959}, textContainer = <NSTextContainer: 0x10d579680 size = (164.000000,21.212523); widthTracksTextView = YES; heightTracksTextView = YES>; exclusionPaths = 0x221e7f1a0; lineBreakMode = 0>
+   |    |    |    |    |    |    | <_UITextLayoutCanvasView: 0x10d43f980; frame = (0 0; 164 41.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d4ff720>>
+   |    |    |    |    |    |    |    | <UIView: 0x10d5cc540; frame = (0 0; 164 41.2125); layer = <CALayer: 0x10d4ffc60>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d6dcc80; frame = (-6 9; 197 22); opaque = NO; layer = <CALayer: 0x10d67ba80>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d5ca600; frame = (158 -39; 3 36); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x103e67100>; layer = <CALayer: 0x103e00390>>
+   |    |    |    |    |    |    | <UIView: 0x10d5cca80; frame = (0 0; 3 36); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x103e02ac0>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d5ca200; frame = (-39 35; 36 3); alpha = 0; autoresize = TM; gestureRecognizers = <NSArray: 0x103e64240>; layer = <CALayer: 0x103e002a0>>
+   |    |    |    |    |    |    | <UIView: 0x10d5cc8c0; frame = (0 0; 36 3); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x103e031b0>>
+   |    | <CKTranscriptBalloonCell: 0x10d5d0300; baseClass = UICollectionViewCell; frame = (0 184; 402 88); hidden = YES; layer = <CALayer: 0x103c2fcf0>>
+   |    |    | <UIView: 0x10d5cd180; frame = (0 0; 402 88); gestureRecognizers = <NSArray: 0x103e21c60>; layer = <CALayer: 0x103fc98c0>>
+   |    |    |    | <CKTextBalloonView: 0x10d5c9400; frame = (271 0; 115 88); layer = <CALayer: 0x103fcbd20>>
+   |    |    |    |    | <CALayer: 0x103fc8b40> (layer)
+   |    |    |    |    | <CKBalloonTextView: 0x103d13000; baseClass = UITextView; frame = (9 0; 97 81.2125); text = 'first line second line th...'; gestureRecognizers = <NSArray: 0x103fcbcc0>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x103c2e160>; contentOffset: {0, 0}; contentSize: {97, 81.212523030598959}; adjustedContentInset: {0, 0, 0, 0}>
+   |    |    |    |    |    | <_UITextLayoutView: 0x10d5cb000; frame = (0 0; 0 0); layer = <CALayer: 0x10d4ffa80>>
+   |    |    |    |    |    | <<_UITextContainerView: 0x10d5d4a00; frame = (0 0; 97 81.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d4ffba0>> minSize = {0, 81.212523030598959}, maxSize = {97, 81.212523030598959}, textContainer = <NSTextContainer: 0x10d579c80 size = (97.000000,61.212524); widthTracksTextView = YES; heightTracksTextView = YES>; exclusionPaths = 0x221e7f1a0; lineBreakMode = 0>
+   |    |    |    |    |    |    | <_UITextLayoutCanvasView: 0x10d5d4c80; frame = (0 0; 97 81.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d4ffc00>>
+   |    |    |    |    |    |    |    | <UIView: 0x10d5ccfc0; frame = (0 0; 97 81.2125); layer = <CALayer: 0x103fc8d80>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d6dca00; frame = (-6 49; 110 22); opaque = NO; layer = <CALayer: 0x10d67b900>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d6dc780; frame = (-6 29; 131 22); opaque = NO; layer = <CALayer: 0x10d67b8a0>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d6dc500; frame = (-6 9; 104 22); opaque = NO; layer = <CALayer: 0x10d67b8d0>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d5e0000; frame = (91 -39; 3 36); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x103e65820>; layer = <CALayer: 0x103fc97d0>>
+   |    |    |    |    |    |    | <UIView: 0x10d5cd500; frame = (0 0; 3 36); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x103fc9560>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d4b2400; frame = (-39 75; 36 3); alpha = 0; autoresize = TM; gestureRecognizers = <NSArray: 0x103e64580>; layer = <CALayer: 0x103fc9680>>
+   |    |    |    |    |    |    | <UIView: 0x10d5cd340; frame = (0 0; 36 3); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x103fc9740>>
+   |    | <CKTranscriptBalloonCell: 0x10d5d0600; baseClass = UICollectionViewCell; frame = (0 272; 402 48); hidden = YES; layer = <CALayer: 0x10d4ff8d0>>
+   |    |    | <UIView: 0x10d5cdc00; frame = (0 0; 402 48); gestureRecognizers = <NSArray: 0x103e21e30>; layer = <CALayer: 0x10d5f4600>>
+   |    |    |    | <CKTextBalloonView: 0x10d5e0600; frame = (310 0; 76 48); layer = <CALayer: 0x10d5f4a80>>
+   |    |    |    |    | <CALayer: 0x10d5f4a50> (layer)
+   |    |    |    |    | <CKBalloonTextView: 0x10d5ec000; baseClass = UITextView; frame = (9 0; 58 41.2125); text = 'sdfsdf'; gestureRecognizers = <NSArray: 0x10d5f4180>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d4ffb40>; contentOffset: {0, 0}; contentSize: {58, 41.212523030598959}; adjustedContentInset: {0, 0, 0, 0}>
+   |    |    |    |    |    | <_UITextLayoutView: 0x10d5e1000; frame = (0 0; 0 0); layer = <CALayer: 0x10d5f4060>>
+   |    |    |    |    |    | <<_UITextContainerView: 0x10d5d5680; frame = (0 0; 58 41.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x103fcaeb0>> minSize = {0, 41.212523030598959}, maxSize = {58, 41.212523030598959}, textContainer = <NSTextContainer: 0x10d57a580 size = (58.000000,21.212523); widthTracksTextView = YES; heightTracksTextView = YES>; exclusionPaths = 0x221e7f1a0; lineBreakMode = 0>
+   |    |    |    |    |    |    | <_UITextLayoutCanvasView: 0x10d5d5900; frame = (0 0; 58 41.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x103fcbe70>>
+   |    |    |    |    |    |    |    | <UIView: 0x10d5cda40; frame = (0 0; 58 41.2125); layer = <CALayer: 0x10d5f44b0>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d6dc280; frame = (-6 9; 96 22); opaque = NO; layer = <CALayer: 0x10d67b7b0>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d5e2000; frame = (52 -39; 3 36); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x103e66da0>; layer = <CALayer: 0x10d5f4870>>
+   |    |    |    |    |    |    | <UIView: 0x10d5cdf80; frame = (0 0; 3 36); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d5f4630>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d5e1c00; frame = (-39 35; 36 3); alpha = 0; autoresize = TM; gestureRecognizers = <NSArray: 0x103fc2300>; layer = <CALayer: 0x10d5f4570>>
+   |    |    |    |    |    |    | <UIView: 0x10d5cddc0; frame = (0 0; 36 3); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d5f4810>>
+   |    | <CKTranscriptBalloonCell: 0x10d5d0900; baseClass = UICollectionViewCell; frame = (0 320; 402 48); hidden = YES; layer = <CALayer: 0x10d5f5230>>
+   |    |    | <UIView: 0x10d5ce680; frame = (0 0; 402 48); gestureRecognizers = <NSArray: 0x103e206d0>; layer = <CALayer: 0x10d5f5dd0>>
+   |    |    |    | <CKTextBalloonView: 0x10d5e0e00; frame = (285 0; 101 48); layer = <CALayer: 0x10d5f6250>>
+   |    |    |    |    | <CALayer: 0x10d5f6220> (layer)
+   |    |    |    |    | <CKBalloonTextView: 0x10d5ecc00; baseClass = UITextView; frame = (9 0; 83 41.2125); text = 'asdasdas'; gestureRecognizers = <NSArray: 0x10d5f5950>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d5f5110>; contentOffset: {0, 0}; contentSize: {83, 41.212523030598959}; adjustedContentInset: {0, 0, 0, 0}>
+   |    |    |    |    |    | <_UITextLayoutView: 0x10d5e2a00; frame = (0 0; 0 0); layer = <CALayer: 0x10d5f5830>>
+   |    |    |    |    |    | <<_UITextContainerView: 0x10d5d6300; frame = (0 0; 83 41.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d5f5710>> minSize = {0, 41.212523030598959}, maxSize = {83, 41.212523030598959}, textContainer = <NSTextContainer: 0x10d57a700 size = (83.000000,21.212523); widthTracksTextView = YES; heightTracksTextView = YES>; exclusionPaths = 0x221e7f1a0; lineBreakMode = 0>
+   |    |    |    |    |    |    | <_UITextLayoutCanvasView: 0x10d5d6580; frame = (0 0; 83 41.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d5f5740>>
+   |    |    |    |    |    |    |    | <UIView: 0x10d5ce4c0; frame = (0 0; 83 41.2125); layer = <CALayer: 0x10d5f5c80>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d6dc000; frame = (-6 9; 117 22); opaque = NO; layer = <CALayer: 0x10d67b600>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d5e3a00; frame = (77 -39; 3 36); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x10d5fcae0>; layer = <CALayer: 0x10d5f6040>>
+   |    |    |    |    |    |    | <UIView: 0x10d5cea00; frame = (0 0; 3 36); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d5f5e00>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d5e3600; frame = (-39 35; 36 3); alpha = 0; autoresize = TM; gestureRecognizers = <NSArray: 0x10d5fcb80>; layer = <CALayer: 0x10d5f5d40>>
+   |    |    |    |    |    |    | <UIView: 0x10d5ce840; frame = (0 0; 36 3); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d5f5fe0>>
+   |    | <CKTranscriptBalloonCell: 0x10d5d0c00; baseClass = UICollectionViewCell; frame = (0 368; 402 48); hidden = YES; layer = <CALayer: 0x10d5f5650>>
+   |    |    | <UIView: 0x10d5cf100; frame = (0 0; 402 48); gestureRecognizers = <NSArray: 0x103e221d0>; layer = <CALayer: 0x10d5f6ca0>>
+   |    |    |    | <CKTextBalloonView: 0x10d5e2800; frame = (204 0; 182 48); layer = <CALayer: 0x10d5f7120>>
+   |    |    |    |    | <CALayer: 0x10d5f70f0> (layer)
+   |    |    |    |    | <CKBalloonTextView: 0x10d5ed800; baseClass = UITextView; frame = (9 0; 164 41.2125); text = 'hello from reference'; gestureRecognizers = <NSArray: 0x10d5f6820>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d5f5680>; contentOffset: {0, 0}; contentSize: {164, 41.212523030598959}; adjustedContentInset: {0, 0, 0, 0}>
+   |    |    |    |    |    | <_UITextLayoutView: 0x10d5cbc00; frame = (0 0; 0 0); layer = <CALayer: 0x10d5f6700>>
+   |    |    |    |    |    | <<_UITextContainerView: 0x10d5d6f80; frame = (0 0; 164 41.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d5f65e0>> minSize = {0, 41.212523030598959}, maxSize = {164, 41.212523030598959}, textContainer = <NSTextContainer: 0x10d57b840 size = (164.000000,21.212523); widthTracksTextView = YES; heightTracksTextView = YES>; exclusionPaths = 0x221e7f1a0; lineBreakMode = 0>
+   |    |    |    |    |    |    | <_UITextLayoutCanvasView: 0x10d5d7200; frame = (0 0; 164 41.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d5f6610>>
+   |    |    |    |    |    |    |    | <UIView: 0x10d5cef40; frame = (0 0; 164 41.2125); layer = <CALayer: 0x10d5f6b50>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d627480; frame = (-6 9; 197 22); opaque = NO; layer = <CALayer: 0x10d67b570>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d60ce00; frame = (158 -39; 3 36); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x10d5fd180>; layer = <CALayer: 0x10d5f6f10>>
+   |    |    |    |    |    |    | <UIView: 0x10d5cf480; frame = (0 0; 3 36); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d5f6df0>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d60ca00; frame = (-39 35; 36 3); alpha = 0; autoresize = TM; gestureRecognizers = <NSArray: 0x10d5fd220>; layer = <CALayer: 0x10d5f6e80>>
+   |    |    |    |    |    |    | <UIView: 0x10d5cf2c0; frame = (0 0; 36 3); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d5f6d30>>
+   |    | <CKTranscriptBalloonCell: 0x10d5d0f00; baseClass = UICollectionViewCell; frame = (0 416; 402 88); hidden = YES; layer = <CALayer: 0x10d5f6520>>
+   |    |    | <UIView: 0x10d5cfb80; frame = (0 0; 402 88); gestureRecognizers = <NSArray: 0x103e22320>; layer = <CALayer: 0x10d5f7b10>>
+   |    |    |    | <CKTextBalloonView: 0x10d60c000; frame = (271 0; 115 88); layer = <CALayer: 0x10d5f7f90>>
+   |    |    |    |    | <CALayer: 0x10d5f7f60> (layer)
+   |    |    |    |    | <CKBalloonTextView: 0x10d5ee400; baseClass = UITextView; frame = (9 0; 97 81.2125); text = 'first line second line th...'; gestureRecognizers = <NSArray: 0x10d5f7690>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d5f6550>; contentOffset: {0, 0}; contentSize: {97, 81.212523030598959}; adjustedContentInset: {0, 0, 0, 0}>
+   |    |    |    |    |    | <_UITextLayoutView: 0x10d60da00; frame = (0 0; 0 0); layer = <CALayer: 0x10d5f7570>>
+   |    |    |    |    |    | <<_UITextContainerView: 0x10d5d7c00; frame = (0 0; 97 81.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d5f7450>> minSize = {0, 81.212523030598959}, maxSize = {97, 81.212523030598959}, textContainer = <NSTextContainer: 0x10d57b9c0 size = (97.000000,61.212524); widthTracksTextView = YES; heightTracksTextView = YES>; exclusionPaths = 0x221e7f1a0; lineBreakMode = 0>
+   |    |    |    |    |    |    | <_UITextLayoutCanvasView: 0x103dea080; frame = (0 0; 97 81.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d5f7480>>
+   |    |    |    |    |    |    |    | <UIView: 0x10d5cf9c0; frame = (0 0; 97 81.2125); layer = <CALayer: 0x10d5f79c0>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d683c00; frame = (-6 49; 110 22); opaque = NO; layer = <CALayer: 0x10d67b3f0>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d683980; frame = (-6 29; 131 22); opaque = NO; layer = <CALayer: 0x10d67b390>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d683700; frame = (-6 9; 104 22); opaque = NO; layer = <CALayer: 0x10d67b3c0>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d60ee00; frame = (91 -39; 3 36); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x10d5fdda0>; layer = <CALayer: 0x10d5f7d80>>
+   |    |    |    |    |    |    | <UIView: 0x10d628000; frame = (0 0; 3 36); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d5f7b40>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d60ea00; frame = (-39 75; 36 3); alpha = 0; autoresize = TM; gestureRecognizers = <NSArray: 0x10d5fd880>; layer = <CALayer: 0x10d5f7bd0>>
+   |    |    |    |    |    |    | <UIView: 0x10d5cfd40; frame = (0 0; 36 3); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d5f7c90>>
+   |    | <CKTranscriptBalloonCell: 0x10d5d1200; baseClass = UICollectionViewCell; frame = (0 504; 402 48); hidden = YES; layer = <CALayer: 0x10d4fc4b0>>
+   |    |    | <UIView: 0x10d628700; frame = (0 0; 402 48); gestureRecognizers = <NSArray: 0x103e223b0>; layer = <CALayer: 0x10d62c4e0>>
+   |    |    |    | <CKTextBalloonView: 0x10d60d800; frame = (204 0; 182 48); layer = <CALayer: 0x10d62c960>>
+   |    |    |    |    | <CALayer: 0x10d62c930> (layer)
+   |    |    |    |    | <CKBalloonTextView: 0x10d5ef000; baseClass = UITextView; frame = (9 0; 164 41.2125); text = 'hello from reference'; gestureRecognizers = <NSArray: 0x10d62c030>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d4fc9c0>; contentOffset: {0, 0}; contentSize: {164, 41.212523030598959}; adjustedContentInset: {0, 0, 0, 0}>
+   |    |    |    |    |    | <_UITextLayoutView: 0x10d60f800; frame = (0 0; 0 0); layer = <CALayer: 0x10d5f7960>>
+   |    |    |    |    |    | <<_UITextContainerView: 0x10d624a00; frame = (0 0; 164 41.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d5f7ed0>> minSize = {0, 41.212523030598959}, maxSize = {164, 41.212523030598959}, textContainer = <NSTextContainer: 0x10d614900 size = (164.000000,21.212523); widthTracksTextView = YES; heightTracksTextView = YES>; exclusionPaths = 0x221e7f1a0; lineBreakMode = 0>
+   |    |    |    |    |    |    | <_UITextLayoutCanvasView: 0x10d624c80; frame = (0 0; 164 41.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d5f77b0>>
+   |    |    |    |    |    |    |    | <UIView: 0x10d628540; frame = (0 0; 164 41.2125); layer = <CALayer: 0x10d62c390>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d683480; frame = (-6 9; 197 22); opaque = NO; layer = <CALayer: 0x10d67b2a0>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d638600; frame = (158 -39; 3 36); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x10d5fdec0>; layer = <CALayer: 0x10d62c750>>
+   |    |    |    |    |    |    | <UIView: 0x10d628a80; frame = (0 0; 3 36); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d62c630>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d638200; frame = (-39 35; 36 3); alpha = 0; autoresize = TM; gestureRecognizers = <NSArray: 0x10d5fdf60>; layer = <CALayer: 0x10d62c6c0>>
+   |    |    |    |    |    |    | <UIView: 0x10d6288c0; frame = (0 0; 36 3); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d62c570>>
+   |    | <CKTranscriptBalloonCell: 0x10d5d1500; baseClass = UICollectionViewCell; frame = (0 552; 402 88); hidden = YES; layer = <CALayer: 0x10d62c210>>
+   |    |    | <UIView: 0x10d629180; frame = (0 0; 402 88); gestureRecognizers = <NSArray: 0x103e225e0>; layer = <CALayer: 0x10d62d410>>
+   |    |    |    | <CKTextBalloonView: 0x10d638a00; frame = (271 0; 115 88); layer = <CALayer: 0x10d62d890>>
+   |    |    |    |    | <CALayer: 0x10d62d860> (layer)
+   |    |    |    |    | <CKBalloonTextView: 0x10d644000; baseClass = UITextView; frame = (9 0; 97 81.2125); text = 'first line second line th...'; gestureRecognizers = <NSArray: 0x10d62cf90>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d62c240>; contentOffset: {0, 0}; contentSize: {97, 81.212523030598959}; adjustedContentInset: {0, 0, 0, 0}>
+   |    |    |    |    |    | <_UITextLayoutView: 0x10d639400; frame = (0 0; 0 0); layer = <CALayer: 0x10d62ce70>>
+   |    |    |    |    |    | <<_UITextContainerView: 0x10d625680; frame = (0 0; 97 81.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d62cd50>> minSize = {0, 81.212523030598959}, maxSize = {97, 81.212523030598959}, textContainer = <NSTextContainer: 0x10d615200 size = (97.000000,61.212524); widthTracksTextView = YES; heightTracksTextView = YES>; exclusionPaths = 0x221e7f1a0; lineBreakMode = 0>
+   |    |    |    |    |    |    | <_UITextLayoutCanvasView: 0x10d625900; frame = (0 0; 97 81.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d62cd80>>
+   |    |    |    |    |    |    |    | <UIView: 0x10d628fc0; frame = (0 0; 97 81.2125); layer = <CALayer: 0x10d62d2c0>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d683200; frame = (-6 49; 110 22); opaque = NO; layer = <CALayer: 0x10d67b120>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d682f80; frame = (-6 29; 131 22); opaque = NO; layer = <CALayer: 0x10d67b0c0>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d682d00; frame = (-6 9; 104 22); opaque = NO; layer = <CALayer: 0x10d67b0f0>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d63a800; frame = (91 -39; 3 36); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x10d5feae0>; layer = <CALayer: 0x10d62d680>>
+   |    |    |    |    |    |    | <UIView: 0x10d629500; frame = (0 0; 3 36); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d62d560>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d63a400; frame = (-39 75; 36 3); alpha = 0; autoresize = TM; gestureRecognizers = <NSArray: 0x10d5fe5c0>; layer = <CALayer: 0x10d62d5f0>>
+   |    |    |    |    |    |    | <UIView: 0x10d629340; frame = (0 0; 36 3); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d62d4a0>>
+   |    | <CKTranscriptBalloonCell: 0x10d5d1800; baseClass = UICollectionViewCell; frame = (0 640; 402 48); hidden = YES; layer = <CALayer: 0x10d62ddd0>>
+   |    |    | <UIView: 0x10d629c00; frame = (0 0; 402 48); gestureRecognizers = <NSArray: 0x103e22080>; layer = <CALayer: 0x10d62eac0>>
+   |    |    |    | <CKTextBalloonView: 0x10d639200; frame = (301 0; 85 48); layer = <CALayer: 0x10d62ef40>>
+   |    |    |    |    | <CALayer: 0x10d62ef10> (layer)
+   |    |    |    |    | <CKBalloonTextView: 0x10d644c00; baseClass = UITextView; frame = (9 0; 67 41.2125); text = 'asdfsdf'; gestureRecognizers = <NSArray: 0x10d62e640>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d62df20>; contentOffset: {0, 0}; contentSize: {67, 41.212523030598959}; adjustedContentInset: {0, 0, 0, 0}>
+   |    |    |    |    |    | <_UITextLayoutView: 0x10d63b200; frame = (0 0; 0 0); layer = <CALayer: 0x10d62e520>>
+   |    |    |    |    |    | <<_UITextContainerView: 0x10d626300; frame = (0 0; 67 41.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d62e400>> minSize = {0, 41.212523030598959}, maxSize = {67, 41.212523030598959}, textContainer = <NSTextContainer: 0x10d615380 size = (67.000000,21.212523); widthTracksTextView = YES; heightTracksTextView = YES>; exclusionPaths = 0x221e7f1a0; lineBreakMode = 0>
+   |    |    |    |    |    |    | <_UITextLayoutCanvasView: 0x10d626580; frame = (0 0; 67 41.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d62e430>>
+   |    |    |    |    |    |    |    | <UIView: 0x10d629a40; frame = (0 0; 67 41.2125); layer = <CALayer: 0x10d62e970>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d682a80; frame = (-6 9; 105 22); opaque = NO; layer = <CALayer: 0x10d67af10>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d5cb200; frame = (61 -39; 3 36); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x10d468e00>; layer = <CALayer: 0x10d62ed30>>
+   |    |    |    |    |    |    | <UIView: 0x10d629f80; frame = (0 0; 3 36); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d62eaf0>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d63be00; frame = (-39 35; 36 3); alpha = 0; autoresize = TM; gestureRecognizers = <NSArray: 0x10d468e80>; layer = <CALayer: 0x10d62ea30>>
+   |    |    |    |    |    |    | <UIView: 0x10d629dc0; frame = (0 0; 36 3); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d62ecd0>>
+   |    | <CKTranscriptBalloonCell: 0x10d5d1e00; baseClass = UICollectionViewCell; frame = (0 736; 402 88); hidden = YES; layer = <CALayer: 0x10d62da70>>
+   |    |    | <UIView: 0x10d62b100; frame = (0 0; 402 88); gestureRecognizers = <NSArray: 0x103e22780>; layer = <CALayer: 0x10d678630>>
+   |    |    |    | <CKTextBalloonView: 0x10d668a00; frame = (271 0; 115 88); layer = <CALayer: 0x10d678ab0>>
+   |    |    |    |    | <CALayer: 0x10d678a80> (layer)
+   |    |    |    |    | <CKBalloonTextView: 0x10d646400; baseClass = UITextView; frame = (9 0; 97 81.2125); text = 'first line second line th...'; gestureRecognizers = <NSArray: 0x10d6781b0>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d62dbf0>; contentOffset: {0, 0}; contentSize: {97, 81.212523030598959}; adjustedContentInset: {0, 0, 0, 0}>
+   |    |    |    |    |    | <_UITextLayoutView: 0x10d66a600; frame = (0 0; 0 0); layer = <CALayer: 0x10d678090>>
+   |    |    |    |    |    | <<_UITextContainerView: 0x10d627c00; frame = (0 0; 97 81.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d5f7750>> minSize = {0, 81.212523030598959}, maxSize = {97, 81.212523030598959}, textContainer = <NSTextContainer: 0x10d616dc0 size = (97.000000,61.212524); widthTracksTextView = YES; heightTracksTextView = YES>; exclusionPaths = 0x221e7f1a0; lineBreakMode = 0>
+   |    |    |    |    |    |    | <_UITextLayoutCanvasView: 0x10d5d7480; frame = (0 0; 97 81.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d5f4ea0>>
+   |    |    |    |    |    |    |    | <UIView: 0x10d62af40; frame = (0 0; 97 81.2125); layer = <CALayer: 0x10d6784e0>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d682580; frame = (-6 49; 110 22); opaque = NO; layer = <CALayer: 0x10d67a730>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d682300; frame = (-6 29; 131 22); opaque = NO; layer = <CALayer: 0x10d678c00>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d681b80; frame = (-6 9; 104 22); opaque = NO; layer = <CALayer: 0x10d67a940>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d66ba00; frame = (91 -39; 3 36); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x10d5febc0>; layer = <CALayer: 0x10d6788a0>>
+   |    |    |    |    |    |    | <UIView: 0x10d62b480; frame = (0 0; 3 36); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d678780>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d66b600; frame = (-39 75; 36 3); alpha = 0; autoresize = TM; gestureRecognizers = <NSArray: 0x10d5ff8e0>; layer = <CALayer: 0x10d678810>>
+   |    |    |    |    |    |    | <UIView: 0x10d62b2c0; frame = (0 0; 36 3); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d6786c0>>
+   |    | <CKTranscriptBalloonCell: 0x10d5d2400; baseClass = UICollectionViewCell; frame = (0 872; 402 48); hidden = YES; layer = <CALayer: 0x10d678c90>>
+   |    |    | <UIView: 0x10d6bc700; frame = (0 0; 402 48); gestureRecognizers = <NSArray: 0x103e22c90>; layer = <CALayer: 0x10d67a8e0>>
+   |    |    |    | <CKTextBalloonView: 0x10d6a0200; frame = (204 0; 182 48); layer = <CALayer: 0x10d67ad60>>
+   |    |    |    |    | <CALayer: 0x10d67ad30> (layer)
+   |    |    |    |    | <CKBalloonTextView: 0x10d6c0000; baseClass = UITextView; frame = (9 0; 164 41.2125); text = 'hello from reference'; gestureRecognizers = <NSArray: 0x10d67a460>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d6789f0>; contentOffset: {0, 0}; contentSize: {164, 41.212523030598959}; adjustedContentInset: {0, 0, 0, 0}>
+   |    |    |    |    |    | <_UITextLayoutView: 0x10d6a1c00; frame = (0 0; 0 0); layer = <CALayer: 0x10d67a340>>
+   |    |    |    |    |    | <<_UITextContainerView: 0x10d681680; frame = (0 0; 164 41.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d67a220>> minSize = {0, 41.212523030598959}, maxSize = {164, 41.212523030598959}, textContainer = <NSTextContainer: 0x10d617840 size = (164.000000,21.212523); widthTracksTextView = YES; heightTracksTextView = YES>; exclusionPaths = 0x221e7f1a0; lineBreakMode = 0>
+   |    |    |    |    |    |    | <_UITextLayoutCanvasView: 0x10d681900; frame = (0 0; 164 41.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d67a250>>
+   |    |    |    |    |    |    |    | <UIView: 0x10d6bc540; frame = (0 0; 164 41.2125); layer = <CALayer: 0x10d67a790>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d680f00; frame = (-6 9; 197 22); opaque = NO; layer = <CALayer: 0x10d67a130>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d6a2c00; frame = (158 4; 3 7); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x10d695600>; layer = <CALayer: 0x10d67ab50>>
+   |    |    |    |    |    |    | <UIView: 0x10d6bca80; frame = (0 0; 3 7); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d67aa30>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d6a2800; frame = (154 8; 7 3); alpha = 0; autoresize = TM; gestureRecognizers = <NSArray: 0x10d6956c0>; layer = <CALayer: 0x10d67aac0>>
+   |    |    |    |    |    |    | <UIView: 0x10d6bc8c0; frame = (0 0; 7 3); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d67a970>>
+   |    | <CKTranscriptBalloonCell: 0x102fd1f20; baseClass = UICollectionViewCell; frame = (0 1815.33; 402 47); hidden = YES; layer = <CALayer: 0x10d4fcab0>>
+   |    |    | <UIView: 0x103fcf9c0; frame = (0 0; 402 48); gestureRecognizers = <NSArray: 0x103e20c20>; layer = <CALayer: 0x10d4fe970>>
+   |    |    |    | <CKTextBalloonView: 0x10d6e4c00; frame = (0 0; 0 0); layer = <CALayer: 0x10d710600>>
+   |    |    |    |    | <CALayer: 0x10d7105d0> (layer)
+   |    |    |    |    | <CKBalloonTextView: 0x10d6c0c00; baseClass = UITextView; frame = (-9 -6.78748; 18 6.78748); text = 'a'; gestureRecognizers = <NSArray: 0x10d710690>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d4fc180>; contentOffset: {0, 0}; contentSize: {18, 6.7874769694010411}; adjustedContentInset: {0, 0, 0, 0}>
+   |    |    |    |    |    | <_UITextLayoutView: 0x10d6e5600; frame = (0 0; 0 0); layer = <CALayer: 0x10d62daa0>>
+   |    |    |    |    |    | <<_UITextContainerView: 0x10d6de080; frame = (0 0; 18 6.78748); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d62ff60>> minSize = {0, 6.7874769694010411}, maxSize = {18, 6.7874769694010411}, textContainer = <NSTextContainer: 0x10d6b40c0 size = (18.000000,0.000000); widthTracksTextView = YES; heightTracksTextView = YES>; exclusionPaths = 0x221e7f1a0; lineBreakMode = 0>
+   |    |    |    |    |    |    | <_UITextLayoutCanvasView: 0x10d6de300; frame = (0 0; 18 6.78748); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d62db60>>
+   |    |    |    |    |    |    |    | <UIView: 0x10d6bcfc0; frame = (0 0; 18 6.78748); layer = <CALayer: 0x10d62f6f0>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d730c80; frame = (-6 9; 62 22); opaque = NO; layer = <CALayer: 0x10d712250>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d6e6400; frame = (12 -25.425; 3 29.2125); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x10d694fe0>; layer = <CALayer: 0x10d710150>>
+   |    |    |    |    |    |    | <UIView: 0x10d6bd340; frame = (0 0; 3 29.2125); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d710060>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d6e6000; frame = (-3 0.787477; 18 3); alpha = 0; autoresize = TM; gestureRecognizers = <NSArray: 0x10d696920>; layer = <CALayer: 0x10d710390>>
+   |    |    |    |    |    |    | <UIView: 0x10d6bd180; frame = (0 0; 18 3); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d710030>>
+   |    | <CKTranscriptBalloonCell: 0x10d5d2100; baseClass = UICollectionViewCell; frame = (0 1863.33; 402 48); layer = <CALayer: 0x10d678cf0>>
+   |    |    | <UIView: 0x10d62bb80; frame = (0 0; 402 48); gestureRecognizers = <NSArray: 0x103e22a30>; layer = <CALayer: 0x10d679920>>
+   |    |    |    | <CKTextBalloonView: 0x10d6e5400; frame = (306 0; 80 48); layer = <CALayer: 0x10d711b30>>
+   |    |    |    |    | <CALayer: 0x10d711b00> (layer)
+   |    |    |    |    | <CKBalloonTextView: 0x10d6c1800; baseClass = UITextView; frame = (9 0; 62 41.2125); text = 'Ooooo'; gestureRecognizers = <NSArray: 0x10d711230>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d710b10>; contentOffset: {0, 0}; contentSize: {62, 41.212523030598959}; adjustedContentInset: {0, 0, 0, 0}>
+   |    |    |    |    |    | <_UITextLayoutView: 0x10d6e6e00; frame = (0 0; 0 0); layer = <CALayer: 0x10d711110>>
+   |    |    |    |    |    | <<_UITextContainerView: 0x10d6ded00; frame = (0 0; 62 41.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d710ff0>> minSize = {0, 41.212523030598959}, maxSize = {62, 41.212523030598959}, textContainer = <NSTextContainer: 0x10d6b52c0 size = (62.000000,21.212523); widthTracksTextView = YES; heightTracksTextView = YES>; exclusionPaths = 0x221e7f1a0; lineBreakMode = 0>
+   |    |    |    |    |    |    | <_UITextLayoutCanvasView: 0x10d6def80; frame = (0 0; 62 41.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d711020>>
+   |    |    |    |    |    |    |    | <UIView: 0x10d6bd880; frame = (0 0; 62 41.2125); layer = <CALayer: 0x10d711560>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d730a00; frame = (-6 9; 95 22); opaque = NO; layer = <CALayer: 0x10d711d10>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d6e7c00; frame = (56 31.2125; 3 7); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x10d697200>; layer = <CALayer: 0x10d711920>>
+   |    |    |    |    |    |    | <UIView: 0x10d6bdc00; frame = (0 0; 3 7); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d7119b0>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d6e7800; frame = (52 35.2125; 7 3); alpha = 0; autoresize = TM; gestureRecognizers = <NSArray: 0x10d696400>; layer = <CALayer: 0x10d711a10>>
+   |    |    |    |    |    |    | <UIView: 0x10d6bda40; frame = (0 0; 7 3); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d711890>>
+   |    | <CKTranscriptBalloonCell: 0x10d5d1b00; baseClass = UICollectionViewCell; frame = (0 1911.33; 402 88); layer = <CALayer: 0x10d62e340>>
+   |    |    | <UIView: 0x10d62a680; frame = (0 0; 402 88); gestureRecognizers = <NSArray: 0x103e228f0>; layer = <CALayer: 0x10d62f990>>
+   |    |    |    | <CKTextBalloonView: 0x10d6e6c00; frame = (271 0; 115 88); layer = <CALayer: 0x10d712a90>>
+   |    |    |    |    | <CALayer: 0x10d712a60> (layer)
+   |    |    |    |    | <CKBalloonTextView: 0x10d6c2400; baseClass = UITextView; frame = (9 0; 97 81.2125); text = 'first line second line th...'; gestureRecognizers = <NSArray: 0x10d712190>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d710090>; contentOffset: {0, 0}; contentSize: {97, 81.212523030598959}; adjustedContentInset: {0, 0, 0, 0}>
+   |    |    |    |    |    | <_UITextLayoutView: 0x10d4b3800; frame = (0 0; 0 0); layer = <CALayer: 0x10d712070>>
+   |    |    |    |    |    | <<_UITextContainerView: 0x10d6df980; frame = (0 0; 97 81.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d711f50>> minSize = {0, 81.212523030598959}, maxSize = {97, 81.212523030598959}, textContainer = <NSTextContainer: 0x10d6b5b00 size = (97.000000,61.212524); widthTracksTextView = YES; heightTracksTextView = YES>; exclusionPaths = 0x221e7f1a0; lineBreakMode = 0>
+   |    |    |    |    |    |    | <_UITextLayoutCanvasView: 0x10d6dfc00; frame = (0 0; 97 81.2125); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x10d711f80>>
+   |    |    |    |    |    |    |    | <UIView: 0x10d6be140; frame = (0 0; 97 81.2125); layer = <CALayer: 0x10d7124c0>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d730780; frame = (-6 49; 110 22); opaque = NO; layer = <CALayer: 0x10d7112f0>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d730000; frame = (-6 29; 131 22); opaque = NO; layer = <CALayer: 0x10d712130>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d730500; frame = (-6 9; 104 22); opaque = NO; layer = <CALayer: 0x10d710a20>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d72d000; frame = (91 71.2125; 3 7); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x10d696260>; layer = <CALayer: 0x10d712880>>
+   |    |    |    |    |    |    | <UIView: 0x10d6be4c0; frame = (0 0; 3 7); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d7128e0>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d72cc00; frame = (87 75.2125; 7 3); alpha = 0; autoresize = TM; gestureRecognizers = <NSArray: 0x10d6965c0>; layer = <CALayer: 0x10d7125b0>>
+   |    |    |    |    |    |    | <UIView: 0x10d6be300; frame = (0 0; 7 3); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d7127c0>>
+   |    | <_UITouchPassthroughView: 0x103fcda40; frame = (0 1875.33; 402 874); layer = <CALayer: 0x103fcaee0>>
+   |    |    | <UIKit.ScrollEdgeEffectView: 0x10d732300; frame = (0 2.27374e-13; 402 102); layer = <CALayer: 0x10d7617a0>> edge = top lumaStyle = (interfaceStyle = Dark) elements = 0x10d6c9270
+   |    |    |    | <CALayer: 0x10d7615f0> (layer)
+   |    |    |    |    | <CABackdropLayer: 0x10d673300> (layer)
+   |    |    |    |    |    | <CAGradientLayer: 0x10d761680> (layer)
+   |    |    |    |    | <CABackdropLayer: 0x10d673340> (layer)
+   |    | <_UIScrollViewScrollIndicator: 0x103fbfc00; frame = (396 1836.33; 3 36); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x10d469420>; layer = <CALayer: 0x10d488600>>
+   |    |    | <UIView: 0x103fce300; frame = (0 0; 3 36); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d488630>>
+   | <CKMessageEntryViewContainerView: 0x102fc8830; frame = (0 0; 402 874); autoresize = W+H; layer = <CALayer: 0x103c2f900>>
+   |    | <CKMessageEntryView: 0x103de8f00; frame = (0 805; 402 69); opaque = NO; layer = <CALayer: 0x103fcaa90>>
+   |    |    | <CKMessageEntryViewButtonContainerView: 0x102fc9c20; frame = (0 0; 402 69); tintColor = <UIDynamicCatalogColor: 0x103daaad0; name = EntryFieldButtonColor>; layer = <CALayer: 0x103c2fb10>>
+   |    |    |    | <ComposerToolbar.CKGlassSendMenuButton: 0x102fc7e90; baseClass = UIButton; frame = (28 1; 40 40); opaque = NO; gestureRecognizers = <NSArray: 0x103fc3e00>; layer = <CALayer: 0x103c2ca50>> configuration=<UIButtonConfiguration: 0x10d4c61c0> baseStyle=plain macStyle=automatic buttonSize=medium cornerStyle=capsule image=<UIImage:0x103ca33e0 symbol(system: plus)> contentInsets=default imagePlacement=leading imagePadding=0 titlePadding=1 titleAlignment=automatic automaticallyUpdateForSelection background=<UIBackgroundConfiguration: 0x103dc95e0; Base Style = Custom; cornerRadius = 5.95>
+   |    |    |    |    | <_UISystemBackgroundView: 0x103de9900; frame = (0 0; 40 40); userInteractionEnabled = NO; layer = <CALayer: 0x103c2ced0>; configuration = <UIBackgroundConfiguration: 0x103dc8d20; Base Style = Custom; cornerRadius = 1.79769e+308>>
+   |    |    |    |    |    | <UIView: 0x102fc4390; frame = (0 0; 40 40); clipsToBounds = YES; userInteractionEnabled = NO; layer = <CALayer: 0x103c2e190>>
+   |    |    |    |    |    |    | <UIImageView: 0x103de9680; frame = (10 10.3333; 20 18.6667); opaque = NO; userInteractionEnabled = NO; image = <UIImage:0x103ca33e0 symbol "plus"; (20 19)@3{2}>; layer = <CALayer: 0x103c2d560>>
+   |    |    | <CKMessageEntryClipView: 0x102fc5430; frame = (80 0.666667; 294 40.3333); clipsToBounds = YES; layer = <CALayer: 0x103c2c180>>
+   |    |    |    | <CKMessageEntryContentView: 0x103de4000; baseClass = UIScrollView; frame = (0 0; 294 40.3333); clipsToBounds = YES; opaque = NO; gestureRecognizers = <NSArray: 0x103fc2b20>; layer = <CALayer: 0x103fc91a0>; contentOffset: {0, 0}; contentSize: {294, 40.333333333333336}; adjustedContentInset: {0, 0, 0, 0} topEdge=<style=automatic backgroundCapture=sampled>>
+   |    |    |    |    | <CKMessageEntryRichTextView: 0x103f98000; baseClass = UITextView; frame = (11 0; 238.667 40.3333); text = ''; opaque = NO; gestureRecognizers = <NSArray: 0x103fc0ae0>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x103c2d800>; contentOffset: {0, 0}; contentSize: {238.66666666666666, 40.333333333333336}; adjustedContentInset: {0, 0, 0, 0}>
+   |    |    |    |    |    | <_UITextLayoutView: 0x102fce620; frame = (0 0; 0 0); layer = <CALayer: 0x103c2c270>>
+   |    |    |    |    |    | <<_UITextContainerView: 0x103dea300; frame = (0 0; 238.667 40.3333); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x103c2f210>> minSize = {0, 40.333333333333336}, maxSize = {238.66666666666666, 40.333333333333336}, textContainer = <NSTextContainer: 0x103df92c0 size = (238.666672,20.333334); widthTracksTextView = YES; heightTracksTextView = YES>; exclusionPaths = 0x221e7f1a0; lineBreakMode = 0>
+   |    |    |    |    |    |    | <_UITextLayoutCanvasView: 0x103dea580; frame = (0 0; 238.667 40.3333); backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x103c2f0f0>>
+   |    |    |    |    |    |    |    | <UIView: 0x102fce820; frame = (0 0; 238.667 40.3333); layer = <CALayer: 0x103c2f9f0>>
+   |    |    |    |    |    |    |    | <_UITextLayoutFragmentView: 0x10d731e00; frame = (5 10; 0 21); opaque = NO; layer = <CALayer: 0x10d760960>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d4b0800; frame = (232.667 30.3333; 3 7); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x10d469d60>; layer = <CALayer: 0x10d489320>>
+   |    |    |    |    |    |    | <UIView: 0x103fcea00; frame = (0 0; 3 7); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d489350>>
+   |    |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d4b0400; frame = (228.667 34.3333; 7 3); alpha = 0; autoresize = TM; gestureRecognizers = <NSArray: 0x10d469c60>; layer = <CALayer: 0x10d489140>>
+   |    |    |    |    |    |    | <UIView: 0x103fce840; frame = (0 0; 7 3); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d489170>>
+   |    |    |    |    |    | <UILabel: 0x103fbc800; frame = (5 9.85319; 228.667 20.3333); text = 'iMessage'; userInteractionEnabled = NO; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <_UILabelLayer: 0x103ebb580>>
+   |    |    |    |    | <CKMaterialCloseButton: 0x102fcf8e0; baseClass = UIButton; frame = (-12 -12; 24 24); alpha = 0; opaque = NO; gestureRecognizers = <NSArray: 0x103fc26a0>; layer = <CALayer: 0x103fc8e40>>
+   |    |    |    |    |    | <ComposerToolbar.VibrancyBackgroundLayerView: 0x103fcc1c0; frame = (0 0; 20 19.3333); userInteractionEnabled = NO; backgroundColor = UIExtendedGrayColorSpace 0 1; layer = <CALayer: 0x103fc89f0>>
+   |    |    |    |    |    | <ComposerToolbar.CKUnborderedBackdropMaterialView: 0x103fcc380; frame = (1 1; 18 17.3333); userInteractionEnabled = NO; layer = <CABackdropLayer: 0x103ff1e40>>
+   |    |    |    |    |    | <UIImageView: 0x103deaf80; frame = (4.5 4.5; 11 10.3333); opaque = NO; userInteractionEnabled = NO; tintColor = UIExtendedGrayColorSpace 1 1; image = <UIImage:0x103fec780 symbol "xmark"; (11 10)@3{2}>; layer = <CALayer: 0x103fc8e10>>
+   |    |    |    |    | <UIView: 0x103fcc540; frame = (0 0; 0 0); hidden = YES; backgroundColor = <UIDynamicProviderColor: 0x103fc2e20; provider = <__NSMallocBlock__: 0x103fb1a70>>; layer = <CALayer: 0x103fc9170>>
+   |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d4b1000; frame = (283 7.33333; 3 7); alpha = 0; autoresize = LM; gestureRecognizers = <NSArray: 0x10d46a2e0>; layer = <CALayer: 0x10d4898c0>>
+   |    |    |    |    |    | <UIView: 0x103fced80; frame = (0 0; 3 7); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d4898f0>>
+   |    |    |    |    | <_UIScrollViewScrollIndicator: 0x10d4b0c00; frame = (279 11.3333; 7 3); alpha = 0; autoresize = TM; gestureRecognizers = <NSArray: 0x10d46a1e0>; layer = <CALayer: 0x10d489560>>
+   |    |    |    |    |    | <UIView: 0x103fcebc0; frame = (0 0; 7 3); backgroundColor = UIExtendedGrayColorSpace 1 0.5; layer = <CALayer: 0x10d489710>>
+   |    |    |    | <CKGlassSendButton: 0x102fcffe0; baseClass = UIButton; frame = (249.667 6.33333; 38 28); hidden = YES; opaque = NO; userInteractionEnabled = NO; gestureRecognizers = <NSArray: 0x103fc2fc0>; layer = <CALayer: 0x103fc98f0>> configuration=<UIButtonConfiguration: 0x10d4c6300> baseStyle=filled macStyle=automatic buttonSize=medium cornerStyle=capsule baseBackgroundColor=<UIDynamicCatalogColor: 0x103daab20; name = CKBlueBalloonColor1> baseForegroundColor=UIExtendedGrayColorSpace 1 1 image=<UIImage:0x103fecbe0 symbol(system: arrow.up)> contentInsets=default imagePlacement=leading imagePadding=0 titlePadding=1 titleAlignment=automatic background=<UIBackgroundConfiguration: 0x103dc90a0; Base Style = Custom; cornerRadius = 5.95; backgroundColor = UIExtendedSRGBColorSpace 0.470588 0.470588 0.501961 0.24>
+   |    |    |    |    | <_UISystemBackgroundView: 0x103deb700; frame = (0 0; 38 28); userInteractionEnabled = NO; layer = <CALayer: 0x103fc9c50>; configuration = <UIBackgroundConfiguration: 0x103dc97a0; Base Style = Custom; cornerRadius = 1.79769e+308; backgroundColor = UIExtendedSRGBColorSpace 0.470588 0.470588 0.501961 0.24>>
+   |    |    |    |    |    | <UIView: 0x103fccfc0; frame = (0 0; 38 28); clipsToBounds = YES; userInteractionEnabled = NO; backgroundColor = UIExtendedSRGBColorSpace 0.470588 0.470588 0.501961 0.24; layer = <CALayer: 0x103fc9c80>>
+   |    |    |    |    |    | <UIView: 0x103fcce00; frame = (0 0; 38 28); clipsToBounds = YES; userInteractionEnabled = NO; layer = <CALayer: 0x103fc9b90>>
+   |    |    |    |    |    |    | <UIImageView: 0x103deb480; frame = (10.1667 4.66667; 17.3333 18.6667); opaque = NO; userInteractionEnabled = NO; tintColor = kCGColorSpaceModelRGB 0.921569 0.921569 0.960784 0.298039; monochromatic=none, suppressed=YES, rendering=NO; image = <UIImage:0x103fecdc0 symbol "arrow.up"; (17 19)@3{2}>; layer = <CALayer: 0x103fc9b60>>
+   |    |    |    | <CKEntryViewButton: 0x103fbd800; frame = (262 9.33333; 22 22); hidden = YES; opaque = NO; gestureRecognizers = <NSArray: 0x103fc3440>; layer = <CALayer: 0x103fc9f20>>
+   |    |    |    |    | <UIVisualEffectView: 0x103deb980; frame = (0 0; 22 22); layer = <CALayer: 0x103fc9d70>> clientRequestedContentView effect=none
+   |    |    |    |    |    | <_UIVisualEffectContentView: 0x103fbda00; frame = (0 0; 22 22); autoresize = W+H; layer = <CALayer: 0x103fc9fb0>>
+   |    |    |    |    |    |    | <CKEntryViewBlurrableButtonContainer: 0x103fcd180; frame = (0 0; 22 22); layer = <CALayer: 0x103fc9e00>>
+   |    |    |    |    |    |    |    | <UIButton: 0x102fd0360; frame = (0 0; 22 22); opaque = NO; gestureRecognizers = <NSArray: 0x103fc33a0>; layer = <CALayer: 0x103fc9e30>>
+   |    |    |    |    |    |    |    |    | <UIImageView: 0x103debc00; frame = (0 0; 22 22); clipsToBounds = YES; opaque = NO; userInteractionEnabled = NO; image = <UIImage:0x103fecf00 CGImage "AudioMessageEntryViewButton"; (44 44)@3>; layer = <CALayer: 0x103fca1c0>>
+   |    |    |    | <UILabel: 0x103fbe400; frame = (16 0; 228.667 53.6667); text = 'Tap and hold to record an...'; alpha = 0; hidden = YES; opaque = NO; userInteractionEnabled = NO; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <_UILabelLayer: 0x10d438580>>
+   |    |    |    | <CKEntryViewButton: 0x103fbde00; frame = (262 9.33333; 22 22); hidden = YES; opaque = NO; gestureRecognizers = <NSArray: 0x103fc3a00>; layer = <CALayer: 0x103fca5e0>>
+   |    |    |    |    | <UIVisualEffectView: 0x10d43c280; frame = (0 0; 22 22); layer = <CALayer: 0x103fca430>> clientRequestedContentView effect=none
+   |    |    |    |    |    | <_UIVisualEffectContentView: 0x103fbe000; frame = (0 0; 22 22); autoresize = W+H; layer = <CALayer: 0x103fca670>>
+   |    |    |    |    |    |    | <CKEntryViewBlurrableButtonContainer: 0x103fcd500; frame = (0 0; 22 22); layer = <CALayer: 0x103fca4c0>>
+   |    |    |    |    |    |    |    | <UIButton: 0x10d444000; frame = (0 0; 22 22); opaque = NO; gestureRecognizers = <NSArray: 0x103fc3960>; layer = <CALayer: 0x103fca4f0>>
+   |    |    |    |    |    |    |    |    | <UIImageView: 0x10d43c500; frame = (2.33333 0.666667; 17.3333 20.6667); clipsToBounds = YES; opaque = NO; userInteractionEnabled = NO; image = <UIImage:0x10d57f8e0 symbol "microphone"; (17 21)@3{2}>; layer = <CALayer: 0x103fca880>>
+
+(lldb) detach
+Process 26079 detached
+(lldb) quit

@@ -1,0 +1,9 @@
+{
+ "content": [
+  {
+   "text": "{\"type\":\"error\",\"data\":\"Session not found. It may have already been closed, or the identifier is wrong\"}",
+   "type": "text"
+  }
+ ],
+ "isError": true
+}

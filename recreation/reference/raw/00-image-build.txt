@@ -1,0 +1,13 @@
+=== uuid/build ===
+Magic         = 64-bit MachO
+Type          = DYLIB
+CPU           = AARCH64, ARM64
+004: LC_ID_DYLIB                 /System/Library/PrivateFrameworks/ChatKit.framework/ChatKit (1)
+006: LC_SYMTAB                   Symbol offset=0x00FC1C20, Num Syms: 108926, String offset=0x011767D0-0x0179ACB8
+	          External Syms: 2684 at 102864
+	         Undefined Syms: 3378 at 105548
+008: LC_UUID                     F4BFA1AB-308F-3D70-AC3A-C4F18871DDBA
+009: LC_BUILD_VERSION            Platform: iOsSimulator, MinOS: 27.3, SDK: 27.3, Tool: ld (27200)
+010: LC_SOURCE_VERSION           1491.300.74.0.0
+083: LC_LOAD_DYLIB               /System/Library/Frameworks/UniformTypeIdentifiers.framework/UniformTypeIdentifiers (709)
+215: LC_LOAD_DYLIB               /usr/lib/swift/libswiftUniformTypeIdentifiers.dylib (919.2.5)

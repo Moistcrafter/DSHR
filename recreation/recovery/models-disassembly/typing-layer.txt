@@ -1,0 +1,23 @@
+
+-[CKTypingChatItem indicatorLayer]:
+0x1d0bee0e0:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1d0bee0e4:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d0bee0e8:  fd 43 00 91   add	fp, sp, #0x10
+0x1d0bee0ec:  f3 03 00 aa   mov	x19, x0
+0x1d0bee0f0:  28 f4 2e d0   adrp	x8, 0x22ea74000
+0x1d0bee0f4:  14 a5 8e b9   ldrsw	x20, [x8, #0xea4] ; _OBJC_IVAR_$_CKTypingChatItem._defaultIndicatorLayerImpl
+0x1d0bee0f8:  00 68 74 f8   ldr	x0, [x0, x20]
+0x1d0bee0fc:  20 01 00 b5   cbnz	x0, loc_1d0bee120 ; ⤵ 0x24
+0x1d0bee100:  e8 76 29 b0   adrp	x8, 0x223acb000
+0x1d0bee104:  00 79 43 f9   ldr	x0, [x8, #0x6f0] ; __got._OBJC_CLASS_$_CKTypingChatItem
+0x1d0bee108:  a6 6f 24 94   bl	_objc_msgSend$defaultIndicatorLayer
+0x1d0bee10c:  ea 76 26 94   bl	0x1d158bcb4
+0x1d0bee110:  68 6a 74 f8   ldr	x8, [x19, x20]
+0x1d0bee114:  60 6a 34 f8   str	x0, [x19, x20]
+0x1d0bee118:  53 77 26 94   bl	0x1d158be64
+0x1d0bee11c:  60 6a 74 f8   ldr	x0, [x19, x20]
+0x1d0bee120:  ; loc_1d0bee120
+0x1d0bee120:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d0bee124:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d0bee128:  5b 77 26 14   b	0x1d158be94
+

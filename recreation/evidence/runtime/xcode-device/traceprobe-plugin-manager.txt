@@ -1,0 +1,38 @@
+(lldb) process attach --pid 39701
+Process 39701 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000100858b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x100858b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x100858b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x100858b64 <+4>: svc    #0x80
+    0x100858b68 <+8>: ret    
+Target 0: (TraceProbe) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/50A8EC52-B3C7-484A-8CB9-19D159FBDB42/TraceProbe.app/TraceProbe".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) expr -l objc++ -- id $manager = ((id (*)(id, SEL))objc_msgSend)((id)NSClassFromString(@"CKBalloonPluginManager"), @selector(sharedInstance))
+(lldb) po (id)$manager
+<CKBalloonPluginManager: 0x10c8d50a0>
+
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($manager, @selector(allPlugins))
+<__NSArrayI 0x1140246e0>(
+IMBalloonBrowserPlugin<0x10c9fb580> : com.apple.messages.browser.RecentPlugin,
+CKMoreBrowserPlugin<0x10c9fb380> : com.apple.messages.browser.MorePlugin
+)
+
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($manager, @selector(allEnabledPlugins))
+<__NSArrayM 0x11401c570>(
+CKMoreBrowserPlugin<0x10c9fb380> : com.apple.messages.browser.MorePlugin
+)
+
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($manager, @selector(visibleDrawerPlugins))
+<__NSArrayI_Transfer 0x114024760>(
+CKMoreBrowserPlugin<0x10c9fb380> : com.apple.messages.browser.MorePlugin
+)
+
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($manager, @selector(descriptionOfVisibleDrawerPlugins))
+          
+error: Expression execution was interrupted: internal ObjC exception breakpoint(-6)..
+The process has been returned to the state before expression evaluation.

@@ -1,0 +1,66 @@
+{
+  "function_starts": 72709,
+  "function_status": {
+    "exported": 72709
+  },
+  "identity": {
+    "format": 1,
+    "input_sha256": "2940282f9293d552a6830143984a39350c4c3d68614778dc9192a3eea6d2bac6",
+    "ipsw": "Version: 3.1.748, BuildCommit: 1b674ab4ef7fe0e10174e886563f02b35b7021d7",
+    "objdump": "Apple LLVM version 21.0.0\n  Optimized build.\n\n\n  Registered Targets:\n    aarch64    - AArch64 (little endian)\n    aarch64_32 - AArch64 (little endian ILP32)\n    aarch64_be - AArch64 (big endian)\n    arm        - ARM\n    arm64      - ARM64 (little endian)\n    arm64_32   - ARM64 (little endian ILP32)\n    armeb      - ARM (big endian)\n    thumb      - Thumb\n    thumbeb    - Thumb (big endian)\n    wasm32     - WebAssembly 32-bit\n    wasm64     - WebAssembly 64-bit\n    x86        - 32-bit X86: Pentium-Pro and above\n    x86-64     - 64-bit X86: EM64T and AMD64",
+    "objdump_flags": [
+      "--arch-name=arm64",
+      "--disassemble",
+      "--disassemble-zeroes"
+    ],
+    "objdump_sha256": "6fd394578b824b261c2dcfeaae932edc1086e8d0e342f5ef35b103725fabd6f1",
+    "uuid": "F4BFA1AB-308F-3D70-AC3A-C4F18871DDBA"
+  },
+  "sections": {
+    "__TEXT.__delay_helper": {
+      "assembly_sha256": "fbd2a219cfde32af194649edc774c3a39d2b0be6720e8ba165478bb9c5730d5a",
+      "bytes": 8192,
+      "function_starts": 0,
+      "status": "exported",
+      "unknown_or_data_words": 0,
+      "words_exported": 2048,
+      "words_missing": 0
+    },
+    "__TEXT.__delay_stubs": {
+      "assembly_sha256": "1c09ecff91fe2d90d82ccf96ad2d65fddadc52ddd41992b297f05bfdd0a0d0a5",
+      "bytes": 80,
+      "function_starts": 0,
+      "status": "exported",
+      "unknown_or_data_words": 0,
+      "words_exported": 20,
+      "words_missing": 0
+    },
+    "__TEXT.__objc_stubs": {
+      "assembly_sha256": "e6e7e02c093629ff196861976b835c1e422661b9718e4b1f8eeb371d06be129e",
+      "bytes": 720576,
+      "function_starts": 0,
+      "status": "exported",
+      "unknown_or_data_words": 0,
+      "words_exported": 180144,
+      "words_missing": 0
+    },
+    "__TEXT.__stubs": {
+      "assembly_sha256": "458c8179f05adbc160daefbe8fae568f7704a51710c55a110a133fa6eeca3f35",
+      "bytes": 40116,
+      "function_starts": 0,
+      "status": "exported",
+      "unknown_or_data_words": 0,
+      "words_exported": 10029,
+      "words_missing": 0
+    },
+    "__TEXT.__text": {
+      "assembly_sha256": "c4b99ac31bfd6e5e477fc0bc60fe57f95add5392742b62d5da0b966962dcceab",
+      "bytes": 10765168,
+      "function_starts": 72709,
+      "status": "exported",
+      "unknown_or_data_words": 135,
+      "words_exported": 2691292,
+      "words_missing": 0
+    }
+  }
+}

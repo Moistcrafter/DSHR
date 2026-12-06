@@ -1,0 +1,54 @@
+(lldb) process attach --pid 48650
+Process 48650 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000104624b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x104624b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x104624b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x104624b64 <+4>: svc    #0x80
+    0x104624b68 <+8>: ret    
+Target 0: (ComposerToolbar) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/1C66E921-D9C9-49C2-B79B-6F67C87516C7/ComposerToolbar.app/ComposerToolbar".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/sloplang-composer/cuiimg-methods.lldb'
+Executing commands in '/tmp/sloplang-composer/cuiimg-methods.lldb'.
+(lldb) expression -l objc++ -O -- @import UIKit; @import ObjectiveC; ({ Class pbC=NSClassFromString(@"CUINamedImage"); unsigned int pbN=0; Method *pbM=class_copyMethodList(pbC,&pbN); NSMutableString *pbS=[NSMutableString new]; for(unsigned i=0;i<pbN;i++){ [pbS appendFormat:@"%s\n", NSStringFromSelector(method_getName(pbM[i])).UTF8String]; } free(pbM); (id)pbS; })
+configuration
+UIImageWithAsset:configuration:flippedHorizontally:optionalVectorImage:
+imageObj
+description
+scale
+size
+opacity
+image
+baseKey
+exifOrientation
+_setScale:
+alignmentEdgeInsets
+blendMode
+edgeInsets
+hasSliceInformation
+isFlippable
+isTemplate
+resizingMode
+templateRenderingMode
+preservedVectorRepresentation
+imageType
+isStructured
+_cacheRenditionProperties
+alphaCroppedRect
+createImageFromPDFRenditionWithScale:
+croppedImage
+hasAlignmentInformation
+initWithName:usingRenditionKey:fromTheme:
+isAlphaCropped
+isVectorBased
+originalUncroppedSize
+positionOfSliceBoundary:
+resizingModeWithSubtype:
+
+(lldb) detach
+Process 48650 detached
+(lldb) quit

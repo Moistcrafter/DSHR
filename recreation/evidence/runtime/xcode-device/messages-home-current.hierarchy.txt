@@ -1,0 +1,68 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.apple.MobileSMS
+Application UI orientation: Portrait
+Application, pid: 36462, label: 'Messages'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         NavigationBar, {{0.0, 62.0}, {402.0, 106.0}}, identifier: 'Messages', hitPoint: {201.0, 115.0}
+          StaticText, {{16.0, 119.7}, {161.3, 40.7}}, label: 'Messages', hitPoint: {96.7, 140.0}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+            CollectionView, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'ConversationList', label: 'Conversations', hitPoint: {201.0, 437.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 102.0}}, hitPoint: {201.0, 51.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+             Cell, {{0.0, 168.0}, {402.0, 86.7}}, label: '+1 (888) 555-1212, 12/31/00 ', hitPoint: {201.0, 211.3}
+              Other, {{0.0, 168.0}, {402.0, 86.7}}, hitPoint: {201.0, 211.3}
+               Other, {{0.0, 168.0}, {402.0, 86.7}}, hitPoint: {201.0, 211.3}
+              Cell, {{0.0, 168.0}, {402.0, 86.7}}, label: '+1 (888) 555-1212, 12/31/00 ', hitPoint: {201.0, 211.3}
+               Button, {{26.0, 188.0}, {45.0, 45.0}}, label: 'Contact photo', hitPoint: {48.5, 210.5}
+                Image, {{26.0, 188.0}, {45.0, 45.0}}, hitPoint: {48.5, 210.5}
+               StaticText, {{83.0, 180.0}, {221.7, 20.3}}, label: '+1 (888) 555-1212', hitPoint: {193.8, 190.2}
+               StaticText, {{306.7, 182.0}, {59.0, 18.0}}, label: '12/31/00 ', hitPoint: {336.2, 191.0}
+               Other, {{353.7, 202.3}, {36.0, 20.0}}, hitPoint: {371.7, 212.3}
+                Image, {{371.7, 202.3}, {18.0, 20.0}}, hitPoint: {380.7, 212.3}
+                Image, {{353.7, 202.3}, {18.0, 20.0}}, hitPoint: {362.7, 212.3}
+               Image, {{375.7, 184.0}, {10.3, 14.0}}, identifier: 'chevron.forward', label: 'Forward', hitPoint: {380.8, 191.0}
+             Cell, {{0.0, 254.7}, {402.0, 86.7}}, label: '+1 (555) 564-8583, 12/31/00 ', hitPoint: {201.0, 298.0}
+              Other, {{0.0, 254.7}, {402.0, 86.7}}, hitPoint: {201.0, 298.0}
+               Other, {{0.0, 254.7}, {402.0, 86.7}}, hitPoint: {201.0, 298.0}
+              Cell, {{0.0, 254.7}, {402.0, 86.7}}, label: '+1 (555) 564-8583, 12/31/00 ', hitPoint: {201.0, 298.0}
+               Button, {{26.0, 274.7}, {45.0, 45.0}}, label: 'Contact photo', hitPoint: {48.5, 297.2}
+                Image, {{26.0, 274.7}, {45.0, 45.0}}, hitPoint: {48.5, 297.2}
+               StaticText, {{83.0, 266.7}, {221.7, 20.3}}, label: '+1 (555) 564-8583', hitPoint: {193.8, 276.8}
+               StaticText, {{306.7, 268.7}, {59.0, 18.0}}, label: '12/31/00 ', hitPoint: {336.2, 277.7}
+               Other, {{353.7, 289.0}, {36.0, 20.0}}, hitPoint: {371.7, 299.0}
+                Image, {{371.7, 289.0}, {18.0, 20.0}}, hitPoint: {380.7, 299.0}
+                Image, {{353.7, 289.0}, {18.0, 20.0}}, hitPoint: {362.7, 299.0}
+               Image, {{375.7, 270.7}, {10.3, 14.0}}, identifier: 'chevron.forward', label: 'Forward', hitPoint: {380.8, 277.7}
+             Other, {{83.0, 253.7}, {303.0, 1.0}}, hitPoint: {234.5, 254.2}
+             Other, {{83.0, 340.3}, {303.0, 1.0}}, hitPoint: {234.5, 340.8}
+             Other, {{369.0, 116.0}, {30.0, 696.0}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {384.0, 464.0}
+              Other, {{396.0, 565.7}, {3.0, 243.3}}, hitPoint: {397.5, 687.3}
+             Other, {{369.0, 116.0}, {30.0, 696.0}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {384.0, 464.0}
+              Other, {{396.0, 565.7}, {3.0, 243.3}}, hitPoint: {397.5, 687.3}
+         Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 62.0}, {402.0, 812.0}}, hitPoint: {201.0, 468.0}
+            Other, {{0.0, 62.0}, {402.0, 812.0}}, hitPoint: {201.0, 468.0}
+              Other, {{28.0, 798.0}, {346.0, 48.0}}, hitPoint: {201.0, 822.0}
+               Other, {{28.0, 798.0}, {346.0, 48.0}}, hitPoint: {201.0, 822.0}
+                Other, {{28.0, 808.0}, {346.0, 28.0}}, hitPoint: {201.0, 822.0}
+                 SearchField, {{28.0, 808.0}, {346.0, 28.0}}, label: 'Search', placeholderValue: 'Search', hitPoint: {201.0, 822.0}
+                  Button, {{341.7, 811.0}, {17.3, 22.0}}, identifier: 'Dictate', label: 'Dictate', hitPoint: {350.3, 822.0}
+                  Image, {{40.0, 812.0}, {20.7, 19.3}}, identifier: 'magnifyingglass', label: 'Search', hitPoint: {50.3, 821.7}
+                  Button, {{341.7, 811.0}, {17.3, 22.0}}, identifier: 'Dictate', label: 'Dictate', hitPoint: {350.3, 822.0}
+       Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}

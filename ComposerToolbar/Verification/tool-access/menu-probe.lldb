@@ -1,0 +1,112 @@
+expression -l objc++ -O -- ({ 
+  UIApplication *app = [UIApplication sharedApplication];
+  NSMutableString *out = [NSMutableString string];
+  NSMutableArray *samples = [NSMutableArray new];
+  NSString *mode = NSProcessInfo.processInfo.environment[@"PROBE_KEYBOARD"] ?: @"closed";
+  __block UIView *entry=nil, *plus=nil, *field=nil;
+  for (UIWindow *w in app.windows) {
+    __block void (^walk)(UIView *);
+    walk = ^(UIView *v) {
+      NSString *c = NSStringFromClass(v.class);
+      if ([c isEqualToString:@"CKMessageEntryView"]) entry = v;
+      if ([v.accessibilityLabel isEqualToString:@"add"]) plus = v;
+      if ([c containsString:@"CKMessageEntryRichTextView"]) field = v;
+      for (UIView *s in v.subviews) walk(s);
+    };
+    walk(w);
+  }
+  [out appendFormat:@"mode=%@ entry=%@ plus=%@ field=%@ windows=%lu\n", mode, NSStringFromClass(entry.class), plus, NSStringFromClass(field.class), (unsigned long)app.windows.count];
+  if ([mode isEqualToString:@"open"] && [field respondsToSelector:@selector(becomeFirstResponder)]) {
+    [(UITextView *)field becomeFirstResponder];
+    [[NSRunLoop currentRunLoop] runUntilDate:[NSDate dateWithTimeIntervalSinceNow:0.95]];
+  } else if (field) {
+    [field resignFirstResponder];
+    [[NSRunLoop currentRunLoop] runUntilDate:[NSDate dateWithTimeIntervalSinceNow:0.45]];
+  }
+  __block UIViewController *menuVC=nil, *popoverVC=nil;
+  __block void (^walkVC)(UIViewController *);
+  walkVC = ^(UIViewController *vc) {
+    NSString *c = NSStringFromClass(vc.class);
+    if ([c containsString:@"CKSendMenuViewController"]) menuVC = vc;
+    if ([c containsString:@"CKSendMenuPopoverContainerViewController"]) popoverVC = vc;
+    for (UIViewController *child in vc.childViewControllers) walkVC(child);
+    if (vc.presentedViewController) walkVC(vc.presentedViewController);
+  };
+  walkVC(app.keyWindow.rootViewController);
+  __block double actionTime = 0;
+  double base = CACurrentMediaTime();
+  void (^snap)(NSString *, double) = ^(NSString *tag, double t) {
+    UIWindow *kw = app.keyWindow;
+    NSMutableString *line = [NSMutableString stringWithFormat:@"%.4f %@", t, tag];
+    if (plus) {
+      UIView *pw = plus.window ?: kw;
+      CGRect pr = [plus.superview convertRect:plus.frame toView:nil];
+      [line appendFormat:@" plusWin=%@ plusScreen=%@ plusAlpha=%.3f", NSStringFromCGRect(pw.frame), NSStringFromCGRect(pr), plus.alpha];
+    }
+    [line appendFormat:@" keyWin=%@ focused=%d", NSStringFromCGRect(kw.frame), (int)[field isFirstResponder]];
+    if (menuVC) {
+      UIView *mv = menuVC.view;
+      CGRect mr = [mv convertRect:mv.bounds toView:nil];
+      [line appendFormat:@" menu=%@ menuScreen=%@ menuAlpha=%.3f menuWin=%@", NSStringFromClass(menuVC.class), NSStringFromCGRect(mr), mv.alpha, NSStringFromCGRect(mv.window.frame)];
+      if (menuVC.popoverPresentationController) {
+        UIPopoverPresentationController *p = menuVC.popoverPresentationController;
+        [line appendFormat:@" sourceRect=%@ sourceView=%@ frameInContainer=%@ container=%@ margins=%@ arrow=%ld", NSStringFromCGRect(p.sourceRect), NSStringFromClass(p.sourceView.class), NSStringFromCGRect([p frameOfPresentedViewInContainerView]), NSStringFromCGRect(p.containerView.frame), NSStringFromUIEdgeInsets(p.popoverLayoutMargins), (long)p.arrowDirection];
+      }
+      [line appendFormat:@" preferred=%@", NSStringFromCGSize(menuVC.preferredContentSize)];
+    }
+    if (popoverVC) {
+      [line appendFormat:@" popover=%@ popoverScreen=%@ popoverAlpha=%.3f", NSStringFromClass(popoverVC.class), NSStringFromCGRect([popoverVC.view convertRect:popoverVC.view.bounds toView:nil]), popoverVC.view.alpha];
+    }
+    for (UIWindow *w in app.windows) {
+      __block void (^dump)(CALayer *);
+      dump = ^(CALayer *l) {
+        NSString *lc = NSStringFromClass(l.class);
+        BOOL interesting = [lc containsString:@"CKSendMenu"] || [lc containsString:@"Popover"] || [lc containsString:@"Transition"] || [lc containsString:@"Platter"];
+        if (interesting && l.animationKeys.count) {
+          for (NSString *key in l.animationKeys) {
+            CAAnimation *a = [l animationForKey:key];
+            [line appendFormat:@" anim[%@ %@ key=%@ dur=%.4f tf=%@", lc, key, ((CAPropertyAnimation *)a).keyPath ?: @"-", a.duration, a.timingFunction.description];
+            if ([a isKindOfClass:[CASpringAnimation class]]) {
+              CASpringAnimation *sp = (CASpringAnimation *)a;
+              [line appendFormat:@" mass=%.4f stiff=%.4f damp=%.4f", sp.mass, sp.stiffness, sp.damping];
+            }
+            [line appendString:@"]"];
+          }
+        }
+        for (CALayer *sub in l.sublayers) dump(sub);
+      };
+      dump(w.layer);
+    }
+    [samples addObject:[line copy]];
+  };
+  snap(@"baseline", CACurrentMediaTime()-base);
+  dispatch_after(dispatch_time(DISPATCH_TIME_NOW, 150000000), dispatch_get_main_queue(), ^{ actionTime = CACurrentMediaTime(); snap(@"before-action", actionTime-base); [plus sendActionsForControlEvents:UIControlEventTouchUpInside]; });
+  NSArray *presents = @[@0.02,@0.05,@0.08,@0.12,@0.16,@0.2,@0.26,@0.32,@0.4,@0.5,@0.65,@0.8,@1.0];
+  for (NSNumber *n in presents) {
+    double ms = n.doubleValue*1000.0;
+    dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)((150.0+ms)*1000000)), dispatch_get_main_queue(), ^{ snap(@"present", CACurrentMediaTime()-base); });
+  }
+  dispatch_after(dispatch_time(DISPATCH_TIME_NOW, 1250000000), dispatch_get_main_queue(), ^{
+    snap(@"present-settled", CACurrentMediaTime()-base);
+    if (menuVC && menuVC.presentingViewController) {
+      actionTime = CACurrentMediaTime();
+      [menuVC.presentingViewController dismissViewControllerAnimated:YES completion:nil];
+    } else {
+      [popoverVC dismissViewControllerAnimated:YES completion:nil];
+    }
+    snap(@"dismiss-start", CACurrentMediaTime()-base);
+  });
+  NSArray *dismisses = @[@0.02,@0.05,@0.08,@0.12,@0.16,@0.2,@0.26,@0.32,@0.4,@0.5,@0.65];
+  for (NSNumber *n in dismisses) {
+    double ms = n.doubleValue*1000.0;
+    dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)((1250.0+ms)*1000000)), dispatch_get_main_queue(), ^{ snap(@"dismiss", CACurrentMediaTime()-base); });
+  }
+  dispatch_after(dispatch_time(DISPATCH_TIME_NOW, 2100000000), dispatch_get_main_queue(), ^{
+    snap(@"dismiss-settled", CACurrentMediaTime()-base);
+    [out appendFormat:@"SAMPLES_BEGIN\n%@\nSAMPLES_END", [samples componentsJoinedByString:@"\n"]];
+  });
+  [[NSRunLoop currentRunLoop] runUntilDate:[NSDate dateWithTimeIntervalSinceNow:2.35]];
+  return out;
+})
+detach
+quit

@@ -1,0 +1,49 @@
+
+-[CKTypingChatItem loadSizeThatFits:textAlignmentInsets:]:
+0x1d0bee02c:  ef 3b ba 6d   stp	d15, d14, [sp, #-0x60]!
+0x1d0bee030:  ed 33 01 6d   stp	d13, d12, [sp, #0x10]
+0x1d0bee034:  eb 2b 02 6d   stp	d11, d10, [sp, #0x20]
+0x1d0bee038:  e9 23 03 6d   stp	d9, d8, [sp, #0x30]
+0x1d0bee03c:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0x1d0bee040:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0x1d0bee044:  fd 43 01 91   add	fp, sp, #0x50
+0x1d0bee048:  28 1c a1 4e   mov	v8.16b, v1.16b
+0x1d0bee04c:  09 1c a0 4e   mov	v9.16b, v0.16b
+0x1d0bee050:  f3 03 00 aa   mov	x19, x0
+0x1d0bee054:  a2 00 00 b4   cbz	x2, loc_1d0bee068 ; ⤵ 0x14
+0x1d0bee058:  68 75 28 90   adrp	x8, 0x221a9a000
+0x1d0bee05c:  08 79 42 f9   ldr	x8, [x8, #0x4f0]
+0x1d0bee060:  00 05 40 ad   ldp	q0, q1, [x8]
+0x1d0bee064:  40 04 00 ad   stp	q0, q1, [x2]
+0x1d0bee068:  ; loc_1d0bee068
+0x1d0bee068:  f4 76 29 b0   adrp	x20, 0x223acb000
+0x1d0bee06c:  80 7e 43 f9   ldr	x0, [x20, #0x6f8] ; __got._OBJC_CLASS_$_CKTypingIndicatorLayer
+0x1d0bee070:  84 70 24 94   bl	_objc_msgSend$defaultSize
+0x1d0bee074:  0a 1c a0 4e   mov	v10.16b, v0.16b
+0x1d0bee078:  2b 1c a1 4e   mov	v11.16b, v1.16b
+0x1d0bee07c:  80 7e 43 f9   ldr	x0, [x20, #0x6f8]
+0x1d0bee080:  c0 f1 24 94   bl	_objc_msgSend$largeBubbleFrame
+0x1d0bee084:  4e 39 62 1e   fsub	d14, d10, d2
+0x1d0bee088:  6f 39 63 1e   fsub	d15, d11, d3
+0x1d0bee08c:  e0 03 13 aa   mov	x0, x19
+0x1d0bee090:  04 b9 24 94   bl	_objc_msgSend$indicatorLayer
+0x1d0bee094:  08 77 26 94   bl	0x1d158bcb4
+0x1d0bee098:  f3 03 00 aa   mov	x19, x0
+0x1d0bee09c:  21 23 24 94   bl	_objc_msgSend$bounds
+0x1d0bee0a0:  4c 1c a2 4e   mov	v12.16b, v2.16b
+0x1d0bee0a4:  6d 1c a3 4e   mov	v13.16b, v3.16b
+0x1d0bee0a8:  4b 77 26 94   bl	0x1d158bdd4
+0x1d0bee0ac:  c0 29 6c 1e   fadd	d0, d14, d12
+0x1d0bee0b0:  e1 29 6d 1e   fadd	d1, d15, d13
+0x1d0bee0b4:  00 68 6a 1e   fmaxnm	d0, d0, d10
+0x1d0bee0b8:  21 68 6b 1e   fmaxnm	d1, d1, d11
+0x1d0bee0bc:  00 78 69 1e   fminnm	d0, d0, d9
+0x1d0bee0c0:  21 78 68 1e   fminnm	d1, d1, d8
+0x1d0bee0c4:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0x1d0bee0c8:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0x1d0bee0cc:  e9 23 43 6d   ldp	d9, d8, [sp, #0x30]
+0x1d0bee0d0:  eb 2b 42 6d   ldp	d11, d10, [sp, #0x20]
+0x1d0bee0d4:  ed 33 41 6d   ldp	d13, d12, [sp, #0x10]
+0x1d0bee0d8:  ef 3b c6 6c   ldp	d15, d14, [sp], #0x60
+0x1d0bee0dc:  c0 03 5f d6   ret
+

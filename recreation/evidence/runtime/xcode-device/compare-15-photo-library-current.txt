@@ -1,0 +1,32 @@
+REFERENCE: recon/reference/capture/15-photo-library/hierarchy.txt
+RECONSTRUCTION: recreation/evidence/runtime/xcode-device/messages-plus-long-press.hierarchy.txt
+
+KEY IDENTIFIERS
+  CKChat                     ABSENT     ref=None app=None
+  ConversationTitle          MATCH      ref=(104.3, 117.0, 193.3, 32.3) app=(104.3, 117.0, 193.3, 32.3)
+  BackButton                 MATCH      ref=(16.0, 62.0, 44.0, 44.0) app=(16.0, 62.0, 44.0, 44.0)
+  MessageEntryView           MATCH      ref=(0.0, 482.0, 402.0, 57.0) app=(0.0, 482.0, 402.0, 57.0)
+  entryView                  ABSENT     ref=None app=None
+  TranscriptCollectionView   MATCH      ref=(0.0, 0.0, 402.0, 874.0) app=(0.0, 0.0, 402.0, 874.0)
+  messageBodyField           MATCH      ref=(79.0, 482.7, 262.7, 40.3) app=(79.0, 482.7, 262.7, 40.3)
+  SystemInputAssistantView   MATCH      ref=(0.0, 874.0, 402.0, 44.0) app=(0.0, 874.0, 402.0, 44.0)
+  CenterPageView             MATCH      ref=(0.0, 874.0, 402.0, 10.0) app=(0.0, 874.0, 402.0, 10.0)
+
+IDENTIFIER PARITY: ref=12 app=9 common=9
+  ref-only: ['CKBalloonTextView', 'Sticker', 'heart_108']
+  app-only: []
+
+CLASS COUNTS
+  Button                       ref=5 app=4
+  Cell                         ref=5 app=0
+  CollectionView               ref=1 app=1
+  Image                        ref=2 app=1
+  NavigationBar                ref=1 app=1
+  ScrollView                   ref=1 app=1
+  StaticText                   ref=7 app=0
+  TextField                    ref=1 app=1
+  TextView                     ref=1 app=0
+  Toolbar                      ref=3 app=3
+
+ENTRY VIEW FRAME: ref=(0.0, 482.0, 402.0, 57.0) app=(0.0, 482.0, 402.0, 57.0) delta=(0.0, 0.0, 0.0, 0.0)
+ENTRY VIEW SIZE MATCH: YES

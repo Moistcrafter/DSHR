@@ -1,0 +1,9 @@
+COMMAND=xcrun simctl install 64A86C9F-43BB-4879-97AD-AE2208A7DC11 /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.app
+install_exit=0
+COMMAND=xcrun simctl launch 64A86C9F-43BB-4879-97AD-AE2208A7DC11 local.recovery.ComposerToolbar --capture-composer
+local.recovery.ComposerToolbar: 26575
+bundle=local.recovery.ComposerToolbar pid=26575
+COMMAND=xcrun simctl spawn 64A86C9F-43BB-4879-97AD-AE2208A7DC11 launchctl list | grep ComposerToolbar
+26575	0	UIKitApplication:local.recovery.ComposerToolbar[df84][rb-legacy]
+process_live=yes pid=26575
+app=/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbar.app

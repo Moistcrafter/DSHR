@@ -1,0 +1,18 @@
+1d0a02f10: a9be4ff4    	stp	x20, x19, [sp, #-0x20]!
+1d0a02f14: a9017bfd    	stp	x29, x30, [sp, #0x10]
+1d0a02f18: 910043fd    	add	x29, sp, #0x10
+1d0a02f1c: b0298648    	adrp	x8, 0x223acb000 <_usleep+0x223acb000>
+1d0a02f20: f9438d00    	ldr	x0, [x8, #0x718]
+1d0a02f24: 942d9b27    	bl	0x1d1569bc0 <_objc_msgSend$sharedBehaviors>
+1d0a02f28: 942e2363    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a02f2c: aa0003f3    	mov	x19, x0
+1d0a02f30: 942ddc14    	bl	0x1d1579f80 <_objc_msgSend$transcriptRegularFontAttributes>
+1d0a02f34: 942e2360    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a02f38: aa0003f4    	mov	x20, x0
+1d0a02f3c: 942e23a6    	bl	0x1d158bdd4 <_usleep+0x1d158bdd4>
+1d0a02f40: aa1403e0    	mov	x0, x20
+1d0a02f44: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+1d0a02f48: a8c24ff4    	ldp	x20, x19, [sp], #0x20
+1d0a02f4c: 142e2354    	b	0x1d158bc9c <_usleep+0x1d158bc9c>
+
+00000001d0a02f50 <-[CKServiceChatItem _showsEncryptedSubtext]>:

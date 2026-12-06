@@ -1,0 +1,22 @@
+(lldb) process attach --pid 50034
+Process 50034 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x00000001000acb5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x1000acb5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x1000acb60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x1000acb64 <+4>: svc    #0x80
+    0x1000acb68 <+8>: ret    
+Target 0: (ComposerToolbar) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/D84DBDE8-1357-4C52-9426-436CA4F9991E/ComposerToolbar.app/ComposerToolbar".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/sloplang-composer/save072.lldb'
+Executing commands in '/tmp/sloplang-composer/save072.lldb'.
+(lldb) expression -l objc++ -O -- @import UIKit; @import ObjectiveC; ({ NSError *pbE=nil; Class pbC=NSClassFromString(@"CUICatalog"); id pbA=((id(*)(id,SEL))objc_msgSend)(pbC, NSSelectorFromString(@"alloc")); NSString *pbPath=[NSSearchPathForDirectoriesInDomains(NSDocumentDirectory,NSUserDomainMask,YES)[0] stringByAppendingPathComponent:@"ChatKit.car"]; id pbCat=((id(*)(id,SEL,id,id*))objc_msgSend)(pbA, NSSelectorFromString(@"initWithURL:error:"), [NSURL fileURLWithPath:pbPath], &pbE); NSMutableString *pbO=[NSMutableString new]; for(NSString *pbN in @[@"heart_072",@"heart_108",@"heart_073"]){ id pbI=((id(*)(id,SEL,id,double))objc_msgSend)(pbCat, NSSelectorFromString(@"imageWithName:scaleFactor:"), pbN, 3.0); id pbU=pbI ? ((id(*)(id,SEL))objc_msgSend)(pbI, NSSelectorFromString(@"imageObj")) : nil; [pbO appendFormat:@"%@=%@ ",pbN,pbU?NSStringFromCGSize(((UIImage*)pbU).size):@"nil"]; if(pbU){ NSData *pbD=UIImagePNGRepresentation((UIImage*)pbU); NSString *pbP=[NSSearchPathForDirectoriesInDomains(NSDocumentDirectory,NSUserDomainMask,YES)[0] stringByAppendingPathComponent:[pbN stringByAppendingString:@".png"]]; [pbD writeToFile:pbP atomically:YES]; } } (id)pbO; })
+heart_072={44, 44} heart_108={44, 44} heart_073={44, 44} 
+
+(lldb) detach
+Process 50034 detached
+(lldb) quit

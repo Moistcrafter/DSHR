@@ -1,0 +1,34 @@
+name: ChatKitProbe
+options:
+  deploymentTarget:
+    iOS: "27.3"
+targets:
+  ChatKitProbe:
+    type: application
+    platform: iOS
+    deploymentTarget: "27.3"
+    sources:
+      - path: lldb/TraceProbe.m
+    dependencies:
+      - sdk: UIKit.framework
+      - sdk: Foundation.framework
+      - sdk: Contacts.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.sloplang.TraceProbe
+        PRODUCT_NAME: TraceProbe
+        INFOPLIST_FILE: ProbeApp/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        IPHONEOS_DEPLOYMENT_TARGET: "27.3"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGNING_REQUIRED: NO
+        CODE_SIGNING_ALLOWED: NO
+        CLANG_ENABLE_OBJC_ARC: YES
+schemes:
+  ChatKitProbe:
+    build:
+      targets:
+        ChatKitProbe: all
+    run:
+      config: Debug

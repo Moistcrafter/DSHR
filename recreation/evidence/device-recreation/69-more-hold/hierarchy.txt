@@ -1,0 +1,58 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: local.sloplang.MessagesRecreation
+Application UI orientation: Portrait
+Application, pid: 45411, label: 'Messages Recreation'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{91.0, 228.7}, {295.0, 73.7}}, label: 'Preview', hitPoint: {238.5, 265.5}
+     Other, {{116.4, 232.0}, {269.3, 67.1}}, identifier: 'Sticker', label: 'Your iMessage, Hello from the sloplang ChatKit reconstruction., 2:35 AM', hitPoint: {251.0, 265.6}
+      TextView, {{125.4, 232.0}, {251.3, 60.3}}, identifier: 'CKBalloonTextView', value: Hello from the slo..., Disabled, hitPoint: {251.0, 262.2}
+       Other, {{125.4, 232.0}, {251.3, 60.3}}, hitPoint: {251.0, 262.2}
+        Other, {{125.4, 232.0}, {251.3, 60.3}}, hitPoint: {251.0, 262.2}
+         Other, {{125.4, 232.0}, {251.3, 60.3}}, hitPoint: {251.0, 262.2}
+         Other, {{119.4, 241.0}, {294.0, 42.0}}, hitPoint: {260.7, 262.0}
+    Other, {{136.0, 318.3}, {250.0, 251.0}}, hitPoint: {261.0, 443.8}
+     Other, {{136.0, 318.3}, {250.0, 251.0}}, hitPoint: {261.0, 443.8}
+      Other, {{136.0, 318.3}, {250.0, 251.0}}, hitPoint: {261.0, 443.8}
+       Other, {{136.0, 318.3}, {250.0, 251.0}}, hitPoint: {261.0, 443.8}
+       CollectionView, {{136.0, 318.3}, {250.0, 874.0}}, hitPoint: {261.0, 596.2}
+        Cell, {{136.0, 328.3}, {250.0, 42.0}}, hitPoint: {261.0, 349.3}
+         Button, {{136.0, 328.3}, {250.0, 42.0}}, label: 'Reply', hitPoint: {261.0, 349.3}
+          Image, {{165.3, 340.7}, {21.3, 18.0}}, identifier: 'arrowshape.turn.up.left', label: 'reply', hitPoint: {176.0, 349.7}
+        Other, {{160.0, 380.3}, {202.0, 1.0}}, hitPoint: {261.0, 380.8}
+        Cell, {{136.0, 391.3}, {250.0, 42.0}}, hitPoint: {261.0, 412.3}
+         Button, {{136.0, 391.3}, {250.0, 42.0}}, label: 'Copy', hitPoint: {261.0, 412.3}
+          Image, {{165.7, 400.7}, {21.0, 23.7}}, identifier: 'doc.on.doc', label: 'copy', hitPoint: {176.2, 412.5}
+        Cell, {{136.0, 433.3}, {250.0, 42.0}}, hitPoint: {261.0, 454.3}
+         Button, {{136.0, 433.3}, {250.0, 42.0}}, label: 'Translate', hitPoint: {261.0, 454.3}
+          Image, {{161.0, 443.7}, {30.3, 21.7}}, identifier: 'translate', label: 'Translate', hitPoint: {176.2, 454.5}
+        Cell, {{136.0, 475.3}, {250.0, 42.0}}, hitPoint: {261.0, 496.3}
+         Button, {{136.0, 475.3}, {250.0, 42.0}}, label: 'Select', hitPoint: {261.0, 496.3}
+          Image, {{167.3, 484.7}, {17.7, 24.3}}, identifier: 'selection.pin.in.out', label: 'Trim', hitPoint: {176.2, 496.8}
+        Cell, {{136.0, 517.3}, {250.0, 42.0}}, hitPoint: {261.0, 538.3}
+         Button, {{136.0, 517.3}, {250.0, 42.0}}, label: 'More…', hitPoint: {261.0, 538.3}
+          Image, {{166.3, 528.7}, {19.7, 19.7}}, identifier: 'ellipsis.circle', label: 'More', hitPoint: {176.2, 538.5}
+        Other, {{353.0, 348.3}, {30.0, 191.0}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {368.0, 443.8}
+         Other, {{380.0, 351.3}, {3.0, 185.0}}, hitPoint: {381.5, 443.8}
+        Other, {{136.0, 506.3}, {204.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {238.0, 521.3}
+         Other, {{139.0, 533.3}, {198.0, 3.0}}, hitPoint: {238.0, 534.8}
+        Other, {{353.0, 348.3}, {30.0, 191.0}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {368.0, 443.8}
+         Other, {{380.0, 351.3}, {3.0, 185.0}}, hitPoint: {381.5, 443.8}
+        Other, {{136.0, 506.3}, {204.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {238.0, 521.3}
+         Other, {{139.0, 533.3}, {198.0, 3.0}}, hitPoint: {238.0, 534.8}
+      Other, {{136.0, 318.3}, {250.0, 251.0}}, hitPoint: {261.0, 443.8}
+       Other, {{136.0, 318.3}, {250.0, 251.0}}, hitPoint: {261.0, 443.8}
+        Other, {{136.0, 318.3}, {250.0, 251.0}}, hitPoint: {261.0, 443.8}
+         Other, {{136.0, 318.3}, {250.0, 251.0}}, hitPoint: {261.0, 443.8}
+          Other, {{136.0, 318.3}, {250.0, 251.0}}, hitPoint: {261.0, 443.8}
+           Other, {{136.0, 318.3}, {250.0, 44.0}}, hitPoint: {261.0, 340.3}
+         Other, {{136.0, 318.3}, {250.0, 251.0}}, hitPoint: {261.0, 443.8}
+          Other, {{136.0, 318.3}, {250.0, 44.0}}, hitPoint: {261.0, 340.3}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}

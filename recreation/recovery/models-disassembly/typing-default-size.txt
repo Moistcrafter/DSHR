@@ -1,0 +1,22 @@
+
++[CKTypingIndicatorLayer(PrivateAppearance) defaultSize]:
+0x1d0ae0130:  e9 23 bd 6d   stp	d9, d8, [sp, #-0x30]!
+0x1d0ae0134:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0ae0138:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0ae013c:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0ae0140:  48 7f 29 f0   adrp	x8, 0x223acb000
+0x1d0ae0144:  00 65 44 f9   ldr	x0, [x8, #0x8c8] ; __got._OBJC_CLASS_$__TtC7ChatKit36CKTypingIndicatorVisualConfiguration
+0x1d0ae0148:  76 69 29 94   bl	_objc_msgSend$platformConfiguration
+0x1d0ae014c:  da ae 2a 94   bl	0x1d158bcb4
+0x1d0ae0150:  f3 03 00 aa   mov	x19, x0
+0x1d0ae0154:  4b a8 28 94   bl	_objc_msgSend$defaultSize
+0x1d0ae0158:  08 1c a0 4e   mov	v8.16b, v0.16b
+0x1d0ae015c:  29 1c a1 4e   mov	v9.16b, v1.16b
+0x1d0ae0160:  1d af 2a 94   bl	0x1d158bdd4
+0x1d0ae0164:  00 1d a8 4e   mov	v0.16b, v8.16b
+0x1d0ae0168:  21 1d a9 4e   mov	v1.16b, v9.16b
+0x1d0ae016c:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0ae0170:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0ae0174:  e9 23 c3 6c   ldp	d9, d8, [sp], #0x30
+0x1d0ae0178:  c0 03 5f d6   ret
+

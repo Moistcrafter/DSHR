@@ -12,6 +12,14 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic) BOOL updateInsetBottomDuringKeyboardDismiss;
 @end
 
+@interface UIFont (TranscriptDynamics)
+- (CGFloat)_scaledValueForValue:(CGFloat)value;
+@end
+
+@interface UICollectionViewLayout (TranscriptDynamics)
+- (UICollectionViewLayoutInvalidationContext *)_invalidationContextForRefreshingVisibleElementAttributes;
+@end
+
 @interface EMKTextView : UITextView
 - (instancetype)initUsingTextLayoutManagerWithFrame:(CGRect)frame;
 - (void)setAttributedPlaceholder:(NSAttributedString *)placeholder;
@@ -29,7 +37,10 @@ NS_ASSUME_NONNULL_BEGIN
 @end
 
 void CKSetContinuousCornerRadius(UIView *view, CGFloat radius);
+void CKSetSendPlaceholderBlur(CALayer *layer, BOOL enabled);
 void CKConfigureEntryMicButton(UIButton *button);
+UIView * _Nullable CKAddSendMenuKeyboardSnapshot(UIWindow *window);
+void CKRemoveSendMenuKeyboardSnapshot(UIView *snapshot);
 void CKConfigureClearPluginBackdrop(CALayer *layer);
 void CKSetBalloonOutlineFilter(CALayer *layer, UIUserInterfaceStyle style);
 UIColor *CKEntryFieldBorderColor(void);

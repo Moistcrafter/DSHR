@@ -1,0 +1,73 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: local.sloplang.MessagesRecreation
+Application UI orientation: Portrait
+Application, pid: 45411, label: 'Messages Recreation'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         NavigationBar, {{0.0, 62.0}, {402.0, 95.3}}, identifier: 'CKChat', hitPoint: {201.0, 109.7}
+          Button, {{171.0, 62.0}, {60.0, 60.0}}, label: 'Contact photo for Trace Contact', hitPoint: {201.0, 92.0}
+           Image, {{171.0, 62.0}, {60.0, 60.0}}, hitPoint: {201.0, 92.0}
+          Button, {{346.0, 66.0}, {36.0, 36.0}}, label: 'Cancel', hitPoint: {364.0, 84.0}
+          Button, {{126.5, 117.0}, {149.0, 32.3}}, identifier: 'ConversationTitle', label: 'Trace Contact', value: Show Conversation ..., hitPoint: {201.0, 133.2}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+            Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+               CollectionView, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'TranscriptCollectionView', label: 'Messages', hitPoint: {201.0, 437.0}
+                Other, {{0.0, -0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                 Other, {{0.0, 0.0}, {402.0, 197.3}}, hitPoint: {201.0, 98.7}
+                 Other, {{0.0, 748.0}, {402.0, 126.0}}, hitPoint: {201.0, 811.0}
+                Other, {{0.0, -0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                Cell, {{0.0, 170.7}, {402.0, 26.3}}, hitPoint: {201.0, 183.8}
+                 Other, {{0.0, 170.7}, {402.0, 26.3}}, hitPoint: {201.0, 183.8}
+                  StaticText, {{16.0, 170.7}, {370.0, 26.3}}, hitPoint: {201.0, 183.8}
+                   StaticText, {{16.0, 170.7}, {370.0, 26.3}}, label: 'iMessage  Encrypted', hitPoint: {201.0, 183.8}
+                Cell, {{0.0, 211.7}, {402.0, 13.3}}, hitPoint: {201.0, 218.3}
+                 Other, {{0.0, 211.7}, {402.0, 13.3}}, hitPoint: {201.0, 218.3}
+                  StaticText, {{16.0, 211.7}, {370.0, 13.3}}, hitPoint: {201.0, 218.3}
+                   StaticText, {{16.0, 211.7}, {370.0, 13.3}}, label: 'Today 2:35 AM', hitPoint: {201.0, 218.3}
+                Cell, {{0.0, 232.0}, {402.0, 60.3}}, label: 'Your iMessage, Hello from the sloplang ChatKit reconstruction., 2:35 AM', Selected, hitPoint: {201.0, 262.2}
+                 Other, {{116.4, 232.0}, {269.3, 67.1}}, identifier: 'Sticker', label: 'Your iMessage, Hello from the sloplang ChatKit reconstruction., 2:35 AM', Selected, hitPoint: {251.0, 265.6}
+                  TextView, {{125.4, 232.0}, {251.3, 60.3}}, identifier: 'CKBalloonTextView', value: Hello from the slo..., Disabled, hitPoint: {251.0, 262.2}
+                   Other, {{125.4, 232.0}, {251.3, 60.3}}, hitPoint: {251.0, 262.2}
+                    Other, {{125.4, 232.0}, {251.3, 60.3}}, hitPoint: {251.0, 262.2}
+                     Other, {{125.4, 232.0}, {251.3, 60.3}}, hitPoint: {251.0, 262.2}
+                     Other, {{119.4, 241.0}, {294.0, 42.0}}, hitPoint: {260.7, 262.0}
+                Cell, {{0.0, 298.3}, {402.0, 13.3}}, hitPoint: {201.0, 305.0}
+                Other, {{369.0, 157.3}, {30.0, 630.7}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {384.0, 472.7}
+                 Other, {{396.0, 620.7}, {3.0, 164.3}}, hitPoint: {397.5, 702.8}
+                Other, {{369.0, 157.3}, {30.0, 630.7}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {384.0, 472.7}
+                 Other, {{396.0, 620.7}, {3.0, 164.3}}, hitPoint: {397.5, 702.8}
+            Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 62.0}, {402.0, 812.0}}, hitPoint: {201.0, 468.0}
+            Other, {{0.0, 62.0}, {402.0, 812.0}}, hitPoint: {201.0, 468.0}
+              Other, {{28.0, 798.0}, {48.0, 48.0}}, hitPoint: {52.0, 822.0}
+               Other, {{28.0, 798.0}, {48.0, 48.0}}, hitPoint: {52.0, 822.0}
+                Other, {{33.0, 803.0}, {38.0, 38.0}}, hitPoint: {52.0, 822.0}
+                 Other, {{33.0, 803.0}, {38.0, 38.0}}, hitPoint: {52.0, 822.0}
+                  Button, {{33.0, 803.0}, {38.0, 38.0}}, label: 'Delete', hitPoint: {52.0, 822.0}
+              Other, {{326.0, 798.0}, {48.0, 48.0}}, hitPoint: {350.0, 822.0}
+               Other, {{326.0, 798.0}, {48.0, 48.0}}, hitPoint: {350.0, 822.0}
+                Other, {{331.0, 803.0}, {38.0, 38.0}}, hitPoint: {350.0, 822.0}
+                 Other, {{331.0, 803.0}, {38.0, 38.0}}, hitPoint: {350.0, 822.0}
+                  Button, {{331.0, 803.0}, {38.0, 38.0}}, label: 'Forward', hitPoint: {350.0, 822.0}
+       Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}

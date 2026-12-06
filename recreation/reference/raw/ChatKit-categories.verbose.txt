@@ -1,0 +1,2540 @@
+@interface CNComposeRecipient (Additions) // 0x223a11dd0
+
+/* instance methods */
+// 0x1d09f5574
+- (_Bool)isPhone;
+// 0x1d09f5738
+- (id)rawAddress;
+// 0x1d09f5804
+- (id)IDSCanonicalAddressForAddress:(id)address;
+// 0x1d09f5558
+- (_Bool)isEmail;
+// 0x1d09f57a8
+- (id)IDSCanonicalAddress;
+// 0x1d09f56bc
+- (struct __CFPhoneNumber *)copyPhoneNumber;
+// 0x1d09f579c
+- (id)canonicalAddress;
+// 0x1d09f5590
+- (_Bool)isNamedGroup;
+// 0x1d09f55f0
+- (_Bool)isNotAChildOfUnifiedRecipient;
+// 0x1d09f5644
+- (_Bool)isUnnamedGroup;
+// 0x1d09f578c
+- (void)setCanonicalAddress:(id)address;
+
+@end
+
+@interface UIViewController (AppCardPresentation) // 0x223a2b250
+
+/* class methods */
+// 0x1d0b2a978
++ (_Bool)ck_canDismissAndPresentSimultaneously;
+// 0x1d0b2ac50
++ (void)ck_performWithSimultaneousPresentationTransitionsEnabled:(id /* block */)enabled;
+
+/* instance methods */
+// 0x1d0beaab0
+- (_Bool)__ckIsOnInnerDisplay;
+// 0x1d0c94614
+- (id)__ck_topViewController;
+// 0x1d0b2aa9c
+- (void)ck_dismissViewControllerAllowingSimultaneousPresentation;
+// 0x1d0b2ab0c
+- (void)ck_presentAppCardContainerViewControllerSimultaniously:(id)simultaniously animated:(_Bool)animated presentCompletionHandler:(id /* block */)handler;
+// 0x1d0e44058
+- (void)setBalloonBackdropGroupTraitOverrideWithUniqueContextString:(id)string;
+
+@end
+
+@interface CALayer (BalloonLayerExtension) // 0x223a44670
+
+/* class methods */
+// 0x1d0c3ccc0
++ (struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })boundsForMaskImage:(id)image withOriginalSize:(struct CGSize { double x0; double x1; })size;
+// 0x1d0c3cc4c
++ (struct UIEdgeInsets { double x0; double x1; double x2; double x3; })extraInsetsForImage:(id)image;
+// 0x1d0c3cc28
++ (double)maxInsetForImage:(id)image;
+
+/* instance methods */
+// 0x1d0c3cd04
+- (void)setMaskImage:(id)image;
+
+@end
+
+@interface IMBalloonPluginDataSource (CKAdditions) // 0x223a14b88
+
+/* instance methods */
+// 0x1d0a0fdf0
+- (_Bool)wantsInteractiveContentView;
+
+@end
+
+@interface CSSearchableItemAttributeSet (CKAdditions) // 0x223a2a0a8
+
+/* instance methods */
+// 0x1d0b2283c
+- (id)__ck_itemContentCreationDate;
+// 0x1d0b228c0
+- (id)__ck_privateMutableAttributesDictionary;
+// 0x1d0b2287c
+- (id)__ck_spotlightItemSnippet;
+
+@end
+
+@interface IMChat (CKAdditions) // 0x223a33e58
+
+/* class methods */
+// 0x1d0c43008
++ (unsigned char)associatedMessageContentTypeFromCKMediaType:(int)type;
+// 0x1d0c4302c
++ (id)configureMessageSummaryInfoForChatItem:(id)item;
+// 0x1d0b82d5c
++ (id)waterMarkMessageIDCache;
+// 0x1d0b82db4
++ (id)waterMarkTimeCache;
+
+/* instance methods */
+// 0x1d0b82f88
+- (void)__ck_saveWatermark;
+// 0x1d0b830dc
+- (_Bool)__ck_sendReadReceipts;
+// 0x1d0b8316c
+- (void)__ck_setSendReadReceipts:(_Bool)receipts;
+// 0x1d0b82f84
+- (void)__ck_updateWatermarkToMessageID:(long long)id date:(id)date;
+// 0x1d0b82ea0
+- (id)__ck_watermarkDate;
+// 0x1d0b82e0c
+- (long long)__ck_watermarkMessageID;
+// 0x1d0c43740
+- (id)_relevantLanguageIdentifierForLocalization;
+// 0x1d11f060c
+- (void)beginHoldingUpdatesForStickerMoveAnimation;
+// 0x1d11f061c
+- (void)endAllHoldsOnChatItemsUpdatesForStickerMoveAnimation;
+// 0x1d0c43780
+- (id)sendMessageAcknowledgment:(long long)acknowledgment forChatItem:(id)item;
+// 0x1d0c43788
+- (id)sendMessageAcknowledgment:(long long)acknowledgment forChatItem:(id)item languageIdentifier:(id)identifier;
+// 0x1d0c4381c
+- (id)sendMessageAcknowledgment:(long long)acknowledgment forChatItem:(id)item withGuid:(id)guid;
+// 0x1d0c43824
+- (id)sendTapback:(id)tapback forChatItem:(id)item;
+// 0x1d0c4382c
+- (id)sendTapback:(id)tapback forChatItem:(id)item languageIdentifier:(id)identifier;
+
+@end
+
+@interface IMChatRegistry (CKAdditions) // 0x223a36060
+
+/* instance methods */
+// 0x1d0b98c60
+- (id)_ck_chatForHandles:(id)handles createIfNecessary:(_Bool)necessary;
+// 0x1d0b98628
+- (id)_ck_chatForHandles:(id)handles displayName:(id)name lastAddressedHandle:(id)handle lastAddressedSIMID:(id)simid joinedChatsOnly:(_Bool)only findMatchingNamedGroups:(_Bool)groups createIfNecessary:(_Bool)necessary;
+
+@end
+
+@interface IMMessage (CKAdditions) // 0x223a36148
+
+/* instance methods */
+// 0x1d0b98ee4
+- (_Bool)__ck_isEqualToMessageUsingGUID:(id)guid;
+// 0x1d0b993b0
+- (id)__ck_sosMessage;
+// 0x1d0b98f70
+- (_Bool)__ck_isiMessage;
+// 0x1d0b98fec
+- (id)__ck_attachmentPreviewTextForAttachmentAtIndex:(long long)index;
+// 0x1d0b9909c
+- (id)__ck_context;
+// 0x1d0b993dc
+- (id)__ck_criticalMessage;
+// 0x1d0b992fc
+- (id)__ck_downgradedMessage;
+// 0x1d0b99408
+- (_Bool)__ck_isAcknowledgmentMessage;
+// 0x1d0b99428
+- (_Bool)__ck_isRemovedAcknowledgmentMessage;
+// 0x1d0b98fa4
+- (_Bool)__ck_isSMS;
+// 0x1d0b99190
+- (id)__ck_mediaObjects;
+// 0x1d0b98fd8
+- (id)__ck_previewTextWithChat:(id)chat;
+// 0x1d0b98fe0
+- (id)__ck_previewTextWithChat:(id)chat ignorePluginContent:(_Bool)content;
+// 0x1d0b994a8
+- (id)__ck_richCardsPreviewText;
+// 0x1d0b98f10
+- (id)__ck_service;
+// 0x1d0b99448
+- (id)__ck_suggestedReplyPreviewText;
+// 0x1d0b99384
+- (id)__ck_undowngradedMessage;
+
+@end
+
+@interface IMService (CKAdditions) // 0x223a36890
+
+/* instance methods */
+// 0x1d0bad5e8
+- (_Bool)__ck_isiMessage;
+// 0x1d0badc64
+- (id)___ck_appendSatelliteGlyphToString:(id)string;
+// 0x1d0bad7f4
+- (id)__ck_attributedEntryViewDisplayName;
+// 0x1d0bad8e8
+- (id)__ck_attributedEntryViewDisplayNameForSOS;
+// 0x1d0bad7f0
+- (id)__ck_displayName;
+// 0x1d0bad9b4
+- (id)__ck_entryViewDisplayName;
+// 0x1d0bad754
+- (_Bool)__ck_isCarrierBased;
+// 0x1d0bad6a4
+- (_Bool)__ck_isMadrid;
+// 0x1d0bad718
+- (_Bool)__ck_isRCS;
+// 0x1d0bad6dc
+- (_Bool)__ck_isSMS;
+// 0x1d0bad664
+- (_Bool)__ck_isSatelliteSMS;
+// 0x1d0bad78c
+- (_Bool)__ck_isSendingAllowedForChat:(id)chat;
+// 0x1d0bad624
+- (_Bool)__ck_isiMessageLite;
+// 0x1d0badbf4
+- (long long)__ck_maxCharacterCountForEnforcing;
+// 0x1d0badaa8
+- (long long)__ck_maxRecipientCountForHandle:(id)handle simID:(id)id;
+// 0x1d0badbbc
+- (_Bool)__ck_needsEnforceMaxCharacterCount;
+// 0x1d0badb78
+- (signed char)__ck_serviceType;
+
+@end
+
+@interface IMAccountController (CKAdditions) // 0x223a39d60
+
+/* instance methods */
+// 0x1d0bc4064
+- (id)__ck_bestAccountForAddress:(id)address;
+// 0x1d0bc3c28
+- (id)__ck_bestAccountForAddresses:(id)addresses;
+// 0x1d0bc3d4c
+- (id)__ck_bestAccountForAddresses:(id)addresses withFallbackService:(id)service;
+// 0x1d0bc3b94
+- (id)__ck_defaultAccountForService:(id)service;
+// 0x1d0bc3c8c
+- (id)fallbackServiceForAddresses:(id)addresses;
+
+@end
+
+@interface IMAccount (CKAdditions) // 0x223a3a7b0
+
+/* instance methods */
+// 0x1d0bca194
+- (id)__ck_handlesFromAddressStrings:(id)strings;
+
+@end
+
+@interface UINavigationController (CKAdditions) // 0x223a585e0
+
+/* instance methods */
+// 0x1d0cfe6d4
+- (void)__ck_callDelegateBlocks;
+// 0x1d0cfe1c4
+- (void)__ck_enqueueCompletionBlock:(id /* block */)block;
+// 0x1d0cfe590
+- (id)__ck_popToRootViewControllerAnimated:(_Bool)animated completion:(id /* block */)completion;
+// 0x1d0cfe430
+- (id)__ck_popToViewController:(id)controller animated:(_Bool)animated completion:(id /* block */)completion;
+// 0x1d0cfe2f0
+- (id)__ck_popViewControllerAnimated:(_Bool)animated completion:(id /* block */)completion;
+// 0x1d0cfe294
+- (void)__ck_pushViewController:(id)controller animated:(_Bool)animated completion:(id /* block */)completion;
+
+@end
+
+@interface NSTextContainer (CKBalloonTextView) // 0x223a5ad50
+
+/* instance methods */
+// 0x1d0d18024
+- (struct CGSize { double x0; double x1; })sizeThatFits:(struct CGSize { double x0; double x1; })fits textAlignmentInsets:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; } *)insets isSingleLine:(_Bool *)line;
+
+@end
+
+@interface UITableViewController (CKBlackHoleUtilities) // 0x2239f5f50
+
+/* instance methods */
+// 0x1d08949ec
+- (void)_confirmDeleteConversationFromView:(id)view alertTitle:(id)title forMultipleConversations:(_Bool)conversations withReportSpamHander:(id /* block */)hander withNotReportSpamHandler:(id /* block */)handler withCancelHandler:(id /* block */)handler;
+
+@end
+
+@interface IMTranscriptChatItem (CKChatItems) // 0x223a10018
+
+/* instance methods */
+// 0x1d09ef78c
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMDateChatItem (CKChatItems) // 0x223a10058
+
+/* instance methods */
+// 0x1d09ef7b8
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMScheduledSectionLabelChatItem (CKChatItems) // 0x223a10098
+
+/* instance methods */
+// 0x1d09ef7c4
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMScheduledSectionDateChatItem (CKChatItems) // 0x223a100d8
+
+/* instance methods */
+// 0x1d09ef7dc
+- (unsigned long long)hash;
+// 0x1d09ef87c
+- (_Bool)isEqual:(id)equal;
+// 0x1d09ef810
+- (_Bool)isEqualToScheduledDateChatItem:(id)item;
+// 0x1d09ef7d0
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMSenderChatItem (CKChatItems) // 0x223a10118
+
+/* instance methods */
+// 0x1d09ef8dc
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMReplySenderChatItem (CKChatItems) // 0x223a10158
+
+/* instance methods */
+// 0x1d09ef8e8
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMServiceChatItem (CKChatItems) // 0x223a10198
+
+/* instance methods */
+// 0x1d09ef8f4
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMSMSFallbackStatusChatItem (CKChatItems) // 0x223a101d8
+
+/* instance methods */
+// 0x1d09ef900
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMMessageStatusChatItem (CKChatItems) // 0x223a10218
+
+/* instance methods */
+// 0x1d09ef90c
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMMessageReplyCountChatItem (CKChatItems) // 0x223a10258
+
+/* instance methods */
+// 0x1d09ef918
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMMessagePartAssistantActionSuggestionsCollapsedStatusChatItem (CKChatItems) // 0x223a10298
+
+/* instance methods */
+// 0x1d09ef924
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMTypingChatItem (CKChatItems) // 0x223a102d8
+
+/* instance methods */
+// 0x1d09ef930
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMGroupTypingChatItem (CKChatItems) // 0x223a10318
+
+/* instance methods */
+// 0x1d09ef93c
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMTypingPluginChatItem (CKChatItems) // 0x223a10358
+
+/* instance methods */
+// 0x1d09ef948
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMLocatingChatItem (CKChatItems) // 0x223a10398
+
+/* instance methods */
+// 0x1d09ef954
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMLoadMoreChatItem (CKChatItems) // 0x223a103d8
+
+/* instance methods */
+// 0x1d09ef960
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMBlackholeChatItem (CKChatItems) // 0x223a10418
+
+/* instance methods */
+// 0x1d09ef96c
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMMessagePartAssistantActionSuggestionsChatItem (CKChatItems) // 0x223a10458
+
+/* instance methods */
+// 0x1d09ef978
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMEditedTextMessagePartHistoricalContentChatItem (CKChatItems) // 0x223a10498
+
+/* instance methods */
+// 0x1d09ef990
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMReplyContextTextMessagePartChatItem (CKChatItems) // 0x223a104d8
+
+/* instance methods */
+// 0x1d09ef99c
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMReplyContextDeletedMessageChatItem (CKChatItems) // 0x223a10518
+
+/* instance methods */
+// 0x1d09ef9a8
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMAttachmentMessagePartChatItem (CKChatItems) // 0x223a10558
+
+/* instance methods */
+// 0x1d09ef9b4
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMOrganicAttachmentMessagePartChatItem (CKChatItems) // 0x223a10598
+
+/* instance methods */
+// 0x1d09ef9c0
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMRichLinkCardMessagePartChatItem (CKChatItems) // 0x223a105d8
+
+/* instance methods */
+// 0x1d09ef9cc
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMAggregateAttachmentMessagePartChatItem (CKChatItems) // 0x223a10618
+
+/* instance methods */
+// 0x1d09ef9d8
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMChipActionsMessagePartChatItem (CKChatItems) // 0x223a10658
+
+/* instance methods */
+// 0x1d09ef9e4
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMSuggestedRepliesMessagePartChatItem (CKChatItems) // 0x223a10698
+
+/* instance methods */
+// 0x1d09ef9f0
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMSuggestedReplyMessagePartChatItem (CKChatItems) // 0x223a106d8
+
+/* instance methods */
+// 0x1d09ef9fc
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMReplyContextAttachmentMessagePartChatItem (CKChatItems) // 0x223a10718
+
+/* instance methods */
+// 0x1d09efa08
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMReplyContextAggregateAttachmentMessagePartChatItem (CKChatItems) // 0x223a10758
+
+/* instance methods */
+// 0x1d09efa14
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMTranscriptPluginChatItem (CKChatItems) // 0x223a10798
+
+/* instance methods */
+// 0x1d09efa20
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMReplyContextTranscriptPluginChatItem (CKChatItems) // 0x223a107d8
+
+/* instance methods */
+// 0x1d09efa2c
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMTranscriptPluginBreadcrumbChatItem (CKChatItems) // 0x223a10818
+
+/* instance methods */
+// 0x1d09efa38
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMTranscriptPluginTemporaryBreadcrumbChatItem (CKChatItems) // 0x223a10858
+
+/* instance methods */
+// 0x1d09efa44
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMAnimatedEmojiMessagePartChatItem (CKChatItems) // 0x223a10898
+
+/* instance methods */
+// 0x1d09efa50
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMExpirableMessageChatItem (CKChatItems) // 0x223a108d8
+
+/* instance methods */
+// 0x1d09efa5c
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMAudioMessageChatItem (CKChatItems) // 0x223a10918
+
+/* instance methods */
+// 0x1d09efa68
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMAggregateMessagePartChatItem (CKChatItems) // 0x223a10958
+
+/* instance methods */
+// 0x1d09efa74
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMReplyContextAggregateMessagePartChatItem (CKChatItems) // 0x223a10998
+
+/* instance methods */
+// 0x1d09efa80
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMGroupActionChatItem (CKChatItems) // 0x223a109d8
+
+/* instance methods */
+// 0x1d09efa8c
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMGroupTitleChangeChatItem (CKChatItems) // 0x223a10a18
+
+/* instance methods */
+// 0x1d09efa98
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMParticipantChangeChatItem (CKChatItems) // 0x223a10a58
+
+/* instance methods */
+// 0x1d09efaa4
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMParticipantSubscriptionSwitchChatItem (CKChatItems) // 0x223a10a98
+
+/* instance methods */
+// 0x1d09efab0
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMLocationShareOfferChatItem (CKChatItems) // 0x223a10ad8
+
+/* instance methods */
+// 0x1d09efabc
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMLocationShareActionChatItem (CKChatItems) // 0x223a10b18
+
+/* instance methods */
+// 0x1d09efac8
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMEmoteMessageChatItem (CKChatItems) // 0x223a10b58
+
+/* instance methods */
+// 0x1d09efad4
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMMessageActionChatItem (CKChatItems) // 0x223a10b98
+
+/* instance methods */
+// 0x1d09efae0
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMReportSpamChatItem (CKChatItems) // 0x223a10bd8
+
+/* instance methods */
+// 0x1d09efaec
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMBlockedConversationChatItem (CKChatItems) // 0x223a10c18
+
+/* instance methods */
+// 0x1d09efaf8
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMBlockContactChatItem (CKChatItems) // 0x223a10c58
+
+/* instance methods */
+// 0x1d09efb04
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMSatelliteAvailabilityChatItem (CKChatItems) // 0x223a10c98
+
+/* instance methods */
+// 0x1d09efb10
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMSatelliteSuppressedNotificationChatItem (CKChatItems) // 0x223a10cd8
+
+/* instance methods */
+// 0x1d09efb1c
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMUnavailabilityIndicatorChatItem (CKChatItems) // 0x223a10d18
+
+/* instance methods */
+// 0x1d09efb28
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMAutomaticTranslationIndicatorChatItem (CKChatItems) // 0x223a10d58
+
+/* instance methods */
+// 0x1d09efb34
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMIntroductionsButtonsChatItem (CKChatItems) // 0x223a10d98
+
+/* instance methods */
+// 0x1d09efb40
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMNotifyAnywayChatItem (CKChatItems) // 0x223a10dd8
+
+/* instance methods */
+// 0x1d09efb4c
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMNumberChangedChatItem (CKChatItems) // 0x223a10e18
+
+/* instance methods */
+// 0x1d09efb58
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMSimSwitchedChatItem (CKChatItems) // 0x223a10e58
+
+/* instance methods */
+// 0x1d09efb64
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMSMSSpamChatItem (CKChatItems) // 0x223a10e98
+
+/* instance methods */
+// 0x1d09efb70
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMJunkRecoveryTranscriptChatItem (CKChatItems) // 0x223a10ed8
+
+/* instance methods */
+// 0x1d09efb7c
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMAssociatedStickerChatItem (CKChatItems) // 0x223a10f18
+
+/* instance methods */
+// 0x1d09efb88
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMEmojiStickerChatItem (CKChatItems) // 0x223a10f58
+
+/* instance methods */
+// 0x1d09efb94
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMTUConversationChatItem (CKChatItems) // 0x223a11018
+
+/* instance methods */
+// 0x1d09efbb8
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMExpressiveSendAsTextChatItem (CKChatItems) // 0x223a11098
+
+/* instance methods */
+// 0x1d09efbd0
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMMessageRetractionChatItem (CKChatItems) // 0x223a110d8
+
+/* instance methods */
+// 0x1d09efbdc
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMPhotoAttachmentStatusChatItem (CKChatItems) // 0x223a11118
+
+/* instance methods */
+// 0x1d09efbe8
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMMomentShareStatusChatItem (CKChatItems) // 0x223a11158
+
+/* instance methods */
+// 0x1d09efbf4
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMKeyTransparencyStatusChangedChatItem (CKChatItems) // 0x223a11198
+
+/* instance methods */
+// 0x1d09efc00
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMSatelliteUnavailableForServiceChatItem (CKChatItems) // 0x223a111d8
+
+/* instance methods */
+// 0x1d09efc0c
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMRichActionFooterChatItem (CKChatItems) // 0x223a112a8
+
+/* instance methods */
+// 0x1d09eff1c
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMRichActionCarouselCountChatItem (CKChatItems) // 0x223a112e8
+
+/* instance methods */
+// 0x1d09eff28
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMUnknownInternationalSenderChatItem (CKChatItems) // 0x223a11328
+
+/* instance methods */
+// 0x1d09eff34
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMDownloadingPendingMessagesChatItem (CKChatItems) // 0x223a11438
+
+/* instance methods */
+// 0x1d09f19d8
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMSendProgressIndicatorChatItem (CKChatItems) // 0x223a11478
+
+/* instance methods */
+// 0x1d09f19e4
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface UIPasteboard (CKComposition) // 0x223a15ec8
+
+/* class methods */
+// 0x1d0a1b2a0
++ (id)__ck_pasteboardTypeListRTFD;
+
+/* instance methods */
+// 0x1d0a1b318
+- (_Bool)__ck_canCreateComposition;
+// 0x1d0a1b5e0
+- (void)__ck_compositionWithContext:(id)context completionHandler:(id /* block */)handler;
+// 0x1d0a1b760
+- (id)__ck_mediaObjectManager;
+
+@end
+
+@interface NSArray (CKEntity) // 0x2239fb030
+
+/* instance methods */
+// 0x1d09f095c
+- (id)__ck_messageForChatItemAtIndex:(unsigned long long)index;
+// 0x1d0c9c68c
+- (id)__ck_proxyWithBundleIdentifier:(id)identifier;
+// 0x1d09f0858
+- (id)__ck_IMChatItemsAtIndexes:(id)indexes;
+// 0x1d09f0258
+- (void)__ck__enumerateIndexesOfTransfer:(id)transfer usingBlock:(id /* block */)block;
+// 0x1d09f09cc
+- (struct CKCatchUpScrollTarget { unsigned long long x0; unsigned long long x1; })__ck_catchUpScrollTargetForMessageGUID:(id)guid;
+// 0x1d09f1778
+- (id)__ck_chatItemWithGUID:(id)guid;
+// 0x1d09f1630
+- (unsigned long long)__ck_indexOfChatItemWithGUID:(id)guid;
+// 0x1d09f00a0
+- (unsigned long long)__ck_indexOfMediaObject:(id)object;
+// 0x1d09f17bc
+- (unsigned long long)__ck_indexOfParentChatItemWithMesssageGUID:(id)guid associatedMessageRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d09f0f98
+- (unsigned long long)__ck_indexOfPartOfMessage:(id)message withMessagePartIndex:(unsigned long long)index;
+// 0x1d09f0dd0
+- (unsigned long long)__ck_indexOfPartOfMessageGUID:(id)guid withMessagePartIndex:(unsigned long long)index;
+// 0x1d09f05fc
+- (unsigned long long)__ck_indexOfTransfer:(id)transfer;
+// 0x1d0971ea4
+- (id)__ck_indexSetForIndexPathItemsInSection:(long long)section;
+// 0x1d0971dc0
+- (id)__ck_indexSetForIndexPathRowsInSection:(long long)section;
+// 0x1d09f0c34
+- (id)__ck_indexesOfPartsOfMessageWithGUID:(id)guid;
+// 0x1d09f1294
+- (id)__ck_indexesOfPartsOfMessages:(id)messages;
+// 0x1d09f0fec
+- (id)__ck_indexesOfPartsOfNonAttachmentMessages:(id)messages;
+// 0x1d09f0550
+- (id)__ck_indexesOfTransfer:(id)transfer;
+// 0x1d09f0760
+- (id)__ck_indexesOfUnplayedAudioMessages;
+// 0x1d09f1980
+- (id)__ck_parentChatItemWithMesssageGUID:(id)guid associatedMessageRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d0971f88
+- (id)__ck_shuffledArray;
+// 0x1d09f06d0
+- (void)__ck_unloadSizesAtIndexes:(id)indexes;
+// 0x1d09f0708
+- (void)__ck_unloadTranscriptTextAtIndexes:(id)indexes;
+// 0x1d08c6bc0
+- (id)__im_canonicalIDSAddressesFromEntities;
+// 0x1d1262f58
+- (id)ck_attachmentSummary;
+// 0x1d0b8b8bc
+- (_Bool)ck_containsObjectIdenticalTo:(id)to;
+// 0x1d0f070dc
+- (long long)ck_indexOfChatItemContainingIMChatItemGUID:(id)guid associatedMessageRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d09f5a94
+- (id)composeRecipientAddresses;
+// 0x1d09f589c
+- (id)composeRecipientHandles;
+// 0x1d09f5ca4
+- (id)composeRecipientNormalizedAddresses;
+
+@end
+
+@interface CAFilter (CKFilterWithDictionary) // 0x223a206a0
+
+/* class methods */
+// 0x1d0acca58
++ (id)ck_filterWithDictionary:(id)dictionary;
+
+@end
+
+@interface UISheetPresentationController (CKForwardDeclare_112106558_ForSwift) // 0x223a1d300
+
+/* instance methods */
+// 0x1d0a81c84
+- (double)_ck_exteriorDismissPadding;
+// 0x1d0a81cc4
+- (void)_ck_setExteriorDismissPadding:(double)padding;
+
+@end
+
+@interface IMEmojiSticker (CKImageUtils) // 0x223a2b688
+
+/* instance methods */
+// 0x1d0b2b9ec
+- (id)image;
+// 0x1d0b2ba98
+- (id)stickerView;
+// 0x1d0b2b5cc
+- (id)generateImage;
+// 0x1d0b2b57c
+- (id)generateImageForFontSize:(double)size imageGenerationScale:(double)scale;
+// 0x1d0b2b92c
+- (_Bool)prepareToSend;
+// 0x1d0b2b658
+- (_Bool)writeGeneratedImageToFileURL:(id)url error:(id *)error;
+// 0x1d0b2b6f8
+- (_Bool)writeGeneratedImageToFileURL:(id)url fontSize:(double)size imageGenerationScale:(double)scale error:(id *)error;
+
+@end
+
+@interface IMMessageAcknowledgmentChatItem (CKItems) // 0x223a10f98
+
+/* instance methods */
+// 0x1d09efba0
+- (Class)__ck_chatItemClass;
+// 0x1d10abeb0
+- (id)tapbackPickerItem;
+
+@end
+
+@interface IMTranscriptLocationChatItem (CKItems) // 0x223a10fd8
+
+/* instance methods */
+// 0x1d09efbac
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMAggregateAcknowledgmentChatItem (CKItems) // 0x223a11058
+
+/* instance methods */
+// 0x1d09efbc4
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface IMMessagePartHighlightChatItem (CKItems) // 0x223a113f8
+
+/* instance methods */
+// 0x1d09f19cc
+- (Class)__ck_chatItemClass;
+
+@end
+
+@interface CNGroupIdentity (CKPinnedConversationView) // 0x223a51f30
+
+/* instance methods */
+// 0x1d0cbc500
+- (id)ck_contactInstancesMatchingContacts:(id)contacts;
+
+@end
+
+@interface NSUserDefaults (CKSplitViewControllerHooks) // 0x2239fbe80
+
+/* instance methods */
+// 0x1d0b53320
+- (_Bool)ck_isSlowSendAnimationEnabled;
+// 0x1d0b53500
+- (_Bool)ck_isSpecialGlassDuringSendAnimationDisabled;
+// 0x1d0b533c0
+- (_Bool)ck_isVerySlowSendAnimationEnabled;
+// 0x1d0b53460
+- (_Bool)ck_isVeryVerySlowSendAnimationEnabled;
+// 0x1d08ce7e8
+- (_Bool)enableUpdateStateOnWillLayoutSubviews_ck;
+
+@end
+
+@interface UISplitViewController (CKSplitViewControllerHooks) // 0x2239fbec0
+
+/* instance methods */
+// 0x1d0d0e500
+- (id)ck_inspectorColumnViewController;
+// 0x1d0d0e4f8
+- (void)ck_setInspectorColumnViewController:(id)controller;
+// 0x1d08ce7f4
+- (void)setDisplayModeButtonVisibilityIfNeeded_ck:(long long)needed_ck;
+// 0x1d08ce834
+- (void)setPreferredDisplayModeIfNeeded_ck:(long long)needed_ck;
+
+@end
+
+@interface UIViewReservedRegion (CKSplitViewControllerState) // 0x223a0d700
+
+/* instance methods */
+// 0x1d09d7e7c
+- (_Bool)isHorizontalDivider_ck;
+
+@end
+
+@interface UIScrollView (CKUtilities) // 0x223a06638
+
+/* instance methods */
+// 0x1d09701c0
+- (struct CGPoint { double x0; double x1; })__ck_bottomOffset;
+// 0x1d0970230
+- (struct CGPoint { double x0; double x1; })__ck_bottomOffsetWithComputedInsets:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })insets;
+// 0x1d09701bc
+- (struct CGSize { double x0; double x1; })__ck_contentSize;
+// 0x1d0970298
+- (_Bool)__ck_isScrolledToBottom;
+// 0x1d0970344
+- (_Bool)__ck_isScrolledToTop;
+// 0x1d09703b4
+- (_Bool)__ck_isVerticallyRubberBanding;
+// 0x1d09702dc
+- (void)__ck_scrollToBottom:(_Bool)bottom;
+// 0x1d0970388
+- (void)__ck_scrollToTop:(_Bool)top;
+// 0x1d0970308
+- (struct CGPoint { double x0; double x1; })__ck_scrollToTopContentOffset;
+
+@end
+
+@interface UITableView (CKUtilities) // 0x223a06678
+
+/* instance methods */
+// 0x1d09704c4
+- (struct CGSize { double x0; double x1; })__ck_contentSize;
+// 0x1d097046c
+- (id)__ck_indexPathForLastRow;
+
+@end
+
+@interface UICollectionView (CKUtilities) // 0x223a066b8
+
+/* instance methods */
+// 0x1d0970980
+- (void)__ck_reloadDataKeepingSelection;
+// 0x1d0970634
+- (struct CGPoint { double x0; double x1; })__ck_bottomOffsetHidingIndexPath:(id)path;
+// 0x1d097068c
+- (struct CGPoint { double x0; double x1; })__ck_bottomOffsetHidingIndexPath:(id)path computedInsets:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })insets;
+// 0x1d0970694
+- (struct CGPoint { double x0; double x1; })__ck_bottomOffsetHidingIndexPath:(id)path computedInsets:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })insets skippingLayoutUpdate:(_Bool)update;
+// 0x1d09705a8
+- (struct CGSize { double x0; double x1; })__ck_contentSize;
+// 0x1d097056c
+- (id)__ck_indexPathForLastItem;
+// 0x1d09705ec
+- (_Bool)__ck_isScrolledToBottomHidingIndexPath:(id)path;
+// 0x1d09707d4
+- (struct CGPoint { double x0; double x1; })__ck_offsetForTopOfCellAtIndexPath:(id)path hidingCellAtIndexPath:(id)path;
+
+@end
+
+@interface NSAttributedString (CKUtilities) // 0x223a066f8
+
+/* class methods */
+// 0x1d0cea028
++ (id)ck_defaultAllowedAttributesForComposition;
+
+/* instance methods */
+// 0x1d0971784
+- (id)__ck_adaptiveImageGlyphAtIndex:(unsigned long long)index;
+// 0x1d098deb4
+- (long long)ck_activeTextEffectTypeInRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d0d7f91c
+- (_Bool)__ckIsCompletelyCenterAligned;
+// 0x1d09e4324
+- (id)__ck_attributedStringByApplyingRichLinkInteraction:(long long)interaction toRichLinkItems:(id)items stringDidChange:(_Bool *)change;
+// 0x1d0971854
+- (id)__ck_attributedStringByRemovingAllAttributesExcept:(id)except;
+// 0x1d09718a4
+- (id)__ck_attributedStringByTrimmingCharactersInSet:(id)set;
+// 0x1d0970e50
+- (long long)__ck_bigEmojiStyle;
+// 0x1d0970e58
+- (long long)__ck_bigEmojiStyleWithSingleBigEmojiSupported:(_Bool)supported;
+// 0x1d0970e60
+- (long long)__ck_bigEmojiStyleWithSingleBigEmojiSupported:(_Bool)supported mediaObjects:(id)objects;
+// 0x1d09717ec
+- (id)__ck_fileTransferGUIDAtIndex:(unsigned long long)index;
+// 0x1d0971698
+- (_Bool)__ck_hasAdaptiveImageGlyphAtIndex:(unsigned long long)index;
+// 0x1d097158c
+- (_Bool)__ck_isOnlyAdaptiveImageGlyphs;
+// 0x1d09715e4
+- (_Bool)__ck_isOnlyAdaptiveImageGlyphsAndWhitespace;
+// 0x1d09e4a48
+- (struct _NSRange { unsigned long long x0; unsigned long long x1; })__ck_rangeOfRichLinkItem:(id)item;
+// 0x1d09712a0
+- (id)_fileTransferForMediaObjectInMediaObjects:(id)objects matchingAdaptiveGlyphContentIdentifier:(id)identifier;
+// 0x1d097149c
+- (_Bool)_fileTransferGUIDIsForGenmojiOrAnimojiSticker:(id)sticker;
+// 0x1d098df94
+- (unsigned long long)ck_actionForIMTextStyle:(unsigned long long)style range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d098debc
+- (long long)ck_activeTextEffectTypeInRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range ignoreRangeLengthCheck:(_Bool)check;
+// 0x1d098e150
+- (unsigned long long)ck_activeTextStylesInRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d09e431c
+- (id)ck_attributedStringByApplyingRichLinkInteraction:(long long)interaction toLinkTextAttachments:(id)attachments stringDidChange:(_Bool *)change;
+// 0x1d09e4320
+- (id)ck_attributedStringByApplyingRichLinkInteraction:(long long)interaction toRichLinkConfigurations:(id)configurations stringDidChange:(_Bool *)change;
+// 0x1d098dcf0
+- (id)ck_attributedStringByApplyingTextEffectType:(long long)type range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d098dd48
+- (id)ck_attributedStringByApplyingTextStyle:(unsigned long long)style range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d098df2c
+- (id)ck_attributedStringByConverting:(id /* block */)converting range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d09e4714
+- (id)ck_attributedStringByPostProcessingURLTextForRichLinks;
+// 0x1d0cea268
+- (id)ck_attributedStringByRemovingNonAdaptiveImageGlyphEmbeds;
+// 0x1d0cea1ac
+- (id)ck_attributedStringByRemovingUnsupportedCompositionAttributes;
+// 0x1d0e313ac
+- (id)ck_attributedStringByReplacingBIUSWithIMTextStyles;
+// 0x1d0cea5dc
+- (id)ck_attributedStringByReplacingZeroWidthNoBreakSpaces;
+// 0x1d0cea210
+- (id)ck_attributedStringByStrippingEditComparisonArtifacts;
+// 0x1d098dec0
+- (id)ck_attributedStringByTogglingTextEffectNamed:(id)named range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d098dda4
+- (_Bool)ck_attributedStringHasTextEffectType:(long long)type inRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d0e30998
+- (_Bool)ck_containsIMTextEffect;
+// 0x1d0e30088
+- (_Bool)ck_containsNSTextAnimations;
+// 0x1d0e30380
+- (_Bool)ck_containsStaleEntryViewFont;
+// 0x1d0b6b6c0
+- (void)ck_enumerateAllMentionAnimationIdentifiersUsingBlock:(id /* block */)block;
+// 0x1d0e30604
+- (void)ck_enumerateTextAnimationsIn:(struct _NSRange { unsigned long long x0; unsigned long long x1; })in options:(unsigned long long)options using:(id /* block */)_using;
+// 0x1d0e31064
+- (_Bool)ck_hasTextAnimation;
+// 0x1d098e394
+- (_Bool)ck_hasTextStyle:(unsigned long long)style range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d09e48b4
+- (id)ck_linkPreviewTextAttachmentsInRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d0e3126c
+- (id)ck_textAnimationAt:(long long)at;
+// 0x1d0e311b4
+- (id)ck_textAnimationAt:(long long)at longestEffectiveRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; } *)range;
+// 0x1d0a11ec4
+- (void)ck_textKit1_enumerateAllAutomaticConfirmedMentionsUsingBlock:(id /* block */)block;
+// 0x1d0a11fe8
+- (void)ck_textKit2_enumerateAllAutomaticConfirmedMentionsUsingBlock:(id /* block */)block;
+// 0x1d0970e04
+- (_Bool)containsAttribute:(id)attribute;
+
+@end
+
+@interface NSMutableAttributedString (CKUtilities) // 0x223a06738
+
+/* instance methods */
+// 0x1d0971a64
+- (void)__ck_removeAllAttributesExcept:(id)except;
+// 0x1d098e754
+- (id)_ck_intersectingTextAnimationOnRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range getExistingAnimationRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; } *)range;
+// 0x1d0971c3c
+- (void)__ck_filterAttributes:(id /* block */)attributes;
+// 0x1d09719b8
+- (void)__ck_removeOccurencesOfString:(id)string;
+// 0x1d0e315d0
+- (void)ck_addAttribute:(id)attribute from:(id)from range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d0e31bf4
+- (void)ck_addDisplayableAttributeForIMTextEffectAttribute;
+// 0x1d0e3220c
+- (void)ck_addDisplayableAttributesForIMTextStyleAttributes;
+// 0x1d098f044
+- (void)ck_addTextStyle:(unsigned long long)style options:(unsigned long long)options range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d0e32c78
+- (void)ck_adjustFontsForBigEmojisIfNeededWithSingleBigEmojiSupported:(_Bool)supported mediaObjects:(id)objects;
+// 0x1d098e948
+- (void)ck_applyTextEffectType:(long long)type range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d098efa0
+- (void)ck_applyTextStyle:(unsigned long long)style options:(unsigned long long)options range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d098ef90
+- (void)ck_applyTextStyle:(unsigned long long)style range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d098e5d0
+- (_Bool)ck_canApplyTextEffectInRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d098e428
+- (_Bool)ck_canToggleTextEffectInRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d098f55c
+- (void)ck_convertAttributesUsingConversionHandler:(id /* block */)handler range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d098e630
+- (void)ck_removeAnimatedTextEffectsFromRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d0d6c684
+- (void)ck_removeAttributesNotIn:(id)in;
+// 0x1d098f558
+- (void)ck_removeTextStyle:(unsigned long long)style options:(unsigned long long)options range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d0e33318
+- (void)ck_removeTextStyles:(unsigned long long)styles options:(unsigned long long)options range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d0e336b4
+- (void)ck_repairTextEffects;
+// 0x1d0e32850
+- (void)ck_replaceBIUSWithIMTextStyles;
+// 0x1d0e3199c
+- (void)ck_replaceTextAnimationsWithIMTextEffects;
+// 0x1d098e42c
+- (void)ck_toggleTextEffectNamed:(id)named range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range getAdded:(_Bool *)added;
+// 0x1d098e3c4
+- (void)ck_toggleTextEffectType:(long long)type range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range getAdded:(_Bool *)added;
+
+@end
+
+@interface NSDictionary (CKUtilities) // 0x223a06778
+
+/* class methods */
+// 0x1d0c60890
++ (id)ck_newChannelContextUserInfoDictionaryWithDeviceIndependentID:(id)id;
+
+/* instance methods */
+// 0x1d09e4b88
+- (id)___ck_typingAttributesFont;
+// 0x1d0972128
+- (id)__ck_bundleIdentifier;
+// 0x1d0972034
+- (id)__ck_localizedAppNameForTranscriptAttribution;
+// 0x1d09e5374
+- (long long)ck_activeTextEffectFromTypingAttributes;
+// 0x1d09e526c
+- (unsigned long long)ck_activeTextStylesFromTypingAttributes;
+// 0x1d0aff498
+- (id)ckmfi_numberArrayForKey:(id)key;
+// 0x1d0aff67c
+- (id)ckmfi_numberForKey:(id)key;
+
+@end
+
+@interface NSIndexSet (CKUtilities) // 0x223a067b8
+
+/* instance methods */
+// 0x1d0972364
+- (void)__ck_enumerateIndexesByProximityToIndex:(unsigned long long)index usingBlock:(id /* block */)block;
+// 0x1d0972278
+- (id)__ck_indexPathItemsInSection:(long long)section;
+// 0x1d097218c
+- (id)__ck_indexPathRowsInSection:(long long)section;
+// 0x1d0972520
+- (id)__ck_indexSetShiftedForInsertedIndexes:(id)indexes removedIndexes:(id)indexes;
+
+@end
+
+@interface NSMutableIndexSet (CKUtilities) // 0x223a067f8
+
+/* instance methods */
+// 0x1d09726c8
+- (void)__ck_intersectIndexes:(id)indexes;
+
+@end
+
+@interface NSIndexPath (CKUtilities) // 0x223a06838
+
+/* instance methods */
+// 0x1d09727c0
+- (id)__ck_indexPathShiftedForInsertedIndexes:(id)indexes deletedIndexes:(id)indexes;
+
+@end
+
+@interface NSCalendar (CKUtilities) // 0x223a06878
+
+/* class methods */
+// 0x1d09730b0
++ (id)__ck_currentCalendar;
+// 0x1d097311c
++ (void)__ck_setTestCalendar:(id)calendar;
+
+/* instance methods */
+// 0x1d0972eb8
+- (unsigned long long)__ck_unitOfDisambiguityFromDate:(id)date toDate:(id)date;
+
+@end
+
+@interface NSLocale (CKUtilities) // 0x223a068b8
+
+/* class methods */
+// 0x1d097316c
++ (id)__ck_currentLocale;
+// 0x1d09731d8
++ (void)__ck_setTestLocale:(id)locale;
+
+@end
+
+@interface NSNumber (CKUtilities) // 0x223a068f8
+
+/* instance methods */
+// 0x1d0973228
+- (id)__ck_localizedString;
+
+@end
+
+@interface UIFont (CKUtilities) // 0x223a06938
+
+/* class methods */
+// 0x1d09736e4
++ (id)__ck_emphasizedFontFromFont:(id)font;
+// 0x1d0973634
++ (id)__ck_emphasizedPreferredFontForTextStyle:(id)style;
+// 0x1d0973774
++ (id)__ck_fontForStyle:(id)style weight:(double)weight;
+// 0x1d09732d4
++ (id)__ck_monospacedPreferredFontForTextStyle:(id)style;
+// 0x1d09737d4
++ (id)__ck_preferredFontForStyle:(id)style;
+// 0x1d09737e0
++ (id)__ck_preferredFontForStyle:(id)style weight:(double)weight;
+// 0x1d097368c
++ (id)__ck_shortEmphasizedPreferredFontForTextStyle:(id)style;
+// 0x1d09734e0
++ (id)__ck_shortMonospacedPreferredFontForTextStyle:(id)style;
+// 0x1d0973434
++ (id)__ck_shortPreferredFontForTextStyle:(id)style;
+// 0x1d097347c
++ (id)__ck_shortPreferredFontForTextStyle:(id)style size:(double)size;
+// 0x1d0b14ab0
++ (double)_interpolatedAdditionalFontSizeForMainScreen;
+// 0x1d098f64c
++ (id)ck_boldBalloonFont;
+// 0x1d0b14b0c
++ (id)ck_cui_cameraFontForContentSize:(id)size;
+// 0x1d0b14a8c
++ (id)ck_cui_cameraFontOfSize:(double)size;
+// 0x1d0b1506c
++ (id)ck_cui_cameraKerningForFont:(id)font;
+// 0x1d0b14e50
++ (id)ck_cui_cameraModeDialApproximateFontForContentSize:(id)size;
+// 0x1d0b14d3c
++ (id)ck_cui_cameraModeDialFontForContentSize:(id)size;
+// 0x1d0b14f68
++ (id)ck_cui_cameraPadModeDialFontForContentSize:(id)size;
+// 0x1d0b14c20
++ (id)ck_cui_cameraTimerFontForContentSize:(id)size;
+// 0x1d09d0bcc
++ (id)ck_fontWithMessageEntryTextViewFontType:(unsigned long long)type;
+// 0x1d098f5f0
++ (id)ck_italicBalloonFont;
+// 0x1d09c4628
++ (id)ck_lastResortFontOfSize:(double)size;
+
+/* instance methods */
+// 0x1d09737ec
+- (id)__ck_fontScaledByUserPreference;
+// 0x1d09c4418
+- (id)ck_fontByRemovingSymbolicTrait:(unsigned int)trait;
+// 0x1d09c45b4
+- (_Bool)ck_hasBoldTrait;
+// 0x1d0973868
+- (id)__ck_fontWithWeight:(double)weight;
+// 0x1d10d1d68
+- (_Bool)ck_canToggleItalicTraitInText:(id)text;
+// 0x1d09c43ac
+- (id)ck_fontByAddingSymbolicTrait:(unsigned int)trait;
+// 0x1d09c4484
+- (id)ck_fontBySettingBoldEnabled:(_Bool)enabled;
+// 0x1d09c44f0
+- (id)ck_fontBySettingItalicEnabled:(_Bool)enabled;
+// 0x1d09c455c
+- (_Bool)ck_hasItalicTrait;
+// 0x1d09c460c
+- (id)ck_lastResortFont;
+
+@end
+
+@interface UIKeyboard (CKUtilities) // 0x223a06978
+
+/* class methods */
+// 0x1d0973b5c
++ (double)__ck_appStripVerticalPadding;
+// 0x1d0973b30
++ (_Bool)__ck_isUsingCompactHeightPredictionBar;
+
+@end
+
+@interface UINavigationBar (CKUtilities) // 0x223a069b8
+
+/* instance methods */
+// 0x1d0973cc4
+- (void)enableBranding:(_Bool)branding forBusinessChat:(id)chat;
+// 0x1d0973e74
+- (void)_enableBusinessBranding:(_Bool)branding primaryColor:(id)color secondaryColor:(id)color;
+// 0x1d0973d9c
+- (void)enableBranding:(_Bool)branding forBusinessHandle:(id)handle;
+// 0x1d0973bd4
+- (void)setDarkEffectStyle:(_Bool)style;
+
+@end
+
+@interface UIScreen (CKUtilities) // 0x223a069f8
+
+/* instance methods */
+// 0x1d0973f7c
+- (_Bool)__ck_isFullscreen;
+// 0x1d0bdcc80
+- (unsigned long long)ck_screenSizeCategory;
+
+@end
+
+@interface UIDevice (CKUtilities) // 0x223a06a60
+
+/* class methods */
+// 0x1d0974084
++ (_Bool)__ck_currentDeviceIsMac;
+// 0x1d0974034
++ (_Bool)__ck_currentDeviceIsPadOrMac;
+
+@end
+
+@interface NSDateComponentsFormatter (CKUtilities) // 0x223a06aa0
+
+/* class methods */
+// 0x1d097419c
++ (id)__ck_durationFormatter;
+
+@end
+
+@interface IMTimingCollection (CKUtilities) // 0x223a06b70
+
+/* class methods */
+// 0x1d097fe40
++ (id)activeGlobalTimingCollections;
+// 0x1d097fdb4
++ (id)globalTimingCollectionForKey:(id)key;
+// 0x1d097ff58
++ (void)invalidateGlobalTimingCollectionForKey:(id)key;
+// 0x1d097ffbc
++ (void)invalidateGlobalTimingCollections;
+// 0x1d097fe78
++ (void)logTimingCollectionForKey:(id)key;
+
+@end
+
+@interface IMSticker (CKUtils) // 0x223a09f08
+
+/* class methods */
+// 0x1d09a8e98
++ (_Bool)dragItemIsRepositioningSticker:(id)sticker;
+// 0x1d09a9070
++ (id)_localizedEmojiStrings;
+// 0x1d09a84d8
++ (double)calculatePreviewScaleWithTargetSize:(struct CGSize { double x0; double x1; })size imageData:(id)data;
+// 0x1d09a85b0
++ (struct CGSize { double x0; double x1; })calculatedRecentsItemWidthFromStickersUltraExtensionForStickerChatItem:(id)item collectionViewWidth:(double)width;
+// 0x1d09a8e1c
++ (_Bool)dragItemIsSticker:(id)sticker;
+// 0x1d09a8f6c
++ (_Bool)dropSessionIsRepositioningSticker:(id)sticker;
+// 0x1d09a834c
++ (struct CGSize { double x0; double x1; })stickerSizeInPointsForImageData:(id)data;
+// 0x1d09a7ed4
++ (id)stickerWithMSMessageMediaPayload:(id)payload;
+
+/* instance methods */
+// 0x1d09a8238
+- (id)imageData;
+// 0x1d09a8120
+- (id)image;
+// 0x1d09a87f4
+- (double)calculatePreviewScaleWithTargetSize:(struct CGSize { double x0; double x1; })size;
+// 0x1d09a78f4
+- (id)initWithUISticker:(id)uisticker adaptiveImageGlyph:(id)glyph;
+// 0x1d0b2bb04
+- (_Bool)prepareToSend;
+// 0x1d09a8a58
+- (id)stickerEffectViewForStickerChatItem:(id)item;
+// 0x1d09a8c0c
+- (void)stickerEffectViewSnapshotForStickerChatItem:(id)item completion:(id /* block */)completion;
+// 0x1d09a8850
+- (struct CGSize { double x0; double x1; })stickerSizeInPoints;
+// 0x1d09a88a4
+- (void)stickerViewForStickerChatItem:(id)item snapshotEffectView:(_Bool)view completion:(id /* block */)completion;
+// 0x1d09a7c4c
+- (id)uiSticker;
+
+@end
+
+@interface _UISticker (ChatKit) // 0x2239f97e0
+
+/* instance methods */
+// 0x1d08bb18c
+- (long long)_ck_stickerType;
+// 0x1d08bb288
+- (id)__ck_representationWithRole:(id)role;
+// 0x1d08bb3cc
+- (id)_ck_plainStringEmojiText;
+// 0x1d08bafdc
+- (_Bool)_ck_shouldInsertInCompositionAsAdaptiveImageGlyph;
+// 0x1d08bb07c
+- (_Bool)_ck_shouldInsertInTapbackAsAdaptiveImageGlyph;
+
+@end
+
+@interface NSObject (ChatKit) // 0x223a06bb0
+
+/* class methods */
+// 0x1d097ffd4
++ (_Bool)__ck_isKindOfClass:(Class)_class;
+
+/* instance methods */
+// 0x1d0c4dcd0
+- (id)initWithNavigationController:(id)controller;
+// 0x1d0980014
+- (struct CGSize { double x0; double x1; })ck_constrainedSizeThatFits:(struct CGSize { double x0; double x1; })fits;
+// 0x1d0c4dcd8
+- (void)smsComposeControllerAppeared:(id)appeared;
+// 0x1d0c4dcdc
+- (void)smsComposeControllerCancelled:(id)cancelled;
+// 0x1d0c4dcd4
+- (void)smsComposeControllerDataInserted:(id)inserted;
+// 0x1d0c4dce4
+- (void)smsComposeControllerEntryViewContentInserted:(id)inserted;
+// 0x1d0c4dce0
+- (void)smsComposeControllerSendStarted:(id)started;
+
+@end
+
+@interface IMBrand (ChatKit) // 0x223a0d408
+
+/* class methods */
+// 0x1d09d237c
++ (id)makeBrandPlacecardForIMBrand:(id)imbrand;
+
+/* instance methods */
+// 0x1d09d230c
+- (id)primaryBrandColor;
+// 0x1d09d2344
+- (id)secondaryBrandColor;
+
+@end
+
+@interface IMFocusStateManager (ChatKit) // 0x223a1c400
+
+/* instance methods */
+// 0x1d0a7a9b0
+- (_Bool)chatMatchesActiveFocusMode:(id)mode;
+// 0x1d0a7a960
+- (_Bool)conversationMatchesActiveFocusMode:(id)mode;
+// 0x1d0a7a9f4
+- (_Bool)senderMatchesActiveFocusModeForMessage:(id)message;
+// 0x1d0f071ec
+- (void)updateFocusStateForCurrentFocusFilterAction:(id /* block */)action;
+// 0x1d0a7aae0
+- (void)updateFocusStateForCurrentFocusFilterActionAsync;
+
+@end
+
+@interface UIMenu (ChatKit) // 0x223a443a0
+
+/* class methods */
+// 0x1d0c384fc
++ (long long)ck_indexAfterMenuWithMenuIdentifier:(id)identifier inMenuElementsArray:(id)array;
+// 0x1d0c383fc
++ (long long)ck_indexOfMenuWithMenuIdentifier:(id)identifier inMenuElementsArray:(id)array;
+// 0x1d0c3868c
++ (long long)ck_menuInsertionIndexAfterIndex:(unsigned long long)index inMenuElementsArray:(id)array;
+
+@end
+
+@interface UIInputContextHistory (ChatKit) // 0x223a5cf08
+
+/* instance methods */
+// 0x1d0d2ebbc
+- (_Bool)addChatItems:(id)items withConversation:(id)conversation;
+
+@end
+
+@interface IMCommSafetySettingsManager (ChatKit) // 0x223a6b658
+
+/* instance methods */
+// 0x1d0e4a7ec
+- (id)sensitiveStickerAttributionText:(_Bool)text;
+// 0x1d0e4a504
+- (id)sensitiveStickerLinkText:(_Bool)text;
+
+@end
+
+@interface IMMetricsCollector (ChatKit) // 0x223a760d8
+
+/* instance methods */
+// 0x1d0ff3ec8
+- (void)trackDidConfirmExpressiveTextWithContext:(id)context effectCount:(long long)count minimumEffectLength:(long long)length maximumEffectLength:(long long)length averageEffectLength:(long long)length medianEffectLength:(long long)length effectLengthStandardDeviation:(long long)deviation;
+// 0x1d0ff39a4
+- (void)trackDidSelectTextEffect:(long long)effect effectLength:(long long)length;
+// 0x1d0ff3ba4
+- (void)trackDidSelectTextStyle:(unsigned long long)style styleLength:(long long)length;
+
+@end
+
+@interface UICommand (ChatKit) // 0x223a79090
+
+/* class methods */
+// 0x1d1084084
++ (id)ck_toggleTimeStampWithAction:(SEL)action;
+
+@end
+
+@interface UIKeyCommand (ChatKit) // 0x223a790d0
+
+/* class methods */
+// 0x1d10840a0
++ (id)ck_debugMenuWithAction:(SEL)action;
+
+@end
+
+@interface UIBarButtonItem (ChatKit) // 0x223a7cce8
+
+/* class methods */
+// 0x1d11336f8
++ (id)ck_tapbackItemWithChatItem:(id)item target:(id)target action:(SEL)action;
+
+/* instance methods */
+// 0x1d11339bc
+- (void)ck_applyBadgedCount:(long long)count;
+
+@end
+
+@interface IMEmojiTapback (ChatKit) // 0x223a85550
+
+/* instance methods */
+// 0x1d1254308
+- (_Bool)isEqualIgnoringModifiersToEmojiTapback:(id)tapback;
+
+@end
+
+@interface UIButton (ChatKit) // 0x223a86220
+
+/* instance methods */
+// 0x1d127c8ac
+- (void)popCommSafetyMenu:(id)menu;
+
+@end
+
+@interface NSURL (ChatKitAdditions) // 0x223a064f8
+
+/* class methods */
+// 0x1d096d490
++ (id)ckURLForResource:(id)resource withExtension:(id)extension;
+// 0x1d09c0880
++ (id)__ck_appleMapsURLForCoordinate:(struct CLLocationCoordinate2D { double x0; double x1; })coordinate coordinateName:(id)name;
+// 0x1d096d530
++ (id)ckSMSURLFromBusinessChatURL:(id)url;
+// 0x1d096d524
++ (id)ckURLForChatIdentifier:(id)identifier entryBody:(id)body;
+
+/* instance methods */
+// 0x1d096dbc8
+- (id)ckLaunchURLBalloonPluginPayload;
+// 0x1d096dfb4
+- (id)ckLaunchURLPostComposeDismissal;
+// 0x1d096ddc0
+- (_Bool)ckAllowRetargeting;
+// 0x1d096d7a0
+- (id)ckCollaborationSceneIdentifier;
+// 0x1d096d8d0
+- (id)ckFaceTimeConversationUUID;
+// 0x1d096ddfc
+- (_Bool)ckIsLaunchAppURL;
+// 0x1d096d9ec
+- (_Bool)ckIsSMSPrivateURLScheme;
+// 0x1d096de38
+- (_Bool)ckIsUnitTestingURL;
+// 0x1d096d9b0
+- (_Bool)ckKeepTranscriptStatus;
+// 0x1d096da40
+- (id)ckLaunchURLBalloonPluginBundleID;
+// 0x1d096e2e4
+- (id)ckLaunchURLPresentContentForMessageGUID;
+// 0x1d096d724
+- (_Bool)ckNeedLaunchStewie;
+// 0x1d096d764
+- (_Bool)ckShouldInitiateCollaborationWithSend;
+// 0x1d096d760
+- (_Bool)ckShouldSendImmediately;
+// 0x1d096d6e8
+- (_Bool)ckShouldShowComposeUI;
+// 0x1d096d974
+- (_Bool)ckShouldShowDigitalTouchCanvas;
+// 0x1d096e124
+- (id)ckSuggestedReplies;
+// 0x1d096d814
+- (id)ckURLByPercentEncodingFragment;
+// 0x1d096d6e4
+- (id)ckWillNotLaunchComposeUIURL;
+
+@end
+
+@interface UIImage (ChatKitAdditions) <NSDiscardableContent> // 0x223a06538
+
+/* class methods */
+// 0x1d096f068
++ (id)__ck_actionImageForSubscriptionShortName:(id)name;
+// 0x1d096f0b0
++ (id)__ck_actionImageForSubscriptionShortName:(id)name isFilled:(_Bool)filled;
+// 0x1d096f17c
++ (id)__ck_actionImageForSubscriptionShortName:(id)name isFilled:(_Bool)filled filledTextColor:(id)color filledBackgroundColor:(id)color unFilledTextColor:(id)color unFilledBackgroundColor:(id)color;
+// 0x1d096f314
++ (id)_renderActionImageForSubscriptionShortName:(id)name isFilled:(_Bool)filled filledTextColor:(id)color filledBackgroundColor:(id)color unFilledTextColor:(id)color unFilledBackgroundColor:(id)color traitCollection:(id)collection;
+// 0x1d096e570
++ (id)abImageNamed:(id)named;
+// 0x1d0a0d808
++ (id)badgeIconForImageNamed:(id)named inBundle:(id)bundle;
+// 0x1d096e4d8
++ (id)ckColorImageOfSize:(struct CGSize { double x0; double x1; })size withColor:(id)color;
+// 0x1d096e454
++ (id)ckImageNamed:(id)named;
+// 0x1d096e45c
++ (id)ckImageNamed:(id)named compatibleWithTraitCollection:(id)collection;
+// 0x1d096efbc
++ (id)ckImageNamed:(id)named withTintColor:(id)color;
+// 0x1d096e604
++ (id)ckImageWithData:(id)data;
+// 0x1d096f02c
++ (id)ckTemplateImageNamed:(id)named;
+// 0x1d098bba8
++ (id)ck_imageWithEmoji:(id)emoji;
+// 0x1d0a0d890
++ (id)placeholderExtensionIcon;
+
+/* instance methods */
+// 0x1d0a0d990
+- (_Bool)beginContentAccess;
+// 0x1d0a0d99c
+- (void)discardContentIfPossible;
+// 0x1d0a0d998
+- (void)endContentAccess;
+// 0x1d0a0d9a0
+- (_Bool)isContentDiscarded;
+// 0x1d096ed54
+- (void)decode;
+// 0x1d096eadc
+- (id)__ck_ASTCRepresentation;
+// 0x1d096ea80
+- (struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })__ck_contentsCenter;
+// 0x1d09c68e8
+- (id)__ck_heicsImageData;
+// 0x1d0ce1018
+- (id)__ck_imageScaledToFillSize:(struct CGSize { double x0; double x1; })size;
+// 0x1d096e808
+- (id)__ck_imageWithOrientation:(long long)orientation;
+// 0x1d09f2124
+- (id)__ck_imageWithTrimmedTransparency;
+// 0x1d09c68cc
+- (id)__ck_pngImageData;
+// 0x1d096e6bc
+- (id)__ck_resizableBalloonWithBalloonDescriptor:(struct CKBalloonDescriptor_t { signed char x0; signed char x1; signed char x2; signed char x3; unsigned long long x4; double x5; signed char x6; struct IMColorComponents { double x0; double x1; double x2; double x3; } x7; struct IMColorComponents { double x0; double x1; double x2; double x3; } x8; _Bool x9; long long x10; long long x11; _Bool x12; _Bool x13; _Bool x14; _Bool x15; _Bool x16; })descriptor framed:(_Bool)framed;
+// 0x1d09c67ec
+- (_Bool)__ck_writePNGToFilePath:(id)path error:(id *)error;
+// 0x1d09c6844
+- (_Bool)__ck_writePNGToURL:(id)url error:(id *)error;
+// 0x1d096ed78
+- (id)ckImageWithTintColor:(id)color;
+// 0x1d096ed90
+- (id)ckImageWithTintColor:(id)color insets:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })insets traitCollection:(id)collection;
+// 0x1d098bd20
+- (id)ck_croppedImageWithRect:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })rect;
+// 0x1d096ec30
+- (id)ck_imageCroppedToCircle;
+// 0x1d098bddc
+- (id)ck_maskedImageWithBezierPath:(id)path;
+// 0x1d0a0d744
+- (id)iconForInterfaceStyle:(long long)style;
+
+@end
+
+@interface CKShare (ChatKitAdditions) // 0x223a06578
+
+/* instance methods */
+// 0x1d096f8f0
+- (unsigned long long)_nonOwnerInvitedParticipantsCount;
+// 0x1d096f928
+- (unsigned long long)_nonOwnerParticipantsCountWithAcceptanceStatus:(long long)status;
+// 0x1d096f73c
+- (_Bool)isCloudKitShareRemovable;
+
+@end
+
+@interface UIColor (ChatKitAdditions) // 0x223a065b8
+
+/* class methods */
+// 0x1d096fd64
++ (id)_ckSystemGroupedBackgroundColor;
+// 0x1d096fe1c
++ (id)_ckColor:(id)color forUserInterfaceStyle:(long long)style;
+// 0x1d096fcac
++ (id)_ckSecondarySystemBackgroundColor;
+// 0x1d096fdc0
++ (id)_ckSecondarySystemGroupedBackgroundColor;
+// 0x1d096fc50
++ (id)_ckSystemBackgroundColor;
+// 0x1d096fd08
++ (id)_ckTertiarySystemBackgroundColor;
+// 0x1d096fa74
++ (id)ckColorNamed:(id)named;
+// 0x1d09d81dc
++ (id)ck_colorWithIMColorComponents:(struct IMColorComponents { double x0; double x1; double x2; double x3; })components;
+// 0x1d096fad8
++ (id)dynamicColorWithLightColor:(id)color darkColor:(id)color;
+
+/* instance methods */
+// 0x1d09d8194
+- (struct IMColorComponents { double x0; double x1; double x2; double x3; })ck_imColorComponents;
+// 0x1d09adae8
+- (_Bool)ck_isCloseToColor:(id)color;
+// 0x1d09ada40
+- (_Bool)ck_isVeryDark;
+// 0x1d09ada84
+- (_Bool)ck_isVeryLight;
+// 0x1d0973994
+- (id)colorByBlendingWithColor:(id)color;
+// 0x1d0973a60
+- (id)colorByBlendingWithColor:(id)color withFraction:(double)fraction;
+// 0x1d096fbc0
+- (id)resolvedColorForTraitCollection:(id)collection;
+
+@end
+
+@interface UIButtonConfiguration (ChatKitAdditions) // 0x223a065f8
+
+/* class methods */
+// 0x1d096ff34
++ (id)ckCreateButtonConfigurationWithType:(long long)type withImage:(id)image;
+// 0x1d096ff40
++ (id)ckCreateButtonConfigurationWithType:(long long)type withImage:(id)image withTitle:(id)title withFont:(id)font;
+// 0x1d096ff14
++ (id)ckCreateButtonConfigurationWithType:(long long)type withTitle:(id)title;
+// 0x1d096ff24
++ (id)ckCreateButtonConfigurationWithType:(long long)type withTitle:(id)title withFont:(id)font;
+
+@end
+
+@interface IMBalloonPluginManager (ChatKitAdditions) // 0x223a2a2c8
+
+/* instance methods */
+// 0x1d0b23f74
+- (id)balloonControllerForIMChatItem:(id)item contextIdentifier:(id)identifier;
+
+@end
+
+@interface IMPluginPayload (ChatKitAdditions) // 0x223a60138
+
+/* instance methods */
+// 0x1d0d5c07c
+- (id)__ck_photoCompositionMediaObjects;
+// 0x1d0d5c084
+- (id)__ck_photoCompositionMediaObjectsWithKeyToTrasferGUIDMap:(id)guidmap;
+// 0x1d0d5c1e4
+- (id)__ck_photoCompositionString;
+// 0x1d0d5c39c
+- (id)__ck_superFormatStringTransferGUIDs:(id *)guids mediaObjects:(id *)objects;
+// 0x1d0d5c028
+- (id)cleansedCopy;
+
+@end
+
+@interface NSError (CloudKitHelpers) // 0x223a2a0e8
+
+/* instance methods */
+// 0x1d0b229a8
+- (id)underlyingCKError;
+// 0x1d0b22908
+- (id)updatedServerChangedShare;
+
+@end
+
+@interface UIResponder (FirstResponder) // 0x223a1d6e0
+
+/* class methods */
+// 0x1d0a82c90
++ (id)currentFirstResponder;
+
+/* instance methods */
+// 0x1d0a82cf4
+- (void)findFirstResponder:(id)responder;
+
+@end
+
+@interface UITraitCollection (ForCoreChatController) // 0x2239f3658
+
+/* instance methods */
+// 0x1d0cf5378
+- (_Bool)__ckIsRegularOnlyEnvironment;
+// 0x1d0d9218c
+- (_Bool)__ck_hasRegularSizeClass;
+// 0x1d0e43b6c
+- (id)balloonBackdropGroupName;
+// 0x1d086bb98
+- (_Bool)ck_chatItemLayoutNeedsInvalidationForPreviousTraitCollection:(id)collection;
+// 0x1d0c49448
+- (id)ck_homeScreenIconStyleConfiguration;
+// 0x1d1194710
+- (long long)ck_systemUserInterfaceStyle;
+// 0x1d109173c
+- (_Bool)isTranscriptBackgroundActive;
+// 0x1d0e43d08
+- (id)tapbackBackdropGroupName;
+// 0x1d0d9d738
+- (double)transcriptBackgroundLuminosity;
+
+@end
+
+@interface NSTextLayoutFragment (FragmentView) // 0x223a539f0
+
+/* instance methods */
+// 0x1d0cd654c
+- (void)_ck_getFragmentViewFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } *)frame getBounds:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } *)bounds textContainerInset:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })inset;
+
+@end
+
+@interface CAAnimation (Helper) // 0x2239f6ed0
+
+/* class methods */
+// 0x1d0b1f47c
++ (id)ck_opacityAnimationForRevealingSticker:(_Bool)sticker;
+// 0x1d0b1f3a4
++ (id)ck_springAnimationForRevealingReactWithASticker;
+// 0x1d0b1f2f0
++ (id)ck_springAnimationForRevealingSticker:(_Bool)sticker;
+// 0x1d0b1f9a0
++ (id)ck_stickerFlyInBoundsAnimationFromSize:(struct CGSize { double x0; double x1; })size toSize:(struct CGSize { double x0; double x1; })size;
+// 0x1d0b1f530
++ (id)ck_stickerFlyInMoveAnimationFromRect:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })rect toRect:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })rect;
+// 0x1d0b1f8cc
++ (id)ck_stickerFlyInScaleAnimation;
+// 0x1d0b1f7e8
++ (id)ck_stickerFlyInSpringAnimation;
+// 0x1d0b1fa9c
++ (id)ck_stickerFlyInTransformAnimationTo:(struct CATransform3D { double x0; double x1; double x2; double x3; double x4; double x5; double x6; double x7; double x8; double x9; double x10; double x11; double x12; double x13; double x14; double x15; })to;
+
+/* instance methods */
+// 0x1d089cd34
+- (void)ck_requestHighFrameRate;
+
+@end
+
+@interface UIViewPropertyAnimator (Helper) // 0x2239f6f90
+
+/* class methods */
+// 0x1d089d83c
++ (id)ck_viewPropertyAnimatorWithMass:(double)mass stiffness:(double)stiffness damping:(double)damping;
+// 0x1d089d7ac
++ (id)ck_viewPropertyAnimatorWithMass:(double)mass stiffness:(double)stiffness damping:(double)damping initialVelocity:(struct CGVector { double x0; double x1; })velocity;
+
+@end
+
+@interface UIView (Helper) // 0x2239faa98
+
+/* instance methods */
+// 0x1d0cfdb90
+- (id)__ck_addEqualityConstraintWithItem:(id)item toItem:(id)item usingAttribute:(long long)attribute;
+// 0x1d09729d0
+- (struct CGSize { double x0; double x1; })__ck_alignmentRectSizeForFrameSize:(struct CGSize { double x0; double x1; })size;
+// 0x1d0972e5c
+- (void)__ck_applyPortalGlassEffect;
+// 0x1d09728c0
+- (_Bool)__ck_containsFirstResponder;
+// 0x1d0972e64
+- (void)__ck_ensureMinimumTouchInsets;
+// 0x1d0972a28
+- (struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })__ck_frameForAlignmentRect:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })rect alignmentRectInsets:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })insets;
+// 0x1d09729fc
+- (struct CGSize { double x0; double x1; })__ck_frameSizeForAlignmentRectSize:(struct CGSize { double x0; double x1; })size;
+// 0x1d0972a4c
+- (struct CGSize { double x0; double x1; })__ck_frameSizeForAlignmentRectSize:(struct CGSize { double x0; double x1; })size alignmentRectInsets:(struct UIEdgeInsets { double x0; double x1; double x2; double x3; })insets;
+// 0x1d0972c88
+- (void)__ck_makeEdgesEqualTo:(id)to;
+// 0x1d0972a88
+- (void)__ck_makeEdgesEqualToHorizontalSafeArea:(id)area;
+// 0x1d0972e60
+- (void)__ck_removePortalGlassEffect;
+// 0x1d0df3f30
+- (void)ck_applyGlassBackground;
+// 0x1d0df3fe0
+- (void)ck_applyGlassConfiguration:(id)configuration;
+// 0x1d0f0bd3c
+- (void)ck_applyGlassGroup;
+// 0x1d0b93780
+- (struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })ck_identityTransformFrame;
+// 0x1d0b93868
+- (struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; })ck_identityTransformFrameInView:(id)view;
+// 0x1d0b933f4
+- (void)ck_performAnimationVisibility:(_Bool)visibility animated:(_Bool)animated completion:(id /* block */)completion;
+// 0x1d0b933e4
+- (void)ck_performHideAnimated:(_Bool)animated completion:(id /* block */)completion;
+// 0x1d0b933d4
+- (void)ck_performRevealAnimated:(_Bool)animated completion:(id /* block */)completion;
+// 0x1d0b9359c
+- (void)ck_performUnanimatedVisibility:(_Bool)visibility completion:(id /* block */)completion;
+// 0x1d08c2c24
+- (void)ck_recursivelySetContentScaleFactor:(double)factor;
+// 0x1d0df4084
+- (void)ck_removeGlassBackground;
+// 0x1d0b27724
+- (void)ck_setBoundsHeight:(double)height;
+// 0x1d0b276b8
+- (void)ck_setBoundsWidth:(double)width;
+// 0x1d0b27790
+- (void)ck_setPositionX:(double)x;
+// 0x1d0b277fc
+- (void)ck_setPositionY:(double)y;
+// 0x1d0b27868
+- (void)ck_setScaleX:(double)x;
+// 0x1d0b278d4
+- (void)ck_setScaleY:(double)y;
+// 0x1d0ff3840
+- (id)ck_superBalloonView;
+// 0x1d0bb19e8
+- (void)layoutGradientViewsIfNeeded;
+// 0x1d0c43d2c
+- (void)messageAcknowledgmentBounceView:(id /* block */)view;
+// 0x1d0c43ea8
+- (void)messageAcknowledgmentShrinkViewToPoint:(struct CGPoint { double x0; double x1; })point completion:(id /* block */)completion;
+// 0x1d0b8b6c0
+- (_Bool)pointMostlyInside:(struct CGPoint { double x0; double x1; })inside threshold:(double)threshold velocity:(struct CGPoint { double x0; double x1; })velocity;
+// 0x1d0e441d4
+- (id)registerForBalloonBackdropGroupTraitChangesWithTarget:(id)target action:(SEL)action;
+// 0x1d0bb1920
+- (void)setGradientViewsNeedLayout;
+
+@end
+
+@interface PFPosterConfiguration (Helper) // 0x223a0adf8
+
+/* class methods */
+// 0x1d09b4dc8
++ (id)ck_temporaryImageDirectoryURL;
+
+/* instance methods */
+// 0x1d09b4b9c
+- (id)ck_newPosterKitPosterConfigurationForPlayground:(_Bool)playground withError:(out id *)error;
+
+@end
+
+@interface UIFontDescriptor (Helper) // 0x223a2c0e0
+
+/* instance methods */
+// 0x1d0b2edec
+- (_Bool)ck_hasBoldTrait;
+// 0x1d0b2ed68
+- (id)ck_fontDescriptorByAddingSymbolicTrait:(unsigned int)trait;
+// 0x1d0b2ecfc
+- (id)ck_fontDescriptorByRemovingSymbolicTrait:(unsigned int)trait;
+// 0x1d0b2ee04
+- (id)ck_fontDescriptorBySettingBoldEnabled:(_Bool)enabled;
+// 0x1d0b2ee34
+- (id)ck_fontDescriptorBySettingItalicEnabled:(_Bool)enabled;
+// 0x1d0b2edd4
+- (_Bool)ck_hasItalicTrait;
+
+@end
+
+@interface UIWindowScene (Helper) // 0x223a453d8
+
+/* instance methods */
+// 0x1d0c422e0
+- (_Bool)__ck_isFullscreen;
+
+@end
+
+@interface LSPlugInKitProxy (IconAdditions) // 0x223a14ab0
+
+/* instance methods */
+// 0x1d0a0d9a8
+- (id)iconDataForInterfaceStyle:(long long)style;
+// 0x1d0a0da34
+- (id)iconForInterfaceStyle:(long long)style;
+
+@end
+
+@interface IMBalloonAppExtension (ImageLoading) // 0x223a14af0
+
+/* instance methods */
+// 0x1d0a0fdb8
+- (id)containingBundleIdentifier;
+// 0x1d0a0de48
+- (id)__ck_appIconImageInFormat:(int)format;
+// 0x1d0a0e178
+- (id)__ck_breadcrumbImage;
+// 0x1d0a0de1c
+- (id)__ck_browserImageForInterfaceStyle:(long long)style;
+// 0x1d0a0de2c
+- (id)__ck_browserImageGenerateSynchronously:(_Bool)synchronously interfaceStyle:(long long)style allowPlaceholder:(_Bool)placeholder;
+// 0x1d0a0db1c
+- (id)__ck_generateAssetCatalogImageForInterfaceStyle:(long long)style;
+// 0x1d0a0df70
+- (void)__ck_generateStatusImage:(id /* block */)image;
+// 0x1d0a0daac
+- (id)__ck_iconServicesBundleIdentifier;
+// 0x1d0a0e188
+- (id)__ck_pollsBalloonPluginImage;
+// 0x1d0a0daa4
+- (_Bool)__ck_preferIconServices;
+// 0x1d0a0de40
+- (id)__ck_statusImage;
+// 0x1d0a0e180
+- (id)__ck_tapToRadarBalloonPluginImage;
+// 0x1d0a0de3c
+- (id)__ck_typingImage;
+// 0x1d0a0dd1c
+- (id)_generatePlaceholderImageForInterfaceStyle:(long long)style;
+// 0x1d0a0dc88
+- (id)_validProxy;
+
+@end
+
+@interface IMBalloonPlugin (ImageLoading) // 0x223a14b30
+
+/* class methods */
+// 0x1d0a0f99c
++ (id)__ck_appIconFromPayloadDictionary:(id)dictionary pluginBundleID:(id)id withCompletionBlock:(id /* block */)block;
+// 0x1d0a0f990
++ (id)__ck_appIconFromPayloadDictionary:(id)dictionary withCompletionBlock:(id /* block */)block;
+// 0x1d0a0e410
++ (id)__ck_placeholderImageForInterfaceStyle:(long long)style;
+
+/* instance methods */
+// 0x1d0a0fbcc
+- (id)description;
+// 0x1d0a0e190
+- (id)__ck_cacheKeyForInterfaceStyle:(long long)style;
+// 0x1d0a0f4c0
+- (id)__ck_badgeImage;
+// 0x1d0a0eac8
+- (id)__ckImageForInterfaceStyle:(long long)style generateSynchronously:(_Bool)synchronously allowPlaceholder:(_Bool)placeholder;
+// 0x1d0a0f82c
+- (id)__ck_breadcrumbImage;
+// 0x1d0a0f2c4
+- (id)__ck_browserImageForInterfaceStyle:(long long)style;
+// 0x1d0a0f2d4
+- (id)__ck_browserImageGenerateSynchronously:(_Bool)synchronously interfaceStyle:(long long)style allowPlaceholder:(_Bool)placeholder;
+// 0x1d0a0f2e4
+- (id)__ck_browserImageName:(_Bool *)name;
+// 0x1d0a0e46c
+- (id)__ck_cachedAssetCatalogImageForInterfaceStyle:(long long)style;
+// 0x1d0a0e51c
+- (id)__ck_generateAssetCatalogImageForInterfaceStyle:(long long)style;
+// 0x1d0a0e8cc
+- (id)__ck_generateIconForInterfaceStyle:(long long)style notify:(_Bool)notify;
+// 0x1d0a0f7cc
+- (void)__ck_generateStatusImage:(id /* block */)image;
+// 0x1d0a0e300
+- (id)__ck_iconServicesBundleIdentifier;
+// 0x1d0a0e370
+- (id)__ck_iconServicesDescriptor;
+// 0x1d0a0e618
+- (id)__ck_iconServicesIconForInterfaceStyle:(long long)style;
+// 0x1d0a0e1e8
+- (void)__ck_postImageUpdateNotificationWithImage:(id)image;
+// 0x1d0a0e2f8
+- (_Bool)__ck_preferIconServices;
+// 0x1d0a0eda0
+- (void)__ck_prefetchBrowserImageForInterfaceStyle:(long long)style;
+// 0x1d0a0f720
+- (id)__ck_statusImage;
+// 0x1d0a0f830
+- (id)__ck_statusImageForTransport;
+// 0x1d0a0f87c
+- (id)__ck_statusJPEGImageDataForTransportWithCompressionFactor:(double)factor;
+// 0x1d0a0f71c
+- (id)__ck_typingImage;
+// 0x1d0a0f8d4
+- (id)_scaledImage:(id)image xscale:(double)xscale yscale:(double)yscale;
+// 0x1d0a0fc40
+- (id)appStoreBadgeIcon;
+// 0x1d0a0fcfc
+- (id)recentsBadgeIcon;
+
+@end
+
+@interface NSItemProvider (MapUtils) // 0x223a0b738
+
+/* class methods */
+// 0x1d09bfed8
++ (id)__ck_itemProviderForAppleMapsCoordinateURL:(id)url vCardURL:(id)url;
+
+/* instance methods */
+// 0x1d09c02a8
+- (void)__ck_loadDataForAppleMapVCard:(id /* block */)vcard;
+// 0x1d0a2bd10
+- (_Bool)supportedInQLController;
+
+@end
+
+@interface NSTextLayoutManager (Mentions) // 0x2239f8c58
+
+/* instance methods */
+// 0x1d08b2de0
+- (unsigned long long)ck_animatingMentionsGlyphCount;
+
+@end
+
+@interface NSTextLineFragment (Mentions) // 0x223a46cb0
+
+/* instance methods */
+// 0x1d0c4dce8
+- (unsigned long long)ck_animatingMentionsGlyphCount;
+// 0x1d0c4ddd0
+- (void)ck_enumerateRunsWithBlock:(id /* block */)block;
+
+@end
+
+@interface PXPhotosUIViewController (MessagesSupport) <QLPreviewControllerDelegate, CKQLPreviewControllerDelegate, QLPreviewControllerConformingDelegate, CKMacToolbarItemProvider> // 0x223a52250
+
+/* instance methods */
+// 0x1d0cc2b10
+- (id)additionalActivitiesTypesForPreviewController:(id)controller;
+// 0x1d0cc29cc
+- (id)excludedActivityTypesForPreviewController:(id)controller;
+// 0x1d0cc3248
+- (long long)previewController:(id)controller editingModeForPreviewItem:(id)item;
+// 0x1d0cc2f08
+- (id)previewController:(id)controller transitionViewForPreviewItem:(id)item uncroppedSourceFrame:(struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } *)frame;
+// 0x1d0cc2ec0
+- (void)previewControllerDidDismiss:(id)dismiss;
+// 0x1d0cc2dc0
+- (void)previewControllerWillDismiss:(id)dismiss;
+// 0x1d0cc39a4
+- (void)configureWithToolbarController:(id)controller;
+// 0x1d0cc2ce4
+- (id)_assetReferenceForPreviewItem:(id)item;
+// 0x1d0cc39b4
+- (void)_handleBackButton;
+// 0x1d0cc34e8
+- (id)chatItemForMediaObject:(id)object previewController:(id)controller;
+// 0x1d0cc2910
+- (id)ck_chatController;
+// 0x1d0cc2884
+- (id)ck_transitionView;
+// 0x1d0cc3998
+- (id)contextualCKChatItemsForPreviewController:(id)controller;
+// 0x1d0cc3990
+- (id)invisibleInkEffectControllerForPreviewController:(id)controller;
+// 0x1d0cc36c4
+- (void)previewController:(id)controller sendTapback:(id)tapback targetChatItem:(id)item isRemoval:(_Bool)removal;
+// 0x1d0cc3794
+- (_Bool)previewController:(id)controller shouldShowTapbackAttributionForChatItem:(id)item;
+// 0x1d0cc3848
+- (_Bool)previewController:(id)controller shouldShowTapbackPickerForChatItem:(id)item;
+// 0x1d0cc36c0
+- (void)previewControllerDidCancelDismiss:(id)dismiss;
+// 0x1d0cc3574
+- (_Bool)previewControllerIsInGroupConversation:(id)conversation;
+// 0x1d0cc38fc
+- (_Bool)previewControllerShouldEnableStickerTapbacks:(id)tapbacks;
+// 0x1d0cc39a8
+- (void)providerWillBeRemovedFromToolbarController:(id)controller;
+// 0x1d0cc3300
+- (void)replyButtonTappedForMediaObject:(id)object previewController:(id)controller;
+// 0x1d0cc3448
+- (void)saveButtonTappedForMediaObject:(id)object previewController:(id)controller;
+// 0x1d0cc3608
+- (void)sendMessageAcknowledgment:(long long)acknowledgment chatItem:(id)item previewController:(id)controller;
+// 0x1d0cc2950
+- (void)setCk_chatController:(id)controller;
+// 0x1d0cc2890
+- (void)setCk_transitionView:(id)view;
+// 0x1d0cc2cb0
+- (_Bool)shouldHideInteractionOptions;
+// 0x1d0cc3250
+- (_Bool)shouldShowReplyButtonForMediaObject:(id)object previewController:(id)controller;
+// 0x1d0cc39ac
+- (id)toolbarItemForIdentifier:(id)identifier;
+
+@end
+
+@interface UITextView (PrintSupport) // 0x2239f9f00
+
+/* class methods */
+// 0x1d09836c0
++ (_Bool)ck_supportsDynamicallyTogglingAllowsTextAnimations;
+
+/* instance methods */
+// 0x1d11e0358
+- (long long)ck_activeTextEffectTypeInRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d11e0280
+- (unsigned long long)ck_activeTextStylesInRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d11e0830
+- (void)ck_applyWithTextStyle:(unsigned long long)style toRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range baseFont:(id)font;
+// 0x1d11e06dc
+- (void)ck_applyWithTextStyle:(unsigned long long)style toRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range baseFont:(id)font undo:(id /* block */)undo;
+// 0x1d11dfb5c
+- (_Bool)ck_containsStaleEntryViewFont;
+// 0x1d08bda8c
+- (void)ck_drawVisibleTextInCurrentContextWithContainerView:(id)view;
+// 0x1d11dfe64
+- (id)ck_firstTextAnimation;
+// 0x1d11e01c4
+- (_Bool)ck_hasPlayingOrPausedTextAnimator;
+// 0x1d11dfd04
+- (void)ck_invalidateAllAnimators;
+// 0x1d1062440
+- (_Bool)ck_isCursorDirectlyAfterBracketCharacter;
+// 0x1d11dffc4
+- (_Bool)ck_isLastTextAnimation:(id)animation;
+// 0x1d121e7e4
+- (_Bool)ck_isTextLayoutExclusivelyUsingRTLWritingDirection;
+// 0x1d110da3c
+- (void)ck_moveFloatingCursorToOriginOfDocument;
+// 0x1d11e0d8c
+- (void)ck_toggleTextEffect:(long long)effect inRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range getAdded:(_Bool *)added undo:(id /* block */)undo;
+// 0x1d11e09b8
+- (void)ck_toggleTextEffectNamed:(id)named inRange:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range getAdded:(_Bool *)added undo:(id /* block */)undo;
+
+@end
+
+@interface NSString (SMSPhoneNumberNormalization) // 0x2239fc140
+
+/* class methods */
+// 0x1d0cff220
++ (id)ck_localizedMovedStringWithNumberOfPeople:(unsigned long long)people UTType:(id)uttype numberOfFiles:(unsigned long long)files;
+// 0x1d09c07b8
++ (id)__ck_appleMapsURLStringForCoordinate:(struct CLLocationCoordinate2D { double x0; double x1; })coordinate coordinateName:(id)name;
+// 0x1d0cff410
++ (id)ck_localizedAddPeopleStringWithNumberOfPeople:(unsigned long long)people UTType:(id)uttype numberOfFiles:(unsigned long long)files;
+// 0x1d0cff7f0
++ (id)ck_localizedCommentedPeopleStringWithNumberOfPeople:(unsigned long long)people UTType:(id)uttype numberOfFiles:(unsigned long long)files;
+// 0x1d0cfec50
++ (id)ck_localizedCreatedStringWithNumberOfPeople:(unsigned long long)people UTType:(id)uttype numberOfFiles:(unsigned long long)files;
+// 0x1d0cfee40
++ (id)ck_localizedDeletedStringWithNumberOfPeople:(unsigned long long)people UTType:(id)uttype numberOfFiles:(unsigned long long)files;
+// 0x1d0cfe870
++ (id)ck_localizedEditStringWithNumberOfPeople:(unsigned long long)people UTType:(id)uttype numberOfFiles:(unsigned long long)files;
+// 0x1d0cff600
++ (id)ck_localizedRemovePeopleStringWithNumberOfPeople:(unsigned long long)people UTType:(id)uttype numberOfFiles:(unsigned long long)files;
+// 0x1d0cff030
++ (id)ck_localizedRenamedStringWithNumberOfPeople:(unsigned long long)people UTType:(id)uttype numberOfFiles:(unsigned long long)files;
+// 0x1d0cfea60
++ (id)ck_localizedUpdateStringWithNumberOfPeople:(unsigned long long)people UTType:(id)uttype numberOfFiles:(unsigned long long)files;
+// 0x1d0cff9e0
++ (id)ck_suggestionCategoryTitleWithNumberOfSenders:(long long)senders documentTitle:(id)title numberOfFiles:(long long)files numberOfItems:(long long)items aggregateContentType:(id)type aggregateNoticeType:(long long)type;
+
+/* instance methods */
+// 0x1d0970ad8
+- (_Bool)__ck_containsOnlyCharactersFromSet:(id)set;
+// 0x1d0b26298
+- (id)__ck_generateImageForFont:(id)font imageGenerationScale:(double)scale;
+// 0x1d0b26238
+- (id)__ck_generateImageForFontSize:(double)size imageGenerationScale:(double)scale;
+// 0x1d0970b40
+- (struct _NSRange { unsigned long long x0; unsigned long long x1; })__ck_rangeOfSequenceOfCharactersFromSet:(id)set options:(unsigned long long)options range:(struct _NSRange { unsigned long long x0; unsigned long long x1; })range;
+// 0x1d0970a8c
+- (_Bool)__ck_shouldUseBigEmoji;
+// 0x1d0ae3e0c
+- (id)__ck_stringByExpandingTildeInPath;
+// 0x1d0970d1c
+- (id)__ck_stringByRedactingQuotedSubstrings;
+// 0x1d0c608fc
+- (id)_legacy_ck_asUUID;
+// 0x1d0ae4140
+- (_Bool)_snippetOptions:(unsigned long long)options hasOption:(unsigned long long)option;
+// 0x1d0c608f8
+- (id)ck_asUUID;
+// 0x1d09395e8
+- (_Bool)ck_isSiriRecognizableWithLanguageCode:(id)code;
+// 0x1d0ae3e80
+- (id)ck_trimmedStringWithPreferredLength:(unsigned long long)length anchoredAroundSubstring:(id)substring;
+// 0x1d0ae3e88
+- (id)ck_trimmedStringWithPreferredLength:(unsigned long long)length anchoredAroundSubstring:(id)substring options:(unsigned long long)options;
+// 0x1d0b4bd50
+- (_Bool)isAddressBookLabel;
+// 0x1d0a0383c
+- (id)mentionsSafeText;
+// 0x1d0b2639c
+- (id)searchSafeText;
+// 0x1d08d01c8
+- (id)unformattedPhoneNumber;
+
+@end
+
+@interface CABasicAnimation (SendAnimation) // 0x2239f6f10
+
+/* class methods */
+// 0x1d089cd7c
++ (id)ck_positionXAnimationWithBeginTime:(double)time initialPositionX:(double)x finalPositionX:(double)x delegate:(id)delegate;
+// 0x1d089ced8
++ (id)ck_positionYAnimationWithBeginTime:(double)time initialPositionY:(double)y finalPositionY:(double)y delegate:(id)delegate;
+
+@end
+
+@interface CASpringAnimation (SendAnimation) // 0x2239f6f50
+
+/* class methods */
+// 0x1d089d0b8
++ (id)ck_glassScaleDownAnimationWithBeginTime:(double)time entryViewSize:(struct CGSize { double x0; double x1; })size delegate:(id)delegate;
+// 0x1d089d03c
++ (double)_ck_scaleDownFactorForEntryViewSize:(struct CGSize { double x0; double x1; })size;
+// 0x1d089d2f0
++ (id)ck_glassScaleUpAnimationWithBeginTime:(double)time entryViewSize:(struct CGSize { double x0; double x1; })size delegate:(id)delegate;
+// 0x1d089d538
++ (id)ck_glassScaleUpAnimationWithBeginTime:(double)time entryViewSize:(struct CGSize { double x0; double x1; })size initialSize:(struct CGSize { double x0; double x1; })size finalSize:(struct CGSize { double x0; double x1; })size delegate:(id)delegate;
+
+@end
+
+@interface IMStickerTapback (StickerIdentifier) // 0x223a71a48
+
+/* instance methods */
+// 0x1d0f70810
+- (id)stickerIdentifier;
+
+@end
+
+@interface IMTextMessagePartChatItem (TextEffects) // 0x2239fb4f0
+
+/* instance methods */
+// 0x1d09ef984
+- (Class)__ck_chatItemClass;
+// 0x1d08c8cd0
+- (double)ageForTextEffectCoordination;
+// 0x1d08c8db0
+- (_Bool)isRecentForTextEffectCoordinationWithinTimeInterval:(double)interval;
+
+@end
+
+@interface NSMutableDictionary (TextEffects) // 0x223a0eb30
+
+/* instance methods */
+// 0x1d09e4b98
+- (void)ck_addTypingAttributeFontTrait:(unsigned int)trait;
+// 0x1d09e4f1c
+- (id)__ck_fontUsedWhenTogglingTypingAttributesUsingBaseFont:(id)font;
+// 0x1d09e5168
+- (void)_ck_addTextEffect:(long long)effect;
+// 0x1d09e5228
+- (void)_ck_removeTextEffect;
+// 0x1d09e4f74
+- (void)_ck_toggleTextStyleBoldUsingBaseFont:(id)font;
+// 0x1d09e504c
+- (void)_ck_toggleTextStyleItalicUsingBaseFont:(id)font;
+// 0x1d09e4e80
+- (void)_ck_toggleTextStyleStrikethrough;
+// 0x1d09e4de4
+- (void)_ck_toggleTextStyleUnderline;
+// 0x1d09e4c88
+- (void)ck_removeBoldItalicUnderlineAndStrikethroughTypingAttributes;
+// 0x1d09e4d2c
+- (void)ck_removeTextAnimationsTypingAttributes;
+// 0x1d09e4c10
+- (void)ck_removeTypingAttributeFontTrait:(unsigned int)trait;
+// 0x1d09e5124
+- (void)ck_toggleTextEffect:(long long)effect;
+// 0x1d09e4d68
+- (void)ck_toggleTextStyles:(unsigned long long)styles baseFont:(id)font;
+
+@end
+
+@interface LSApplicationProxy (_CKAppInstallation) // 0x223a4eb48
+
+/* instance methods */
+// 0x1d0c9c828
+- (id)__ck_messagesPluginKitProxy;
+
+@end
+
+@interface LSBundleProxy (_CKAppInstallation) // 0x223a4eb88
+
+/* instance methods */
+// 0x1d0c9c960
+- (id)__ck_icon;
+
+@end
+

@@ -1,0 +1,156 @@
+
+-[CKMessageEntryView touchUpInsideSendButton:]
+0x1d0b79e98:  ff 43 02 d1   sub	sp, sp, #0x90
+0x1d0b79e9c:  e9 23 05 6d   stp	d9, d8, [sp, #0x50]
+0x1d0b79ea0:  f6 57 06 a9   stp	x22, x21, [sp, #0x60]
+0x1d0b79ea4:  f4 4f 07 a9   stp	x20, x19, [sp, #0x70]
+0x1d0b79ea8:  fd 7b 08 a9   stp	fp, lr, [sp, #0x80]
+0x1d0b79eac:  fd 03 02 91   add	fp, sp, #0x80
+0x1d0b79eb0:  f5 03 00 aa   mov	x21, x0
+0x1d0b79eb4:  0d 48 28 94   bl	j__objc_retain_x2
+0x1d0b79eb8:  f3 03 00 aa   mov	x19, x0
+0x1d0b79ebc:  c0 e6 ff d0   adrp	x0, 0x1d0853000
+0x1d0b79ec0:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d0b79ec4:  c1 42 00 b0   adrp	x1, 0x1d13d2000
+0x1d0b79ec8:  21 8c 1d 91   add	x1, x1, #0x763 ; "com.apple.messages.SendButtonTapped"
+0x1d0b79ecc:  a2 7a 28 b0   adrp	x2, 0x221ace000
+0x1d0b79ed0:  42 74 41 f9   ldr	x2, [x2, #0x2e8] ; _ptr.__os_activity_current
+0x1d0b79ed4:  03 00 80 52   mov	w3, #0
+0x1d0b79ed8:  3f 46 28 94   bl	j___os_activity_create
+0x1d0b79edc:  f4 03 00 aa   mov	x20, x0
+0x1d0b79ee0:  ff 7f 04 a9   stp	xzr, xzr, [sp, #0x40]
+0x1d0b79ee4:  e1 03 01 91   add	x1, sp, #0x40
+0x1d0b79ee8:  54 48 28 94   bl	j__os_activity_scope_enter
+0x1d0b79eec:  52 43 28 94   bl	j__IMOSLoggingEnabled
+0x1d0b79ef0:  80 02 00 34   cbz	w0, loc_1d0b79f40 ; ⤵ 0x50
+0x1d0b79ef4:  60 40 00 90   adrp	x0, 0x1d1385000
+0x1d0b79ef8:  00 14 03 91   add	x0, x0, #0xc5 ; "EntryView"
+0x1d0b79efc:  d7 44 28 94   bl	j__OSLogHandleForIMFoundationCategory
+0x1d0b79f00:  6d 47 28 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b79f04:  f6 03 00 aa   mov	x22, x0
+0x1d0b79f08:  21 00 80 52   mov	w1, #0x1
+0x1d0b79f0c:  57 48 28 94   bl	j__os_log_type_enabled
+0x1d0b79f10:  60 01 00 34   cbz	w0, loc_1d0b79f3c ; ⤵ 0x2c
+0x1d0b79f14:  ff 63 00 79   strh	wzr, [sp, #0x30]
+0x1d0b79f18:  c0 e6 ff d0   adrp	x0, 0x1d0853000
+0x1d0b79f1c:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d0b79f20:  c3 42 00 b0   adrp	x3, 0x1d13d2000
+0x1d0b79f24:  63 1c 1e 91   add	x3, x3, #0x787 ; "Send button pressed"
+0x1d0b79f28:  e4 c3 00 91   add	x4, sp, #0x30
+0x1d0b79f2c:  e1 03 16 aa   mov	x1, x22
+0x1d0b79f30:  22 00 80 52   mov	w2, #0x1
+0x1d0b79f34:  45 00 80 52   mov	w5, #0x2
+0x1d0b79f38:  36 46 28 94   bl	j___os_log_impl
+0x1d0b79f3c:  ; loc_1d0b79f3c
+0x1d0b79f3c:  b2 47 28 94   bl	j__objc_release_x22
+0x1d0b79f40:  ; loc_1d0b79f40
+0x1d0b79f40:  c8 6e 28 f0   adrp	x8, 0x221954000
+0x1d0b79f44:  00 4d 45 f9   ldr	x0, [x8, #0xa98] ; _ptr.NSNotificationCenter
+0x1d0b79f48:  5e 3f 26 94   bl	_objc_msgSend$defaultCenter
+0x1d0b79f4c:  5a 47 28 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b79f50:  f6 03 00 aa   mov	x22, x0
+0x1d0b79f54:  22 73 29 f0   adrp	x2, 0x2239e0000
+0x1d0b79f58:  42 40 11 91   add	x2, x2, #0x450 ; _ptr.__NSCFConstantString
+0x1d0b79f5c:  03 00 80 d2   mov	x3, #0
+0x1d0b79f60:  18 07 27 94   bl	_objc_msgSend$postNotificationName:object:
+0x1d0b79f64:  a8 47 28 94   bl	j__objc_release_x22
+0x1d0b79f68:  e0 03 15 aa   mov	x0, x21
+0x1d0b79f6c:  6d 2b 26 94   bl	_objc_msgSend$contentView
+0x1d0b79f70:  51 47 28 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b79f74:  f6 03 00 aa   mov	x22, x0
+0x1d0b79f78:  2a 1b 26 94   bl	_objc_msgSend$collapseTextFieldsIfInPencilMode
+0x1d0b79f7c:  a2 47 28 94   bl	j__objc_release_x22
+0x1d0b79f80:  e0 03 15 aa   mov	x0, x21
+0x1d0b79f84:  bf 41 26 94   bl	_objc_msgSend$delegate
+0x1d0b79f88:  4b 47 28 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b79f8c:  f6 03 00 aa   mov	x22, x0
+0x1d0b79f90:  e2 03 15 aa   mov	x2, x21
+0x1d0b79f94:  9b df 26 94   bl	_objc_msgSend$messageEntryViewSendButtonHit:
+0x1d0b79f98:  9b 47 28 94   bl	j__objc_release_x22
+0x1d0b79f9c:  e0 03 15 aa   mov	x0, x21
+0x1d0b79fa0:  a8 e3 25 94   bl	_objc_msgSend$audioButton
+0x1d0b79fa4:  44 47 28 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b79fa8:  f6 03 00 aa   mov	x22, x0
+0x1d0b79fac:  02 00 80 52   mov	w2, #0
+0x1d0b79fb0:  e4 b7 27 94   bl	_objc_msgSend$setUserInteractionEnabled:
+0x1d0b79fb4:  94 47 28 94   bl	j__objc_release_x22
+0x1d0b79fb8:  e0 03 15 aa   mov	x0, x21
+0x1d0b79fbc:  99 47 26 94   bl	_objc_msgSend$dictationButton
+0x1d0b79fc0:  3d 47 28 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b79fc4:  f6 03 00 aa   mov	x22, x0
+0x1d0b79fc8:  02 00 80 52   mov	w2, #0
+0x1d0b79fcc:  dd b7 27 94   bl	_objc_msgSend$setUserInteractionEnabled:
+0x1d0b79fd0:  8d 47 28 94   bl	j__objc_release_x22
+0x1d0b79fd4:  e8 6d 28 d0   adrp	x8, 0x221937000
+0x1d0b79fd8:  00 f5 46 f9   ldr	x0, [x8, #0xde8] ; _ptr.NSUserDefaults
+0x1d0b79fdc:  61 d7 27 94   bl	_objc_msgSend$standardUserDefaults
+0x1d0b79fe0:  35 47 28 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b79fe4:  f6 03 00 aa   mov	x22, x0
+0x1d0b79fe8:  22 73 29 f0   adrp	x2, 0x2239e0000
+0x1d0b79fec:  42 c0 18 91   add	x2, x2, #0x630 ; _ptr.__NSCFConstantString
+0x1d0b79ff0:  ec 4f 26 94   bl	_objc_msgSend$doubleForKey:
+0x1d0b79ff4:  08 1c a0 4e   mov	v8.16b, v0.16b
+0x1d0b79ff8:  83 47 28 94   bl	j__objc_release_x22
+0x1d0b79ffc:  c8 3c 00 b0   adrp	x8, 0x1d1312000
+0x1d0b7a000:  00 e5 40 fd   ldr	d0, [x8, #0x1c8]
+0x1d0b7a004:  00 09 60 1e   fmul	d0, d8, d0
+0x1d0b7a008:  08 21 60 1e   fcmp	d8, #0.00000000
+0x1d0b7a00c:  c8 3c 00 b0   adrp	x8, 0x1d1313000
+0x1d0b7a010:  01 09 40 fd   ldr	d1, [x8, #0x10]
+0x1d0b7a014:  00 cc 61 1e   fcsel	d0, d0, d1, gt
+0x1d0b7a018:  01 00 78 9e   fcvtzs	x1, d0
+0x1d0b7a01c:  00 00 80 d2   mov	x0, #0
+0x1d0b7a020:  92 46 28 94   bl	j__dispatch_time
+0x1d0b7a024:  a8 3c 00 f0   adrp	x8, 0x1d1311000
+0x1d0b7a028:  00 f5 44 fd   ldr	d0, [x8, #0x9e8]
+0x1d0b7a02c:  88 7a 28 90   adrp	x8, 0x221aca000
+0x1d0b7a030:  08 09 46 f9   ldr	x8, [x8, #0xc10] ; _ptr.__NSStackBlock__
+0x1d0b7a034:  e8 07 00 f9   str	x8, [sp, #0x8]
+0x1d0b7a038:  e0 0b 00 fd   str	d0, [sp, #0x10]
+0x1d0b7a03c:  08 00 00 90   adrp	x8, 0x1d0b7a000
+0x1d0b7a040:  08 11 04 91   add	x8, x8, #0x104 ; ___46-[CKMessageEntryView touchUpInsideSendButton:]_block_invoke
+0x1d0b7a044:  a9 6f 29 f0   adrp	x9, 0x223971000
+0x1d0b7a048:  29 81 0f 91   add	x9, x9, #0x3e0 ; data_2239713e0 (ChatKit/__DATA_CONST.__const)
+0x1d0b7a04c:  e8 a7 01 a9   stp	x8, x9, [sp, #0x18]
+0x1d0b7a050:  f5 17 00 f9   str	x21, [sp, #0x28]
+0x1d0b7a054:  61 7a 28 f0   adrp	x1, 0x221ac9000
+0x1d0b7a058:  21 98 47 f9   ldr	x1, [x1, #0xf30] ; _ptr.__dispatch_main_q
+0x1d0b7a05c:  e2 23 00 91   add	x2, sp, #0x8
+0x1d0b7a060:  31 46 28 94   bl	j__dispatch_after
+0x1d0b7a064:  e8 78 28 f0   adrp	x8, 0x221a99000
+0x1d0b7a068:  00 19 40 f9   ldr	x0, [x8, #0x30] ; _ptr.UIKeyboard
+0x1d0b7a06c:  75 cb 25 94   bl	_objc_msgSend$activeKeyboard
+0x1d0b7a070:  11 47 28 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b7a074:  f6 03 00 aa   mov	x22, x0
+0x1d0b7a078:  da 0f 28 94   bl	_objc_msgSend$updateLayout
+0x1d0b7a07c:  62 47 28 94   bl	j__objc_release_x22
+0x1d0b7a080:  e0 03 15 aa   mov	x0, x21
+0x1d0b7a084:  ff 91 25 94   bl	_objc_msgSend$_isRunningInMVS
+0x1d0b7a088:  00 01 00 34   cbz	w0, loc_1d0b7a0a8 ; ⤵ 0x20
+0x1d0b7a08c:  e0 03 15 aa   mov	x0, x21
+0x1d0b7a090:  fc 73 26 94   bl	_objc_msgSend$glassSendButton
+0x1d0b7a094:  08 47 28 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0b7a098:  f5 03 00 aa   mov	x21, x0
+0x1d0b7a09c:  02 00 80 52   mov	w2, #0
+0x1d0b7a0a0:  60 67 27 94   bl	_objc_msgSend$setEnabled:
+0x1d0b7a0a4:  55 47 28 94   bl	j__objc_release_x21
+0x1d0b7a0a8:  ; loc_1d0b7a0a8
+0x1d0b7a0a8:  e0 03 01 91   add	x0, sp, #0x40
+0x1d0b7a0ac:  e6 47 28 94   bl	j__os_activity_scope_leave
+0x1d0b7a0b0:  4f 47 28 94   bl	j__objc_release_x20
+0x1d0b7a0b4:  48 47 28 94   bl	j__objc_release_x19
+0x1d0b7a0b8:  fd 7b 48 a9   ldp	fp, lr, [sp, #0x80]
+0x1d0b7a0bc:  f4 4f 47 a9   ldp	x20, x19, [sp, #0x70]
+0x1d0b7a0c0:  f6 57 46 a9   ldp	x22, x21, [sp, #0x60]
+0x1d0b7a0c4:  e9 23 45 6d   ldp	d9, d8, [sp, #0x50]
+0x1d0b7a0c8:  ff 43 02 91   add	sp, sp, #0x90
+0x1d0b7a0cc:  c0 03 5f d6   ret
+0x1d0b7a0d0:  f6 03 00 aa   mov	x22, x0
+0x1d0b7a0d4:  3f 04 00 71   cmp	w1, #0x1
+0x1d0b7a0d8:  e1 00 00 54   b.ne	loc_1d0b7a0f4 ; ⤵ 0x1c
+0x1d0b7a0dc:  e0 03 16 aa   mov	x0, x22
+0x1d0b7a0e0:  f2 46 28 94   bl	j__objc_begin_catch
+0x1d0b7a0e4:  00 47 28 94   bl	j__objc_end_catch
+0x1d0b7a0e8:  96 ff ff 17   b	loc_1d0b79f40 ; ⤴ -0x1a8
+0x1d0b7a0ec:  01 00 00 14   b	loc_1d0b7a0f0 ; ⤵ 0x4
+

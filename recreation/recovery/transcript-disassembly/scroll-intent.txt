@@ -1,0 +1,196 @@
+
+-[CKTranscriptCollectionViewController _computeDesiredScrollIntentForInsertedChatItems:insertedUnreadChatItem:insertedLocalUnsentChatItem:]:
+0x1d0aabb80:  ff c3 01 d1   sub	sp, sp, #0x70
+0x1d0aabb84:  fa 67 02 a9   stp	x26, x25, [sp, #0x20]
+0x1d0aabb88:  f8 5f 03 a9   stp	x24, x23, [sp, #0x30]
+0x1d0aabb8c:  f6 57 04 a9   stp	x22, x21, [sp, #0x40]
+0x1d0aabb90:  f4 4f 05 a9   stp	x20, x19, [sp, #0x50]
+0x1d0aabb94:  fd 7b 06 a9   stp	fp, lr, [sp, #0x60]
+0x1d0aabb98:  fd 83 01 91   add	fp, sp, #0x60
+0x1d0aabb9c:  f5 03 04 aa   mov	x21, x4
+0x1d0aabba0:  f4 03 03 aa   mov	x20, x3
+0x1d0aabba4:  f8 03 00 aa   mov	x24, x0
+0x1d0aabba8:  d0 80 2b 94   bl	0x1d158bee8
+0x1d0aabbac:  f3 03 00 aa   mov	x19, x0
+0x1d0aabbb0:  d1 80 2b 94   bl	0x1d158bef4
+0x1d0aabbb4:  f4 03 00 aa   mov	x20, x0
+0x1d0aabbb8:  d2 80 2b 94   bl	0x1d158bf00
+0x1d0aabbbc:  f5 03 00 aa   mov	x21, x0
+0x1d0aabbc0:  e0 03 18 aa   mov	x0, x24
+0x1d0aabbc4:  37 54 29 94   bl	_objc_msgSend$collectionView
+0x1d0aabbc8:  3b 80 2b 94   bl	0x1d158bcb4
+0x1d0aabbcc:  f7 03 00 aa   mov	x23, x0
+0x1d0aabbd0:  5c 39 2b 94   bl	_objc_msgSend$transcriptScrollIntent
+0x1d0aabbd4:  f6 03 00 aa   mov	x22, x0
+0x1d0aabbd8:  8e 80 2b 94   bl	0x1d158be10
+0x1d0aabbdc:  e0 03 13 aa   mov	x0, x19
+0x1d0aabbe0:  b0 6d 29 94   bl	_objc_msgSend$count
+0x1d0aabbe4:  00 02 00 b4   cbz	x0, loc_1d0aabc24 ; ⤵ 0x40
+0x1d0aabbe8:  e0 03 13 aa   mov	x0, x19
+0x1d0aabbec:  5d fc 29 94   bl	_objc_msgSend$lastObject
+0x1d0aabbf0:  31 80 2b 94   bl	0x1d158bcb4
+0x1d0aabbf4:  f7 03 00 aa   mov	x23, x0
+0x1d0aabbf8:  e8 80 29 f0   adrp	x8, 0x223aca000
+0x1d0aabbfc:  00 f5 46 f9   ldr	x0, [x8, #0xde8] ; __got._OBJC_CLASS_$_CKMessagePartChatItem
+0x1d0aabc00:  5d 80 2b 94   bl	0x1d158bd74
+0x1d0aabc04:  e1 03 00 aa   mov	x1, x0
+0x1d0aabc08:  e0 03 17 aa   mov	x0, x23
+0x1d0aabc0c:  5d 80 2b 94   bl	0x1d158bd80
+0x1d0aabc10:  00 01 00 36   tbz	w0, #0, loc_1d0aabc30 ; ⤵ 0x20
+0x1d0aabc14:  e0 03 17 aa   mov	x0, x23
+0x1d0aabc18:  1a e7 29 94   bl	_objc_msgSend$isFromMe
+0x1d0aabc1c:  19 00 00 52   eor	w25, w0, #0x1
+0x1d0aabc20:  05 00 00 14   b	loc_1d0aabc34 ; ⤵ 0x14
+0x1d0aabc24:  ; loc_1d0aabc24
+0x1d0aabc24:  19 00 80 52   mov	w25, #0
+0x1d0aabc28:  b6 00 00 b5   cbnz	x22, loc_1d0aabc3c ; ⤵ 0x14
+0x1d0aabc2c:  09 00 00 14   b	loc_1d0aabc50 ; ⤵ 0x24
+0x1d0aabc30:  ; loc_1d0aabc30
+0x1d0aabc30:  19 00 80 52   mov	w25, #0
+0x1d0aabc34:  ; loc_1d0aabc34
+0x1d0aabc34:  77 80 2b 94   bl	0x1d158be10
+0x1d0aabc38:  d6 00 00 b4   cbz	x22, loc_1d0aabc50 ; ⤵ 0x18
+0x1d0aabc3c:  ; loc_1d0aabc3c
+0x1d0aabc3c:  df 26 00 f1   cmp	x22, #0x9
+0x1d0aabc40:  00 02 00 54   b.eq	loc_1d0aabc80 ; ⤵ 0x40
+0x1d0aabc44:  f7 03 16 aa   mov	x23, x22
+0x1d0aabc48:  df 1a 00 f1   cmp	x22, #0x6
+0x1d0aabc4c:  41 02 00 54   b.ne	loc_1d0aabc94 ; ⤵ 0x48
+0x1d0aabc50:  ; loc_1d0aabc50
+0x1d0aabc50:  95 0c 00 b4   cbz	x21, loc_1d0aabde0 ; ⤵ 0x190
+0x1d0aabc54:  e0 03 15 aa   mov	x0, x21
+0x1d0aabc58:  da 19 2a 94   bl	_objc_msgSend$messageItem
+0x1d0aabc5c:  16 80 2b 94   bl	0x1d158bcb4
+0x1d0aabc60:  f7 03 00 aa   mov	x23, x0
+0x1d0aabc64:  bf 6d 2a 94   bl	_objc_msgSend$scheduleType
+0x1d0aabc68:  f9 03 00 aa   mov	x25, x0
+0x1d0aabc6c:  69 80 2b 94   bl	0x1d158be10
+0x1d0aabc70:  c8 00 80 52   mov	w8, #0x6
+0x1d0aabc74:  3f 0b 00 f1   cmp	x25, #0x2
+0x1d0aabc78:  17 01 9f 9a   csel	x23, x8, xzr, eq
+0x1d0aabc7c:  07 00 00 14   b	loc_1d0aabc98 ; ⤵ 0x1c
+0x1d0aabc80:  ; loc_1d0aabc80
+0x1d0aabc80:  e0 03 18 aa   mov	x0, x24
+0x1d0aabc84:  ff 79 29 94   bl	_objc_msgSend$deferredAppeared
+0x1d0aabc88:  1f 00 19 6a   tst	w0, w25
+0x1d0aabc8c:  28 01 80 52   mov	w8, #0x9
+0x1d0aabc90:  f7 13 88 9a   csel	x23, xzr, x8, ne
+0x1d0aabc94:  ; loc_1d0aabc94
+0x1d0aabc94:  95 0a 00 b4   cbz	x21, loc_1d0aabde4 ; ⤵ 0x150
+0x1d0aabc98:  ; loc_1d0aabc98
+0x1d0aabc98:  48 fe 2e 90   adrp	x8, 0x22ea73000
+0x1d0aabc9c:  08 5d 89 b9   ldrsw	x8, [x8, #0x95c] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._delegate
+0x1d0aabca0:  00 03 08 8b   add	x0, x24, x8
+0x1d0aabca4:  28 80 2b 94   bl	0x1d158bd44
+0x1d0aabca8:  f9 03 00 aa   mov	x25, x0
+0x1d0aabcac:  e2 03 18 aa   mov	x2, x24
+0x1d0aabcb0:  e4 35 2b 94   bl	_objc_msgSend$transcriptCollectionViewControllerShouldScrollToBottomForLocalSentMessage:
+0x1d0aabcb4:  f8 03 00 aa   mov	x24, x0
+0x1d0aabcb8:  5c 80 2b 94   bl	0x1d158be28
+0x1d0aabcbc:  98 05 00 36   tbz	w24, #0, loc_1d0aabd6c ; ⤵ 0xb0
+0x1d0aabcc0:  e0 03 15 aa   mov	x0, x21
+0x1d0aabcc4:  bf 19 2a 94   bl	_objc_msgSend$messageItem
+0x1d0aabcc8:  fb 7f 2b 94   bl	0x1d158bcb4
+0x1d0aabccc:  f6 03 00 aa   mov	x22, x0
+0x1d0aabcd0:  a4 6d 2a 94   bl	_objc_msgSend$scheduleType
+0x1d0aabcd4:  f7 03 00 aa   mov	x23, x0
+0x1d0aabcd8:  4b 80 2b 94   bl	0x1d158be04
+0x1d0aabcdc:  c8 00 80 52   mov	w8, #0x6
+0x1d0aabce0:  ff 0a 00 f1   cmp	x23, #0x2
+0x1d0aabce4:  17 01 9f 9a   csel	x23, x8, xzr, eq
+0x1d0aabce8:  d3 7b 2b 94   bl	0x1d158ac34
+0x1d0aabcec:  c0 07 00 34   cbz	w0, loc_1d0aabde4 ; ⤵ 0xf8
+0x1d0aabcf0:  a0 46 00 d0   adrp	x0, 0x1d1381000
+0x1d0aabcf4:  00 38 11 91   add	x0, x0, #0x44e ; "TranscriptCollectionViewController"
+0x1d0aabcf8:  58 7d 2b 94   bl	0x1d158b258
+0x1d0aabcfc:  ee 7f 2b 94   bl	0x1d158bcb4
+0x1d0aabd00:  f6 03 00 aa   mov	x22, x0
+0x1d0aabd04:  21 00 80 52   mov	w1, #0x1
+0x1d0aabd08:  d8 80 2b 94   bl	0x1d158c068
+0x1d0aabd0c:  c0 02 00 34   cbz	w0, loc_1d0aabd64 ; ⤵ 0x58
+0x1d0aabd10:  e0 03 17 aa   mov	x0, x23
+0x1d0aabd14:  d6 05 fb 97   bl	_CKDebugNameForCKTranscriptScrollIntent
+0x1d0aabd18:  e7 7f 2b 94   bl	0x1d158bcb4
+0x1d0aabd1c:  f8 03 00 aa   mov	x24, x0
+0x1d0aabd20:  28 43 00 d0   adrp	x8, 0x1d1311000
+0x1d0aabd24:  00 f9 44 fd   ldr	d0, [x8, #0x9f0]
+0x1d0aabd28:  e0 03 00 bd   str	s0, [sp]
+0x1d0aabd2c:  e0 43 00 f8   stur	x0, [sp, #0x4]
+0x1d0aabd30:  08 08 81 52   mov	w8, #0x840
+0x1d0aabd34:  e8 1b 00 79   strh	w8, [sp, #0xc]
+0x1d0aabd38:  f5 e3 00 f8   stur	x21, [sp, #0xe]
+0x1d0aabd3c:  40 ed ff 90   adrp	x0, 0x1d0853000
+0x1d0aabd40:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d0aabd44:  e3 48 00 90   adrp	x3, 0x1d13c7000
+0x1d0aabd48:  63 18 22 91   add	x3, x3, #0x886 ; "Computed new scrollIntent %@ for newly inserted unsent chatItem: %@."
+0x1d0aabd4c:  e4 03 00 91   mov	x4, sp
+0x1d0aabd50:  e1 03 16 aa   mov	x1, x22
+0x1d0aabd54:  22 00 80 52   mov	w2, #0x1
+0x1d0aabd58:  c5 02 80 52   mov	w5, #0x16
+0x1d0aabd5c:  ad 7e 2b 94   bl	0x1d158b810
+0x1d0aabd60:  2f 80 2b 94   bl	0x1d158be1c
+0x1d0aabd64:  ; loc_1d0aabd64
+0x1d0aabd64:  28 80 2b 94   bl	0x1d158be04
+0x1d0aabd68:  1f 00 00 14   b	loc_1d0aabde4 ; ⤵ 0x7c
+0x1d0aabd6c:  ; loc_1d0aabd6c
+0x1d0aabd6c:  b2 7b 2b 94   bl	0x1d158ac34
+0x1d0aabd70:  80 03 00 34   cbz	w0, loc_1d0aabde0 ; ⤵ 0x70
+0x1d0aabd74:  a0 46 00 d0   adrp	x0, 0x1d1381000
+0x1d0aabd78:  00 38 11 91   add	x0, x0, #0x44e ; "TranscriptCollectionViewController"
+0x1d0aabd7c:  37 7d 2b 94   bl	0x1d158b258
+0x1d0aabd80:  cd 7f 2b 94   bl	0x1d158bcb4
+0x1d0aabd84:  f8 03 00 aa   mov	x24, x0
+0x1d0aabd88:  21 00 80 52   mov	w1, #0x1
+0x1d0aabd8c:  b7 80 2b 94   bl	0x1d158c068
+0x1d0aabd90:  60 02 00 34   cbz	w0, loc_1d0aabddc ; ⤵ 0x4c
+0x1d0aabd94:  e0 03 17 aa   mov	x0, x23
+0x1d0aabd98:  b5 05 fb 97   bl	_CKDebugNameForCKTranscriptScrollIntent
+0x1d0aabd9c:  c6 7f 2b 94   bl	0x1d158bcb4
+0x1d0aabda0:  f7 03 00 aa   mov	x23, x0
+0x1d0aabda4:  28 43 00 d0   adrp	x8, 0x1d1311000
+0x1d0aabda8:  00 01 45 fd   ldr	d0, [x8, #0xa00]
+0x1d0aabdac:  e0 03 00 bd   str	s0, [sp]
+0x1d0aabdb0:  e0 43 00 f8   stur	x0, [sp, #0x4]
+0x1d0aabdb4:  40 ed ff 90   adrp	x0, 0x1d0853000
+0x1d0aabdb8:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d0aabdbc:  e3 48 00 90   adrp	x3, 0x1d13c7000
+0x1d0aabdc0:  63 e4 20 91   add	x3, x3, #0x839 ; "Short-circuiting to not scroll to %@ because of a reply transcript being up."
+0x1d0aabdc4:  e4 03 00 91   mov	x4, sp
+0x1d0aabdc8:  e1 03 18 aa   mov	x1, x24
+0x1d0aabdcc:  22 00 80 52   mov	w2, #0x1
+0x1d0aabdd0:  85 01 80 52   mov	w5, #0xc
+0x1d0aabdd4:  8f 7e 2b 94   bl	0x1d158b810
+0x1d0aabdd8:  0e 80 2b 94   bl	0x1d158be10
+0x1d0aabddc:  ; loc_1d0aabddc
+0x1d0aabddc:  10 80 2b 94   bl	0x1d158be1c
+0x1d0aabde0:  ; loc_1d0aabde0
+0x1d0aabde0:  f7 03 16 aa   mov	x23, x22
+0x1d0aabde4:  ; loc_1d0aabde4
+0x1d0aabde4:  05 80 2b 94   bl	0x1d158bdf8
+0x1d0aabde8:  01 80 2b 94   bl	0x1d158bdec
+0x1d0aabdec:  fa 7f 2b 94   bl	0x1d158bdd4
+0x1d0aabdf0:  e0 03 17 aa   mov	x0, x23
+0x1d0aabdf4:  fd 7b 46 a9   ldp	fp, lr, [sp, #0x60]
+0x1d0aabdf8:  f4 4f 45 a9   ldp	x20, x19, [sp, #0x50]
+0x1d0aabdfc:  f6 57 44 a9   ldp	x22, x21, [sp, #0x40]
+0x1d0aabe00:  f8 5f 43 a9   ldp	x24, x23, [sp, #0x30]
+0x1d0aabe04:  fa 67 42 a9   ldp	x26, x25, [sp, #0x20]
+0x1d0aabe08:  ff c3 01 91   add	sp, sp, #0x70
+0x1d0aabe0c:  c0 03 5f d6   ret
+0x1d0aabe10:  02 00 00 14   b	loc_1d0aabe18 ; ⤵ 0x8
+0x1d0aabe14:  06 00 00 14   b	loc_1d0aabe2c ; ⤵ 0x18
+0x1d0aabe18:  ; loc_1d0aabe18
+0x1d0aabe18:  3f 04 00 71   cmp	w1, #0x1
+0x1d0aabe1c:  21 01 00 54   b.ne	loc_1d0aabe40 ; ⤵ 0x24
+0x1d0aabe20:  a2 7f 2b 94   bl	0x1d158bca8
+0x1d0aabe24:  b0 7f 2b 94   bl	0x1d158bce4
+0x1d0aabe28:  ee ff ff 17   b	loc_1d0aabde0 ; ⤴ -0x48
+0x1d0aabe2c:  ; loc_1d0aabe2c
+0x1d0aabe2c:  3f 04 00 71   cmp	w1, #0x1
+0x1d0aabe30:  81 00 00 54   b.ne	loc_1d0aabe40 ; ⤵ 0x10
+0x1d0aabe34:  9d 7f 2b 94   bl	0x1d158bca8
+0x1d0aabe38:  ab 7f 2b 94   bl	0x1d158bce4
+0x1d0aabe3c:  ea ff ff 17   b	loc_1d0aabde4 ; ⤴ -0x58
+0x1d0aabe40:  ; loc_1d0aabe40
+0x1d0aabe40:  41 7e 2b 94   bl	0x1d158b744
+

@@ -1,0 +1,66 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.apple.MobileSMS
+Application UI orientation: Portrait
+Application, pid: 32030, label: 'Messages'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'PopoverDismissRegion', label: 'dismiss popup', hitPoint: {201.0, 437.0}
+   Popover, {{28.0, 281.0}, {320.0, 456.6}}, hitPoint: {188.0, 509.3}
+    Other, {{28.0, 281.0}, {320.0, 456.6}}, hitPoint: {188.0, 509.3}
+     Other, {{28.0, 281.0}, {320.0, 456.6}}, hitPoint: {188.0, 509.3}
+      Other, {{28.0, 281.0}, {320.0, 456.6}}, hitPoint: {188.0, 509.3}
+       Other, {{28.0, 281.0}, {320.0, 456.3}}, hitPoint: {188.0, 509.2}
+        CollectionView, {{28.0, 281.0}, {320.0, 456.3}}, hitPoint: {188.0, 509.2}
+         Cell, {{28.0, 302.0}, {320.0, 66.0}}, identifier: 'com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension', label: 'Camera', hitPoint: {188.0, 335.0}
+          Other, {{28.0, 302.0}, {320.0, 66.0}}, hitPoint: {188.0, 335.0}
+           Other, {{28.0, 302.0}, {320.0, 66.0}}, hitPoint: {188.0, 335.0}
+            Image, {{55.0, 308.0}, {54.0, 54.0}}, identifier: 'send-menu-camera-glass-calistoga', hitPoint: {82.0, 335.0}
+           Other, {{28.0, 302.0}, {320.0, 66.0}}, hitPoint: {188.0, 335.0}
+            StaticText, {{127.0, 320.7}, {81.3, 28.7}}, label: 'Camera', hitPoint: {167.7, 335.0}
+         Cell, {{28.0, 368.0}, {320.0, 66.0}}, identifier: 'com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.mobileslideshow.PhotosMessagesApp', label: 'Photos', hitPoint: {188.0, 401.0}
+          Other, {{28.0, 368.0}, {320.0, 66.0}}, hitPoint: {188.0, 401.0}
+           Other, {{28.0, 368.0}, {320.0, 66.0}}, hitPoint: {188.0, 401.0}
+            Image, {{55.0, 374.0}, {54.0, 54.0}}, identifier: 'send-menu-photos-glass-calistoga', hitPoint: {82.0, 401.0}
+           Other, {{28.0, 368.0}, {320.0, 66.0}}, hitPoint: {188.0, 401.0}
+            StaticText, {{127.0, 386.7}, {72.3, 28.7}}, label: 'Photos', hitPoint: {163.2, 401.0}
+         Cell, {{28.0, 434.0}, {320.0, 66.0}}, identifier: 'com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.siri.AudioMessagesApp.AudioMessagesExtension', label: 'Audio', hitPoint: {188.0, 467.0}
+          Other, {{28.0, 434.0}, {320.0, 66.0}}, hitPoint: {188.0, 467.0}
+           Other, {{28.0, 434.0}, {320.0, 66.0}}, hitPoint: {188.0, 467.0}
+            Image, {{55.0, 440.0}, {54.0, 54.0}}, identifier: 'send-menu-audio-glass-calistoga', hitPoint: {82.0, 467.0}
+           Other, {{28.0, 434.0}, {320.0, 66.0}}, hitPoint: {188.0, 467.0}
+            StaticText, {{127.0, 452.7}, {60.0, 28.7}}, label: 'Audio', hitPoint: {157.0, 467.0}
+         Cell, {{28.0, 500.0}, {320.0, 66.0}}, identifier: 'com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.siri.parsec.HashtagImagesApp.HashtagImagesExtension', label: '#images', hitPoint: {188.0, 533.0}
+          Other, {{28.0, 500.0}, {320.0, 66.0}}, hitPoint: {188.0, 533.0}
+           Other, {{28.0, 500.0}, {320.0, 66.0}}, hitPoint: {188.0, 533.0}
+            Image, {{64.0, 513.0}, {36.0, 40.0}}, hitPoint: {82.0, 533.0}
+           Other, {{28.0, 500.0}, {320.0, 66.0}}, hitPoint: {188.0, 533.0}
+            StaticText, {{127.0, 518.7}, {89.7, 28.7}}, label: '#images', hitPoint: {171.8, 533.0}
+         Cell, {{28.0, 566.0}, {320.0, 66.0}}, identifier: 'com.apple.messages.MSMessageExtensionBalloonPlugin:None:com.apple.PassbookUIService.PeerPaymentMessagesExtension', label: 'Apple Cash', hitPoint: {188.0, 599.0}
+          Other, {{28.0, 566.0}, {320.0, 66.0}}, hitPoint: {188.0, 599.0}
+           Other, {{28.0, 566.0}, {320.0, 66.0}}, hitPoint: {188.0, 599.0}
+            Image, {{64.0, 579.0}, {36.0, 40.0}}, hitPoint: {82.0, 599.0}
+           Other, {{28.0, 566.0}, {320.0, 66.0}}, hitPoint: {188.0, 599.0}
+            StaticText, {{127.0, 584.7}, {119.7, 28.7}}, label: 'Apple Cash', hitPoint: {186.8, 599.0}
+         Cell, {{28.0, 632.0}, {320.0, 66.0}}, identifier: 'com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.SafetyMonitorApp.SafetyMonitorMessages', label: 'Check In', hitPoint: {188.0, 665.0}
+          Other, {{28.0, 632.0}, {320.0, 66.0}}, hitPoint: {188.0, 665.0}
+           Other, {{28.0, 632.0}, {320.0, 66.0}}, hitPoint: {188.0, 665.0}
+            Image, {{55.0, 638.0}, {54.0, 54.0}}, identifier: 'send-menu-check-in-glass-calistoga', hitPoint: {82.0, 665.0}
+           Other, {{28.0, 632.0}, {320.0, 66.0}}, hitPoint: {188.0, 665.0}
+            StaticText, {{127.0, 650.7}, {91.0, 28.7}}, label: 'Check In', hitPoint: {172.5, 665.0}
+         Cell, {{28.0, 698.0}, {320.0, 66.0}}, identifier: 'com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.DigitalTouchBalloonProvider', label: 'Digital Touch', hitPoint: {188.0, 731.0}
+          Other, {{28.0, 698.0}, {320.0, 66.0}}, hitPoint: {188.0, 731.0}
+           Other, {{28.0, 698.0}, {320.0, 66.0}}, hitPoint: {188.0, 731.0}
+            Image, {{55.0, 704.0}, {54.0, 54.0}}, identifier: 'send-menu-digital-touch-glass-calistoga', hitPoint: {82.0, 731.0}
+           Other, {{28.0, 698.0}, {320.0, 66.0}}, hitPoint: {188.0, 731.0}
+            StaticText, {{127.0, 716.7}, {133.7, 28.7}}, label: 'Digital Touch', hitPoint: {193.8, 731.0}
+    Other, {{28.0, 281.0}, {320.0, 456.6}}, hitPoint: {188.0, 509.3}
+     Other, {{28.0, 281.0}, {320.0, 456.6}}, hitPoint: {188.0, 509.3}
+      Other, {{28.0, 281.0}, {320.0, 456.6}}, hitPoint: {188.0, 509.3}
+       Other, {{28.0, 281.0}, {320.0, 456.3}}, hitPoint: {188.0, 509.2}
+        Other, {{28.0, 281.0}, {320.0, 456.3}}, hitPoint: {188.0, 509.2}
+         Other, {{28.0, 281.0}, {320.0, 456.3}}, hitPoint: {188.0, 509.2}
+       Other, {{28.0, 281.0}, {320.0, 456.3}}, hitPoint: {188.0, 509.2}
+        Other, {{28.0, 281.0}, {320.0, 456.3}}, hitPoint: {188.0, 509.2}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}

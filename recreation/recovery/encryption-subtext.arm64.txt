@@ -1,0 +1,86 @@
+1d0a03040: d10143ff    	sub	sp, sp, #0x50
+1d0a03044: a9015ff8    	stp	x24, x23, [sp, #0x10]
+1d0a03048: a90257f6    	stp	x22, x21, [sp, #0x20]
+1d0a0304c: a9034ff4    	stp	x20, x19, [sp, #0x30]
+1d0a03050: a9047bfd    	stp	x29, x30, [sp, #0x40]
+1d0a03054: 910103fd    	add	x29, sp, #0x40
+1d0a03058: aa0003f4    	mov	x20, x0
+1d0a0305c: b0287a88    	adrp	x8, 0x221954000 <_usleep+0x221954000>
+1d0a03060: f945fd13    	ldr	x19, [x8, #0xbf8]
+1d0a03064: 97fda924    	bl	0x1d096d4f4 <_CKFrameworkBundle>
+1d0a03068: 942e2313    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a0306c: aa0003f5    	mov	x21, x0
+1d0a03070: 90297e42    	adrp	x2, 0x2239cb000 <_usleep+0x2239cb000>
+1d0a03074: 912a4042    	add	x2, x2, #0xa90
+1d0a03078: d0297e23    	adrp	x3, 0x2239c9000 <_block_descriptor>
+1d0a0307c: 9114c063    	add	x3, x3, #0x530
+1d0a03080: d0297e24    	adrp	x4, 0x2239c9000 <_block_descriptor>
+1d0a03084: 91224084    	add	x4, x4, #0x890
+1d0a03088: 942ca906    	bl	0x1d152d4a0 <_objc_msgSend$localizedStringForKey:value:table:>
+1d0a0308c: 942e230a    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a03090: aa0003f6    	mov	x22, x0
+1d0a03094: f90003e0    	str	x0, [sp]
+1d0a03098: 90297e42    	adrp	x2, 0x2239cb000 <_usleep+0x2239cb000>
+1d0a0309c: 9129c042    	add	x2, x2, #0xa70
+1d0a030a0: aa1303e0    	mov	x0, x19
+1d0a030a4: 942ca92f    	bl	0x1d152d560 <_objc_msgSend$localizedStringWithFormat:>
+1d0a030a8: 942e2303    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a030ac: aa0003f3    	mov	x19, x0
+1d0a030b0: 942e2355    	bl	0x1d158be04 <_usleep+0x1d158be04>
+1d0a030b4: 942e2351    	bl	0x1d158bdf8 <_usleep+0x1d158bdf8>
+1d0a030b8: b0287a88    	adrp	x8, 0x221954000 <_usleep+0x221954000>
+1d0a030bc: f9452500    	ldr	x0, [x8, #0xa48]
+1d0a030c0: 942e22e5    	bl	0x1d158bc54 <_usleep+0x1d158bc54>
+1d0a030c4: aa1303e2    	mov	x2, x19
+1d0a030c8: 942c7676    	bl	0x1d1520aa0 <_objc_msgSend$initWithString:>
+1d0a030cc: aa0003f5    	mov	x21, x0
+1d0a030d0: 90298648    	adrp	x8, 0x223acb000 <_usleep+0x223acb000>
+1d0a030d4: f9438d00    	ldr	x0, [x8, #0x718]
+1d0a030d8: 942d9aba    	bl	0x1d1569bc0 <_objc_msgSend$sharedBehaviors>
+1d0a030dc: 942e22f6    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a030e0: aa0003f7    	mov	x23, x0
+1d0a030e4: 942c3497    	bl	0x1d1510340 <_objc_msgSend$encryptedServiceIcon>
+1d0a030e8: 942e22f3    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a030ec: aa0003f6    	mov	x22, x0
+1d0a030f0: 942e2348    	bl	0x1d158be10 <_usleep+0x1d158be10>
+1d0a030f4: b0288488    	adrp	x8, 0x221a94000 <_usleep+0x221a94000>
+1d0a030f8: f9420d00    	ldr	x0, [x8, #0x418]
+1d0a030fc: aa1603e2    	mov	x2, x22
+1d0a03100: 942dc900    	bl	0x1d1575500 <_objc_msgSend$textAttachmentWithImage:>
+1d0a03104: 942e22ec    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a03108: aa0003f7    	mov	x23, x0
+1d0a0310c: b0287a88    	adrp	x8, 0x221954000 <_usleep+0x221954000>
+1d0a03110: f943bd00    	ldr	x0, [x8, #0x778]
+1d0a03114: aa1703e2    	mov	x2, x23
+1d0a03118: 942bbe22    	bl	0x1d14f29a0 <_objc_msgSend$attributedStringWithAttachment:>
+1d0a0311c: 942e22e6    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a03120: aa0003f8    	mov	x24, x0
+1d0a03124: aa1503e0    	mov	x0, x21
+1d0a03128: aa1803e2    	mov	x2, x24
+1d0a0312c: d2800003    	mov	x3, #0x0                ; =0
+1d0a03130: 942c7bbc    	bl	0x1d1522020 <_objc_msgSend$insertAttributedString:atIndex:>
+1d0a03134: 942e233a    	bl	0x1d158be1c <_usleep+0x1d158be1c>
+1d0a03138: aa1403e0    	mov	x0, x20
+1d0a0313c: 942b94b1    	bl	0x1d14e8400 <_objc_msgSend$_subtextDefaultFontAttributes>
+1d0a03140: 942e22dd    	bl	0x1d158bcb4 <_usleep+0x1d158bcb4>
+1d0a03144: aa0003f4    	mov	x20, x0
+1d0a03148: aa1503e0    	mov	x0, x21
+1d0a0314c: 942ca385    	bl	0x1d152bf60 <_objc_msgSend$length>
+1d0a03150: aa0003e4    	mov	x4, x0
+1d0a03154: aa1503e0    	mov	x0, x21
+1d0a03158: aa1403e2    	mov	x2, x20
+1d0a0315c: d2800003    	mov	x3, #0x0                ; =0
+1d0a03160: 942ba9c0    	bl	0x1d14ed860 <_objc_msgSend$addAttributes:range:>
+1d0a03164: 942e2322    	bl	0x1d158bdec <_usleep+0x1d158bdec>
+1d0a03168: 942e232a    	bl	0x1d158be10 <_usleep+0x1d158be10>
+1d0a0316c: 942e2326    	bl	0x1d158be04 <_usleep+0x1d158be04>
+1d0a03170: 942e2319    	bl	0x1d158bdd4 <_usleep+0x1d158bdd4>
+1d0a03174: aa1503e0    	mov	x0, x21
+1d0a03178: a9447bfd    	ldp	x29, x30, [sp, #0x40]
+1d0a0317c: a9434ff4    	ldp	x20, x19, [sp, #0x30]
+1d0a03180: a94257f6    	ldp	x22, x21, [sp, #0x20]
+1d0a03184: a9415ff8    	ldp	x24, x23, [sp, #0x10]
+1d0a03188: 910143ff    	add	sp, sp, #0x50
+1d0a0318c: 142e22c4    	b	0x1d158bc9c <_usleep+0x1d158bc9c>
+
+00000001d0a03190 <-[CKServiceChatItem _showsNotEncryptedSubtext]>:

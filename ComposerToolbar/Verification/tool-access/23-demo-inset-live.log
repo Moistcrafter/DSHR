@@ -1,0 +1,18 @@
+(lldb) process attach --pid 38529
+Process 38529 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000105d8233c libsystem_kernel.dylib`pread + 8
+libsystem_kernel.dylib`pread:
+->  0x105d8233c <+8>:  b.lo   0x105d82358               ; <+36>
+    0x105d82340 <+12>: stp    x29, x30, [sp, #-0x10]!
+    0x105d82344 <+16>: mov    x29, sp
+    0x105d82348 <+20>: bl     0x105d822d0               ; cerror
+Target 0: (ComposerToolbarUITests-Runner) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/1D68BC39-0CE6-4309-BC3B-D730AE410EB0/ComposerToolbarUITests-Runner.app/ComposerToolbarUITests-Runner".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/sloplang-composer/demo-inset-live.lldb'
+Executing commands in '/tmp/sloplang-composer/demo-inset-live.lldb'.
+(lldb) expression -l objc++ -O -- @import UIKit; @import QuartzCore; @import Darwin; ({ UIApplication *pbApp=[UIApplication sharedApplication]; UIView *pbCV=nil,*pbEntry=nil; NSMutableArray *pbStack=[NSMutableArray arrayWithObject:pbApp.keyWindow]; while(pbStack.count){ UIView *pbV=pbStack.lastObject; [pbStack removeLastObject]; NSString *pbC=NSStringFromClass(pbV.class); if([pbC containsString:@"CKTranscriptCollectionView"]) pbCV=pbV; if([pbC containsString:@"CKMessageEntryView"]) pbEntry=pbV; for(UIView *pbS in pbV.subviews) [pbStack addObject:pbS]; } NSMutableArray *pbRows=[NSMutableArray new]; __block BOOL pbDone=NO; double pbBase=(double)CACurrentMediaTime(); NSTimer *pbTimer=[NSTimer scheduledTimerWithTimeInterval:0.016 repeats:YES block:^(NSTimer *pbT){ double pbNow=(double)CACurrentMediaTime()-pbBase; if(pbCV){ UICollectionView *pbCV2=(UICollectionView*)pbCV; NSString *pbEntryStr=@"nil"; if(pbEntry){ CGRect pbEF=[pbEntry convertRect:pbEntry.bounds toView:nil]; pbEntryStr=NSStringFromCGRect(pbEF); } NSInteger pbN=[pbCV2 numberOfItemsInSection:0]; NSString *pbCellStr=@"nil"; if(pbN>0){ NSIndexPath *pbIP=[NSIndexPath indexPathForItem:pbN-1 inSection:0]; UICollectionViewCell *pbCell=[pbCV2 cellForItemAtIndexPath:pbIP]; if(pbCell){ CGRect pbCF=[pbCell convertRect:pbCell.bounds toView:nil]; pbCellStr=NSStringFromCGRect(pbCF); } } [pbRows addObject:[NSString stringWithFormat:@"%.4f inset=%@ off=%@ entry=%@ last=%@ items=%ld", pbNow, NSStringFromUIEdgeInsets(pbCV2.contentInset), NSStringFromCGPoint(pbCV2.contentOffset), pbEntryStr, pbCellStr, (long)pbN]]; } if(pbNow>21.0){ pbDone=YES; [pbT invalidate]; } }]; NSDate *pbStop=[NSDate dateWithTimeIntervalSinceNow:23.0]; while(!pbDone && [pbStop timeIntervalSinceNow]>0){ [[NSRunLoop currentRunLoop] runMode:NSDefaultRunLoopMode beforeDate:[NSDate dateWithTimeIntervalSinceNow:0.01]]; } NSString *pbJoined=[pbRows componentsJoinedByString:@"\n"]; const char *pbPath=(const char *)[[NSTemporaryDirectory() stringByAppendingPathComponent:@"demo-inset-live.txt"] UTF8String]; FILE *pbF=fopen(pbPath,"w"); if(pbF){ fprintf(pbF,"%s\n",(const char*)[pbJoined UTF8String]); fclose(pbF);} (id)[NSString stringWithFormat:@"rows=%lu", (unsigned long)pbRows.count]; })
+                                  
+error: Expression execution was interrupted: internal ObjC exception breakpoint(-7)..
+The process has been returned to the state before expression evaluation.

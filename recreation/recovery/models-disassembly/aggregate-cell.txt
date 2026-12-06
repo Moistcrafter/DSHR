@@ -1,0 +1,6 @@
+
+-[CKAggregateAttachmentMessagePartChatItem cellClass]:
+0x1d0d4e54c:  e8 6b 29 b0   adrp	x8, 0x223acb000
+0x1d0d4e550:  00 21 43 f9   ldr	x0, [x8, #0x640] ; __got._OBJC_CLASS_$_CKTranscriptPhotoStackCell
+0x1d0d4e554:  08 f6 20 14   b	0x1d158bd74
+

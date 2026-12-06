@@ -1,0 +1,25 @@
+
+-[CKChatItem contiguousType]:
+0x1d09e6ebc:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1d09e6ec0:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d09e6ec4:  fd 43 00 91   add	fp, sp, #0x10
+0x1d09e6ec8:  f3 03 00 aa   mov	x19, x0
+0x1d09e6ecc:  c5 61 2e 94   bl	_objc_msgSend$useContiguousTypeOverride
+0x1d09e6ed0:  a0 00 00 34   cbz	w0, loc_1d09e6ee4 ; ⤵ 0x14
+0x1d09e6ed4:  e0 03 13 aa   mov	x0, x19
+0x1d09e6ed8:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d09e6edc:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d09e6ee0:  e0 78 2c 14   b	_objc_msgSend$contiguousTypeOverride
+0x1d09e6ee4:  ; loc_1d09e6ee4
+0x1d09e6ee4:  e0 03 13 aa   mov	x0, x19
+0x1d09e6ee8:  6e b0 2b 94   bl	_objc_msgSend$IMChatItem
+0x1d09e6eec:  72 93 2e 94   bl	0x1d158bcb4
+0x1d09e6ef0:  f3 03 00 aa   mov	x19, x0
+0x1d09e6ef4:  d3 78 2c 94   bl	_objc_msgSend$contiguousType
+0x1d09e6ef8:  f4 03 00 aa   mov	x20, x0
+0x1d09e6efc:  b6 93 2e 94   bl	0x1d158bdd4
+0x1d09e6f00:  e0 03 14 aa   mov	x0, x20
+0x1d09e6f04:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d09e6f08:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d09e6f0c:  c0 03 5f d6   ret
+

@@ -1,0 +1,2265 @@
+@interface CKChatController : CKCoreChatController <CKTapbackPickerViewControllerDelegate, CKTapbackPickerBalloonParentViewDelegate, CKTapbackPickerContainerAccessoryViewDelegate, CNContactPickerDelegate, PHPhotoLibraryChangeObserver, CKNavBarUnifiedCallButtonDelegate, UIInteractionProgressObserver, QLPreviewControllerConformingDelegate, QLPreviewControllerDelegate, CKReaderViewControllerDelegate, UIViewControllerTransitioningDelegate, UIViewControllerPreviewingDelegate, UIViewControllerPreviewingDelegate_Private, CKThrowAnimationManagerDelegate, CKSendAnimationManagerDelegate, CKSendAnimationBalloonProvider, CKMessageHistoryViewControllerDelegate, CKEffectPickerViewControllerDelegate, CKStickerDetailViewControllerDelegate, UIContextMenuInteractionDelegate, CKMacToolbarItemProvider, CKMacRecipientsControllerDelegate, CKMessageEntryViewContainerViewDelegate, CKMessageEntryViewDelegate, CKReaderViewControllerDelegate, CKTrimControllerDelegate, AFContextProvider, UIGestureRecognizerDelegate, CKChatInputControllerDelegate, CKFullScreenBalloonViewControllerDelegate, CKBrowserDragControllerTranscriptDelegate, UIImagePickerControllerDelegate, UINavigationControllerDelegate, CKTranscriptNavigationBarDelegate, CKNavBarPersistentMenuManagerDelegate, SGSuggestionPresenterDelegate, CKCollaborationNoticeSuggestionDelegate, CKDetailsControllerAdapterDelegate, _UIClickInteractionDelegate, UIPopoverPresentationControllerDelegate, UIDropInteractionDelegate, UITextDropDelegate, UITextPasteDelegate, CKTranscriptOverlayTransitionDelegate, CKExtensionConsumer, CKFunCameraViewControllerDelegate, ILClassificationUIExtensionHostViewControllerDelegate, CKNicknameUpdateInterface, CKOnboardingControllerDelegate, CKInlineReplyInteractionDelegate, STLockoutViewControllerDelegate, STCommunicationLimitsLockoutViewControllerDelegate_ForwardDeclare, CKCheckInTipsViewDelegate, CKTranslationTipsViewDelegate, CKChatTipManagerDelegate, CKMessageRequestsTipsViewDelegate, CKUnknownSendersOnboardingControllerDelegate, CKDetailsContactsManagerDelegate, TUIKTConversationViewControllerDelegate, _TtP7ChatKit28CKChipActionsHandlerDelegate_, EKEventEditViewDelegate, SFSafariViewControllerDelegate, CKMentionsControllerTextEffectsDelegate, CKMessageEditingViewControllerInteractionDelegate, UIDragInteractionDelegate, CKMacToolbarItemProvider, CKChatControllerSendMenuDelegate, UIDocumentPickerDelegate>
+// class_ptr=0x22ea78b68 data=0x223a00780 isa=0x22ea78b90
+ivar struct CGPoint { double x; double y; } _startingScrollOffset;
+ivar _Bool _shouldBecomeFirstResponderWhenDismissingModalBrowser;
+ivar _Bool _shouldDisplayKeyboardWhenDismissingModalBrowser;
+ivar _Bool _becomingFirstResponderInProgress;
+ivar CKComposition *_dropComposition;
+ivar _Bool _shouldOverrideBannerFrameOnPopTransition;
+ivar _Bool _isAnimatingMessageSend;
+ivar _Bool _deferSystemNavigationPopGestureForPlusButton;
+ivar _Bool _shouldShowDoneButton;
+ivar _Bool _wasKeyboardShowingWithApp;
+ivar _Bool _recipientsAreHEIFCapable;
+ivar _Bool _isSettingUpCollaboration;
+ivar _Bool _needsEntryViewUpdateForDismissedFooter;
+ivar _Bool _entryViewResizeAnimationRunning;
+ivar _Bool _transitioningSize;
+ivar _Bool _needToEnforceScrollIntent;
+ivar _Bool _entryViewShouldBecomeTargetFirstResponderForPendingDraft;
+ivar _Bool _suppressEntryViewKeyboardNotifications;
+ivar _Bool _didDisplayFirstUnreadMessage;
+ivar _Bool _didComputeInitiallyVisibleIndexPaths;
+ivar _Bool _isCatchUpButtonNeededOnFirstLoad;
+ivar _Bool _viewDidMoveToWindowAndNeedsToScrollToInsertionTime;
+ivar _Bool _entryViewWasActiveBeforePresentingDataDetector;
+ivar _Bool _nextEntryViewSafeAreaInsetUpdateIsSynchronous;
+ivar _Bool _isPerformingAnimatedCompositionChange;
+ivar _Bool _primeTranscriptWithInitialScrollGeometries;
+ivar _Bool _shouldDisableEntryView;
+ivar _Bool _shouldUpdateEntryViewPasteConfiguration;
+ivar _Bool _hasFinishedRestoringDraftState;
+ivar _Bool _needsDarkEffectStyleCleanUp;
+ivar _Bool _isValidatingPayloadForSending;
+ivar _Bool _showingVideoMessageRecordingView;
+ivar _Bool _isShowingPreview;
+ivar _Bool _entryViewWasActiveOnPreview;
+ivar _Bool _entryViewWasActiveOnContextMenuPresentation;
+ivar _Bool _isShowingEmojiKeyboard;
+ivar _Bool _effectPickerIsPresented;
+ivar _Bool _scrollDownIsValid;
+ivar _Bool _isShowingCamera;
+ivar _Bool _keyboardHiddenForEffectPickerWithoutSnapshot;
+ivar _Bool _wantsStickerDetails;
+ivar _Bool _wantsEmojiDetails;
+ivar _Bool _wantsInlineOverlay;
+ivar _Bool _dismissingContextMenu;
+ivar _Bool _transcriptWasScrolledToBottomBeforeInlinePresentation;
+ivar _Bool _isTransitioningFromQLPreviewToGrid;
+ivar _Bool _shouldFetchCollaborationNotices;
+ivar _Bool _animatingStickerReaction;
+ivar _Bool _isWebViewVisible;
+ivar _Bool _entryViewWasFirstResponderBeforeDetailsPresentation;
+ivar _Bool _didPresentDetailsInPortrait;
+ivar id <CKChatControllerSendMenuDelegate> _sendMenuDelegate;
+ivar CKMentionsController *_mentionsController;
+ivar CKChatControllerCoordinator *_coordinator;
+ivar CKMessageEntryView *_entryView;
+ivar id <CKExternalPluginViewControllerProvider> _externalPluginControllerProvider;
+ivar NSString *_messageGUIDForTranscriptExtension;
+ivar long long _collaborationFailureCount;
+ivar UIView *_chatFooterView;
+ivar UIView *_acceptedContactBanner;
+ivar CKPersistentDetailsTabInfo *_persistentDetailsTabInfo;
+ivar IMTimingCollection *_timingCollectionSendGelato;
+ivar CKDetailsContactsManager *_detailsContactsManager;
+ivar CKEntryViewPositioningGuideProvider *_entryViewPositioningGuideProvider;
+ivar CKEntryViewLayoutCalculator *_entryViewLayoutCalculator;
+ivar long long _lastLaidOutHorizontalSizeClass;
+ivar long long _lastKnownDeviceOrientation;
+ivar double _keyboardHeightFromPreviousLayout;
+ivar double _entryViewMaxYFromPreviousLayout;
+ivar long long _targetFirstResponder;
+ivar CKMessageEntryViewContainerView *_entryViewContainerView;
+ivar IMScheduledUpdater *_autorotationUpdater;
+ivar CKScheduledUpdater *_typingUpdater;
+ivar UIViewController *_footerViewController;
+ivar SGFoundInSuggestionPresenter *_foundInSuggestionPresenter;
+ivar SGSuggestionPresenter *_standardSuggestionPresenter;
+ivar double _suggestionBannerHeight;
+ivar NSLayoutConstraint *_suggestionBannerTopConstraint;
+ivar UIView<SGBannerProtocol> *_suggestionBannerView;
+ivar double _firstUnreadMessageCellOriginY;
+ivar NSString *_firstUnreadMessageGUID;
+ivar NSString *_firstUnreadMessageGUIDForTextEffects;
+ivar UIView *_catchUpButton;
+ivar _TtC7ChatKit22CKCatchUpButtonManager *_catchUpButtonManager;
+ivar _TtC7ChatKit27CKGroupIdentityPickerBridge *_groupIdentityPickerBridge;
+ivar NSLayoutConstraint *_catchUpButtonTopConstraint;
+ivar NSIndexPath *_indexPathForFirstUnreadMessage;
+ivar id /* block */ _scrollBlock;
+ivar CKStagedDropCoordinator *_stagedDropCoordinator;
+ivar UIMenu *_macFaceTimeButtonMenu;
+ivar CKMacMenuToolbarItem *_macFaceTimeStartCallToolbarItem;
+ivar CKMacToolbarItem *_macFaceTimeJoinedCallToolbarItem;
+ivar CKMacToolbarItem *_macFaceTimeJoinCallToolbarItem;
+ivar CKMacBarButtonToolbarItem *_composeToolbarItem;
+ivar UIView *_recipientsVirtualToolbarItem;
+ivar CKMacToolBarImageProperties *_macToolbarFaceTimeButtonProps;
+ivar CKMacToolBarImageProperties *_macToolbarDetailsButtonProps;
+ivar long long _macJoinStyle;
+ivar long long _currentCallMode;
+ivar NSLayoutConstraint *_entryViewKeyboardLayoutConstraint;
+ivar NSLayoutConstraint *_entryViewKeyboardSnapshotLayoutConstraint;
+ivar NSLayoutConstraint *_entryViewAppCardLayoutConstraint;
+ivar NSLayoutConstraint *_entryViewChatFooterViewLayoutConstraint;
+ivar NSLayoutConstraint *_entryViewLeadingLayoutConstraint;
+ivar NSLayoutConstraint *_entryViewTrailingLayoutConstraint;
+ivar CKComposition *_initialComposition;
+ivar CKRaiseGesture *_raiseGesture;
+ivar UIViewController *_loadingIndicatorHostingController;
+ivar CKComposition *_compositionBeingTrimmed;
+ivar CKAudioTrimViewController *_audioTrimController;
+ivar CKVideoTrimController *_videoTrimController;
+ivar IMPluginPayload *_extensionPayloadBeingSent;
+ivar CKThrowAnimationManager *_throwSendAnimationManager;
+ivar id /* block */ _deferredSendAnimationBlock;
+ivar UIImagePickerController *_imagePickerController;
+ivar UIViewController *_collaborationPopoverController;
+ivar CKQLPreviewControllerDataSource *_qlPreviewDataSource;
+ivar CKQLPreviewController *_previewController;
+ivar UIView *_previewSourceView;
+ivar CKInvisibleInkEffectController *_previewInvisibleInkEffectController;
+ivar UIView *_previewRevealView;
+ivar UITapGestureRecognizer *_tapGestureRecognizer;
+ivar UIKeyboardInputMode *_savedKeyboardInputMode;
+ivar UIViewController<CKEffectPickerViewControllerProtocol> *_effectPickerViewController;
+ivar UIWindow *_effectPickerWindow;
+ivar long long _notificationBannerType;
+ivar UIView *_notificationBannerView;
+ivar CKScheduledUpdater *_transcriptInlineNotificationUpdater;
+ivar CADisplayLink *_stickerTranscriptScrollDisplayLink;
+ivar double _stickerTranscriptScrollDelta;
+ivar NSObject<OS_dispatch_group> *_revealAnimationGroup;
+ivar id <UIDragSession> _dragSession;
+ivar id <UIDropSession> _dropSession;
+ivar id _currentDragPreviewContainer;
+ivar CKFunCameraViewController *_funCameraViewController;
+ivar id /* block */ _deferredPresentationBlock;
+ivar CKNicknameBannerView *_nicknameBanner;
+ivar UIViewController *_nicknameUpdateController;
+ivar CNContactPickerViewController *_contactPicker;
+ivar CKNicknameUpdate *_currentNicknameUpdate;
+ivar CKOnboardingController *_onboardingController;
+ivar UIView *_lockoutView;
+ivar UIView *_keyboardSnapshotView;
+ivar unsigned long long _keyboardSnapshotReason;
+ivar NSArray *_collaborationNoticeSuggestions;
+ivar id <UIDropSession> _currentDropSession;
+ivar STConversationContext *_conversationContext;
+ivar CKTapbackPickerContainerAccessoryView *_pickerContainerAccessoryView;
+ivar long long _acknowledgmentToSend;
+ivar UIViewController *_walletOrderImportViewController;
+ivar CKMessageEditingViewController *_messageEditingViewController;
+ivar CKInlineReplyChatController *_inlineReplyController;
+ivar CKGroupUpdateBannerView *_groupPhotoUpdateBanner;
+ivar CKMacRecipientsController *_macRecipientsController;
+ivar CKBusinessMacToolbarViewController *_businessMacToolbarController;
+ivar NSString *_lastPopulatedMessageGuidFromMe;
+ivar CKComposition *_originalComposition;
+ivar NSString *_shareSheetHostBundleIdentifier;
+ivar NSString *_photoGridDisplayedChatItemGUID;
+ivar CKAggregateAttachmentMessagePartChatItem *_photoGridMomentShareChatItem;
+ivar CKAttachmentMessagePartChatItem *_photoGridClickyOrbChatItem;
+ivar CKMediaObjectAssetDataSourceManager *_photoGridDataSourceManager;
+ivar long long _momentShareFetchGeneration;
+ivar _TtC7ChatKit16CKChatTipManager *_tipManager;
+ivar CKRotationLockUtility *_rotationLockUtility;
+ivar NSMutableDictionary *_activeDropPreviews;
+ivar long long _initialFrameIndexForCurrentDrag;
+ivar id /* block */ _insertItemsCallback;
+ivar CKBrowserDragManager *_browserDragManager;
+ivar CKNavBarUnifiedCallButton *_navBarFaceTimeCallButton;
+ivar CKCallButtonStateResolver *_callStateResolver;
+ivar _TtC7ChatKit20CKChipActionsHandler *_chipActionsHandler;
+ivar _TtC7ChatKit29CKNavBarPersistentMenuManager *_chatBotPersistentMenuManager;
+ivar CKTranscriptNavigationBarTitleDisplayModeProvider *_displayModeProvider;
+ivar unsigned long long _sendingCompositionBackgroundTask;
+ivar NSNumber *_frozenEntryViewHeightDuringDismissAnimation;
+ivar NSMutableDictionary *_fileURLKeyToGuidMapping;
+ivar CKTranscriptNavigationBarController *_transcriptNavigationBarController;
+ivar struct CGSize { double width; double height; } _lastLaidOutSize;
+ivar struct CGSize { double width; double height; } _lastResizedInvalidationSize;
+ivar struct CGPoint { double x; double y; } _contentOffsetForFirstUnreadMessage;
+ivar struct CGPoint { double x; double y; } _initialContentOffset;
+ivar struct UIEdgeInsets { double top; double left; double bottom; double right; } _initialContentInset;
+ivar struct CGRect { struct CGPoint { double x; double y; } origin; struct CGSize { double width; double height; } size; } _photoGridTapbackSnapshotRect;
+prop hash unsigned long long 
+prop superclass Class 
+prop description NSString *
+prop debugDescription NSString *
+prop pickerContainerAccessoryView CKTapbackPickerContainerAccessoryView *
+prop clickyOrbChatItem CKMessagePartChatItem *
+prop targetFirstResponder long long 
+prop hash unsigned long long 
+prop superclass Class 
+prop description NSString *
+prop debugDescription NSString *
+prop hash unsigned long long 
+prop superclass Class 
+prop description NSString *
+prop debugDescription NSString *
+prop allowDebugItems _Bool 
+prop internalBarButtonItems NSArray *
+prop effectPickerViewController CKEffectPickerViewController *
+prop effectPickerWindow UIWindow *
+prop effectPickerIsPresented _Bool 
+prop shouldQuickLookSelectedChatItem _Bool 
+prop shouldPageSelectedChatItem _Bool 
+prop shouldViewDetailsForSelectedChatItem _Bool 
+prop throwSendAnimationManager CKThrowAnimationManager *
+prop hash unsigned long long 
+prop superclass Class 
+prop description NSString *
+prop debugDescription NSString *
+prop hash unsigned long long 
+prop superclass Class 
+prop description NSString *
+prop debugDescription NSString *
+prop hash unsigned long long 
+prop superclass Class 
+prop description NSString *
+prop debugDescription NSString *
+prop photoGridTapbackSnapshotRect struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } 
+prop photoGridDisplayedChatItemGUID NSString *
+prop photoGridMomentShareChatItem CKAggregateAttachmentMessagePartChatItem *
+prop photoGridClickyOrbChatItem CKAttachmentMessagePartChatItem *
+prop photoGridDataSourceManager CKMediaObjectAssetDataSourceManager *
+prop momentShareFetchGeneration long long 
+prop isTransitioningFromQLPreviewToGrid _Bool 
+prop hash unsigned long long 
+prop superclass Class 
+prop description NSString *
+prop debugDescription NSString *
+prop allowsNavigationBarTitleInteraction _Bool 
+prop keyCommands NSArray *
+prop allowsLoadingIndicatorPresentation _Bool 
+prop shouldOfferTranslateConversationInTranslateMenu _Bool 
+prop coordinator CKChatControllerCoordinator *
+prop entryViewPositioningGuideProvider CKEntryViewPositioningGuideProvider *
+prop entryViewLayoutCalculator CKEntryViewLayoutCalculator *
+prop entryViewResizeAnimationRunning _Bool 
+prop transitioningSize _Bool 
+prop lastLaidOutSize struct CGSize { double x0; double x1; } 
+prop lastResizedInvalidationSize struct CGSize { double x0; double x1; } 
+prop lastLaidOutHorizontalSizeClass long long 
+prop needToEnforceScrollIntent _Bool 
+prop lastKnownDeviceOrientation long long 
+prop keyboardHeightFromPreviousLayout double 
+prop entryViewMaxYFromPreviousLayout double 
+prop targetFirstResponder long long 
+prop entryViewShouldBecomeTargetFirstResponderForPendingDraft _Bool 
+prop entryView CKMessageEntryView *
+prop suppressEntryViewKeyboardNotifications _Bool 
+prop entryViewContainerView CKMessageEntryViewContainerView *
+prop autorotationUpdater IMScheduledUpdater *
+prop typingUpdater CKScheduledUpdater *
+prop footerViewController UIViewController *
+prop foundInSuggestionPresenter SGFoundInSuggestionPresenter *
+prop standardSuggestionPresenter SGSuggestionPresenter *
+prop suggestionBannerHeight double 
+prop suggestionBannerTopConstraint NSLayoutConstraint *
+prop suggestionBannerView UIView<SGBannerProtocol> *
+prop didDisplayFirstUnreadMessage _Bool 
+prop didComputeInitiallyVisibleIndexPaths _Bool 
+prop isCatchUpButtonNeededOnFirstLoad _Bool 
+prop firstUnreadMessageCellOriginY double 
+prop firstUnreadMessageGUID NSString *
+prop firstUnreadMessageGUIDForTextEffects NSString *
+prop catchUpButton UIView *
+prop catchUpButtonManager _TtC7ChatKit22CKCatchUpButtonManager *
+prop groupIdentityPickerBridge _TtC7ChatKit27CKGroupIdentityPickerBridge *
+prop catchUpButtonTopConstraint NSLayoutConstraint *
+prop contentOffsetForFirstUnreadMessage struct CGPoint { double x0; double x1; } 
+prop indexPathForFirstUnreadMessage NSIndexPath *
+prop scrollBlock id /* block */ 
+prop viewDidMoveToWindowAndNeedsToScrollToInsertionTime _Bool 
+prop entryViewWasActiveBeforePresentingDataDetector _Bool 
+prop nextEntryViewSafeAreaInsetUpdateIsSynchronous _Bool 
+prop stagedDropCoordinator CKStagedDropCoordinator *
+prop isPerformingAnimatedCompositionChange _Bool 
+prop macFaceTimeButtonMenu UIMenu *
+prop macFaceTimeStartCallToolbarItem CKMacMenuToolbarItem *
+prop macFaceTimeJoinedCallToolbarItem CKMacToolbarItem *
+prop macFaceTimeJoinCallToolbarItem CKMacToolbarItem *
+prop composeToolbarItem CKMacBarButtonToolbarItem *
+prop recipientsVirtualToolbarItem UIView *
+prop macToolbarFaceTimeButtonProps CKMacToolBarImageProperties *
+prop macToolbarDetailsButtonProps CKMacToolBarImageProperties *
+prop macJoinStyle long long 
+prop currentCallMode long long 
+prop entryViewKeyboardLayoutConstraint NSLayoutConstraint *
+prop entryViewKeyboardSnapshotLayoutConstraint NSLayoutConstraint *
+prop entryViewAppCardLayoutConstraint NSLayoutConstraint *
+prop entryViewChatFooterViewLayoutConstraint NSLayoutConstraint *
+prop entryViewLeadingLayoutConstraint NSLayoutConstraint *
+prop entryViewTrailingLayoutConstraint NSLayoutConstraint *
+prop primeTranscriptWithInitialScrollGeometries _Bool 
+prop initialContentOffset struct CGPoint { double x0; double x1; } 
+prop initialContentInset struct UIEdgeInsets { double x0; double x1; double x2; double x3; } 
+prop initialComposition CKComposition *
+prop shouldDisableEntryView _Bool 
+prop shouldUpdateEntryViewPasteConfiguration _Bool 
+prop raiseGesture CKRaiseGesture *
+prop hasFinishedRestoringDraftState _Bool 
+prop needsDarkEffectStyleCleanUp _Bool 
+prop loadingIndicatorHostingController UIViewController *
+prop compositionBeingTrimmed CKComposition *
+prop audioTrimController CKAudioTrimViewController *
+prop videoTrimController CKVideoTrimController *
+prop extensionPayloadBeingSent IMPluginPayload *
+prop isAnimatingMessageSend _Bool 
+prop throwSendAnimationManager CKThrowAnimationManager *
+prop deferredSendAnimationBlock id /* block */ 
+prop isValidatingPayloadForSending _Bool 
+prop imagePickerController UIImagePickerController *
+prop showingVideoMessageRecordingView _Bool 
+prop collaborationPopoverController UIViewController *
+prop qlPreviewDataSource CKQLPreviewControllerDataSource *
+prop previewController CKQLPreviewController *
+prop previewSourceView UIView *
+prop isShowingPreview _Bool 
+prop entryViewWasActiveOnPreview _Bool 
+prop entryViewWasActiveOnContextMenuPresentation _Bool 
+prop previewInvisibleInkEffectController CKInvisibleInkEffectController *
+prop previewRevealView UIView *
+prop tapGestureRecognizer UITapGestureRecognizer *
+prop isShowingEmojiKeyboard _Bool 
+prop savedKeyboardInputMode UIKeyboardInputMode *
+prop effectPickerViewController UIViewController<CKEffectPickerViewControllerProtocol> *
+prop effectPickerWindow UIWindow *
+prop effectPickerIsPresented _Bool 
+prop notificationBannerType long long 
+prop notificationBannerView UIView *
+prop transcriptInlineNotificationUpdater CKScheduledUpdater *
+prop stickerTranscriptScrollDisplayLink CADisplayLink *
+prop stickerTranscriptScrollDelta double 
+prop scrollDownIsValid _Bool 
+prop revealAnimationGroup NSObject<OS_dispatch_group> *
+prop dragSession id <UIDragSession> 
+prop dropSession id <UIDropSession> 
+prop currentDragPreviewContainer id 
+prop funCameraViewController CKFunCameraViewController *
+prop isShowingCamera _Bool 
+prop deferredPresentationBlock id /* block */ 
+prop nicknameBanner CKNicknameBannerView *
+prop nicknameUpdateController UIViewController *
+prop contactPicker CNContactPickerViewController *
+prop currentNicknameUpdate CKNicknameUpdate *
+prop onboardingController CKOnboardingController *
+prop lockoutView UIView *
+prop keyboardSnapshotView UIView *
+prop keyboardSnapshotReason unsigned long long 
+prop keyboardHiddenForEffectPickerWithoutSnapshot _Bool 
+prop collaborationNoticeSuggestions NSArray *
+prop currentDropSession id <UIDropSession> 
+prop conversationContext STConversationContext *
+prop pickerContainerAccessoryView CKTapbackPickerContainerAccessoryView *
+prop acknowledgmentToSend long long 
+prop wantsStickerDetails _Bool 
+prop wantsEmojiDetails _Bool 
+prop wantsInlineOverlay _Bool 
+prop dismissingContextMenu _Bool 
+prop walletOrderImportViewController UIViewController *
+prop messageEditingViewController CKMessageEditingViewController *
+prop inlineReplyController CKInlineReplyChatController *
+prop transcriptWasScrolledToBottomBeforeInlinePresentation _Bool 
+prop groupPhotoUpdateBanner CKGroupUpdateBannerView *
+prop macRecipientsController CKMacRecipientsController *
+prop businessMacToolbarController CKBusinessMacToolbarViewController *
+prop lastPopulatedMessageGuidFromMe NSString *
+prop originalComposition CKComposition *
+prop shareSheetHostBundleIdentifier NSString *
+prop photoGridTapbackSnapshotRect struct CGRect { struct CGPoint { double x0; double x1; } x0; struct CGSize { double x0; double x1; } x1; } 
+prop photoGridDisplayedChatItemGUID NSString *
+prop photoGridMomentShareChatItem CKAggregateAttachmentMessagePartChatItem *
+prop photoGridClickyOrbChatItem CKAttachmentMessagePartChatItem *
+prop photoGridDataSourceManager CKMediaObjectAssetDataSourceManager *
+prop momentShareFetchGeneration long long 
+prop isTransitioningFromQLPreviewToGrid _Bool 
+prop tipManager _TtC7ChatKit16CKChatTipManager *
+prop rotationLockUtility CKRotationLockUtility *
+prop shouldFetchCollaborationNotices _Bool 
+prop activeDropPreviews NSMutableDictionary *
+prop initialFrameIndexForCurrentDrag long long 
+prop insertItemsCallback id /* block */ 
+prop browserDragManager CKBrowserDragManager *
+prop animatingStickerReaction _Bool 
+prop navBarFaceTimeCallButton CKNavBarUnifiedCallButton *
+prop callStateResolver CKCallButtonStateResolver *
+prop chipActionsHandler _TtC7ChatKit20CKChipActionsHandler *
+prop chatBotPersistentMenuManager _TtC7ChatKit29CKNavBarPersistentMenuManager *
+prop displayModeProvider CKTranscriptNavigationBarTitleDisplayModeProvider *
+prop isWebViewVisible _Bool 
+prop sendingCompositionBackgroundTask unsigned long long 
+prop frozenEntryViewHeightDuringDismissAnimation NSNumber *
+prop fileURLKeyToGuidMapping NSMutableDictionary *
+prop transcriptNavigationBarController CKTranscriptNavigationBarController *
+prop entryViewWasFirstResponderBeforeDetailsPresentation _Bool 
+prop didPresentDetailsInPortrait _Bool 
+prop delegate id <CKChatControllerDelegate> 
+prop sendMenuDelegate id <CKChatControllerSendMenuDelegate> 
+prop mentionsController CKMentionsController *
+prop externalPluginControllerProvider id <CKExternalPluginViewControllerProvider> 
+prop composition CKComposition *
+prop deferSystemNavigationPopGestureForPlusButton _Bool 
+prop isFunCamPresented _Bool 
+prop shouldShowDoneButton _Bool 
+prop wasKeyboardShowingWithApp _Bool 
+prop recipientsAreHEIFCapable _Bool 
+prop isSettingUpCollaboration _Bool 
+prop messageGUIDForTranscriptExtension NSString *
+prop collaborationFailureCount long long 
+prop isEditingMessage _Bool 
+prop chatFooterView UIView *
+prop acceptedContactBanner UIView *
+prop needsEntryViewUpdateForDismissedFooter _Bool 
+prop persistentDetailsTabInfo CKPersistentDetailsTabInfo *
+prop modal _Bool 
+prop timingCollectionSendGelato IMTimingCollection *
+prop detailsContactsManager CKDetailsContactsManager *
+prop hash unsigned long long 
+prop superclass Class 
+prop description NSString *
+prop debugDescription NSString *
+prop keyboardVisible _Bool 
+prop collectionView CKTranscriptCollectionView *
+- dealloc | types=v16@0:8 | imp=0x1d08eeb8c
+- respondsToSelector: | types=B24@0:8:16 | imp=0x1d0ad8050
+- .cxx_destruct | types=v16@0:8 | imp=0x1d0937234
+- _dealloc | types=v16@0:8 | imp=0x1d08ee958
+- _showPhotoPickerWithSourceType: | types=v24@0:8q16 | imp=0x1d0bd72bc
+- delete: | types=v24@0:8@16 | imp=0x1d09d76c4
+- dismissKeyboard | types=v16@0:8 | imp=0x1d08fac40
+- setComposition: | types=v24@0:8@16 | imp=0x1d08fa990
+- setCoordinator: | types=v24@0:8@16 | imp=0x1d0935b80
+- setDropSession: | types=v24@0:8@16 | imp=0x1d0936a68
+- viewWillAppear: | types=v20@0:8B16 | imp=0x1d08f3c74
+- dropInteraction:sessionDidExit: | types=v32@0:8@16@24 | imp=0x1d092e4f4
+- setDragSession: | types=v24@0:8@16 | imp=0x1d0936a44
+- willMoveToParentViewController: | types=v24@0:8@16 | imp=0x1d08f7d10
+- _applicationDidBecomeActive: | types=v24@0:8@16 | imp=0x1d09069bc
+- _applicationWillResignActive: | types=v24@0:8@16 | imp=0x1d09068f8
+- _avoidanceInsets | types={UIEdgeInsets=dddd}16@0:8 | imp=0x1d09001bc
+- _doneButtonPressed | types=v16@0:8 | imp=0x1d091f5f8
+- _dragInteraction:prepareForSession:completion: | types=v40@0:8@16@24@?32 | imp=0x1d092c5f8
+- _dragInteraction:sessionPropertiesForSession: | types=@32@0:8@16@24 | imp=0x1d092c678
+- _dragInteractionDidCancelLiftWithoutDragging: | types=v24@0:8@16 | imp=0x1d092c498
+- _setTitle:animated: | types=v28@0:8@16B24 | imp=0x1d0904930
+- additionalSafeAreaInsets | types={UIEdgeInsets=dddd}16@0:8 | imp=0x1d0903c5c
+- animateRevealWithInteractionProgress:forPreviewingAtLocation:inSourceView:containerView: | types=v56@0:8@16{CGPoint=dd}24@40@48 | imp=0x1d0ad80bc
+- applicationWillSuspend | types=v16@0:8 | imp=0x1d08f586c
+- becomeFirstResponder | types=B16@0:8 | imp=0x1d090c54c
+- canBecomeFirstResponder | types=B16@0:8 | imp=0x1d090c51c
+- canPerformAction:withSender: | types=B32@0:8:16@24 | imp=0x1d0905af8
+- clickInteractionDidClickUp: | types=v24@0:8@16 | imp=0x1d091ca94
+- clickInteractionShouldBegin: | types=B24@0:8@16 | imp=0x1d091c8d8
+- collectionView | types=@16@0:8 | imp=0x1d08f2f98
+- composition | types=@16@0:8 | imp=0x1d08fa888
+- contextMenuInteraction:configurationForMenuAtLocation: | types=@40@0:8@16{CGPoint=dd}24 | imp=0x1d0891688
+- contextMenuInteraction:willDisplayMenuForConfiguration:animator: | types=v40@0:8@16@24@32 | imp=0x1d0891618
+- contextMenuInteraction:willEndForConfiguration:animator: | types=v40@0:8@16@24@32 | imp=0x1d0891650
+- conversationContext | types=@16@0:8 | imp=0x1d0936c60
+- coordinator | types=@16@0:8 | imp=0x1d0935b70
+- copy: | types=v24@0:8@16 | imp=0x1d09d7710
+- didDismissPreviewViewController:committing: | types=v28@0:8@16B24 | imp=0x1d0ad72a0
+- didReceiveMemoryWarning | types=v16@0:8 | imp=0x1d08f69c4
+- dismissViewControllerAnimated:completion: | types=v28@0:8B16@?20 | imp=0x1d08f7364
+- documentPicker:didPickDocumentsAtURLs: | types=v32@0:8@16@24 | imp=0x1d09d7848
+- dragInteraction:item:willAnimateCancelWithAnimator: | types=v40@0:8@16@24@32 | imp=0x1d092d560
+- dragInteraction:itemsForAddingToSession:withTouchAtPoint: | types=@48@0:8@16@24{CGPoint=dd}32 | imp=0x1d092c9a0
+- dragInteraction:itemsForBeginningSession: | types=@32@0:8@16@24 | imp=0x1d092c99c
+- dragInteraction:previewForCancellingItem:withDefault: | types=@40@0:8@16@24@32 | imp=0x1d092d3ac
+- dragInteraction:previewForLiftingItem:session: | types=@40@0:8@16@24@32 | imp=0x1d092cb8c
+- dragInteraction:session:didEndWithOperation: | types=v40@0:8@16@24Q32 | imp=0x1d092d308
+- dragInteraction:sessionIsRestrictedToDraggingApplication: | types=B32@0:8@16@24 | imp=0x1d092c860
+- dragInteraction:sessionWillBegin: | types=v32@0:8@16@24 | imp=0x1d092d260
+- dragSession | types=@16@0:8 | imp=0x1d0936a34
+- dropInteraction:canHandleSession: | types=B32@0:8@16@24 | imp=0x1d092e148
+- dropInteraction:concludeDrop: | types=v32@0:8@16@24 | imp=0x1d092ec04
+- dropInteraction:item:willAnimateDropWithAnimator: | types=v40@0:8@16@24@32 | imp=0x1d092ea58
+- dropInteraction:performDrop: | types=v32@0:8@16@24 | imp=0x1d092e938
+- dropInteraction:previewForDroppingItem:withDefault: | types=@40@0:8@16@24@32 | imp=0x1d092ed0c
+- dropInteraction:sessionDidEnd: | types=v32@0:8@16@24 | imp=0x1d092ec4c
+- dropInteraction:sessionDidEnter: | types=v32@0:8@16@24 | imp=0x1d092e44c
+- dropInteraction:sessionDidUpdate: | types=@32@0:8@16@24 | imp=0x1d092e4fc
+- dropSession | types=@16@0:8 | imp=0x1d0936a58
+- gestureRecognizer:shouldReceiveTouch: | types=B32@0:8@16@24 | imp=0x1d091c61c
+- gestureRecognizer:shouldRequireFailureOfGestureRecognizer: | types=B32@0:8@16@24 | imp=0x1d091c590
+- imagePickerController:didFinishPickingMediaWithInfo: | types=v32@0:8@16@24 | imp=0x1d09331e0
+- inputViewController | types=@16@0:8 | imp=0x1d0908270
+- interactionProgress:didEnd: | types=v28@0:8@16B24 | imp=0x1d0ad8300
+- interactionProgressDidUpdate: | types=v24@0:8@16 | imp=0x1d0ad8238
+- keyCommands | types=@16@0:8 | imp=0x1d0f588d0
+- keyboardDidHide: | types=v24@0:8@16 | imp=0x1d0903660
+- keyboardDidShow: | types=v24@0:8@16 | imp=0x1d09035b0
+- keyboardWillChangeFrame: | types=v24@0:8@16 | imp=0x1d0903bbc
+- keyboardWillHide: | types=v24@0:8@16 | imp=0x1d09034ac
+- loadView | types=v16@0:8 | imp=0x1d08f19d0
+- preferredFocusEnvironments | types=@16@0:8 | imp=0x1d08f2fd0
+- preferredScreenEdgesDeferringSystemGestures | types=Q16@0:8 | imp=0x1d091b6c8
+- preferredStatusBarStyle | types=q16@0:8 | imp=0x1d08f7bfc
+- prefersStatusBarHidden | types=B16@0:8 | imp=0x1d08f7c84
+- presentViewController:animated:completion: | types=v36@0:8@16B24@?28 | imp=0x1d08f7138
+- presentationControllerDidDismiss: | types=v24@0:8@16 | imp=0x1d08f7408
+- previewingContext:commitViewController: | types=v32@0:8@16@24 | imp=0x1d0ad7034
+- previewingContext:viewControllerForLocation: | types=@40@0:8@16{CGPoint=dd}24 | imp=0x1d0ad6d80
+- setConversationContext: | types=v24@0:8@16 | imp=0x1d0936c70
+- setEditing:animated: | types=v24@0:8B16B20 | imp=0x1d091e218
+- setKeyboardAlpha: | types=v24@0:8d16 | imp=0x1d090fbb0
+- setTapGestureRecognizer: | types=v24@0:8@16 | imp=0x1d09368a4
+- shouldAutorotate | types=B16@0:8 | imp=0x1d08f81e4
+- showKeyboard | types=v16@0:8 | imp=0x1d08fabb0
+- splitViewController | types=@16@0:8 | imp=0x1d08f7fa0
+- supportedInterfaceOrientations | types=Q16@0:8 | imp=0x1d08f8070
+- tapGestureRecognizer | types=@16@0:8 | imp=0x1d0936894
+- textDroppableView:dropSessionDidEnd: | types=v32@0:8@16@24 | imp=0x1d092ba00
+- textDroppableView:dropSessionDidEnter: | types=v32@0:8@16@24 | imp=0x1d092b904
+- textDroppableView:proposalForDrop: | types=@32@0:8@16@24 | imp=0x1d092b818
+- textPasteConfigurationSupporting:combineItemAttributedStrings:forRange: | types=@40@0:8@16@24@32 | imp=0x1d092bdc4
+- textPasteConfigurationSupporting:performPasteOfAttributedString:toRange: | types=@40@0:8@16@24@32 | imp=0x1d092c40c
+- textPasteConfigurationSupporting:transformPasteItem: | types=v32@0:8@16@24 | imp=0x1d092bacc
+- traitCollectionDidChange: | types=v24@0:8@16 | imp=0x1d08f7764
+- undo: | types=v24@0:8@16 | imp=0x1d0f59dc4
+- validateCommand: | types=v24@0:8@16 | imp=0x1d09d3460
+- viewDidAppear: | types=v20@0:8B16 | imp=0x1d08f4118
+- viewDidDisappear: | types=v20@0:8B16 | imp=0x1d08f5d04
+- viewDidLayoutSubviews | types=v16@0:8 | imp=0x1d08f2564
+- viewDidLoad | types=v16@0:8 | imp=0x1d08f1b00
+- viewDidMoveToWindow:shouldAppearOrDisappear: | types=v28@0:8@16B24 | imp=0x1d08f4098
+- viewLayoutMarginsDidChange | types=v16@0:8 | imp=0x1d0909e1c
+- viewSafeAreaInsetsDidChange | types=v16@0:8 | imp=0x1d0909da8
+- viewWillDisappear: | types=v20@0:8B16 | imp=0x1d08f5870
+- viewWillLayoutSubviews | types=v16@0:8 | imp=0x1d08f3f68
+- viewWillTransitionToSize:withTransitionCoordinator: | types=v40@0:8{CGSize=dd}16@32 | imp=0x1d08f6a10
+- willPresentPreviewViewController:forLocation:inSourceView: | types=v48@0:8@16{CGPoint=dd}24@40 | imp=0x1d0ad6e20
+- _updateToolbarItems | types=v16@0:8 | imp=0x1d091e814
+- keyboardDidChangeFrame: | types=v24@0:8@16 | imp=0x1d0903738
+- isTesting | types=B16@0:8 | imp=0x1d0933ee4
+- setConversation: | types=v24@0:8@16 | imp=0x1d08f0e08
+- recipientsCount | types=Q16@0:8 | imp=0x1d090ec6c
+- previewController:canShareItem: | types=B32@0:8@16@24 | imp=0x1d0ad567c
+- additionalActivitiesTypesForPreviewController: | types=@24@0:8@16 | imp=0x1d0ad5194
+- excludedActivityTypesForPreviewController: | types=@24@0:8@16 | imp=0x1d0ad5050
+- previewController | types=@16@0:8 | imp=0x1d0936794
+- previewController:didTransitionToState: | types=v32@0:8@16q24 | imp=0x1d0ad5770
+- previewController:editingModeForPreviewItem: | types=q32@0:8@16@24 | imp=0x1d0ad625c
+- previewController:frameForPreviewItem:inSourceView: | types={CGRect={CGPoint=dd}{CGSize=dd}}40@0:8@16@24^@32 | imp=0x1d0ad592c
+- previewController:shouldDetectMachineReadableCodeForPreviewItem: | types=B32@0:8@16@24 | imp=0x1d0ad5018
+- previewController:shouldOpenURL:forPreviewItem: | types=B40@0:8@16@24@32 | imp=0x1d0ad5334
+- previewController:transitionImageForPreviewItem:contentRect: | types=@40@0:8@16@24^{CGRect={CGPoint=dd}{CGSize=dd}}32 | imp=0x1d0ad5940
+- previewController:transitionViewForPreviewItem:uncroppedSourceFrame: | types=@40@0:8@16@24^{CGRect={CGPoint=dd}{CGSize=dd}}32 | imp=0x1d0ad5948
+- previewController:willTransitionToState: | types=v32@0:8@16q24 | imp=0x1d0ad56c8
+- previewControllerDidDismiss: | types=v24@0:8@16 | imp=0x1d0ad5570
+- previewControllerWillDismiss: | types=v24@0:8@16 | imp=0x1d0ad533c
+- setPreviewController: | types=v24@0:8@16 | imp=0x1d09367a4
+- _copyActionForChatItem:shouldUseTopMostChatItemIfAggregateChatItem: | types=@28@0:8@16B24 | imp=0x1d088d968
+- _menuForChatItem:withParentChatItem:menuAppearance: | types=@40@0:8@16@24q32 | imp=0x1d088a9a4
+- _parentChatItemForIndexPath: | types=@24@0:8@16 | imp=0x1d0890c70
+- _selectedBalloonFromTouchForDropSession: | types=@24@0:8@16 | imp=0x1d08d9ee0
+- _showVCalViewerForMediaObject: | types=v24@0:8@16 | imp=0x1d0ad4d78
+- actionMoreIsTappedForChatItem: | types=v24@0:8@16 | imp=0x1d0921930
+- dismissInlineReplyController: | types=v20@0:8B16 | imp=0x1d0931278
+- dragManagerDidBeginDragging: | types=v24@0:8@16 | imp=0x1d0910d4c
+- dragManagerDidEndDragging: | types=v24@0:8@16 | imp=0x1d09118c4
+- editingToolbarItems | types=@16@0:8 | imp=0x1d091e570
+- fullScreenBalloonViewControllerHandleDismissTap: | types=v24@0:8@16 | imp=0x1d0922b4c
+- messageEntryViewSendButtonHit: | types=v24@0:8@16 | imp=0x1d091ab08
+- presentStickerDetailControllerWithIndexPath: | types=v24@0:8@16 | imp=0x1d08de104
+- selectedBalloonForTarget: | types=@24@0:8@16 | imp=0x1d09110ec
+- sendSticker:withDragTarget:draggedSticker: | types=v40@0:8@16@24@32 | imp=0x1d090e228
+- setEffectPickerWindow: | types=v24@0:8@16 | imp=0x1d0936930
+- showInlineReplyControllerForChatItem:presentKeyboard: | types=v28@0:8@16B24 | imp=0x1d092feb4
+- tapGestureRecognized: | types=v24@0:8@16 | imp=0x1d091cf94
+- transcriptCollectionViewController:willBeginImpactEffectAnimationWithSendAnimationContext: | types=v32@0:8@16@24 | imp=0x1d08fea84
+- _configureMacFaceTimeButtonMenu | types=v16@0:8 | imp=0x1d0869c54
+- _deleteStickerWithTransferGUID: | types=v24@0:8@16 | imp=0x1d0923cc4
+- _editingToolbarSelectedForward: | types=v24@0:8@16 | imp=0x1d091eacc
+- _invalidateEntryViewConstraints | types=v16@0:8 | imp=0x1d090b444
+- _presentBrowserOrAppStoreForAdamID:url:identifier:isForSticker: | types=v44@0:8@16@24@32B40 | imp=0x1d0900408
+- _resizingBegan: | types=v24@0:8@16 | imp=0x1d09038a4
+- _saveStickersActionForChatItem: | types=@24@0:8@16 | imp=0x1d088f184
+- _showVCardViewerForMediaObject: | types=v24@0:8@16 | imp=0x1d0ad4b40
+- _switchedAwayFromEmojiKeyboard: | types=v24@0:8@16 | imp=0x1d0907258
+- _updateLogoutBannerNotification | types=v16@0:8 | imp=0x1d08f1ef0
+- actionManager:forwardChatItems: | types=v32@0:8@16@24 | imp=0x1d0cc13e0
+- allowDebugItems | types=B16@0:8 | imp=0x1d09a3348
+- balloonMaxWidth | types=d16@0:8 | imp=0x1d08fcb4c
+- chatAllowedByScreenTimeChanged: | types=v24@0:8@16 | imp=0x1d08f0828
+- chatControllerWillBeginResizing | types=v16@0:8 | imp=0x1d08f8024
+- configureWithToolbarController: | types=v24@0:8@16 | imp=0x1d086aaa0
+- currentCallMode | types=q16@0:8 | imp=0x1d0936434
+- detailsAdapter:shouldComposeConversationWithRecipientAddresses: | types=v32@0:8@16@24 | imp=0x1d092f4ec
+- entryViewMaxYFromPreviousLayout | types=d16@0:8 | imp=0x1d0935f08
+- entryViewRequiresCollectionView | types=B16@0:8 | imp=0x1d0909af8
+- gradientBottomPlaceholderHeight | types=d16@0:8 | imp=0x1d08fcc28
+- initialFrameIndexForCurrentDrag | types=q16@0:8 | imp=0x1d0937054
+- isModal | types=B16@0:8 | imp=0x1d08f2f90
+- isShowingCamera | types=B16@0:8 | imp=0x1d0936ad4
+- preferredNavigationBarTitleText | types=@16@0:8 | imp=0x1d0df2a1c
+- removeLockoutControllerIfNeeded | types=v16@0:8 | imp=0x1d08f1220
+- sendAnalyticsForElapsedSendTimeForType:sharingURL:timeInterval: | types=v40@0:8q16@24d32 | imp=0x1d0916500
+- setBackgroundActionForChatItem: | types=@24@0:8@16 | imp=0x1d10b05b4
+- setDidPresentDetailsInPortrait: | types=v20@0:8B16 | imp=0x1d0937224
+- setEntryViewWasActiveOnPreview: | types=v20@0:8B16 | imp=0x1d093681c
+- setLocalUserIsComposing:withPluginBundleID:typingIndicatorData: | types=v36@0:8B16@20@28 | imp=0x1d0911c88
+- setLockoutView: | types=v24@0:8@16 | imp=0x1d0936bb4
+- shouldFetchCollaborationNotices | types=B16@0:8 | imp=0x1d0937010
+- shouldQuickLookSelectedChatItem | types=B16@0:8 | imp=0x1d09d56cc
+- stageLocationRequestComposition | types=v16@0:8 | imp=0x1d0d136d8
+- tapbackMenuElementsForChatItem: | types=@24@0:8@16 | imp=0x1d0e2d410
+- throwAnimationManagerEntryView: | types=@24@0:8@16 | imp=0x1d0a7eaa4
+- transcriptCollectionViewControllerDidUpdateTranscriptChatItems: | types=v24@0:8@16 | imp=0x1d08ffea0
+- _actionsToolbar | types=@16@0:8 | imp=0x1d091e80c
+- _balloonPluginExtensionsLoaded: | types=v24@0:8@16 | imp=0x1d091d79c
+- _balloonViewForCellAtIndexPath: | types=@24@0:8@16 | imp=0x1d0890b4c
+- _chatItemToEdit | types=@16@0:8 | imp=0x1d09d70c4
+- _configureNewComposeToolbarItem | types=v16@0:8 | imp=0x1d086a430
+- _emojiDetailsActionForChatItem: | types=@24@0:8@16 | imp=0x1d088fb34
+- _forwardAndCopyMenuForChatItem: | types=@24@0:8@16 | imp=0x1d088d2e0
+- _resizingEnded: | types=v24@0:8@16 | imp=0x1d090398c
+- _responsesSubmenuForChatItem:withParentChatItem:menuAppearance: | types=@40@0:8@16@24q32 | imp=0x1d088be0c
+- _saveDraftState | types=v16@0:8 | imp=0x1d091d4d8
+- _sendNewStickerFromDropSession: | types=v24@0:8@16 | imp=0x1d08db434
+- _stickerDropProposalForSession: | types=@24@0:8@16 | imp=0x1d08d9a54
+- beginHoldingAutorotationForKey: | types=v24@0:8@16 | imp=0x1d08f8258
+- contactPicker:didSelectContact: | types=v32@0:8@16@24 | imp=0x1d0cef2cc
+- deleteAlertFor: | types=@24@0:8q16 | imp=0x1d0f1136c
+- dismissPresentedViewController: | types=v24@0:8@16 | imp=0x1d0933484
+- entryViewContainerViewDidLayoutSubviews:additionalLeadingInset: | types=v32@0:8@16d24 | imp=0x1d0914a8c
+- hideAssociatedCellsForChatItem: | types=v24@0:8@16 | imp=0x1d092208c
+- isFullScreenBalloonViewOnScreen | types=B16@0:8 | imp=0x1d09228cc
+- keyCommandPage: | types=v24@0:8@16 | imp=0x1d09d7298
+- lastLaidOutSize | types={CGSize=dd}16@0:8 | imp=0x1d0935e38
+- macFaceTimeStartCallToolbarItem | types=@16@0:8 | imp=0x1d0936328
+- parentControllerDidBecomeActive | types=v16@0:8 | imp=0x1d08f5fb4
+- photosGridFullScreenBalloonViewControllerShouldShowReplyButton: | types=B24@0:8@16 | imp=0x1d0cc2004
+- salientTranscriptBackgroundRect | types={CGRect={CGPoint=dd}{CGSize=dd}}16@0:8 | imp=0x1d0902524
+- setCurrentDragPreviewContainer: | types=v24@0:8@16 | imp=0x1d0936a9c
+- setLastResizedInvalidationSize: | types=v32@0:8{CGSize=dd}16 | imp=0x1d0935e74
+- setNeedsDarkEffectStyleCleanUp: | types=v20@0:8B16 | imp=0x1d09365e4
+- setScrollBlock: | types=v24@0:8@?16 | imp=0x1d0936264
+- setStandardSuggestionPresenter: | types=v24@0:8@16 | imp=0x1d093603c
+- shouldShowAcceptedContactBanner | types=B16@0:8 | imp=0x1d09255f0
+- stageCurrentLocationComposition | types=v16@0:8 | imp=0x1d0d13878
+- throwAnimationFinalFrameOffset: | types=d24@0:8@16 | imp=0x1d0a7eaa8
+- topInsetPadding | types=d16@0:8 | imp=0x1d0903ef8
+- walletOrderImportViewController | types=@16@0:8 | imp=0x1d0936d44
+- __determineProposedEntryViewPositioningGuideToActivate | types=q16@0:8 | imp=0x1d090cafc
+- __raiseGestureRecognized: | types=v24@0:8@16 | imp=0x1d091d0b8
+- __setEntryViewFrame: | types=v48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16 | imp=0x1d090a300
+- __shouldHideNavigationBarForThrowBalloonViewAttributesCollection:inContainerView:framesOfAddedChatItems: | types=B40@0:8@16@24@32 | imp=0x1d0a7e3fc
+- _actuallyPresentCollaborationFailureAlertForComposition:sharingURL:error:completion: | types=v48@0:8@16@24@32@?40 | imp=0x1d0b3d618
+- _addDefaultButtonToSharingErrorAlertController:sharingURL:defaultButtonAction:completion: | types=v48@0:8@16@24q32@?40 | imp=0x1d0b3e8f4
+- _addOtherButtonToSharingErrorAlertController:otherButtonAction:completion: | types=v40@0:8@16q24@?32 | imp=0x1d0b3e6e4
+- _addParticipant:toShareBearURL:containerSetupInfo:completionHandler: | types=v48@0:8@16@24@32@?40 | imp=0x1d0b3f1e4
+- _addParticipant:toShareURL:forChatGUID:completionHandler: | types=v48@0:8@16@24@32@?40 | imp=0x1d0b3f490
+- _addParticipantToShare:withHandle:toCollaboration:containerSetupInfo:completionHandler: | types=v56@0:8@16@24@32@40@?48 | imp=0x1d0b3f1e8
+- _addPollDetailsActionForChatItem:parentChatItem:sourceView: | types=@40@0:8@16@24@32 | imp=0x1d088c838
+- _addStickerActionForChatItem:parentChatItem:sourceView: | types=@40@0:8@16@24@32 | imp=0x1d088c40c
+- _addStickerToStoreWithUISticker:sourceRect:browserViewController: | types=v64@0:8@16{CGRect={CGPoint=dd}{CGSize=dd}}24@56 | imp=0x1d08dd518
+- _allowsMultipleSelectionForMessage: | types=B24@0:8@16 | imp=0x1d0cbf6b0
+- _animationOptionsFromCurve: | types=Q24@0:8q16 | imp=0x1d090c31c
+- _animationPropertiesToUseForUpdateAfterHoldForReason: | types=@24@0:8@16 | imp=0x1d090413c
+- _animationPropertiesToUseInUpdateForReasons:followingHoldForReason: | types=@32@0:8@16@24 | imp=0x1d0904244
+- _anySuggestionPresenterWantsToShowBanner | types=B16@0:8 | imp=0x1d0923fe0
+- _anyTranscriptBannerIsVisible | types=B16@0:8 | imp=0x1d0923f1c
+- _askToTurnOnReadReceiptsIfNeeded | types=v16@0:8 | imp=0x1d0902950
+- _askToTurnOnSMSRelayIfNeeded | types=v16@0:8 | imp=0x1d0902cc4
+- _assetReferenceForDisplayedGridChatItem:selectionSnapshot: | types=@32@0:8@16@24 | imp=0x1d0cc0c28
+- _assistantActionSuggestionsMenuElementForChatItem: | types=@24@0:8@16 | imp=0x1d10b1ad0
+- _associatedStickerChatItemInInsertedIndexes:matchingSticker: | types=@32@0:8@16@24 | imp=0x1d09131a8
+- _audioCallButtonPressed | types=v16@0:8 | imp=0x1d08f39e8
+- _audioMessageThrowBalloonsForSendingMessages:audioMessageSourceRect:contextContainerView:audioRecordingPillViewSnapshot: | types=@72@0:8@16{CGRect={CGPoint=dd}{CGSize=dd}}24@56@64 | imp=0x1d0a7ec2c
+- _autoAcceptNicknameIfNeeded | types=v16@0:8 | imp=0x1d092697c
+- _autorotationUpdaterFired | types=v16@0:8 | imp=0x1d08f824c
+- _backbuttonPressed | types=v16@0:8 | imp=0x1d0905618
+- _backgroundEligibleForTranscriptDocking | types=B16@0:8 | imp=0x1d090ab28
+- _balloonViewOfCell:containsPoint:fromView: | types=B48@0:8@16{CGPoint=dd}24@40 | imp=0x1d0891148
+- _beginDeferringSystemNavigationPopGestureForPlusButton | types=v16@0:8 | imp=0x1d091b718
+- _blockListDidChange | types=v16@0:8 | imp=0x1d08f7634
+- _callButtonPressed | types=v16@0:8 | imp=0x1d090596c
+- _callButtonPressedWithVideoEnabled: | types=v20@0:8B16 | imp=0x1d09059ec
+- _canProcessDismissKeyboardSnapshotRequest | types=B16@0:8 | imp=0x1d090f2e0
+- _canProcessShowKeyboardSnapshotRequest | types=B16@0:8 | imp=0x1d090f244
+- _canReloadEntryView | types=B16@0:8 | imp=0x1d0ad3790
+- _canShowBackButtonView | types=B16@0:8 | imp=0x1d0904e48
+- _canStartCall | types=B16@0:8 | imp=0x1d086b008
+- _cancelDeletion: | types=v24@0:8@?16 | imp=0x1d09d7280
+- _catchUpButtonTapped | types=v16@0:8 | imp=0x1d0901714
+- _chatItemForContextMenuWithConfiguration: | types=@24@0:8@16 | imp=0x1d088a748
+- _chatItemForMediaObject: | types=@24@0:8@16 | imp=0x1d0ad7d80
+- _chatItemForReplyingToChatItem:explicitlySelected: | types=@28@0:8@16B24 | imp=0x1d09d61e8
+- _chatShowsAccountRegistrationFailureBanner | types=B16@0:8 | imp=0x1d08f24fc
+- _clearBalloonViewOverlaysWithAnimation: | types=v20@0:8B16 | imp=0x1d092f0bc
+- _clearCompositionAndPendingConversation | types=v16@0:8 | imp=0x1d08f9428
+- _clickyOrbEnabled | types=B16@0:8 | imp=0x1d0890f74
+- _collaborationOptionsGroupsOrDefault: | types=@24@0:8@16 | imp=0x1d09160c8
+- _commitSticker:toCoordinate:withInitialSize:dropPreviewTransform: | types=v104@0:8@16{CGPoint=dd}24{CGSize=dd}40{CGAffineTransform=dddddd}56 | imp=0x1d08db16c
+- _commitSticker:toCoordinate:withInitialSize:dropPreviewTransform:isRepositioningSticker:localStickerChatItem: | types=v116@0:8@16{CGPoint=dd}24{CGSize=dd}40{CGAffineTransform=dddddd}56B104@108 | imp=0x1d08db1d4
+- _compositionForEmojiSticker:mediaObject: | types=@32@0:8@16@24 | imp=0x1d090e8dc
+- _configureCallStateResolverForCurrentConversation | types=v16@0:8 | imp=0x1d0907de4
+- _configureEditMessageCommand: | types=v24@0:8@16 | imp=0x1d09d69b0
+- _configureFaceTimeStartCallToolbarItem | types=v16@0:8 | imp=0x1d086a420
+- _configureGridControllerForStackTransition:chatItem: | types=v32@0:8@16@24 | imp=0x1d0cbf6fc
+- _configureMacFaceTimeJoinCallToolbarItem | types=v16@0:8 | imp=0x1d086a424
+- _configureMacFaceTimeJoinedCallToolbarItem | types=v16@0:8 | imp=0x1d086a42c
+- _configureUndoCommand: | types=v24@0:8@16 | imp=0x1d09d6bd0
+- _confirmReadReceiptSettings | types=v16@0:8 | imp=0x1d09029d0
+- _contactsListDidChange | types=v16@0:8 | imp=0x1d08f76cc
+- _contentInsetForSendAnimation | types={UIEdgeInsets=dddd}16@0:8 | imp=0x1d0a7dd18
+- _conversationCanSendComposition:error: | types=B32@0:8@16^@24 | imp=0x1d08f11b4
+- _conversationJoinStateDidChange: | types=v24@0:8@16 | imp=0x1d0906b74
+- _conversationParticipantsChanged: | types=v24@0:8@16 | imp=0x1d0906a80
+- _convertedNavigationBarFrameInSendAnimationContainerView: | types={CGRect={CGPoint=dd}{CGSize=dd}}24@0:8@16 | imp=0x1d0a7e600
+- _currentPresentationController | types=@16@0:8 | imp=0x1d08f81d8
+- _currentScrollDelta | types=d16@0:8 | imp=0x1d0922f08
+- _currentlyVisibleBannerHeight | types=d16@0:8 | imp=0x1d0901598
+- _dataDetectorsDidDismissNotification: | types=v24@0:8@16 | imp=0x1d0906d18
+- _dataDetectorsWillPresentNotification: | types=v24@0:8@16 | imp=0x1d0906c64
+- _debugSelectedGuidSummary | types=@16@0:8 | imp=0x1d09a3a2c
+- _defaultTranscriptNavBarAppearance | types=@16@0:8 | imp=0x1d091fe28
+- _deleteActionForChatItem:shouldUseTopMostChatItemIfAggregateChatItem: | types=@28@0:8@16B24 | imp=0x1d088ddf8
+- _deleteActionsForChatItem: | types=@24@0:8@16 | imp=0x1d088dd34
+- _deleteMenuForChatItem: | types=@24@0:8@16 | imp=0x1d088dccc
+- _deleteSelectedMessages: | types=v24@0:8@16 | imp=0x1d091ea80
+- _descriptionForFirstResponderTarget: | types=@24@0:8q16 | imp=0x1d090c4f4
+- _detailsAdapterWantsDismiss: | types=v24@0:8@16 | imp=0x1d092f38c
+- _detailsButtonPressed | types=v16@0:8 | imp=0x1d0905148
+- _detailsPresentationDecision | types=@16@0:8 | imp=0x1d08f3394
+- _determineEntryViewPositioningGuideToActivate | types=q16@0:8 | imp=0x1d090cce0
+- _didSendCompositionInConversation: | types=v24@0:8@16 | imp=0x1d0900a84
+- _didTapNavigationBarAvatarView | types=v16@0:8 | imp=0x1d08f34bc
+- _didTapNavigationBarToDismissReplies | types=v16@0:8 | imp=0x1d08f37c4
+- _didTapToPresentNewCompose | types=v16@0:8 | imp=0x1d08f3740
+- _dismissBannerView:completion: | types=v32@0:8@16@?24 | imp=0x1d092725c
+- _dismissCollaborationPopoverUI | types=v16@0:8 | imp=0x1d0b3d4b0
+- _dismissFullScreenBubbleViewControllerAnimated:withSendAnimation:completion: | types=v32@0:8B16B20@?24 | imp=0x1d0933f74
+- _dismissFullScreenBubbleViewControllerAnimated:withSendAnimation:dismissAppCard:completion: | types=v36@0:8B16B20B24@?28 | imp=0x1d0934000
+- _dismissPresentedViewController: | types=v24@0:8@16 | imp=0x1d0ad38cc
+- _dismissSendMenuIfNecessaryForChangedPresentationStyle | types=v16@0:8 | imp=0x1d090ef8c
+- _dismissSentWithSiriUI | types=v16@0:8 | imp=0x1d0900370
+- _displayMediaObjectFullscreen: | types=B24@0:8@16 | imp=0x1d0ad3328
+- _displayNameUpdatedNotification: | types=v24@0:8@16 | imp=0x1d090657c
+- _displayPreviewItemForMediaObject: | types=B24@0:8@16 | imp=0x1d0ad3330
+- _downgradeMessageActionForChatItem: | types=@24@0:8@16 | imp=0x1d088ec2c
+- _dragItemsForInteraction: | types=@24@0:8@16 | imp=0x1d092d71c
+- _dragItemsFromChatItem:balloonView: | types=@32@0:8@16@24 | imp=0x1d092dba8
+- _dragItemsIfRepositioningForInteraction: | types=@24@0:8@16 | imp=0x1d08dd750
+- _dropSessionIsNewSticker: | types=B24@0:8@16 | imp=0x1d08dc610
+- _dropSessionIsTargetingEntryView: | types=B24@0:8@16 | imp=0x1d092f020
+- _editAndRetractionMenuForChatItem: | types=@24@0:8@16 | imp=0x1d088ca4c
+- _editBackgroundButtonPressed | types=v16@0:8 | imp=0x1d08f3b88
+- _editCancelButtonPressed | types=v16@0:8 | imp=0x1d091f580
+- _editNameAndPhotoButtonPressed | types=v16@0:8 | imp=0x1d08f3abc
+- _effectPickerOnlyCoversChatController | types=B16@0:8 | imp=0x1d0906f38
+- _endDeferringSystemNavigationPopGestureForPlusButton | types=v16@0:8 | imp=0x1d091b7f8
+- _entryViewTopInsetPadding | types=d16@0:8 | imp=0x1d0909da0
+- _evaluateMetricsForStagingLocation | types=v16@0:8 | imp=0x1d0d13f9c
+- _expectedAppCardAndEntryViewHeight | types=d16@0:8 | imp=0x1d090b700
+- _exportActionForChatItem:shouldUseTopMostChatItemIfAggregateChatItem: | types=@28@0:8@16B24 | imp=0x1d088e2c8
+- _exportActionsForChatItem: | types=@24@0:8@16 | imp=0x1d088e204
+- _exportMenuForChatItem: | types=@24@0:8@16 | imp=0x1d088e19c
+- _fetchCollaborationNotices | types=v16@0:8 | imp=0x1d0929220
+- _fetchRecipientCapabilitiesDeferred | types=v16@0:8 | imp=0x1d08fb81c
+- _fillColorForColorType:dynamicFillColor: | types=@52@0:8c16{IMColorComponents=dddd}20 | imp=0x1d0932534
+- _finishSendAnimation | types=v16@0:8 | imp=0x1d0a7dfbc
+- _flattenedMessagePartChatItemsFromChatItems: | types=@24@0:8@16 | imp=0x1d091ed24
+- _forwardActionForChatItem: | types=@24@0:8@16 | imp=0x1d088d434
+- _forwardAndCopyActionsForChatItem: | types=@24@0:8@16 | imp=0x1d088d348
+- _fullScreenBalloonViewControllerForPhotosGridViewWithChatItem:snapshotView:presentTapbackKeyboardInput: | types=@36@0:8@16@24B32 | imp=0x1d0cc1d40
+- _fullscreenEffectsManager | types=@16@0:8 | imp=0x1d0a7df84
+- _gridPopoverAnchorRectForChatItems: | types={CGRect={CGPoint=dd}{CGSize=dd}}24@0:8@16 | imp=0x1d0cc14b4
+- _gridViewNavigationControllerForChatItem:assetReference:completionHandler: | types=v40@0:8@16@24@?32 | imp=0x1d0cbf0d0
+- _gridViewNavigationControllerForMomentShare:chatItem:tapbackManager: | types=@40@0:8@16@24@32 | imp=0x1d0cbece0
+- _gridViewNavigationControllerForMomentShareURL:chatItem:tapbackManager:completionHandler: | types=v48@0:8@16@24@32@?40 | imp=0x1d0cbe864
+- _groupConversationContainingSharedURL: | types=@24@0:8@16 | imp=0x1d0918a70
+- _handleAddressBookChangedNotification: | types=v24@0:8@16 | imp=0x1d09067f4
+- _handleChatItemDidChange: | types=v24@0:8@16 | imp=0x1d0924a28
+- _handleCollaborationNoticesChanged: | types=v24@0:8@16 | imp=0x1d0928e8c
+- _handleContactStoreBatchLoadCompleteNotification: | types=v24@0:8@16 | imp=0x1d0929168
+- _handleDictationEnded: | types=v24@0:8@16 | imp=0x1d0919c34
+- _handleDictationStarted: | types=v24@0:8@16 | imp=0x1d0919c08
+- _handleGroupNameChanged: | types=v24@0:8@16 | imp=0x1d08ef7cc
+- _handleGroupPhotoChanged: | types=v24@0:8@16 | imp=0x1d08ef568
+- _handleInterworkingStateChanged: | types=v24@0:8@16 | imp=0x1d0924ee0
+- _handleIsFilteredChange | types=v16@0:8 | imp=0x1d0904b10
+- _handleIsUnexpectedlyLoggedOutChanged: | types=v24@0:8@16 | imp=0x1d0907620
+- _handleSetAsBackgroundActionForAssetURL: | types=v24@0:8@16 | imp=0x1d0d7d008
+- _handleTranscriptPluginChatItem: | types=v24@0:8@16 | imp=0x1d08fe404
+- _handleTranscriptPluginChatItem:presentationConfiguration: | types=v32@0:8@16@24 | imp=0x1d08fe40c
+- _handleTranslationSettingChanged: | types=v24@0:8@16 | imp=0x1d092907c
+- _handleTranslationSupportChanged: | types=v24@0:8@16 | imp=0x1d0929124
+- _hasExistingBannerMatchingStyle:withNicknames: | types=B32@0:8Q16@24 | imp=0x1d0924f0c
+- _hasJoinableCall | types=B16@0:8 | imp=0x1d086b024
+- _hasJoinedCall | types=B16@0:8 | imp=0x1d086b074
+- _hasPreviewViewControllerForChatItem: | types=B24@0:8@16 | imp=0x1d0890ec8
+- _hideCatchUpButtonIfNeededAndRemoveOnCompletion: | types=v20@0:8B16 | imp=0x1d090134c
+- _highlightActionForChatItem: | types=@24@0:8@16 | imp=0x1d088b7c0
+- _inheritHiddenKeyboardAppearanceIfNeeded | types=v16@0:8 | imp=0x1d090fcf0
+- _initializeEffectPicker | types=v16@0:8 | imp=0x1d09072b0
+- _inlineReplyActionForChatItem: | types=@24@0:8@16 | imp=0x1d088bfe0
+- _interfaceActionsForChatItem: | types=@24@0:8@16 | imp=0x1d0920060
+- _internalCheckForEntryViewSizeAnomaly | types=v16@0:8 | imp=0x1d0935314
+- _internalMenuForChatItem: | types=@24@0:8@16 | imp=0x1d09a3f20
+- _invalidateChatItemLayoutIfNecessary: | types=v32@0:8{CGSize=dd}16 | imp=0x1d08fd14c
+- _isFirstUnreadMessageVisibleForContentOffset: | types=B32@0:8{CGPoint=dd}16 | imp=0x1d08ff748
+- _isRunningInMacCatalyst | types=B16@0:8 | imp=0x1d0934254
+- _isRunningPPT | types=B16@0:8 | imp=0x1d091fa08
+- _isShareBearURL:completionHandler: | types=v32@0:8@16@?24 | imp=0x1d0b3f49c
+- _itemProvidersFromDragItems: | types=@24@0:8@16 | imp=0x1d092da74
+- _keyboardFrameAccountingForSalientTranscriptBackgroundRect: | types={CGRect={CGPoint=dd}{CGSize=dd}}48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16 | imp=0x1d090c2ac
+- _keyboardHeightFromLayoutGuide | types=d16@0:8 | imp=0x1d090dcd8
+- _kickPhotoKit | types=v16@0:8 | imp=0x1d0bd70d0
+- _lastAddressedHandleIsAvailableAsiMessageAlias:SIMID: | types=B32@0:8@16@24 | imp=0x1d0915114
+- _layoutBannerView: | types=v24@0:8@16 | imp=0x1d08f2e68
+- _layoutEntryViewSuperview | types=v16@0:8 | imp=0x1d090d738
+- _localizedTitleStringForAggregateAction:numberOfPhotos:numberOfVideos:numberOfOther: | types=@48@0:8q16q24q32q40 | imp=0x1d08909fc
+- _macJoinFaceTimeCallButtonClicked: | types=v24@0:8@16 | imp=0x1d086a428
+- _macShouldShowFaceTimeButtonInToolbar | types=B16@0:8 | imp=0x1d086ac9c
+- _mailButtonPressed | types=v16@0:8 | imp=0x1d08f39e0
+- _makeInternalMenu | types=@16@0:8 | imp=0x1d09a34c0
+- _makeSnapshotForGlassKeyboardTargetView:afterScreenUpdates: | types=@28@0:8@16B24 | imp=0x1d090fa88
+- _makeThrowBalloonsForSendAnimationInContainerView:forSendingMessages:shouldUseQuickReplySourceRect:quickReplySourceRect:quickReplySnapshotView:audioMessageSourceRect:audioRecordingPillViewSnapshot: | types=@116@0:8@16@24B32{CGRect={CGPoint=dd}{CGSize=dd}}36@68{CGRect={CGPoint=dd}{CGSize=dd}}76@108 | imp=0x1d0a7fde8
+- _marginInsetsForEntryView | types={UIEdgeInsets=dddd}16@0:8 | imp=0x1d09082c0
+- _markAsReadIfNecessary | types=v16@0:8 | imp=0x1d09021c0
+- _markMessagesAsReadOnPushIfNeeded | types=v16@0:8 | imp=0x1d08f55c8
+- _markVisibleMentionsAsRead | types=v16@0:8 | imp=0x1d090226c
+- _maxAllowedSVSize | types=Q16@0:8 | imp=0x1d08fbae4
+- _maxEntryViewHeight | types=d16@0:8 | imp=0x1d0909e74
+- _meContact | types=@16@0:8 | imp=0x1d092b7b4
+- _mediaAttributionActionForChatItem: | types=@24@0:8@16 | imp=0x1d088fdc8
+- _mediaObjectHasTrimMetadata: | types=B24@0:8@16 | imp=0x1d08fbaec
+- _mediaObjectNeedsTrimming: | types=B24@0:8@16 | imp=0x1d08fbb8c
+- _menuForStampChatItem: | types=@24@0:8@16 | imp=0x1d088b38c
+- _messageReceived: | types=v24@0:8@16 | imp=0x1d08efa74
+- _moreActionForChatItem: | types=@24@0:8@16 | imp=0x1d0890408
+- _moreActionForChatItem:configureForCommSafety: | types=@28@0:8@16B24 | imp=0x1d0890410
+- _navigationControllerToPop | types=@16@0:8 | imp=0x1d0905650
+- _newCollaborationPayloadFromPayload:shareURL:updatedMetadata: | types=@40@0:8@16@24@32 | imp=0x1d0929c80
+- _newImageConfiguredForNSToolbarWithName:tintColor: | types=@32@0:8@16@24 | imp=0x1d086a668
+- _noticeIsExpired: | types=B24@0:8@16 | imp=0x1d09298b8
+- _originalIndexPathForRepositioningDropSession: | types=@24@0:8@16 | imp=0x1d08dc3f0
+- _parentAutoThreadedPluginReplyToOriginator:replyTargetGUID:chat: | types=v40@0:8@16@24@32 | imp=0x1d08f836c
+- _passKitUIDismissed: | types=v24@0:8@16 | imp=0x1d091b3a0
+- _performResume | types=v16@0:8 | imp=0x1d08f600c
+- _point:visualIntersectionHitTestInCollectionView: | types=q40@0:8{CGPoint=dd}16@32 | imp=0x1d0891318
+- _prepareForDropAnimationWithItem:preview: | types=v32@0:8@16@24 | imp=0x1d08d98bc
+- _prepareNavigationBarOnLoad | types=v16@0:8 | imp=0x1d0904888
+- _presentAlertForDebugSummary: | types=v24@0:8@16 | imp=0x1d09a38c4
+- _presentAppStoreForAdamID: | types=v24@0:8@16 | imp=0x1d0923b5c
+- _presentBannerView:completion: | types=v32@0:8@16@?24 | imp=0x1d0926c54
+- _presentBannerView:placingHandlesUnderScrutiny:completion: | types=v40@0:8@16@24@?32 | imp=0x1d0926c60
+- _presentBrowserForPlugin: | types=v24@0:8@16 | imp=0x1d09003ac
+- _presentBrowserOrAppStoreForAdamID:url:identifier: | types=v40@0:8@16@24@32 | imp=0x1d0900400
+- _presentCollabAddToMessagesGroupAlert:sendBlock:completionHandler: | types=v40@0:8@16@?24@?32 | imp=0x1d0918008
+- _presentCollabAddToMessagesGroupAlertIfNecessary:collaborationType:sendBlock:completionHandler: | types=v48@0:8@16q24@?32@?40 | imp=0x1d0917d4c
+- _presentCollabInvalidFileProviderLocationAlertIfNecessaryForPayload:collaborationType: | types=B32@0:8@16q24 | imp=0x1d0917b2c
+- _presentCollaborationAlertsIfNecessaryForPayload:collaborationType:sendBlock:completionHandler: | types=v48@0:8@16q24@?32@?40 | imp=0x1d0917a90
+- _presentDetailsViewControllerAnimated: | types=v20@0:8B16 | imp=0x1d0905278
+- _presentGridForChatItem:assetReference: | types=v32@0:8@16@24 | imp=0x1d0cbe5cc
+- _presentGridForPendingMomentShareChatItem: | types=v24@0:8@16 | imp=0x1d0cbe2f0
+- _presentGridViewNavigationController: | types=v24@0:8@16 | imp=0x1d0cbe800
+- _presentPreviewViewControllerFromPhotosViewController:assetReference: | types=v32@0:8@16@24 | imp=0x1d0cc027c
+- _presentSentWithSiriUI | types=v16@0:8 | imp=0x1d0900278
+- _presentShareSheetForMessagePartChatItems:sourceItem:sourceView:sourceRect:presentationCompletion: | types=v80@0:8@16@24@32{CGRect={CGPoint=dd}{CGSize=dd}}40@?72 | imp=0x1d091f31c
+- _presentViewerForChatItem:assetReference: | types=v32@0:8@16@24 | imp=0x1d0cbf7c0
+- _previewViewControllerForAssetReference:dataSource:previewDelegate:previewMode: | types=@48@0:8@16@24@32q40 | imp=0x1d0cbff0c
+- _previewViewControllerForAssetReference:photosViewController:previewMode: | types=@40@0:8@16@24q32 | imp=0x1d0cbfe78
+- _previewingViewControllerForHitView:indexPath: | types=@32@0:8@16@24 | imp=0x1d0ad6264
+- _previewingViewControllerForLocation:inSourceView: | types=@40@0:8{CGPoint=dd}16@32 | imp=0x1d0ad6c70
+- _prewarmBalloonPluginViewCacheCompleted: | types=v24@0:8@16 | imp=0x1d091d7a0
+- _processCollaborationNoticesForBanner: | types=v24@0:8@16 | imp=0x1d09294dc
+- _progressBarHostView | types=@16@0:8 | imp=0x1d0904824
+- _purgeOriginalAttachmentForChatItem: | types=v24@0:8@16 | imp=0x1d09a3b64
+- _raiseToListenSettingChanged: | types=v24@0:8@16 | imp=0x1d090689c
+- _recipientHandle | types=@16@0:8 | imp=0x1d09d44f0
+- _recipientHandleID | types=@16@0:8 | imp=0x1d0bb24d8
+- _reduceTransparencyStatusDidChange | types=v16@0:8 | imp=0x1d08f7558
+- _registerRepresentationsInItemProvider:sticker: | types=v32@0:8@16@24 | imp=0x1d08dc730
+- _registerSendProgressDelegate | types=v16@0:8 | imp=0x1d09063c4
+- _registerStandardRepresentationsInItemProvider:sticker:effectView: | types=v40@0:8@16@24@32 | imp=0x1d08dc920
+- _regularGridViewNavigationControllerForChatItem:assetReference:tapbackManager: | types=@40@0:8@16@24@32 | imp=0x1d0cbf36c
+- _reloadMentionsData | types=v16@0:8 | imp=0x1d0906848
+- _removeParticipant:fromShareBearURL:containerSetupInfo:completionHandler: | types=v48@0:8@16@24@32@?40 | imp=0x1d0b3f48c
+- _removeParticipant:fromShareURL:forChatGUID:completionHandler: | types=v48@0:8@16@24@32@?40 | imp=0x1d0b3f494
+- _reparentOrphanedBrowserSendDelegates | types=v16@0:8 | imp=0x1d0909bac
+- _replaceBannerView:withNewBannerView:placingHandlesUnderScrutiny:completion: | types=v48@0:8@16@24@32@?40 | imp=0x1d092747c
+- _reportSelectedMessages: | types=v24@0:8@16 | imp=0x1d091f4b8
+- _resetEffectPickerViewController | types=v16@0:8 | imp=0x1d09ad20c
+- _restoreDraftState | types=v16@0:8 | imp=0x1d091d894
+- _retractionActionForChatItem: | types=@24@0:8@16 | imp=0x1d088ccf4
+- _retryGroupPhotoUploadIfNecessary | types=v16@0:8 | imp=0x1d09024f8
+- _retryTranscriptBackgroundUploadIfNecessary | types=v16@0:8 | imp=0x1d090264c
+- _saveStickerActionForChatItem:sourceView: | types=@32@0:8@16@24 | imp=0x1d088c260
+- _sendAutomaticallyPlacedSticker:stickerReactionSession:forChatItem:forParentChatItem:stickerFrame:animationCompletionHandler: | types=v88@0:8@16@24@32@40{CGRect={CGPoint=dd}{CGSize=dd}}48@?80 | imp=0x1d09136f4
+- _sendCollaborationCompositionForCloudKit:sharingURL:share:completion: | types=v48@0:8@16@24@32@?40 | imp=0x1d0916ec0
+- _sendCollaborationCompositionForFileProvider:sharingURL:share:completion: | types=v48@0:8@16@24@32@?40 | imp=0x1d09165a8
+- _sendCommSafetyVerifiedSticker:withMediaObject:composition:parentMessagePartChatItem:messageSummaryInfo: | types=v56@0:8@16@24@32@40@48 | imp=0x1d08dbbac
+- _sendStickerForDragItem:previewSize:dropLocation: | types=v56@0:8@16{CGSize=dd}24{CGPoint=dd}40 | imp=0x1d08da010
+- _sendertHandleID | types=@16@0:8 | imp=0x1d0bb2634
+- _setBannersHidden: | types=v20@0:8B16 | imp=0x1d091fda8
+- _setConversationDeferredSetup | types=v16@0:8 | imp=0x1d08fcc6c
+- _setEntryViewFrame:animated: | types=v52@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16B48 | imp=0x1d090a988
+- _setEntryViewFrame:isContentChange:animated: | types=v56@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16B48B52 | imp=0x1d090a978
+- _setEntryViewFrame:isContentChange:animated:completionHandler: | types=v64@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16B48B52@?56 | imp=0x1d090a424
+- _setOverlayForBalloonViewAtIndexPath:animated: | types=v28@0:8@16B24 | imp=0x1d092f1b0
+- _setUpEntryViewAppCardLayoutConstraint | types=v16@0:8 | imp=0x1d090b5e4
+- _setUpEntryViewChatFooterViewLayoutConstraint | types=v16@0:8 | imp=0x1d090aa74
+- _setUpEntryViewKeyboardSnapshotLayoutConstraintIfNeeded | types=v16@0:8 | imp=0x1d090f924
+- _setupModernTranscriptNavigationBar | types=v16@0:8 | imp=0x1d08f3854
+- _shareSheetViewControllerForMessagePartChatItems: | types=@24@0:8@16 | imp=0x1d091eef0
+- _sharingAccessTypeFromOptionsGroups: | types=q24@0:8@16 | imp=0x1d0915e98
+- _sharingAllowAccessRequestsFromOptionsGroups: | types=B24@0:8@16 | imp=0x1d091603c
+- _sharingAllowOthersToInviteFromOptionsGroups: | types=B24@0:8@16 | imp=0x1d0915fb0
+- _sharingPermissionTypeFromOptionsGroups: | types=q24@0:8@16 | imp=0x1d0915f24
+- _shouldCheckWithSafetyMonitor | types=B16@0:8 | imp=0x1d0bb2438
+- _shouldConfigureChatItemMenuForCommSafety: | types=B24@0:8@16 | imp=0x1d088b474
+- _shouldHideNavigationBarForSendAnimationContext:manager: | types=B32@0:8@16@24 | imp=0x1d0a7e558
+- _shouldRestoreDraftState | types=B16@0:8 | imp=0x1d091d758
+- _shouldRestoreFirstResponderAfterDetailsViewDismiss | types=B16@0:8 | imp=0x1d092fa1c
+- _shouldShowNicknameOnboardingFlow | types=B16@0:8 | imp=0x1d092b6d0
+- _shouldShowPollDetailsActionForChatItem: | types=B24@0:8@16 | imp=0x1d089064c
+- _shouldShowReadReceiptAlert | types=B16@0:8 | imp=0x1d09026e8
+- _shouldShowSaveStickerActionForChatItem: | types=B24@0:8@16 | imp=0x1d088c228
+- _shouldUseBusinessToolbarAsVirtualView | types=B16@0:8 | imp=0x1d086a43c
+- _shouldValidatePayloadBeforeSendingPayload: | types=B24@0:8@16 | imp=0x1d0914c58
+- _showAutoDonationAlertForAppName:bundleID: | types=v32@0:8@16@24 | imp=0x1d088bb58
+- _showCatchUpButtonIfNeeded | types=v16@0:8 | imp=0x1d0900f1c
+- _showCatchUpButtonIfNeededResumingFromBackground: | types=v20@0:8B16 | imp=0x1d0900f24
+- _showContactCardButtonPressed | types=v16@0:8 | imp=0x1d08f3ab4
+- _showMapViewerForMediaObject: | types=v24@0:8@16 | imp=0x1d0ad47cc
+- _showOrHideNicknameBannerIfNeeded | types=v16@0:8 | imp=0x1d0925c48
+- _showPassbookCardViewForMediaObject: | types=v24@0:8@16 | imp=0x1d0ad3d1c
+- _showReaderForAggregateChatItem:balloonView: | types=v32@0:8@16@24 | imp=0x1d0ad36c0
+- _showTapbackReplyOverlayFromPhotosViewController:assetReference:presentTapbackKeyboardInput: | types=v36@0:8@16@24B32 | imp=0x1d0cc0428
+- _showTimestampsAction | types=@16@0:8 | imp=0x1d088fd90
+- _showWalletOrderImportViewForMediaObject: | types=v24@0:8@16 | imp=0x1d0ad3f60
+- _sizeEffectPickerWindow | types=v16@0:8 | imp=0x1d0906da4
+- _smsEnabled | types=B16@0:8 | imp=0x1d0920054
+- _sourceViewForShareSheetPresentationFromChatItems: | types=@24@0:8@16 | imp=0x1d088d8b0
+- _stageCurrentLocationInEntryViewForURL: | types=v24@0:8@16 | imp=0x1d0d13b1c
+- _stageFindMyLocationRequest | types=v16@0:8 | imp=0x1d08f0ccc
+- _stampTextViewOfCell:containsPoint:fromView: | types=B48@0:8@16{CGPoint=dd}24@40 | imp=0x1d08911f8
+- _stickerChatItemForDragItem: | types=@24@0:8@16 | imp=0x1d08dc568
+- _stickerDetailsActionForChatItem: | types=@24@0:8@16 | imp=0x1d088f8c0
+- _stickerDragPreviewForDragItem:defaultPreview: | types=@32@0:8@16@24 | imp=0x1d08d9530
+- _stickerDropProposalForItem:inSession: | types=@32@0:8@16@24 | imp=0x1d08d9ba0
+- _stickerFromChatItem: | types=@24@0:8@16 | imp=0x1d08dd694
+- _stickerInfoActionForChatItem: | types=@24@0:8@16 | imp=0x1d088f5f4
+- _stickerTranscriptScrollDisplayLinkFired | types=v16@0:8 | imp=0x1d0911024
+- _supportsCollaborationNotices | types=B16@0:8 | imp=0x1d0928e60
+- _switchedToEmojiKeyboard: | types=v24@0:8@16 | imp=0x1d09071a0
+- _tapCanPresentDetailsViewController | types=B16@0:8 | imp=0x1d08f3488
+- _tapbackStatusManagerForChatItem: | types=@24@0:8@16 | imp=0x1d0cbfa54
+- _targetStickerFrameFromStickerCell:coordinateSpace: | types={CGRect={CGPoint=dd}{CGSize=dd}}32@0:8@16@24 | imp=0x1d09133bc
+- _textInputModeDidChange: | types=v24@0:8@16 | imp=0x1d0907bc4
+- _threadIdentifierForMessagePart: | types=@24@0:8@16 | imp=0x1d0931260
+- _threadOriginatorForMessagePart: | types=@24@0:8@16 | imp=0x1d093126c
+- _throwBalloonAttributesForSendAnimationWithShouldUseQuickReplySourceRect:quickReplySourceRect:isRunningPhotosPlugin:chatItem:isPhotosExtensionMediaPayload:pluginChatItemCounterInOut:containerView:isChatItemFromShelf:isLastChatItem:currentBalloonOriginInOut:quickReplySnapshotView: | types=@108@0:8B16{CGRect={CGPoint=dd}{CGSize=dd}}20B52@56B64^Q68@76B84B88^{CGPoint=dd}92@100 | imp=0x1d0a7ef18
+- _traitsAffectingBarAppearanceDidChange | types=v16@0:8 | imp=0x1d08f1df4
+- _transcriptOverlayTransitionContextForAnchoredMessagePart:threadIdentifier:presentKeyboard: | types=@36@0:8@16@24B32 | imp=0x1d0930c24
+- _transcriptOverlayTransitionContextForModalPresentation | types=@16@0:8 | imp=0x1d0930ddc
+- _transcriptScrollsOnEntryViewActivation | types=B16@0:8 | imp=0x1d091a79c
+- _transcriptStickerCellContainingInteraction: | types=@24@0:8@16 | imp=0x1d08ddf80
+- _transferCompleted: | types=v24@0:8@16 | imp=0x1d0907804
+- _transferFileTooLarge: | types=v24@0:8@16 | imp=0x1d08efe84
+- _transferFinishedNotification: | types=v24@0:8@16 | imp=0x1d09065fc
+- _transferRestoredNotification: | types=v24@0:8@16 | imp=0x1d09066b4
+- _transferUpdated: | types=v24@0:8@16 | imp=0x1d0907654
+- _updateAccountRegistrationFailureNotification | types=v16@0:8 | imp=0x1d08f1fb4
+- _updateBannerNotifications | types=v16@0:8 | imp=0x1d08f1ec4
+- _updateCallStateIfNeeded | types=v16@0:8 | imp=0x1d0907de0
+- _updateCatchUpButtonVisibilityResumingFromBackground: | types=v20@0:8B16 | imp=0x1d0901ab8
+- _updateChatItemSecurityScopedURLsAfterUserInteraction: | types=v24@0:8@16 | imp=0x1d09d5548
+- _updateConversationDetailsAccessibilityValue: | types=v20@0:8B16 | imp=0x1d08f35a4
+- _updateEntryViewConstraintsIfNeeded | types=v16@0:8 | imp=0x1d090b3e8
+- _updateEntryViewFrameIfNeeded: | types=v20@0:8B16 | imp=0x1d090a15c
+- _updateEntryViewPasteConfiguration | types=v16@0:8 | imp=0x1d0908414
+- _updateFauxKeyboardLayoutGuideIfNeededForKeyboardAppearanceNotification: | types=v24@0:8@16 | imp=0x1d090bc58
+- _updateForNewPreferredService | types=v16@0:8 | imp=0x1d09007a0
+- _updateIndexPathForFirstUnreadMessage | types=v16@0:8 | imp=0x1d0901860
+- _updateNavBarMinimizeBehavior | types=v16@0:8 | imp=0x1d0904b48
+- _updateNavigationButtons | types=v16@0:8 | imp=0x1d0904d58
+- _updateNavigationUI | types=v16@0:8 | imp=0x1d08f1afc
+- _updateNotDefaultTextingAppNotification | types=v16@0:8 | imp=0x1d08f2060
+- _updateNotificationBannerOfType:show: | types=v28@0:8q16B24 | imp=0x1d08f21a8
+- _updatePhotoGridIfNeeded | types=v16@0:8 | imp=0x1d08fe85c
+- _updatePollSuggestionAvailability | types=v16@0:8 | imp=0x1d0904904
+- _updateRecipientCapabilities | types=v16@0:8 | imp=0x1d08fb7d0
+- _updateShare:containerSetupInfo:completionHandler: | types=v40@0:8@16@24@?32 | imp=0x1d0b3f498
+- _updateSuggestionsBanners | types=v16@0:8 | imp=0x1d0928b68
+- _updateTitleAnimated: | types=v20@0:8B16 | imp=0x1d090488c
+- _updateTranscriptOffsetForBannerView | types=v16@0:8 | imp=0x1d0924964
+- _updatedFaceTimeToolbarItemImage | types=@16@0:8 | imp=0x1d086a874
+- _validateAndSendComposition:completion: | types=v32@0:8@16@?24 | imp=0x1d0918b10
+- _videoCallButtonPressed | types=v16@0:8 | imp=0x1d09059e4
+- _viewControllerForModalPresentation | types=@16@0:8 | imp=0x1d08f7230
+- _viewControllerForModalPresentationOfViewController: | types=@24@0:8@16 | imp=0x1d08f7238
+- _visibleChatItemsToScreenFrameMap | types=@16@0:8 | imp=0x1d0930e1c
+- _votingViewForChatItem:containingViewController: | types=@32@0:8@16@24 | imp=0x1d08906e8
+- _walletOrderImportControllerDismissed | types=v16@0:8 | imp=0x1d0cfe7f0
+- _wantsCatchUpAffordance | types=B16@0:8 | imp=0x1d0902074
+- _wantsThreeColumnLayout | types=B16@0:8 | imp=0x1d0934270
+- _wantsToShowCollaborationNotices | types=B16@0:8 | imp=0x1d0924044
+- _willSendComposition:inConversation: | types=v32@0:8@16@24 | imp=0x1d0900830
+- acceptedContactBanner | types=@16@0:8 | imp=0x1d0935d14
+- accountCanCreateNickname | types=B16@0:8 | imp=0x1d0925548
+- acknowledgmentToSend | types=q16@0:8 | imp=0x1d0936ca4
+- actionCancelIsTappedForChatItem: | types=v24@0:8@16 | imp=0x1d0921630
+- actionEditIsTappedForChatItem: | types=v24@0:8@16 | imp=0x1d088dcc4
+- actionManager:copyChatItems: | types=v32@0:8@16@24 | imp=0x1d0cc1394
+- actionManager:presentInlineReplyControllerForChatItem: | types=v32@0:8@16@24 | imp=0x1d0cc0774
+- actionManager:quickLookChatItem: | types=v32@0:8@16@24 | imp=0x1d0cc0e6c
+- actionManager:tapbackChatItem: | types=v32@0:8@16@24 | imp=0x1d0cc0f58
+- actionManager:tapbackElementsForChatItem: | types=@32@0:8@16@24 | imp=0x1d0cc1048
+- actionPerformer:transitionToViewController:transitionType: | types=B40@0:8@16@24q32 | imp=0x1d0cc1ac0
+- actionRetractIsTappedForChatItem: | types=v24@0:8@16 | imp=0x1d09216e4
+- activeDropPreviews | types=@16@0:8 | imp=0x1d0937030
+- activeSendMenuPresentationForChatController: | types=@24@0:8@16 | imp=0x1d090f0ac
+- activeSendMenuPresentationForChatInputController: | types=@24@0:8@16 | imp=0x1d090ddd0
+- addContactOptionsMenuWithNicknameUpdate: | types=@24@0:8@16 | imp=0x1d0cee1b8
+- addHEICImage:completion: | types=v32@0:8@16@?24 | imp=0x1d08dd0b4
+- addMedia: | types=v24@0:8@16 | imp=0x1d0bd70c8
+- addOrRemoveEntryViewIfNeeded | types=v16@0:8 | imp=0x1d0909284
+- addPNGImage:completion: | types=v32@0:8@16@?24 | imp=0x1d08dd118
+- addParticipant:toCollaboration:forChatGUID:containerSetupInfo:completionHandler: | types=v56@0:8@16@24@32@40@?48 | imp=0x1d0b3ef5c
+- addPassesViewControllerDidFinish: | types=v24@0:8@16 | imp=0x1d0ad3e48
+- addSuggestionBanner:animated: | types=v28@0:8@16B24 | imp=0x1d09244a8
+- addToCollaboration: | types=v24@0:8@16 | imp=0x1d0929d60
+- addToExistingContactActionWithNicknameUpdate: | types=@24@0:8@16 | imp=0x1d0cee414
+- adjustedContentInsetsForComputedInsets: | types={UIEdgeInsets=dddd}48@0:8{UIEdgeInsets=dddd}16 | imp=0x1d090abe0
+- allowContextProvider: | types=B24@0:8@16 | imp=0x1d091dcfc
+- allowEffectPickerToBePresented | types=B16@0:8 | imp=0x1d091c688
+- allowsLoadingIndicatorPresentation | types=B16@0:8 | imp=0x1d0f680a4
+- allowsMentions | types=B16@0:8 | imp=0x1d090ef30
+- allowsNavigationBarTitleInteraction | types=B16@0:8 | imp=0x1d0df2ab0
+- animateSendMenuStatusBarAppearanceUpdate | types=v16@0:8 | imp=0x1d0912d28
+- animatedDismissalOfKeyboardSnapshot | types=v16@0:8 | imp=0x1d090ffc4
+- appCardDidChangeEntryViewAlignmentHeight:animated:isDragging: | types=v32@0:8d16B24B28 | imp=0x1d090d80c
+- appCardDidDismiss | types=v16@0:8 | imp=0x1d090d9f0
+- appCardOverseer:didInvalidateCurrentPresentedFrame: | types=v56@0:8@16{CGRect={CGPoint=dd}{CGSize=dd}}24 | imp=0x1d090ceb4
+- appCardOverseerWillPresentAppCard | types=v16@0:8 | imp=0x1d090ce9c
+- appManagerDisplayedInMessages | types=B16@0:8 | imp=0x1d09080e8
+- appModalIsDisplayed | types=B16@0:8 | imp=0x1d09081ac
+- askToShareScreenFromBuddyMenu: | types=v24@0:8@16 | imp=0x1d09d5f04
+- associatedStickerCells:stickerChatItems:chatItemGUID: | types=v40@0:8^@16^@24@32 | imp=0x1d090ba70
+- audioTrimController | types=@16@0:8 | imp=0x1d093663c
+- autorotationUpdater | types=@16@0:8 | imp=0x1d0935f9c
+- balloonMaxWidthForMessageEditingViewController: | types=d24@0:8@16 | imp=0x1d09322b4
+- balloonMaxWidthForMessageEntryView: | types=d24@0:8@16 | imp=0x1d0915a74
+- balloonParentViewDelegateForAccessoryView | types=@16@0:8 | imp=0x1d0e2f5bc
+- balloonViewOriginForEffectPicker | types={CGPoint=dd}16@0:8 | imp=0x1d09070bc
+- bannerInsets | types={UIEdgeInsets=dddd}16@0:8 | imp=0x1d0903be4
+- beginFacetimeCallWithVideo: | types=v20@0:8B16 | imp=0x1d0904fdc
+- beginThrowAnimationForComposition: | types=v24@0:8@16 | imp=0x1d08f9618
+- blockUserFromBuddyMenu: | types=v24@0:8@16 | imp=0x1d09d4554
+- bottomInsetPadding | types=d16@0:8 | imp=0x1d090a994
+- browserDragManager | types=@16@0:8 | imp=0x1d0937090
+- buildTapbackMenuElementsForChatItem:sendHandler:emojiKeyboardHandler:detailsHandler: | types=@48@0:8@16@?24@?32@?40 | imp=0x1d0e2dfa4
+- businessMacToolbarController | types=@16@0:8 | imp=0x1d0936e28
+- button:requestsJoinActiveCallWithVideoEnabled: | types=v28@0:8@16B24 | imp=0x1d0b34cac
+- button:requestsStartFaceTimeWithScreenShareType: | types=v32@0:8@16Q24 | imp=0x1d0b35030
+- buttonRequestsLeaveJoinedCall: | types=v24@0:8@16 | imp=0x1d0b34fec
+- buttonRequestsOpenJoinedCall: | types=v24@0:8@16 | imp=0x1d0b34dc0
+- buttonRequestsStartFaceTimeAudio: | types=v24@0:8@16 | imp=0x1d0b34ebc
+- buttonRequestsStartFaceTimeVideo: | types=v24@0:8@16 | imp=0x1d0b34f50
+- buttonRequestsStartTelephonyCall: | types=v24@0:8@16 | imp=0x1d0b34fe4
+- buttonWidthDidChange: | types=v24@0:8@16 | imp=0x1d0b34fe8
+- callStateResolver | types=@16@0:8 | imp=0x1d08f36f8
+- canShowBusinessOnboarding | types=B16@0:8 | imp=0x1d092b464
+- catchUpButton | types=@16@0:8 | imp=0x1d0936178
+- catchUpButtonManager | types=@16@0:8 | imp=0x1d093619c
+- catchUpButtonTopConstraint | types=@16@0:8 | imp=0x1d09361e4
+- cellIndexPathForDragTarget: | types=@24@0:8@16 | imp=0x1d08db778
+- chatBotPersistentMenuManager | types=@16@0:8 | imp=0x1d08f3658
+- chatController:didFinishDismissAnimationForSendMenuViewController: | types=v32@0:8@16@24 | imp=0x1d090f1bc
+- chatController:requestPresentSendMenu:currentlyPresentedViewController: | types=v40@0:8@16@24@32 | imp=0x1d090f0ec
+- chatFooterView | types=@16@0:8 | imp=0x1d0935cf0
+- chatFooterViewOffset: | types=B24@0:8^d16 | imp=0x1d091bd10
+- chatForSendAnimationManager: | types=@24@0:8@16 | imp=0x1d0a7d614
+- chatInputController:didFinishDismissAnimationForSendMenuViewController: | types=v32@0:8@16@24 | imp=0x1d0912cd4
+- chatInputController:didPresentStickerPickerForChatItem: | types=v32@0:8@16@24 | imp=0x1d09122a8
+- chatInputController:didRequestAppendToCompositionForPayload: | types=v32@0:8@16@24 | imp=0x1d08ff324
+- chatInputController:presentShelfModal:animated:completion: | types=v44@0:8@16@24B32@?36 | imp=0x1d0911e90
+- chatInputController:requestPresentSendMenu: | types=v32@0:8@16@24 | imp=0x1d0912c20
+- chatInputController:shouldDismissCardOnKeyboardAppearanceForProposal:inputs: | types=B36@0:8@16B24@28 | imp=0x1d090ca50
+- chatInputController:willBeginFullScreenDismissAnimationForSendMenuViewController: | types=v32@0:8@16@24 | imp=0x1d0912cd0
+- chatInputController:willPresentStickerPickerForChatItem: | types=v32@0:8@16@24 | imp=0x1d09121dc
+- chatInputControllerCanSend: | types=B24@0:8@16 | imp=0x1d090e084
+- chatInputControllerCancelSelectFunCamera: | types=v24@0:8@16 | imp=0x1d09126d0
+- chatInputControllerDidDismissCompactBrowserViewController: | types=v24@0:8@16 | imp=0x1d0912184
+- chatInputControllerDidDismissModalBrowserViewController: | types=v24@0:8@16 | imp=0x1d091200c
+- chatInputControllerDidPresentModalBrowserViewController: | types=v24@0:8@16 | imp=0x1d0911f9c
+- chatInputControllerDidSelectFunCamera: | types=v24@0:8@16 | imp=0x1d091277c
+- chatInputControllerDidSelectRequestLocation: | types=v24@0:8@16 | imp=0x1d0912248
+- chatInputControllerDidShowHandwriting: | types=v24@0:8@16 | imp=0x1d090eaf8
+- chatInputControllerDidTransitionCollapsed: | types=v24@0:8@16 | imp=0x1d09130d8
+- chatInputControllerDidTransitionExpanded: | types=v24@0:8@16 | imp=0x1d0912f8c
+- chatInputControllerRequestDismissKeyboardSnapshot: | types=v24@0:8@16 | imp=0x1d090f22c
+- chatInputControllerRequestInputViewFocusFromFullscreen: | types=v24@0:8@16 | imp=0x1d0911d04
+- chatInputControllerRequestShowKeyboardSnapshot: | types=v24@0:8@16 | imp=0x1d090f224
+- chatInputControllerShouldEndDeferringSystemNavigationPopGestureForPlusButton: | types=v24@0:8@16 | imp=0x1d0912778
+- chatInputControllerShouldShowHandwriting: | types=B24@0:8@16 | imp=0x1d0913144
+- chatInputControllerWillDismissCompactBrowserViewController: | types=v24@0:8@16 | imp=0x1d0912180
+- chatInputControllerWillDismissModalBrowserViewController: | types=v24@0:8@16 | imp=0x1d0911fa0
+- chatInputControllerWillHideHandwriting: | types=v24@0:8@16 | imp=0x1d090eafc
+- chatInputControllerWillPresentModalBrowserViewController: | types=v24@0:8@16 | imp=0x1d0911ed0
+- chatInputControllerWillSelectFunCamera: | types=v24@0:8@16 | imp=0x1d09125dc
+- chatInputControllerWillTransitionCollapsed: | types=v24@0:8@16 | imp=0x1d0913008
+- chatInputControllerWillTransitionExpanded: | types=v24@0:8@16 | imp=0x1d0912ed0
+- chatInputDidChangeSize | types=v16@0:8 | imp=0x1d0912e74
+- chatInputDidSelectEffectPicker | types=v16@0:8 | imp=0x1d0912558
+- chatInputDidSelectGenmojiApp | types=v16@0:8 | imp=0x1d0912c1c
+- chatInputDidSelectPhotoPicker | types=v16@0:8 | imp=0x1d0912300
+- chatInputDidSelectPhotoPickerWithSmartSuggestion: | types=v24@0:8@16 | imp=0x1d0912308
+- chatInputDidUpdateInputViewShowingBrowser:entryFieldCollapsed:animated: | types=v28@0:8B16B20B24 | imp=0x1d0911d38
+- chatInputDidUpdateWithNewInputViewController: | types=v24@0:8@16 | imp=0x1d0911ea4
+- chatInputSentComposition: | types=v24@0:8@16 | imp=0x1d090df58
+- chatInputTranscriptIdentifier | types=@16@0:8 | imp=0x1d090deb0
+- chatInputWillChangeHeightForCompactPresentation: | types=v24@0:8d16 | imp=0x1d0912e7c
+- chatInputWillUpdateInputViewShowingBrowser | types=v16@0:8 | imp=0x1d0911ea0
+- chatItemForMediaObject:previewController: | types=@32@0:8@16@24 | imp=0x1d0ad7c84
+- chatItems | types=@16@0:8 | imp=0x1d0923ee4
+- checkSuggestionsForBanner | types=v16@0:8 | imp=0x1d0928cc0
+- chipActionsHandler | types=@16@0:8 | imp=0x1d09370fc
+- cleanUpDarkEffectStyle | types=v16@0:8 | imp=0x1d091fbdc
+- cleanupPostComposeTransitionWithKBFrame: | types=v48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16 | imp=0x1d0907f64
+- clearBarButtonItemsForVerticalBar | types=v16@0:8 | imp=0x1d10cfb60
+- clearCommSafetyCompositionIfNecessary | types=B16@0:8 | imp=0x1d08f5760
+- clearEntryViewPasteConfiguration | types=v16@0:8 | imp=0x1d08899e8
+- clearHandlesFromScrutiny: | types=v24@0:8@16 | imp=0x1d092501c
+- clearTranslationCache | types=v16@0:8 | imp=0x1d0fd9e14
+- clickyOrbChatItem | types=@16@0:8 | imp=0x1d08919ec
+- closeButtonAlignmentForEffectPicker | types={CGPoint=dd}16@0:8 | imp=0x1d0906fbc
+- collaborationFailureCount | types=q16@0:8 | imp=0x1d0935cd0
+- collaborationNoticeSuggestionWillDismiss: | types=v24@0:8@16 | imp=0x1d092aa50
+- collaborationNoticeSuggestions | types=@16@0:8 | imp=0x1d0936c2c
+- collaborationPopoverController | types=@16@0:8 | imp=0x1d093674c
+- collectionViewControllerForImpactEffectManager: | types=@24@0:8@16 | imp=0x1d0a7d618
+- commandRetractMessagePartChatItem: | types=v24@0:8@16 | imp=0x1d09d7148
+- commitStickerAsTapback: | types=B24@0:8@16 | imp=0x1d090ecb8
+- communicationLimitsDeleteButtonPressed: | types=v24@0:8@16 | imp=0x1d08f0a3c
+- communicationLimitsPreviewMessageButtonPressed: | types=v24@0:8@16 | imp=0x1d08f0a88
+- composeButtonClicked: | types=v24@0:8@16 | imp=0x1d086adac
+- composeRecipientViewShouldResignFirstResponder | types=v16@0:8 | imp=0x1d090764c
+- composeToolbarItem | types=@16@0:8 | imp=0x1d0936394
+- compositionBeingTrimmed | types=@16@0:8 | imp=0x1d0936618
+- compositionConsumingInitialComposition | types=@16@0:8 | imp=0x1d08fa8dc
+- compositionForSticker:mediaObject: | types=@32@0:8@16@24 | imp=0x1d090ea10
+- computedInsetsDidChange | types=v16@0:8 | imp=0x1d090ae04
+- configureFooterIfNeeded | types=v16@0:8 | imp=0x1d0f0f138
+- configureForCurrentTraitCollection | types=v16@0:8 | imp=0x1d08f7b48
+- configureMacToolbarProperties | types=v16@0:8 | imp=0x1d0869bd0
+- configureThrowAnimationManagerForAudioSendAnimation: | types=v24@0:8@16 | imp=0x1d0c42434
+- consumingBundleIdentifiers | types=@16@0:8 | imp=0x1d090c7dc
+- contactForNickname: | types=@24@0:8@16 | imp=0x1d0ceebb8
+- contactPicker | types=@16@0:8 | imp=0x1d0905aa4
+- contactPickerDidCancel: | types=v24@0:8@16 | imp=0x1d0cef2c4
+- contactViewController:didCompleteWithContact: | types=v32@0:8@16@24 | imp=0x1d0cef038
+- contactsManager:didRequestCallTypeForEntity:addresses:abLabels:faceTimeAudioEnabled: | types=v52@0:8@16@24@32@40B48 | imp=0x1d0914a88
+- contactsManagerViewModelsDidChange: | types=v24@0:8@16 | imp=0x1d0914a84
+- contentInsetDidChangeWithAnimationProperties: | types=v24@0:8@16 | imp=0x1d0903b1c
+- contentInsetWillChange:withAnimationProperties: | types=v56@0:8{UIEdgeInsets=dddd}16@48 | imp=0x1d091c088
+- contentOffsetForFirstUnreadMessage | types={CGPoint=dd}16@0:8 | imp=0x1d0936208
+- contextMenuAccessoryViewsForChatItem:containingViewController: | types=@32@0:8@16@24 | imp=0x1d0889480
+- contextMenuInteractionIsOutsideOfVisibleBalloonCells:hitTestResult: | types=B32@0:8@16^q24 | imp=0x1d0891570
+- contextMenuInteractionOutsideOfVisibleBalloonCells | types=@16@0:8 | imp=0x1d0891810
+- contextualCKChatItemsForPreviewController: | types=@24@0:8@16 | imp=0x1d0ad7d1c
+- contextualCKChatItemsForTapbackPickerViewController: | types=@24@0:8@16 | imp=0x1d0e2f184
+- controller:didCompleteClassificationRequest:withResponse: | types=v40@0:8@16@24@32 | imp=0x1d0933acc
+- createAlertControllerForAccountComposition:completion: | types=@32@0:8@16@?24 | imp=0x1d0914cb0
+- createAnalyticsDictionaryForCollaborationForType:sharingURL: | types=@32@0:8q16@24 | imp=0x1d0916324
+- createBannerForGroupUpdates: | types=@24@0:8@16 | imp=0x1d08f0298
+- createCollaborationFailureAlertForFailedMetadataLoadWithFallback:URL: | types=v28@0:8B16@20 | imp=0x1d0b3fb70
+- createCollaborationFailureAlertForNotice: | types=v24@0:8@16 | imp=0x1d0b3f68c
+- createContactWithNicknameUpdate: | types=v24@0:8@16 | imp=0x1d0ceec70
+- createGroupUpdateWithType: | types=@24@0:8q16 | imp=0x1d0925458
+- createNewContactActionWithNicknameUpdate: | types=@24@0:8@16 | imp=0x1d0cee280
+- currentChatController | types=@16@0:8 | imp=0x1d09d714c
+- currentDragPreviewContainer | types=@16@0:8 | imp=0x1d0936a7c
+- currentDropSession | types=@16@0:8 | imp=0x1d0936c3c
+- currentLocationDeniedAlert | types=@16@0:8 | imp=0x1d0d13dd4
+- currentNavigationBarBasedOnSizeClass | types=@16@0:8 | imp=0x1d0904ef8
+- currentNicknameUpdate | types=@16@0:8 | imp=0x1d0936b6c
+- currentNicknameUpdates | types=@16@0:8 | imp=0x1d0928680
+- currentTopChatItemForAggregateChatItem: | types=@24@0:8@16 | imp=0x1d0cc1e14
+- currentTranscriptNavigationBarMode | types=q16@0:8 | imp=0x1d0df2be0
+- currentTranscriptNavigationBarTitleDisplayMode | types=q16@0:8 | imp=0x1d0df2ca0
+- dateOfNewestVisibleMessageForMessageHistoryViewController: | types=@24@0:8@16 | imp=0x1d0a04270
+- deferredPresentationBlock | types=@?16@0:8 | imp=0x1d0936af4
+- deferredSendAnimationBlock | types=@?16@0:8 | imp=0x1d09366cc
+- deleteMediaObjectAttachmentGUIDs:originalStackCount: | types=v32@0:8@16q24 | imp=0x1d0cc0b48
+- detailsAdapter:wantsToStageComposition: | types=v32@0:8@16@24 | imp=0x1d092f33c
+- detailsAdapterBusinessPrivacyInfoPresentingViewController: | types=@24@0:8@16 | imp=0x1d092fa18
+- detailsAdapterDidDismiss: | types=v24@0:8@16 | imp=0x1d092f89c
+- detailsAdapterDidSelectStopSharingLocation: | types=v24@0:8@16 | imp=0x1d092f388
+- detailsAdapterStageFindMyCompositionWithShareType: | types=v24@0:8q16 | imp=0x1d092fad4
+- detailsAdapterStageLocationRequestComposition | types=v16@0:8 | imp=0x1d092fad0
+- detailsAdapterWantsToPresentKTContactVerificationUI: | types=v24@0:8@16 | imp=0x1d092f80c
+- detailsAdapterWantsToPresentReportToAppleUI: | types=v24@0:8@16 | imp=0x1d092f858
+- detailsAdapterWillDismiss: | types=v24@0:8@16 | imp=0x1d092f868
+- detailsContactsManager | types=@16@0:8 | imp=0x1d0935da0
+- detailsViewControllerForInspector | types=@16@0:8 | imp=0x1d0905780
+- determineIfSendMenuShouldElevateCheckInWithCompletion: | types=v24@0:8@?16 | imp=0x1d0bb2024
+- didComputeInitiallyVisibleIndexPaths | types=B16@0:8 | imp=0x1d09360d8
+- didDismissFunCamera: | types=v24@0:8@16 | imp=0x1d0933880
+- didDisplayFirstUnreadMessage | types=B16@0:8 | imp=0x1d09360b8
+- didFinishShowingBusinessOnboarding | types=v16@0:8 | imp=0x1d092b46c
+- didPresentDetailsInPortrait | types=B16@0:8 | imp=0x1d0937214
+- didRemoveLoadingIndicatorCoverView | types=v16@0:8 | imp=0x1d0f68974
+- didRequestComposeAudio: | types=v24@0:8@16 | imp=0x1d09348bc
+- didRequestComposeText:text: | types=v32@0:8@16@24 | imp=0x1d09346f8
+- didRequestComposeVideo: | types=v24@0:8@16 | imp=0x1d0934a38
+- didRequestCreateCalendarEvent:store: | types=v32@0:8@16@24 | imp=0x1d0934ba4
+- didRequestLocationPush: | types=v20@0:8B16 | imp=0x1d09346cc
+- didRequestOpenWebView:mode: | types=v32@0:8@16q24 | imp=0x1d0934c38
+- didRequestSendDeviceDetails | types=v16@0:8 | imp=0x1d0934fdc
+- didRequestSendResponseForAction: | types=v24@0:8@16 | imp=0x1d09345dc
+- didRequestSettings | types=v16@0:8 | imp=0x1d093518c
+- dimsmissCurrentBannerAndShowNewBannerForGroupUpdate: | types=v24@0:8@16 | imp=0x1d08f0118
+- disableRotationWhileRecordingAudioMessage | types=v16@0:8 | imp=0x1d0915460
+- disableSendButtonSpinner | types=v16@0:8 | imp=0x1d0915e0c
+- dismissBusinessOnboardingIfShowing | types=v16@0:8 | imp=0x1d0933e34
+- dismissCollaborationNoticeBannersIfNecessary | types=v16@0:8 | imp=0x1d09299a0
+- dismissCollaborationNoticeSuggestion: | types=v24@0:8@16 | imp=0x1d0929bfc
+- dismissContextMenuInteractionMenu | types=v16@0:8 | imp=0x1d088a8fc
+- dismissController:withCompletion: | types=v32@0:8@16@?24 | imp=0x1d0cef274
+- dismissDetailsController: | types=v24@0:8@16 | imp=0x1d09056e0
+- dismissDetailsControllerAnimated: | types=v20@0:8B16 | imp=0x1d09056e8
+- dismissDetailsNavigationController | types=v16@0:8 | imp=0x1d092f904
+- dismissDetailsNavigationControllerWithCompletion: | types=v24@0:8@?16 | imp=0x1d092f90c
+- dismissDetailsView | types=v16@0:8 | imp=0x1d10cf0a4
+- dismissDetailsViewAndShowConversationList | types=v16@0:8 | imp=0x1d092f988
+- dismissDetailsViewAndShowConversationListWithCompletion: | types=v24@0:8@?16 | imp=0x1d092f998
+- dismissEffectPickerAnimated: | types=v20@0:8B16 | imp=0x1d091cb48
+- dismissInlineReplyIfNeededAndScrollToBottom | types=v16@0:8 | imp=0x1d08fb398
+- dismissMessageEditingViewController: | types=v20@0:8B16 | imp=0x1d0931328
+- dismissTipIfPresented | types=v16@0:8 | imp=0x1d0933e70
+- dismissTranscriptOverlayViewController:presentKeyboard: | types=v28@0:8@16B24 | imp=0x1d0931494
+- dismissingContextMenu | types=B16@0:8 | imp=0x1d0936d24
+- displayModeProvider | types=@16@0:8 | imp=0x1d0937134
+- dragControllerTranscriptDelegate | types=@16@0:8 | imp=0x1d090eaf0
+- dragManager:canPeelItem: | types=B32@0:8@16@24 | imp=0x1d092d714
+- dragManager:canRotateItem: | types=B32@0:8@16@24 | imp=0x1d092d70c
+- dragManager:canScaleItem: | types=B32@0:8@16@24 | imp=0x1d092d704
+- dragManager:didDragItem:toDragTarget: | types=v40@0:8@16@24@32 | imp=0x1d092d6f4
+- dragManager:didEndDraggingItem:toDragTarget:dropArea: | types=v44@0:8@16@24@32i40 | imp=0x1d092d700
+- dragManager:draggedItemWithTarget: | types=v32@0:8@16@24 | imp=0x1d0910de0
+- dragManager:dropAreaForDragTarget: | types=i32@0:8@16@24 | imp=0x1d0911a24
+- dragManager:shouldCancelDraggingForItem:toDragTarget:dropArea: | types=B44@0:8@16@24@32i40 | imp=0x1d092d6f8
+- dragManagerTargetView: | types=@24@0:8@16 | imp=0x1d0910d48
+- dragPreviewParametersForBalloonView: | types=@24@0:8@16 | imp=0x1d092e058
+- editingViewController:didFinishWithConfiguration: | types=v32@0:8@16@24 | imp=0x1d0d7d2b0
+- effectPickerIsPresented | types=B16@0:8 | imp=0x1d0936944
+- effectPickerViewController | types=@16@0:8 | imp=0x1d09368fc
+- effectPickerViewController:effectWithIdentifierSelected: | types=v32@0:8@16@24 | imp=0x1d09ad280
+- effectPickerViewControllerClose:animated: | types=v28@0:8@16B24 | imp=0x1d09acec8
+- effectPickerViewControllerClose:keepingSideMountContainer:animated: | types=v32@0:8@16B24B28 | imp=0x1d09aced4
+- effectPickerViewControllerWillBeginDismissAnimation: | types=v24@0:8@16 | imp=0x1d09ad208
+- effectPickerWindow | types=@16@0:8 | imp=0x1d0936920
+- effectiveVisibleRectOfCollectionViewForTranscriptCollectionViewController: | types={CGRect={CGPoint=dd}{CGSize=dd}}24@0:8@16 | imp=0x1d08fd3c4
+- effectsPresenterViewController | types=@16@0:8 | imp=0x1d09ad3a4
+- emphasizeMessageWithMessageGUID: | types=v24@0:8@16 | imp=0x1d0f0838c
+- enableAutomaticTranslationButtonTappedWithLanguageCode:userTranslationLanguageCode:affectedMessageGUIDs: | types=v40@0:8@16@24@32 | imp=0x1d0934530
+- enableAutomaticTranslationForLanguageCode:userTranslationCode:affectedMessageGUIDs: | types=v40@0:8@16@24@32 | imp=0x1d0fdd1e8
+- enableRotationAfterRecording | types=v16@0:8 | imp=0x1d0915518
+- enableSendButtonSpinner | types=v16@0:8 | imp=0x1d0915d80
+- endHoldingAutorotationForKey: | types=v24@0:8@16 | imp=0x1d08f82c4
+- enforceSendMenuOrderingInWindowSubviews | types=v16@0:8 | imp=0x1d090de10
+- entryView | types=@16@0:8 | imp=0x1d0935b94
+- entryViewAppCardLayoutConstraint | types=@16@0:8 | imp=0x1d0936474
+- entryViewChatFooterViewLayoutConstraint | types=@16@0:8 | imp=0x1d0936484
+- entryViewContainerView | types=@16@0:8 | imp=0x1d0935f78
+- entryViewFrameForFloatingKeyboard | types={CGRect={CGPoint=dd}{CGSize=dd}}16@0:8 | imp=0x1d090a100
+- entryViewKeyboardLayoutConstraint | types=@16@0:8 | imp=0x1d0936454
+- entryViewKeyboardSnapshotLayoutConstraint | types=@16@0:8 | imp=0x1d0936464
+- entryViewLayoutCalculator | types=@16@0:8 | imp=0x1d0935de8
+- entryViewLeadingLayoutConstraint | types=@16@0:8 | imp=0x1d0936494
+- entryViewPositioningGuideForCurrentTapbackPickerPresentation | types=q16@0:8 | imp=0x1d0e2b8cc
+- entryViewPositioningGuideProvider | types=@16@0:8 | imp=0x1d0935dc4
+- entryViewShouldBecomeTargetFirstResponderForPendingDraft | types=B16@0:8 | imp=0x1d0935f38
+- entryViewTrailingLayoutConstraint | types=@16@0:8 | imp=0x1d09364a4
+- entryViewWasActiveBeforePresentingDataDetector | types=B16@0:8 | imp=0x1d0936290
+- entryViewWasActiveOnContextMenuPresentation | types=B16@0:8 | imp=0x1d093682c
+- entryViewWasActiveOnPreview | types=B16@0:8 | imp=0x1d093680c
+- entryViewWasFirstResponderBeforeDetailsPresentation | types=B16@0:8 | imp=0x1d09371f4
+- escButtonPressed: | types=v24@0:8@16 | imp=0x1d09d75d8
+- eventEditViewController:didCompleteWithAction: | types=v32@0:8@16q24 | imp=0x1d093519c
+- extensionPayloadBeingSent | types=@16@0:8 | imp=0x1d0936684
+- externalPluginControllerProvider | types=@16@0:8 | imp=0x1d0935bb8
+- faceTimeAudioFromBuddyMenu: | types=v24@0:8@16 | imp=0x1d09d4f58
+- faceTimeVideoFromBuddyMenu: | types=v24@0:8@16 | imp=0x1d09d4fb8
+- fileURLKeyToGuidMapping | types=@16@0:8 | imp=0x1d09371ac
+- firstUnreadMessageCellOriginY | types=d16@0:8 | imp=0x1d0936118
+- firstUnreadMessageGUID | types=@16@0:8 | imp=0x1d0936138
+- firstUnreadMessageGUIDForTextEffects | types=@16@0:8 | imp=0x1d093615c
+- firstUnreadMessageItemGUIDForTranscriptCollectionViewController: | types=@24@0:8@16 | imp=0x1d08fd470
+- flagSensitiveMediaObjects: | types=v24@0:8@16 | imp=0x1d0919fe8
+- footerViewController | types=@16@0:8 | imp=0x1d0935fe4
+- forciblyUnloadChatInputController | types=v16@0:8 | imp=0x1d08f10a0
+- foundInSuggestionPresenter | types=@16@0:8 | imp=0x1d0936008
+- frozenEntryViewHeightDuringDismissAnimation | types=@16@0:8 | imp=0x1d0937188
+- fullScreenBalloonViewController:balloonFrameForChatItem: | types={CGRect={CGPoint=dd}{CGSize=dd}}32@0:8@16@24 | imp=0x1d0922944
+- fullScreenBalloonViewController:deleteStickerWithTransferGUID: | types=v32@0:8@16@24 | imp=0x1d0923c50
+- fullScreenBalloonViewController:didAppearAnimated: | types=v28@0:8@16B24 | imp=0x1d0922e30
+- fullScreenBalloonViewController:didRequestSaveSticker: | types=v32@0:8@16@24 | imp=0x1d0923cbc
+- fullScreenBalloonViewController:didTapToSaveSticker: | types=v32@0:8@16@24 | imp=0x1d0921e28
+- fullScreenBalloonViewController:replyButtonPressedForChatItem: | types=v32@0:8@16@24 | imp=0x1d0923e14
+- fullScreenBalloonViewController:sendMessageAcknowledgment:forChatItem: | types=v40@0:8@16q24@32 | imp=0x1d09230c8
+- fullScreenBalloonViewController:sendMessageHighlight:forChatItem: | types=v36@0:8@16B24@28 | imp=0x1d0922cc0
+- fullScreenBalloonViewController:stickerBoundsForChatItem: | types={CGRect={CGPoint=dd}{CGSize=dd}}32@0:8@16@24 | imp=0x1d09219dc
+- fullScreenBalloonViewController:stickerCenterForChatItem: | types={CGPoint=dd}32@0:8@16@24 | imp=0x1d0921af4
+- fullScreenBalloonViewController:stickerPackTappedWithAdamID: | types=v32@0:8@16@24 | imp=0x1d0923a80
+- fullScreenBalloonViewController:verticallyScrollTranscriptByAmount:animated:duration:completion: | types=v52@0:8@16d24B32d36@?44 | imp=0x1d09239d0
+- fullScreenBalloonViewController:willAppearAnimated: | types=v28@0:8@16B24 | imp=0x1d0922d58
+- fullScreenBalloonViewController:willDisappearWithSendAnimation:duration: | types=v36@0:8@16B24d28 | imp=0x1d0922f70
+- fullScreenBalloonViewControllerDidCompleteInitialAnimation: | types=v24@0:8@16 | imp=0x1d0922e2c
+- fullScreenBalloonViewControllerDidDisappear: | types=v24@0:8@16 | imp=0x1d0923364
+- fullScreenBalloonViewControllerRequestDismissKeyboardSnapshot: | types=v24@0:8@16 | imp=0x1d090f23c
+- fullScreenBalloonViewControllerRequestShowKeyboardSnapshot: | types=v24@0:8@16 | imp=0x1d090f234
+- fullScreenBalloonViewControllerSafeAreaLayoutFrame: | types={CGRect={CGPoint=dd}{CGSize=dd}}24@0:8@16 | imp=0x1d091c748
+- fullScreenBalloonViewControllerSafeAreaLayoutFrameIgnoreEntryView: | types={CGRect={CGPoint=dd}{CGSize=dd}}24@0:8@16 | imp=0x1d091c838
+- fullScreenBalloonViewControllerShouldShowHightlightButton:forChatItem: | types=B32@0:8@16@24 | imp=0x1d0922c2c
+- fullScreenBalloonViewControllerShouldShowReplyButton: | types=B24@0:8@16 | imp=0x1d0922bb8
+- fullScreenBalloonViewControllerWillReturnToSuggestionsPicker: | types=v24@0:8@16 | imp=0x1d0921ed8
+- fullScreenBalloonViewControllerWillTransitionToKeyboardInput: | types=v24@0:8@16 | imp=0x1d0921eb4
+- funCameraViewController | types=@16@0:8 | imp=0x1d0936ab0
+- generatedSummary | types=@16@0:8 | imp=0x1d090ca74
+- generativeContext | types=@16@0:8 | imp=0x1d090cac4
+- getCurrentContext | types=@16@0:8 | imp=0x1d091dd00
+- gradientReferenceViewForMessageEntryView: | types=@24@0:8@16 | imp=0x1d091b988
+- groupIdentityPickerBridge | types=@16@0:8 | imp=0x1d09361c0
+- groupPhotoUpdateBanner | types=@16@0:8 | imp=0x1d0936de0
+- groupPhotoUpdateBanner:dismissedUpdate: | types=v32@0:8@16@24 | imp=0x1d0927b78
+- handleContentSizeCategoryDidChangeNotification: | types=v24@0:8@16 | imp=0x1d09016b4
+- handleIsBlocked: | types=B24@0:8@16 | imp=0x1d09d4974
+- handleMessageSentNotification: | types=v24@0:8@16 | imp=0x1d0906578
+- handleStickerRepositionLongPress: | types=v24@0:8@16 | imp=0x1d092d6f0
+- hasFinishedRestoringDraftState | types=B16@0:8 | imp=0x1d09365b4
+- hasPortalBackground | types=B16@0:8 | imp=0x1d09ad4c0
+- hasSelectedChatItems | types=B16@0:8 | imp=0x1d095a278
+- hasSelectedChatItemsIncludingAssociatedTapback | types=B16@0:8 | imp=0x1d095a2b0
+- hasVisibleAppCard | types=B16@0:8 | imp=0x1d08ff2a4
+- hasVisibleAppCardForTranscriptCollectionViewController: | types=B24@0:8@16 | imp=0x1d08ff2a0
+- hashKeyForDragItem: | types=@24@0:8@16 | imp=0x1d08d9864
+- hideAcknowledgmentsAssociatedWithChatItem: | types=v24@0:8@16 | imp=0x1d09307fc
+- hideExistingKeyboardSnapshot | types=v16@0:8 | imp=0x1d090fc78
+- hideKeyboardForEffectPickerIfSnapshotUnavailable | types=v16@0:8 | imp=0x1d09101a4
+- hideMediaPickerAnimated: | types=v20@0:8B16 | imp=0x1d0bd7578
+- hideMediaPickerAnimated:completion: | types=v28@0:8B16@?20 | imp=0x1d0bd7580
+- imagePickerController | types=@16@0:8 | imp=0x1d0936708
+- indexPathForFirstUnreadMessage | types=@16@0:8 | imp=0x1d0936230
+- initWithConversation: | types=@24@0:8@16 | imp=0x1d08eebfc
+- initialComposition | types=@16@0:8 | imp=0x1d093652c
+- initialContentInset | types={UIEdgeInsets=dddd}16@0:8 | imp=0x1d09364fc
+- initialContentOffset | types={CGPoint=dd}16@0:8 | imp=0x1d09364d4
+- inlineReplyController | types=@16@0:8 | imp=0x1d0936d9c
+- inlineReplyController:appCardDidChangeEntryViewAlignmentHeight:animated:isDragging: | types=v40@0:8@16d24B32B36 | imp=0x1d0933174
+- inlineReplyController:containerWidth:offset: | types=B40@0:8@16^d24^d32 | imp=0x1d093314c
+- inlineReplyController:gradientFrameWithInsets: | types={CGRect={CGPoint=dd}{CGSize=dd}}56@0:8@16{UIEdgeInsets=dddd}24 | imp=0x1d09329ec
+- inlineReplyController:messageEntryView:didMoveToWindow: | types=v40@0:8@16@24@32 | imp=0x1d0933168
+- inlineReplyController:setIsShowingPreview: | types=v28@0:8@16B24 | imp=0x1d093315c
+- inlineReplyController:setTargetFirstResponder: | types=v32@0:8@16q24 | imp=0x1d0933140
+- inlineReplyControllerBecomeFirstResponder: | types=B24@0:8@16 | imp=0x1d0933134
+- inlineReplyControllerChatInputController: | types=@24@0:8@16 | imp=0x1d093313c
+- inlineReplyControllerDidSendComposition: | types=v24@0:8@16 | imp=0x1d0933158
+- inlineReplyControllerForChatItem: | types=@24@0:8@16 | imp=0x1d0cc0770
+- inlineReplyControllerIsAppearing: | types=v24@0:8@16 | imp=0x1d0932a60
+- inlineReplyControllerRequestsDismissal:presentKeyboard: | types=v28@0:8@16B24 | imp=0x1d09327a8
+- inlineReplyControllerRequestsReloadInputViews: | types=v24@0:8@16 | imp=0x1d0933138
+- inlineReplyControllerTargetFirstResponder: | types=q24@0:8@16 | imp=0x1d0933148
+- innermostToolbarItemIdentifier | types=@16@0:8 | imp=0x1d086a488
+- inputContextHistoryForMessageEntryView: | types=@24@0:8@16 | imp=0x1d091a6a8
+- inputController:willDismissPresentationController: | types=v32@0:8@16@24 | imp=0x1d0933f28
+- inputLanguageDidChange: | types=v24@0:8@16 | imp=0x1d0907d3c
+- insertInitialCompositionIfNeeded | types=v16@0:8 | imp=0x1d08f2514
+- insertItemsCallback | types=@?16@0:8 | imp=0x1d0937074
+- internalBarButtonItems | types=@16@0:8 | imp=0x1d09a33b8
+- invalidateEntryViewForNewCompose | types=v16@0:8 | imp=0x1d0907f10
+- invisibleInkEffectControllerForPreviewController: | types=@24@0:8@16 | imp=0x1d0ad7d18
+- inviteToShareScreenFromBuddyMenu: | types=v24@0:8@16 | imp=0x1d09d5f70
+- isAnimatingMessageSend | types=B16@0:8 | imp=0x1d0935bec
+- isAnimatingStickerReaction | types=B16@0:8 | imp=0x1d09370b4
+- isAssistantActionSuggestionsInContextMenuAvailableInRegion | types=B16@0:8 | imp=0x1d10b1b1c
+- isCatchUpButtonNeededOnFirstLoad | types=B16@0:8 | imp=0x1d09360f8
+- isChatAllowedByScreenTime: | types=B24@0:8@16 | imp=0x1d08f0970
+- isChatControllerShowingStandaloneWindow: | types=B24@0:8@16 | imp=0x1d09ad474
+- isConversationBlockedByCommunicationLimits | types=B16@0:8 | imp=0x1d08f1180
+- isDeferringSystemNavigationPopGestureForPlusButton | types=B16@0:8 | imp=0x1d0935c0c
+- isDetailsNavigationControllerDetached | types=B16@0:8 | imp=0x1d092f9e4
+- isEditingMessage | types=B16@0:8 | imp=0x1d08f7ec0
+- isEntryViewResizeAnimationRunning | types=B16@0:8 | imp=0x1d0935df8
+- isFunCamPresented | types=B16@0:8 | imp=0x1d0914a30
+- isHandwritingLandscape | types=B16@0:8 | imp=0x1d08f1144
+- isInlineReply | types=B16@0:8 | imp=0x1d09ad400
+- isKeyboardSnapshotVisible | types=B16@0:8 | imp=0x1d0912df8
+- isKeyboardSnapshotted | types=B16@0:8 | imp=0x1d0912dc8
+- isMainTranscript | types=B16@0:8 | imp=0x1d09ad3a8
+- isPerformingAnimatedCompositionChange | types=B16@0:8 | imp=0x1d09362e4
+- isSafeToMarkAsRead | types=B16@0:8 | imp=0x1d0902110
+- isSettingUpCollaboration | types=B16@0:8 | imp=0x1d0935c8c
+- isShowingBusinessOnboarding | types=B16@0:8 | imp=0x1d0933e9c
+- isShowingEmojiKeyboard | types=B16@0:8 | imp=0x1d09368b8
+- isShowingOscarChat | types=B16@0:8 | imp=0x1d08f7e78
+- isShowingPreview | types=B16@0:8 | imp=0x1d09367ec
+- isShowingReactWithAStickerOverlay | types=B16@0:8 | imp=0x1d08f7f2c
+- isShowingVideoMessageRecordingView | types=B16@0:8 | imp=0x1d093672c
+- isTransitioningFromQLPreviewToGrid | types=B16@0:8 | imp=0x1d0936fa8
+- isTransitioningSize | types=B16@0:8 | imp=0x1d0935e18
+- isUsingVisibleInputViewHeightWhenUpdatingScrollGeometry | types=B16@0:8 | imp=0x1d090db20
+- isValidatingPayloadForSending | types=B16@0:8 | imp=0x1d09366e8
+- isWebViewVisible | types=B16@0:8 | imp=0x1d0937158
+- itemProviderDisablesTouches | types=B16@0:8 | imp=0x1d086ac94
+- keyCommandApplyTextEffect: | types=v24@0:8@16 | imp=0x1d09d5d24
+- keyCommandApplyTextStyle: | types=v24@0:8@16 | imp=0x1d09d5e14
+- keyCommandDelete: | types=v24@0:8@16 | imp=0x1d0f595fc
+- keyCommandDeleteConversation: | types=v24@0:8@16 | imp=0x1d09d71fc
+- keyCommandEditMessage: | types=v24@0:8@16 | imp=0x1d09d6d30
+- keyCommandPrint: | types=v24@0:8@16 | imp=0x1d09d718c
+- keyCommandReply: | types=v24@0:8@16 | imp=0x1d09d61e0
+- keyCommandReply:withModifier: | types=v28@0:8@16B24 | imp=0x1d09d6264
+- keyCommandReplyAlternate: | types=v24@0:8@16 | imp=0x1d09d61d8
+- keyCommandSelectTapback: | types=v24@0:8@16 | imp=0x1d0f5a260
+- keyCommandSendLater: | types=v24@0:8@16 | imp=0x1d09d7028
+- keyCommandShowDetails: | types=v24@0:8@16 | imp=0x1d09d747c
+- keyCommandTapback: | types=v24@0:8@16 | imp=0x1d09d668c
+- keyCommandToggleDetails | types=v16@0:8 | imp=0x1d09050a8
+- keyCommandToggleTimeStamp: | types=v24@0:8@16 | imp=0x1d0f5a2b4
+- keyCommandToggleUnreadState: | types=v24@0:8@16 | imp=0x1d09050e0
+- keyTransparencyConversationViewControllerDidComplete: | types=v24@0:8@16 | imp=0x1d092fad8
+- keyboardHeightFromPreviousLayout | types=d16@0:8 | imp=0x1d0935ee8
+- keyboardHiddenForEffectPickerWithoutSnapshot | types=B16@0:8 | imp=0x1d0936c0c
+- keyboardIsQuickPathing | types=B16@0:8 | imp=0x1d0903b74
+- keyboardIsVisibleForChatInputController: | types=B24@0:8@16 | imp=0x1d090eaf4
+- keyboardLayoutGuideForAppCardPresentation | types=@16@0:8 | imp=0x1d090df20
+- keyboardShouldShowCandidates: | types=v24@0:8@16 | imp=0x1d0903bb4
+- keyboardShouldShowPredictions: | types=v24@0:8@16 | imp=0x1d0903bb0
+- keyboardSnapshotReason | types=Q16@0:8 | imp=0x1d0936bec
+- keyboardSnapshotView | types=@16@0:8 | imp=0x1d0936bc8
+- keyboardWillBeginInteractiveDismissal: | types=v24@0:8@16 | imp=0x1d0903bb8
+- keyboardWillShow: | types=v24@0:8@16 | imp=0x1d0903240
+- lastKnownDeviceOrientation | types=q16@0:8 | imp=0x1d0935ec8
+- lastLaidOutHorizontalSizeClass | types=q16@0:8 | imp=0x1d0935e88
+- lastOutgoingMessagePartItem | types=@16@0:8 | imp=0x1d095a3a0
+- lastPopulatedMessageGuidFromMe | types=@16@0:8 | imp=0x1d0936e4c
+- lastResizedInvalidationSize | types={CGSize=dd}16@0:8 | imp=0x1d0935e60
+- launchURLForMode: | types=@24@0:8@16 | imp=0x1d091be6c
+- layoutFooterView | types=v16@0:8 | imp=0x1d091f820
+- layoutLockoutView | types=v16@0:8 | imp=0x1d08f2f3c
+- learnMoreButtonTapped | types=v16@0:8 | imp=0x1d09343a0
+- loadChatInputController | types=v16@0:8 | imp=0x1d0909b00
+- loadingIndicatorHostingController | types=@16@0:8 | imp=0x1d09365f4
+- lockoutView | types=@16@0:8 | imp=0x1d0936ba4
+- lockoutViewControllerDidFinishDismissing: | types=v24@0:8@16 | imp=0x1d08f09d4
+- macFaceTimeButtonMenu | types=@16@0:8 | imp=0x1d0936304
+- macFaceTimeJoinCallToolbarItem | types=@16@0:8 | imp=0x1d0936370
+- macFaceTimeJoinedCallToolbarItem | types=@16@0:8 | imp=0x1d093634c
+- macJoinStyle | types=q16@0:8 | imp=0x1d0936414
+- macRecipientsController | types=@16@0:8 | imp=0x1d0936e04
+- macRecipientsControllerDidUpdateToFieldSizing: | types=v24@0:8@16 | imp=0x1d086a510
+- macToolbarDetailsButtonProps | types=@16@0:8 | imp=0x1d09363f0
+- macToolbarFaceTimeButtonProps | types=@16@0:8 | imp=0x1d09363cc
+- macToolbarInsets | types={UIEdgeInsets=dddd}16@0:8 | imp=0x1d0903d2c
+- makeEntryViewActiveAfterSend | types=v16@0:8 | imp=0x1d08faba8
+- makeNavigationBarContext | types=@16@0:8 | imp=0x1d0df29ec
+- makeThrowAnimationManagerForComposition: | types=@24@0:8@16 | imp=0x1d0c42370
+- mediaObjectsFromComposition: | types=@24@0:8@16 | imp=0x1d0919ea0
+- mentionsController | types=@16@0:8 | imp=0x1d0935b4c
+- mentionsControllerDidFinishAnimation: | types=v24@0:8@16 | imp=0x1d093520c
+- messageEditingViewController | types=@16@0:8 | imp=0x1d0936d78
+- messageEditingViewController:balloonHasTailForChatItemGuid: | types=B32@0:8@16@24 | imp=0x1d0932440
+- messageEditingViewController:colorForChatItemGuid: | types=@32@0:8@16@24 | imp=0x1d09325fc
+- messageEditingViewController:colorTypeForChatItemGuid: | types=c32@0:8@16@24 | imp=0x1d09324a8
+- messageEditingViewController:confirmedEditWithComposition: | types=v32@0:8@16@24 | imp=0x1d09319e0
+- messageEditingViewController:contentInsetsForChatItemGuid: | types={UIEdgeInsets=dddd}32@0:8@16@24 | imp=0x1d09322b8
+- messageEditingViewController:didUpdateFrameForBalloonView: | types=v32@0:8@16@24 | imp=0x1d0931f74
+- messageEditingViewController:originalMessageCompositionForMessageWithGuid: | types=@32@0:8@16@24 | imp=0x1d0931d50
+- messageEditingViewControllerDidFinishAnimatingOut: | types=v24@0:8@16 | imp=0x1d0931d40
+- messageEditingViewControllerIsAnimatingIn: | types=v24@0:8@16 | imp=0x1d0931c4c
+- messageEditingViewControllerIsAnimatingOut: | types=v24@0:8@16 | imp=0x1d0931cd0
+- messageEditingViewControllerRequestsDismissal:presentKeyboard: | types=v28@0:8@16B24 | imp=0x1d09319d8
+- messageEditingViewControllerWillAnimateOut: | types=v24@0:8@16 | imp=0x1d0931d30
+- messageEntryView:didInsertPluginPayload: | types=v32@0:8@16@24 | imp=0x1d091aa34
+- messageEntryView:didMoveToWindow: | types=v32@0:8@16@24 | imp=0x1d09155e8
+- messageEntryView:didTapMediaObject: | types=v32@0:8@16@24 | imp=0x1d091aa30
+- messageEntryView:frameInThrowViewCoordinatesForView: | types={CGRect={CGPoint=dd}{CGSize=dd}}32@0:8@16@24 | imp=0x1d091bd8c
+- messageEntryView:shouldChangeTextInRanges:replacementText: | types=B40@0:8@16@24@32 | imp=0x1d091a77c
+- messageEntryView:shouldInsertMediaObjects: | types=B32@0:8@16@24 | imp=0x1d091a9bc
+- messageEntryViewActiveAppCardPopoverMetrics: | types=@24@0:8@16 | imp=0x1d0914c1c
+- messageEntryViewActiveSendMenuPresentation: | types=@24@0:8@16 | imp=0x1d0914bdc
+- messageEntryViewDidBeginEditing: | types=v24@0:8@16 | imp=0x1d091a808
+- messageEntryViewDidBeginEditingNotAlreadyActive: | types=v24@0:8@16 | imp=0x1d091a80c
+- messageEntryViewDidChange:isTextChange:isShelfChange:isTranslationChange: | types=v36@0:8@16B24B28B32 | imp=0x1d091a3f0
+- messageEntryViewDidChangePencilMode: | types=v24@0:8@16 | imp=0x1d091a9b8
+- messageEntryViewDidDismissCustomizationPicker: | types=v24@0:8@16 | imp=0x1d0915c8c
+- messageEntryViewDidEndEditing: | types=v24@0:8@16 | imp=0x1d091a9b4
+- messageEntryViewDidPresentCustomizationPicker: | types=v24@0:8@16 | imp=0x1d0915b3c
+- messageEntryViewDidTakeFocus: | types=v24@0:8@16 | imp=0x1d091a644
+- messageEntryViewIsBlockedByCommunicationLimits: | types=B24@0:8@16 | imp=0x1d091a798
+- messageEntryViewIsSendingMessage: | types=B24@0:8@16 | imp=0x1d0914bd4
+- messageEntryViewMaxHeight: | types=d24@0:8@16 | imp=0x1d091b98c
+- messageEntryViewMaxShelfPluginViewSize: | types={CGSize=dd}24@0:8@16 | imp=0x1d091b990
+- messageEntryViewPlusButtonHit: | types=v24@0:8@16 | imp=0x1d091b650
+- messageEntryViewPopulateNextSentMessage: | types=v24@0:8@16 | imp=0x1d091b0f4
+- messageEntryViewPopulatePreviousSentMessage: | types=v24@0:8@16 | imp=0x1d091ae74
+- messageEntryViewRaiseGestureAutoSend: | types=v24@0:8@16 | imp=0x1d091b8d8
+- messageEntryViewRecordingDidChange: | types=v24@0:8@16 | imp=0x1d091a648
+- messageEntryViewRequestsVisionAppMenu:fromButton: | types=v32@0:8@16@24 | imp=0x1d091562c
+- messageEntryViewSafeAreaInsetsDidChange: | types=v24@0:8@16 | imp=0x1d091554c
+- messageEntryViewSendButtonHitWhileDisabled: | types=v24@0:8@16 | imp=0x1d091b5b8
+- messageEntryViewSendLaterContentsUpdated: | types=v24@0:8@16 | imp=0x1d0915970
+- messageEntryViewSendLaterPluginInfoUpdated: | types=v24@0:8@16 | imp=0x1d0915884
+- messageEntryViewShouldBeDisabled: | types=B24@0:8@16 | imp=0x1d091a794
+- messageEntryViewShouldBeginEditing: | types=B24@0:8@16 | imp=0x1d091a764
+- messageEntryViewSwipeDownGestureRecognized: | types=v24@0:8@16 | imp=0x1d091c220
+- messageEntryViewTextFormattingAnimationsOptionsPresentationInProgress: | types=v20@0:8B16 | imp=0x1d0915d3c
+- messageEntryViewWantsEffectPicker: | types=v24@0:8@16 | imp=0x1d0914c54
+- messageEntryViewWantsGenerativePlaygroundPluginPresented:presentationStyle: | types=v32@0:8@16Q24 | imp=0x1d091597c
+- messageEntryViewWantsSendLaterPickerPresented: | types=v24@0:8@16 | imp=0x1d0915858
+- messageEntryViewWidth:andOffset: | types=B32@0:8^d16^d24 | imp=0x1d091ba00
+- messageEntryViewWillDismissCustomizationPicker: | types=v24@0:8@16 | imp=0x1d0915bd4
+- messageEntryViewWillPresentCustomizationPicker: | types=v24@0:8@16 | imp=0x1d0915a78
+- messageGUIDForTranscriptExtension | types=@16@0:8 | imp=0x1d0935cac
+- messageHistoryViewController:didSelectDate:withMessages: | types=v40@0:8@16@24@32 | imp=0x1d0a04104
+- minimumBottomInset | types=d16@0:8 | imp=0x1d0903e0c
+- modalInlineReplyControllerForChatItem: | types=@24@0:8@16 | imp=0x1d092fb98
+- momentShareFetchGeneration | types=q16@0:8 | imp=0x1d0936f88
+- multiwayStateChanged: | types=v24@0:8@16 | imp=0x1d0907ddc
+- nameAndPhotoForContact:andNicknameUpdate:withCompletionBlock: | types=@40@0:8@16@24@?32 | imp=0x1d0cee648
+- nameOnlyForContact:andNicknameUpdate:withCompletionBlock: | types=@40@0:8@16@24@?32 | imp=0x1d0cee818
+- navBarFaceTimeCallButton | types=@16@0:8 | imp=0x1d0904e94
+- needToEnforceScrollIntent | types=B16@0:8 | imp=0x1d0935ea8
+- needsDarkEffectStyleCleanUp | types=B16@0:8 | imp=0x1d09365d4
+- needsEntryViewUpdateForDismissedFooter | types=B16@0:8 | imp=0x1d0935d38
+- needsFooter | types=B16@0:8 | imp=0x1d0f11794
+- newInputSnapshotView | types=@16@0:8 | imp=0x1d091034c
+- nextEntryViewSafeAreaInsetUpdateIsSynchronous | types=B16@0:8 | imp=0x1d09362b0
+- nextMediaObjectToTrimInComposition: | types=@24@0:8@16 | imp=0x1d08fb544
+- nicknameBanner | types=@16@0:8 | imp=0x1d0936b10
+- nicknameBannerDidInteractWithOnboardingOffer | types=v16@0:8 | imp=0x1d09285bc
+- nicknameBannerView:actionButtonTapped:forUpdates: | types=v40@0:8@16@24@32 | imp=0x1d0927ce4
+- nicknameStoreDidChange: | types=v24@0:8@16 | imp=0x1d0926958
+- nicknameUpdateController | types=@16@0:8 | imp=0x1d0936b34
+- nicknameUpdatesViewController:selectedAction:forNicknameUpdate:sourceView: | types=v48@0:8@16Q24@32@40 | imp=0x1d092871c
+- notificationBannerType | types=q16@0:8 | imp=0x1d0936954
+- notificationBannerView | types=@16@0:8 | imp=0x1d0936974
+- onboardingController | types=@16@0:8 | imp=0x1d092b470
+- onboardingControllerDidFinish: | types=v24@0:8@16 | imp=0x1d092b620
+- openURLInExtensionContextForMode: | types=v24@0:8@16 | imp=0x1d091be10
+- originalComposition | types=@16@0:8 | imp=0x1d0936e70
+- outgoingComposeViewForSendAnimation | types=@16@0:8 | imp=0x1d08fcc64
+- parentSplitViewControllerDidUpdateCollapsedState | types=v16@0:8 | imp=0x1d08f7e54
+- parentTranscriptContentInsetsForInlineReplyController: | types={UIEdgeInsets=dddd}24@0:8@16 | imp=0x1d0933184
+- parentViewControllerForPluginViewControllerInMessageEntryView: | types=@24@0:8@16 | imp=0x1d0914bd8
+- performAnimatedJunkRecoveryTransition: | types=v24@0:8@?16 | imp=0x1d08f9d98
+- performPlatformSpecificDetailsPresentation: | types=v24@0:8@16 | imp=0x1d10ce410
+- performRelayPhoneCall: | types=v24@0:8@16 | imp=0x1d09d50a4
+- performResumeDeferredSetup | types=v16@0:8 | imp=0x1d08f8118
+- persistentDetailsTabInfo | types=@16@0:8 | imp=0x1d0935d58
+- persistentMenuManager:selectedChipAction: | types=v32@0:8@16@24 | imp=0x1d0904fe0
+- persistentMenuManager:selectedSuggestedReply: | types=v32@0:8@16@24 | imp=0x1d090502c
+- photoGridClickyOrbChatItem | types=@16@0:8 | imp=0x1d0936f30
+- photoGridDataSourceManager | types=@16@0:8 | imp=0x1d0936f54
+- photoGridDisplayedChatItemChanged: | types=v24@0:8@16 | imp=0x1d0cbe180
+- photoGridDisplayedChatItemGUID | types=@16@0:8 | imp=0x1d0936ee0
+- photoGridMomentShareChatItem | types=@16@0:8 | imp=0x1d0936efc
+- photoGridTapbackSnapshotRect | types={CGRect={CGPoint=dd}{CGSize=dd}}16@0:8 | imp=0x1d0936eb0
+- photoLibraryDidChange: | types=v24@0:8@16 | imp=0x1d0bd70cc
+- photoOnlyForContact:andNicknameUpdate:withCompletionBlock: | types=@40@0:8@16@24@?32 | imp=0x1d0cee9e8
+- photosGridFullScreenBalloonViewController:balloonFrameForChatItem: | types={CGRect={CGPoint=dd}{CGSize=dd}}32@0:8@16@24 | imp=0x1d0cc1ee0
+- photosGridFullScreenBalloonViewController:deleteStickerWithTransferGUID: | types=v32@0:8@16@24 | imp=0x1d0cc1f40
+- photosGridFullScreenBalloonViewController:didAppearAnimated: | types=v28@0:8@16B24 | imp=0x1d0cc1ee8
+- photosGridFullScreenBalloonViewController:replyButtonPressedForChatItem: | types=v32@0:8@16@24 | imp=0x1d0cc1f44
+- photosGridFullScreenBalloonViewController:sendMessageHighlight:forChatItem: | types=v36@0:8@16B24@28 | imp=0x1d0cc20ac
+- photosGridFullScreenBalloonViewController:stickerPackTappedWithAdamID: | types=v32@0:8@16@24 | imp=0x1d0cc1f3c
+- photosGridFullScreenBalloonViewController:verticallyScrollTranscriptByAmount:animated:duration:completion: | types=v52@0:8@16d24B32d36@?44 | imp=0x1d0cc1f28
+- photosGridFullScreenBalloonViewController:willAppearAnimated: | types=v28@0:8@16B24 | imp=0x1d0cc1ee4
+- photosGridFullScreenBalloonViewController:willDisappearWithSendAnimation: | types=v28@0:8@16B24 | imp=0x1d0cc1eec
+- photosGridFullScreenBalloonViewControllerDidDisappear: | types=v24@0:8@16 | imp=0x1d0cc1ef0
+- photosGridFullScreenBalloonViewControllerHandleDismissTap: | types=v24@0:8@16 | imp=0x1d0cc1ef4
+- photosGridFullScreenBalloonViewControllerSafeAreaLayoutFrame: | types={CGRect={CGPoint=dd}{CGSize=dd}}24@0:8@16 | imp=0x1d0cc2038
+- photosGridFullScreenBalloonViewControllerShouldShowHightlightButton:forChatItem: | types=B32@0:8@16@24 | imp=0x1d0cc20a4
+- photosGridViewController | types=@16@0:8 | imp=0x1d0cc1bbc
+- photosGridViewPresented | types=B16@0:8 | imp=0x1d0cc1b8c
+- photosViewController:accessoriesForContextMenuInteraction:assetReference: | types=@40@0:8@16@24@32 | imp=0x1d0cc2470
+- photosViewController:commitPreviewViewControllerForContextMenuInteraction: | types=v32@0:8@16@24 | imp=0x1d0cc2414
+- photosViewController:configurationForContextMenuInteraction:assetReference: | types=@40@0:8@16@24@32 | imp=0x1d0cc20b0
+- photosViewController:contextMenuInteraction:styleForMenuWithConfiguration: | types=@40@0:8@16@24@32 | imp=0x1d0cc25dc
+- photosViewController:contextMenuInteraction:willEndForConfiguration:animator: | types=v48@0:8@16@24@32@40 | imp=0x1d0cc2550
+- photosViewController:didDoubleTapAssetReference: | types=v32@0:8@16@24 | imp=0x1d0cc0694
+- photosViewController:didPickAssetReference: | types=B32@0:8@16@24 | imp=0x1d0cc03cc
+- photosViewController:dragItemProviderForAssetReference: | types=@32@0:8@16@24 | imp=0x1d0cc06f4
+- pickerAccessoryViewForChatItem:containingViewController: | types=@32@0:8@16@24 | imp=0x1d0e2bb74
+- pickerContainerAccessoryView | types=@16@0:8 | imp=0x1d0936c84
+- pickerViewControllerDelegateForAccessoryView | types=@16@0:8 | imp=0x1d0e2f5c0
+- pluginButtonsEnabled | types=B16@0:8 | imp=0x1d090c334
+- preferredMacToolbarHeight | types=d16@0:8 | imp=0x1d086a480
+- preferredViewControllerForModalDetailPresentation | types=@16@0:8 | imp=0x1d09352cc
+- prefersBottomDividerHidden | types=B16@0:8 | imp=0x1d086afac
+- prepareForSuspend | types=v16@0:8 | imp=0x1d08f643c
+- prepareInputForPreviewPresentation | types=v16@0:8 | imp=0x1d08fff90
+- prepareToDismissForSecondInstance | types=v16@0:8 | imp=0x1d08eebd0
+- presentActionMenuForAccountSelection:completion: | types=v32@0:8@16@?24 | imp=0x1d0915190
+- presentAddContactViewController: | types=v24@0:8@16 | imp=0x1d09d4d3c
+- presentAppStoreForURL:fromSourceApplication: | types=v32@0:8@16@24 | imp=0x1d0900738
+- presentBlockPersonAlertWithHandle: | types=v24@0:8@16 | imp=0x1d09d4614
+- presentCollaborationFailureAlertForComposition:sharingURL:error:completion: | types=v48@0:8@16@24@32@?40 | imp=0x1d0b3d4ec
+- presentCollaborationPopoverUI | types=v16@0:8 | imp=0x1d0b3d4ac
+- presentDetailsViewController | types=v16@0:8 | imp=0x1d0905188
+- presentDetailsViewControllerAnimated: | types=v20@0:8B16 | imp=0x1d0905190
+- presentEmojiDetailsControllerWithIndexPath: | types=v24@0:8@16 | imp=0x1d08de2a4
+- presentLoadingIndicatorCoverIfNeeded | types=v16@0:8 | imp=0x1d0f68604
+- presentNicknameUpdatesViewControllerFromView: | types=v24@0:8@16 | imp=0x1d092847c
+- presentPhotoGridShareSheetForChatItems:sender: | types=v32@0:8@16@24 | imp=0x1d0cc1670
+- presentPhotosApp | types=v16@0:8 | imp=0x1d0933a90
+- presentRedesignedDetailsViewForConversation: | types=v24@0:8@16 | imp=0x1d10cdebc
+- presentReplaceCompositionAlertWithConfirmationBlock:cancelBlock: | types=v32@0:8@?16@?24 | imp=0x1d0b3feb4
+- presentStickerDetailsViewController:fromChatItem: | types=v32@0:8@16@24 | imp=0x1d08de350
+- presentTranscriptOverlayViewController: | types=v24@0:8@16 | imp=0x1d0930b28
+- presentTranslationLanguagePickerWithCompletionHandler: | types=v24@0:8@?<v@?>16 | imp=0x1d0fdd338
+- presentTrimControllerForMediaObject: | types=v24@0:8@16 | imp=0x1d08fc19c
+- presentUpdateBanner | types=B16@0:8 | imp=0x1d09254cc
+- presentedControllerDoneButtonItem | types=@16@0:8 | imp=0x1d0933448
+- presentedPreviewControllerDidSelectDismissToGrid | types=v16@0:8 | imp=0x1d0cbfe44
+- presentedPreviewControllerDidSelectNavigateToGrid | types=v16@0:8 | imp=0x1d0cbfae8
+- presentingViewControllerForAlertsFromDetailsAdapter: | types=@24@0:8@16 | imp=0x1d092f694
+- presentingViewControllerForOnboardingController: | types=@24@0:8@16 | imp=0x1d092b540
+- previewActionsForPreviewController: | types=@24@0:8@16 | imp=0x1d0ad73c4
+- previewController:sendTapback:targetChatItem:isRemoval: | types=v44@0:8@16@24@32B40 | imp=0x1d0e2b8fc
+- previewController:shouldShowTapbackAttributionForChatItem: | types=B32@0:8@16@24 | imp=0x1d0e2b90c
+- previewController:shouldShowTapbackPickerForChatItem: | types=B32@0:8@16@24 | imp=0x1d0e2b914
+- previewControllerDidCancelDismiss: | types=v24@0:8@16 | imp=0x1d0ad7d54
+- previewControllerIsInGroupConversation: | types=B24@0:8@16 | imp=0x1d0ad7c88
+- previewControllerShouldEnableStickerTapbacks: | types=B24@0:8@16 | imp=0x1d0e2f5d0
+- previewInvisibleInkEffectController | types=@16@0:8 | imp=0x1d093684c
+- previewItemsForMediaObject:currentItemIndex:containsRestoring: | types=@40@0:8@16^q24^B32 | imp=0x1d0ad2a20
+- previewRevealView | types=@16@0:8 | imp=0x1d0936870
+- previewSourceView | types=@16@0:8 | imp=0x1d09367b8
+- prewarmFunCamera | types=v16@0:8 | imp=0x1d09148b4
+- prewarmTranslationCacheForMessagesWithGUIDs:sourceLanguage: | types=v32@0:8@16@24 | imp=0x1d0fda89c
+- primeTranscriptWithInitialOffset:inset: | types=v64@0:8{CGPoint=dd}16{UIEdgeInsets=dddd}32 | imp=0x1d08fb4cc
+- primeTranscriptWithInitialScrollGeometries | types=B16@0:8 | imp=0x1d09364b4
+- progressBar | types=@16@0:8 | imp=0x1d0904540
+- proofReadingInfoForMessageEditingViewController: | types=@24@0:8@16 | imp=0x1d0932758
+- providerWillBeRemovedFromToolbarController: | types=v24@0:8@16 | imp=0x1d086ac34
+- purgeAttachmentsForChat: | types=v24@0:8@16 | imp=0x1d09d7aa8
+- qlPreviewDataSource | types=@16@0:8 | imp=0x1d0936770
+- quickLookPreviewItemUpdated | types=v16@0:8 | imp=0x1d0ad37d0
+- quickLookSelectedChatItem | types=v16@0:8 | imp=0x1d09d596c
+- raiseGesture | types=@16@0:8 | imp=0x1d0936590
+- raiseGestureRecognized: | types=v24@0:8@16 | imp=0x1d091d054
+- readerViewControllerWillDismiss: | types=v24@0:8@16 | imp=0x1d0ad382c
+- receivedBalloonFocusNotification: | types=v24@0:8@16 | imp=0x1d0f08300
+- recipientsAreHEIFCapable | types=B16@0:8 | imp=0x1d0935c6c
+- recipientsVirtualToolbarItem | types=@16@0:8 | imp=0x1d0933dbc
+- recoverableDeleteConversation | types=v16@0:8 | imp=0x1d091f678
+- redesignedDetailsViewForConversation: | types=@24@0:8@16 | imp=0x1d10ce130
+- refreshMacToolbar | types=v16@0:8 | imp=0x1d086a614
+- registerChatForScreenTime: | types=v24@0:8@16 | imp=0x1d08f0718
+- registerForTextInputPayloadHandling | types=v16@0:8 | imp=0x1d09091b0
+- registerForTextinputPayloadHandlingForCheckInForConversation: | types=v24@0:8@16 | imp=0x1d09342ac
+- registerNotifications | types=v16@0:8 | imp=0x1d0905eb0
+- registerNotificationsForConversation: | types=v24@0:8@16 | imp=0x1d09063f8
+- relayPhoneCallFromBuddyMenu: | types=v24@0:8@16 | imp=0x1d09d5018
+- reloadEntryViewForStagedPluginMessage | types=B16@0:8 | imp=0x1d090840c
+- reloadEntryViewIfNeeded | types=v16@0:8 | imp=0x1d0908614
+- reloadFooterViewControllerIfNecessary | types=v16@0:8 | imp=0x1d091fa04
+- removeFooterView | types=v16@0:8 | imp=0x1d091f990
+- removeFromCollaboration: | types=v24@0:8@16 | imp=0x1d092a5a4
+- removeLoadingIndicatorCoverIfNeeded | types=v16@0:8 | imp=0x1d0f6893c
+- removeParticipant:fromCollaboration:forChatGUID:containerSetupInfo:completionHandler: | types=v56@0:8@16@24@32@40@?48 | imp=0x1d0b3f0a0
+- removeSuggestionsBanner:animated: | types=v28@0:8@16B24 | imp=0x1d09242a0
+- reparentToolbarItem: | types=B24@0:8@16 | imp=0x1d086ae2c
+- replyButtonTappedForMediaObject:previewController: | types=v32@0:8@16@24 | imp=0x1d0ad7acc
+- repositionSticker:stickerChatItem:parentMessagePartChatItem:stickerPositioningInfo: | types=B48@0:8@16@24@32@40 | imp=0x1d08dbe10
+- representationForRole:sticker: | types=@32@0:8@16@24 | imp=0x1d08dcf78
+- requestDismissKeyboardSnapshotForEffectPickerIfNeeded | types=v16@0:8 | imp=0x1d0910188
+- requestDismissKeyboardSnapshotForReason: | types=v24@0:8Q16 | imp=0x1d090fe5c
+- requestDismissKeyboardSnapshotForSendMenu | types=v16@0:8 | imp=0x1d0910180
+- requestEnhancedLinkSecurityForChatItem: | types=v24@0:8@16 | imp=0x1d091cbbc
+- requestShowKeyboardSnapshotForReason: | types=v24@0:8Q16 | imp=0x1d090f37c
+- requestShowKeyboardSnapshotForSendMenu | types=v16@0:8 | imp=0x1d0910178
+- restoreEntryViewAfterPreview | types=v16@0:8 | imp=0x1d0ad4ecc
+- restoreEntryViewPasteConfiguration | types=v16@0:8 | imp=0x1d0889a58
+- restoreInputAfterPreviewPresentation | types=v16@0:8 | imp=0x1d0900078
+- restoreInputAfterSearchPresentation | types=v16@0:8 | imp=0x1d0900104
+- restoreKeyboardForEffectPickerIfNeeded | types=v16@0:8 | imp=0x1d091029c
+- restoreNavigationBarVisibilityIfNeeded | types=v16@0:8 | imp=0x1d0a7def8
+- retractScheduledChatItem: | types=v24@0:8@16 | imp=0x1d0cc07e0
+- retractScheduledChatItems:fromAggregateChatItem: | types=v32@0:8@16@24 | imp=0x1d0cc08a4
+- revealAnimationGroup | types=@16@0:8 | imp=0x1d0923990
+- revealExistingKeyboardSnapshot | types=v16@0:8 | imp=0x1d090fcb4
+- rotationLockUtility | types=@16@0:8 | imp=0x1d0936fec
+- safariViewControllerDidFinish: | types=v24@0:8@16 | imp=0x1d0935194
+- saveButtonTappedForMediaObject:previewController: | types=v32@0:8@16@24 | imp=0x1d0ad7b2c
+- saveSticker:sourceRect: | types=v56@0:8@16{CGRect={CGPoint=dd}{CGSize=dd}}24 | imp=0x1d08dd4d4
+- saveStickerFromChatItem: | types=v24@0:8@16 | imp=0x1d08dd17c
+- saveStickerFromDetailViewController:chatItemContainingSticker: | types=v32@0:8@16@24 | imp=0x1d08de4c4
+- saveStickerFromEmojiDetails: | types=v24@0:8@16 | imp=0x1d08dd208
+- saveStickerFromTapbackAttributionFlow: | types=v24@0:8@16 | imp=0x1d08dd1f4
+- saveStickers: | types=v24@0:8@16 | imp=0x1d08dd3b8
+- savedKeyboardInputMode | types=@16@0:8 | imp=0x1d09368d8
+- sceneInterfaceOrientation | types=q16@0:8 | imp=0x1d090ec00
+- screenFrameForNotification: | types={CGRect={CGPoint=dd}{CGSize=dd}}24@0:8@16 | imp=0x1d09037b4
+- scrollBlock | types=@?16@0:8 | imp=0x1d0936254
+- scrollDownIsValid | types=B16@0:8 | imp=0x1d0936a00
+- scrollGeometryIsUpdatingForReasons:followingHoldForReason: | types=v32@0:8@16@24 | imp=0x1d09044a4
+- scrollToMessage:atSpecificMessagePartIndex:highlight:withInlineReplyOverlay: | types=v40@0:8@16q24B32B36 | imp=0x1d08fad3c
+- scrollToMessage:atSpecificMessagePartIndex:highlight:withInlineReplyOverlay:alignedWithView:allowOverScroll: | types=v52@0:8@16q24B32B36@40B48 | imp=0x1d08fad48
+- scrollToMessage:highlight: | types=v28@0:8@16B24 | imp=0x1d08fac90
+- scrollToMessage:highlight:withInlineReplyOverlay: | types=v32@0:8@16B24B28 | imp=0x1d08fad2c
+- scrollToMessageGUID:atSpecificMessagePartIndex:highlight:autoDismissHighlight:withInlineReplyOverlay:alignedWithView:allowOverScroll:scrollPosition: | types=v64@0:8@16q24B32B36B40@44B52Q56 | imp=0x1d08fade4
+- scrollToMessageGUID:partIndex:highlight: | types=v36@0:8@16q24B32 | imp=0x1d08fac98
+- scrollToMessageGUID:partIndex:highlight:autoDismissHighlight: | types=v40@0:8@16q24B32B36 | imp=0x1d08faccc
+- scrollToMessageGUID:partIndex:highlight:scrollPosition: | types=v44@0:8@16q24B32Q36 | imp=0x1d08facfc
+- scrollToMessageWith:in:withInlineReplyOverlay: | types=v36@0:8@16@24B32 | imp=0x1d1143748
+- scrollTranscriptEnd | types=v16@0:8 | imp=0x1d09d5b64
+- scrollTranscriptPageDown | types=v16@0:8 | imp=0x1d09d5b58
+- scrollTranscriptPageUp | types=v16@0:8 | imp=0x1d09d5b4c
+- scrollTranscriptPageUpDirection:toBounds: | types=v24@0:8B16B20 | imp=0x1d09d5b70
+- scrollTranscriptToAlignWithMessageEditingBalloonView | types=v16@0:8 | imp=0x1d09320c8
+- selectAccountAndSendComposition:completion: | types=v32@0:8@16@?24 | imp=0x1d091ad70
+- selectAllForActionManager: | types=v24@0:8@16 | imp=0x1d0cc1914
+- selectContact | types=v16@0:8 | imp=0x1d0cef1c8
+- selectedBalloonIntersectingRect: | types=@48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16 | imp=0x1d09111cc
+- selectedBalloonIntersectingRect:chatItemForRepositioning: | types=@56@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16@48 | imp=0x1d09111d4
+- selectedChatItems | types=@16@0:8 | imp=0x1d095a104
+- selectedChatItemsIncludingTapbackedChatItem | types=@16@0:8 | imp=0x1d095a13c
+- selectedMessagePartItem | types=@16@0:8 | imp=0x1d095a2e8
+- selectedQuickLook: | types=v24@0:8@16 | imp=0x1d09d53b0
+- sendAnimationManagerDidStopAnimation:context: | types=v32@0:8@16@24 | imp=0x1d0a7ddc4
+- sendAnimationManagerWillStartAnimation:context: | types=v32@0:8@16@24 | imp=0x1d0a7d61c
+- sendAutomaticallyPlacedSticker:stickerReactionSession:forChatItem:forParentChatItem:stickerFrame:animationCompletionHandler: | types=v88@0:8@16@24@32@40{CGRect={CGPoint=dd}{CGSize=dd}}48@?80 | imp=0x1d091355c
+- sendCollaborationCompositionAndSetSendingState: | types=v24@0:8@16 | imp=0x1d09162c8
+- sendComposition: | types=v24@0:8@16 | imp=0x1d08f9590
+- sendComposition:animations: | types=v32@0:8@16@?24 | imp=0x1d08f8614
+- sendCompositionForCloudKit:completion: | types=v32@0:8@16@?24 | imp=0x1d0917370
+- sendCompositionForCollaboration:collaborationType:completion: | types=v40@0:8@16q24@?32 | imp=0x1d09174e8
+- sendCompositionForFileProvider:completion: | types=v32@0:8@16@?24 | imp=0x1d0916320
+- sendCompositionForPendingCollaboration:completion: | types=v32@0:8@16@?24 | imp=0x1d091736c
+- sendCompositionIfAllowed: | types=v24@0:8@16 | imp=0x1d0919c88
+- sendCompositionWithoutThrow: | types=v24@0:8@16 | imp=0x1d08f98f8
+- sendCurrentLocation | types=v16@0:8 | imp=0x1d09131a4
+- sendCurrentLocationMessage: | types=v24@0:8@16 | imp=0x1d091c4c0
+- sendEmailFromBuddyMenu: | types=v24@0:8@16 | imp=0x1d09d49f0
+- sendFileFromBuddyMenu: | types=v24@0:8@16 | imp=0x1d09d4eb0
+- sendMenuDelegate | types=@16@0:8 | imp=0x1d0935b18
+- sendMessage:forConversation:newComposition: | types=v36@0:8@16@24B32 | imp=0x1d08f8608
+- sendMessage:forConversation:onService:newComposition: | types=v44@0:8@16@24@32B40 | imp=0x1d08f85f8
+- sendMessageAcknowledgment:chatItem:previewController: | types=v40@0:8q16@24@32 | imp=0x1d0ad7cbc
+- sendSelectedSuggestedReply:messageGUID: | types=v32@0:8@16@24 | imp=0x1d0900cd0
+- sendSticker:toCoordinate:withInitialSize:dropPreviewTransform:isRepositioningSticker:localStickerChatItem: | types=v116@0:8@16{CGPoint=dd}24{CGSize=dd}40{CGAffineTransform=dddddd}56B104@108 | imp=0x1d08db1a4
+- sendSticker:withMediaObject:composition:parentMessagePartChatItem: | types=v48@0:8@16@24@32@40 | imp=0x1d08db928
+- sendSticker:withMediaObject:composition:parentMessagePartChatItem:messageSummaryInfo: | types=v56@0:8@16@24@32@40@48 | imp=0x1d08db930
+- sendingCompositionBackgroundTask | types=Q16@0:8 | imp=0x1d0937178
+- setAcceptedContactBanner: | types=v24@0:8@16 | imp=0x1d0935d24
+- setAcknowledgmentToSend: | types=v24@0:8q16 | imp=0x1d0936cb4
+- setActiveDropPreviews: | types=v24@0:8@16 | imp=0x1d0937040
+- setAnimatingStickerReaction: | types=v20@0:8B16 | imp=0x1d09370c4
+- setAudioTrimController: | types=v24@0:8@16 | imp=0x1d093664c
+- setAutorotationUpdater: | types=v24@0:8@16 | imp=0x1d0935fac
+- setBrowserDragManager: | types=v24@0:8@16 | imp=0x1d09370a0
+- setBusinessMacToolbarController: | types=v24@0:8@16 | imp=0x1d0936e38
+- setCallStateResolver: | types=v24@0:8@16 | imp=0x1d09370e8
+- setCatchUpButton: | types=v24@0:8@16 | imp=0x1d0936188
+- setCatchUpButtonManager: | types=v24@0:8@16 | imp=0x1d09361ac
+- setCatchUpButtonTopConstraint: | types=v24@0:8@16 | imp=0x1d09361f4
+- setChatBotPersistentMenuManager: | types=v24@0:8@16 | imp=0x1d0937120
+- setChatFooterView: | types=v24@0:8@16 | imp=0x1d0935d00
+- setChipActionsHandler: | types=v24@0:8@16 | imp=0x1d093710c
+- setClickyOrbChatItem: | types=v24@0:8@16 | imp=0x1d08919dc
+- setCollaborationFailureCount: | types=v24@0:8q16 | imp=0x1d0935ce0
+- setCollaborationNoticeSuggestions: | types=v24@0:8@16 | imp=0x1d092969c
+- setCollaborationPopoverController: | types=v24@0:8@16 | imp=0x1d093675c
+- setCollectionViewController: | types=v24@0:8@16 | imp=0x1d08f1894
+- setComposeToolbarItem: | types=v24@0:8@16 | imp=0x1d09363a4
+- setCompositionBeingTrimmed: | types=v24@0:8@16 | imp=0x1d0936628
+- setContactPicker: | types=v24@0:8@16 | imp=0x1d0936b58
+- setContentOffsetForFirstUnreadMessage: | types=v32@0:8{CGPoint=dd}16 | imp=0x1d093621c
+- setConversation:forceReload: | types=v28@0:8@16B24 | imp=0x1d08f0e10
+- setCurrentCallMode: | types=v24@0:8q16 | imp=0x1d0936444
+- setCurrentDropSession: | types=v24@0:8@16 | imp=0x1d0936c4c
+- setCurrentNicknameUpdate: | types=v24@0:8@16 | imp=0x1d0936b7c
+- setDeferSystemNavigationPopGestureForPlusButton: | types=v20@0:8B16 | imp=0x1d0935c1c
+- setDeferredPresentationBlock: | types=v24@0:8@?16 | imp=0x1d0936b04
+- setDeferredSendAnimationBlock: | types=v24@0:8@?16 | imp=0x1d09366dc
+- setDetailsContactsManager: | types=v24@0:8@16 | imp=0x1d0935db0
+- setDidComputeInitiallyVisibleIndexPaths: | types=v20@0:8B16 | imp=0x1d09360e8
+- setDidDisplayFirstUnreadMessage: | types=v20@0:8B16 | imp=0x1d09360c8
+- setDismissingContextMenu: | types=v20@0:8B16 | imp=0x1d0936d34
+- setDisplayModeProvider: | types=v24@0:8@16 | imp=0x1d0937144
+- setEffectPickerIsPresented: | types=v20@0:8B16 | imp=0x1d091c4c4
+- setEffectPickerViewController: | types=v24@0:8@16 | imp=0x1d093690c
+- setEntryView: | types=v24@0:8@16 | imp=0x1d0935ba4
+- setEntryViewContainerView: | types=v24@0:8@16 | imp=0x1d0935f88
+- setEntryViewMaxYFromPreviousLayout: | types=v24@0:8d16 | imp=0x1d0935f18
+- setEntryViewOverrideForNewCompose: | types=v24@0:8@16 | imp=0x1d0907f18
+- setEntryViewPositioningGuideProvider: | types=v24@0:8@16 | imp=0x1d0935dd4
+- setEntryViewResizeAnimationRunning: | types=v20@0:8B16 | imp=0x1d0935e08
+- setEntryViewShouldBecomeTargetFirstResponderForPendingDraft: | types=v20@0:8B16 | imp=0x1d0935f48
+- setEntryViewWasActiveBeforePresentingDataDetector: | types=v20@0:8B16 | imp=0x1d09362a0
+- setEntryViewWasActiveOnContextMenuPresentation: | types=v20@0:8B16 | imp=0x1d093683c
+- setEntryViewWasFirstResponderBeforeDetailsPresentation: | types=v20@0:8B16 | imp=0x1d0937204
+- setExtensionPayloadBeingSent: | types=v24@0:8@16 | imp=0x1d0936694
+- setExternalPluginControllerProvider: | types=v24@0:8@16 | imp=0x1d0935bd8
+- setFileURLKeyToGuidMapping: | types=v24@0:8@16 | imp=0x1d09371bc
+- setFirstUnreadMessageCellOriginY: | types=v24@0:8d16 | imp=0x1d0936128
+- setFirstUnreadMessageGUID: | types=v24@0:8@16 | imp=0x1d0936148
+- setFirstUnreadMessageGUIDForTextEffects: | types=v24@0:8@16 | imp=0x1d093616c
+- setFooterViewController: | types=v24@0:8@16 | imp=0x1d0935ff4
+- setFoundInSuggestionPresenter: | types=v24@0:8@16 | imp=0x1d0936018
+- setFrozenEntryViewHeightDuringDismissAnimation: | types=v24@0:8@16 | imp=0x1d0937198
+- setFunCameraViewController: | types=v24@0:8@16 | imp=0x1d0936ac0
+- setGroupIdentityPickerBridge: | types=v24@0:8@16 | imp=0x1d09361d0
+- setGroupPhotoUpdateBanner: | types=v24@0:8@16 | imp=0x1d0936df0
+- setHasFinishedRestoringDraftState: | types=v20@0:8B16 | imp=0x1d09365c4
+- setIgnoresAutomaticScrollsTowardBottom: | types=v20@0:8B16 | imp=0x1d0922224
+- setImagePickerController: | types=v24@0:8@16 | imp=0x1d0936718
+- setIndexPathForFirstUnreadMessage: | types=v24@0:8@16 | imp=0x1d0936240
+- setInitialComposition: | types=v24@0:8@16 | imp=0x1d093653c
+- setInitialContentInset: | types=v48@0:8{UIEdgeInsets=dddd}16 | imp=0x1d0936514
+- setInitialContentOffset: | types=v32@0:8{CGPoint=dd}16 | imp=0x1d09364e8
+- setInitialFrameIndexForCurrentDrag: | types=v24@0:8q16 | imp=0x1d0937064
+- setInlineReplyController: | types=v24@0:8@16 | imp=0x1d0936dac
+- setInsertItemsCallback: | types=v24@0:8@?16 | imp=0x1d0937084
+- setIsAnimatingMessageSend: | types=v20@0:8B16 | imp=0x1d0935bfc
+- setIsCatchUpButtonNeededOnFirstLoad: | types=v20@0:8B16 | imp=0x1d0936108
+- setIsPerformingAnimatedCompositionChange: | types=v20@0:8B16 | imp=0x1d09362f4
+- setIsSettingUpCollaboration: | types=v20@0:8B16 | imp=0x1d0935c9c
+- setIsShowingCamera: | types=v20@0:8B16 | imp=0x1d0936ae4
+- setIsShowingEmojiKeyboard: | types=v20@0:8B16 | imp=0x1d09368c8
+- setIsShowingPreview: | types=v20@0:8B16 | imp=0x1d09367fc
+- setIsTransitioningFromQLPreviewToGrid: | types=v20@0:8B16 | imp=0x1d0936fb8
+- setIsValidatingPayloadForSending: | types=v20@0:8B16 | imp=0x1d09366f8
+- setIsWebViewVisible: | types=v20@0:8B16 | imp=0x1d0937168
+- setKeyboardHeightFromPreviousLayout: | types=v24@0:8d16 | imp=0x1d0935ef8
+- setKeyboardHiddenForEffectPickerWithoutSnapshot: | types=v20@0:8B16 | imp=0x1d0936c1c
+- setKeyboardSnapshotReason: | types=v24@0:8Q16 | imp=0x1d0936bfc
+- setKeyboardSnapshotView: | types=v24@0:8@16 | imp=0x1d0936bd8
+- setLastKnownDeviceOrientation: | types=v24@0:8q16 | imp=0x1d0935ed8
+- setLastLaidOutHorizontalSizeClass: | types=v24@0:8q16 | imp=0x1d0935e98
+- setLastLaidOutSize: | types=v32@0:8{CGSize=dd}16 | imp=0x1d0935e4c
+- setLastPopulatedMessageGuidFromMe: | types=v24@0:8@16 | imp=0x1d0936e5c
+- setLoadingIndicatorHostingController: | types=v24@0:8@16 | imp=0x1d0936604
+- setMacFaceTimeButtonMenu: | types=v24@0:8@16 | imp=0x1d0936314
+- setMacFaceTimeJoinCallToolbarItem: | types=v24@0:8@16 | imp=0x1d0936380
+- setMacFaceTimeJoinedCallToolbarItem: | types=v24@0:8@16 | imp=0x1d093635c
+- setMacFaceTimeStartCallToolbarItem: | types=v24@0:8@16 | imp=0x1d0936338
+- setMacJoinStyle: | types=v24@0:8q16 | imp=0x1d0936424
+- setMacRecipientsController: | types=v24@0:8@16 | imp=0x1d0936e14
+- setMacToolbarDetailsButtonProps: | types=v24@0:8@16 | imp=0x1d0936400
+- setMacToolbarFaceTimeButtonProps: | types=v24@0:8@16 | imp=0x1d09363dc
+- setMentionsController: | types=v24@0:8@16 | imp=0x1d0935b5c
+- setMessageEditingViewController: | types=v24@0:8@16 | imp=0x1d0936d88
+- setMessageGUIDForTranscriptExtension: | types=v24@0:8@16 | imp=0x1d0935cbc
+- setMomentShareFetchGeneration: | types=v24@0:8q16 | imp=0x1d0936f98
+- setNavBarFaceTimeCallButton: | types=v24@0:8@16 | imp=0x1d09370d4
+- setNeedToEnforceScrollIntent: | types=v20@0:8B16 | imp=0x1d0935eb8
+- setNeedsEntryViewUpdateForDismissedFooter: | types=v20@0:8B16 | imp=0x1d0935d48
+- setNextEntryViewSafeAreaInsetUpdateIsSynchronous: | types=v20@0:8B16 | imp=0x1d09362c0
+- setNicknameBanner: | types=v24@0:8@16 | imp=0x1d0936b20
+- setNicknameUpdateController: | types=v24@0:8@16 | imp=0x1d0936b44
+- setNotificationBannerType: | types=v24@0:8q16 | imp=0x1d0936964
+- setNotificationBannerView: | types=v24@0:8@16 | imp=0x1d0936984
+- setOnboardingController: | types=v24@0:8@16 | imp=0x1d0936b90
+- setOriginalComposition: | types=v24@0:8@16 | imp=0x1d0936e80
+- setPersistentDetailsTabInfo: | types=v24@0:8@16 | imp=0x1d0935d68
+- setPhotoGridClickyOrbChatItem: | types=v24@0:8@16 | imp=0x1d0936f40
+- setPhotoGridDataSourceManager: | types=v24@0:8@16 | imp=0x1d0936f74
+- setPhotoGridDisplayedChatItemGUID: | types=v24@0:8@16 | imp=0x1d0936ef0
+- setPhotoGridMomentShareChatItem: | types=v24@0:8@16 | imp=0x1d0936f1c
+- setPhotoGridTapbackSnapshotRect: | types=v48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16 | imp=0x1d0936ec8
+- setPickerContainerAccessoryView: | types=v24@0:8@16 | imp=0x1d090ee6c
+- setPreviewInvisibleInkEffectController: | types=v24@0:8@16 | imp=0x1d093685c
+- setPreviewRevealView: | types=v24@0:8@16 | imp=0x1d0936880
+- setPreviewSourceView: | types=v24@0:8@16 | imp=0x1d09367d8
+- setPrimeTranscriptWithInitialScrollGeometries: | types=v20@0:8B16 | imp=0x1d09364c4
+- setQlPreviewDataSource: | types=v24@0:8@16 | imp=0x1d0936780
+- setRaiseGesture: | types=v24@0:8@16 | imp=0x1d09365a0
+- setRecipientsAreHEIFCapable: | types=v20@0:8B16 | imp=0x1d0935c7c
+- setRecipientsVirtualToolbarItem: | types=v24@0:8@16 | imp=0x1d09363b8
+- setRevealAnimationGroup: | types=v24@0:8@16 | imp=0x1d0936a20
+- setRotationLockUtility: | types=v24@0:8@16 | imp=0x1d0936ffc
+- setSavedKeyboardInputMode: | types=v24@0:8@16 | imp=0x1d09368e8
+- setScrollDownIsValid: | types=v20@0:8B16 | imp=0x1d0936a10
+- setSendMenuDelegate: | types=v24@0:8@16 | imp=0x1d0935b38
+- setSendingCompositionBackgroundTask: | types=v24@0:8Q16 | imp=0x1d09351ac
+- setSendingMessage: | types=v20@0:8B16 | imp=0x1d09083b4
+- setShareSheetHostBundleIdentifier: | types=v24@0:8@16 | imp=0x1d0936ea4
+- setShouldDisableEntryView: | types=v20@0:8B16 | imp=0x1d0936560
+- setShouldFetchCollaborationNotices: | types=v20@0:8B16 | imp=0x1d0937020
+- setShouldShowAudioButtonInEntryView: | types=v20@0:8B16 | imp=0x1d0919c3c
+- setShouldShowDoneButton: | types=v20@0:8B16 | imp=0x1d0935c3c
+- setShouldUpdateEntryViewPasteConfiguration: | types=v20@0:8B16 | imp=0x1d0936580
+- setShowingVideoMessageRecordingView: | types=v20@0:8B16 | imp=0x1d093673c
+- setStagedDropCoordinator: | types=v24@0:8@16 | imp=0x1d09362d0
+- setStickerTranscriptScrollDelta: | types=v24@0:8d16 | imp=0x1d09369f0
+- setStickerTranscriptScrollDisplayLink: | types=v24@0:8@16 | imp=0x1d09369cc
+- setSuggestionBannerHeight: | types=v24@0:8d16 | imp=0x1d0936060
+- setSuggestionBannerTopConstraint: | types=v24@0:8@16 | imp=0x1d0936080
+- setSuggestionBannerView: | types=v24@0:8@16 | imp=0x1d09360a4
+- setSuppressEntryViewKeyboardNotifications: | types=v20@0:8B16 | imp=0x1d0935f68
+- setTargetFirstResponder: | types=v24@0:8q16 | imp=0x1d090c3d8
+- setThrowSendAnimationManager: | types=v24@0:8@16 | imp=0x1d09366b8
+- setTimingCollectionSendGelato: | types=v24@0:8@16 | imp=0x1d0935d8c
+- setTipManager: | types=v24@0:8@16 | imp=0x1d0936fd8
+- setTranscriptInlineNotificationUpdater: | types=v24@0:8@16 | imp=0x1d09369a8
+- setTranscriptNavigationBarController: | types=v24@0:8@16 | imp=0x1d09371e0
+- setTranscriptWasScrolledToBottomBeforeInlinePresentation: | types=v20@0:8B16 | imp=0x1d0936dd0
+- setTransitioningSize: | types=v20@0:8B16 | imp=0x1d0935e28
+- setTypingUpdater: | types=v24@0:8@16 | imp=0x1d0935fd0
+- setUpEntryViewLayoutConstraintsIfNecessary | types=v16@0:8 | imp=0x1d090ae30
+- setUpFilteringButtonTapped | types=v16@0:8 | imp=0x1d0934534
+- setUpStyleForDarkEffect | types=v16@0:8 | imp=0x1d091fa18
+- setVideoTrimController: | types=v24@0:8@16 | imp=0x1d0936670
+- setViewDidMoveToWindowAndNeedsToScrollToInsertionTime: | types=v20@0:8B16 | imp=0x1d0936280
+- setWalletOrderImportViewController: | types=v24@0:8@16 | imp=0x1d0936d64
+- setWantsEmojiDetails: | types=v20@0:8B16 | imp=0x1d0936cf4
+- setWantsInlineOverlay: | types=v20@0:8B16 | imp=0x1d0936d14
+- setWantsStickerDetails: | types=v20@0:8B16 | imp=0x1d0936cd4
+- setWasKeyboardShowingWithApp: | types=v20@0:8B16 | imp=0x1d0935c5c
+- setupClickyOrbForConversation: | types=v24@0:8@16 | imp=0x1d0891934
+- setupScrollingForKeyboardInteraction | types=v16@0:8 | imp=0x1d0900144
+- setupStateForLaunchAudio | types=v16@0:8 | imp=0x1d08fa790
+- setupStateForLaunchPluginWithBundleID:pluginPayload: | types=v32@0:8@16@24 | imp=0x1d08fa59c
+- setupStateForLaunchURL: | types=v24@0:8@16 | imp=0x1d08fa17c
+- setupThrowBalloonsInSendAnimationContext: | types=v24@0:8@16 | imp=0x1d0a7fcac
+- shareMetadataWithDugongTokensForCKShare:shareURL: | types=@32@0:8@16@24 | imp=0x1d0b3ed6c
+- shareSheetHostBundleIdentifier | types=@16@0:8 | imp=0x1d0936e94
+- shouldAllowStickerInputFor: | types=B24@0:8@16 | imp=0x1d0e2f5cc
+- shouldDisableEntryView | types=B16@0:8 | imp=0x1d0936550
+- shouldDismissKeyboardWhenShowingFullScreenAcknowledgmentPickerForBalloonChatItem: | types=B24@0:8@16 | imp=0x1d0921d00
+- shouldHideInteractionOptions | types=B16@0:8 | imp=0x1d0ad7be8
+- shouldHideInteractionsForActionManager: | types=B24@0:8@16 | imp=0x1d0cc1abc
+- shouldListParticipantsInTitle | types=B16@0:8 | imp=0x1d09065b0
+- shouldNotShowGroupBanners | types=B16@0:8 | imp=0x1d0925124
+- shouldOfferTranslateConversationInTranslateMenu | types=B16@0:8 | imp=0x1d0fdd294
+- shouldPageSelectedChatItem | types=B16@0:8 | imp=0x1d09d57d8
+- shouldPresentBlockingDowntimeViewController | types=B16@0:8 | imp=0x1d08f1178
+- shouldQuickLookChatItem: | types=B24@0:8@16 | imp=0x1d09d58c8
+- shouldShowAvatarViewInNavBarCanvas | types=B16@0:8 | imp=0x1d0904f9c
+- shouldShowAvatarViewInTranscriptNavigationBar | types=B16@0:8 | imp=0x1d0904fd8
+- shouldShowBanners | types=B16@0:8 | imp=0x1d0928a20
+- shouldShowDoneButton | types=B16@0:8 | imp=0x1d0935c2c
+- shouldShowEntryView | types=B16@0:8 | imp=0x1d0909614
+- shouldShowFullScreenAcknowledgmentPickerForChatItem: | types=B24@0:8@16 | imp=0x1d0921be0
+- shouldShowReplyButtonForMediaObject:previewController: | types=B32@0:8@16@24 | imp=0x1d0ad7a68
+- shouldShowStickerSuggestionsFor: | types=B24@0:8@16 | imp=0x1d0e2f5dc
+- shouldShowTapbackPickerForChatItem: | types=B24@0:8@16 | imp=0x1d0921c58
+- shouldShowTipsWithAlignment: | types=B24@0:8q16 | imp=0x1d0b98c94
+- shouldUpdateEntryViewPasteConfiguration | types=B16@0:8 | imp=0x1d0936570
+- shouldUseMacConversationAvatarTitleView | types=B16@0:8 | imp=0x1d086a444
+- shouldUseMacRecipientsView | types=B16@0:8 | imp=0x1d086a434
+- shouldUseMinimumSafeAreas | types=B16@0:8 | imp=0x1d0905034
+- shouldUseThrowAnimationForComposition: | types=B24@0:8@16 | imp=0x1d08f9c6c
+- shouldViewDetailsForSelectedChatItem | types=B16@0:8 | imp=0x1d09d5850
+- showAcknowledgmentsAssociatedWithChatItem: | types=v24@0:8@16 | imp=0x1d0930980
+- showAlternateViewerForMediaObject: | types=v24@0:8@16 | imp=0x1d0ad3ca8
+- showAssociatedCellsForChatItem:animated:completion: | types=v36@0:8@16B24@?28 | imp=0x1d092368c
+- showBannerForGroupUpdate: | types=v24@0:8@16 | imp=0x1d08f0514
+- showCheckInTips: | types=v24@0:8@?16 | imp=0x1d0bb2218
+- showContactCardFromBuddyMenu: | types=v24@0:8@16 | imp=0x1d09d4b98
+- showEffectPicker | types=v16@0:8 | imp=0x1d091ca98
+- showFullScreenAcknowledgmentPickerIfNeededForBalloonAtIndexPath: | types=B24@0:8@16 | imp=0x1d0921efc
+- showFullScreenBalloonFocusForChatItem: | types=v24@0:8@16 | imp=0x1d088cff8
+- showGroupBannerUpdateIfNeeded | types=B16@0:8 | imp=0x1d09251e0
+- showInlineReplyControllerForChatItem:presentKeyboard:replyTransitionProperties: | types=v36@0:8@16B24@28 | imp=0x1d092ff20
+- showKeyboardForReply | types=B16@0:8 | imp=0x1d08fabd8
+- showMediaPicker:animated: | types=v28@0:8@16B24 | imp=0x1d0bd72c4
+- showMessageEditingViewControllerForChatItem:presentKeyboard: | types=v28@0:8@16B24 | imp=0x1d093063c
+- showMessageHistoryViewController | types=v16@0:8 | imp=0x1d0a03f60
+- showModalInlineReplyControllerForChatItem:fromViewController: | types=v32@0:8@16@24 | imp=0x1d092fb34
+- showNicknameSharingOnboardingWithMemoji: | types=B20@0:8B16 | imp=0x1d092b730
+- showOrHideAcceptedContactBannerIfNeeded | types=v16@0:8 | imp=0x1d0925764
+- showPayloadValidationAlertWithDescription: | types=v24@0:8@16 | imp=0x1d0919af0
+- showSMSReportSpamExtensionControllerForMessages: | types=v24@0:8@16 | imp=0x1d0922274
+- showScreenTimeShieldIfNeeded | types=v16@0:8 | imp=0x1d08f138c
+- showSendAlertIfNecessaryForComposition: | types=B24@0:8@16 | imp=0x1d08f9278
+- showTranslationTips: | types=v24@0:8@?16 | imp=0x1d0fda024
+- showUnknownContactPopoverForNicknameUpdate:presentingViewController:sourceView: | types=v40@0:8@16@24@32 | imp=0x1d0ec021c
+- showViewerForMediaObject: | types=v24@0:8@16 | imp=0x1d0ad3928
+- spacePressed: | types=v24@0:8@16 | imp=0x1d09d5fdc
+- stageAssetArchive:skipShelf:completionHandler: | types=v36@0:8@16B24@?28 | imp=0x1d0933888
+- stageFindMyCompositionWithShareType: | types=v24@0:8q16 | imp=0x1d0d137a4
+- stageFindMySharedMessageContent: | types=v24@0:8@16 | imp=0x1d0d133c4
+- stageSelectedSuggestedReply: | types=v24@0:8@16 | imp=0x1d0900d88
+- stagedDropCoordinator | types=@16@0:8 | imp=0x1d092e100
+- standardSuggestionPresenter | types=@16@0:8 | imp=0x1d093602c
+- startCommitPayload:forConversation: | types=v32@0:8@16@24 | imp=0x1d09336ac
+- startDeferredEditingPayload:forConversation: | types=v32@0:8@16@24 | imp=0x1d0933490
+- startDownloadFor:completionHandler: | types=v32@0:8@"NSArray"16@?<v@?>24 | imp=0x1d0fdc798
+- startDownloadingTranslationAssetsForLanguageCodes:completion: | types=v32@0:8@"NSArray"16@?<v@?>24 | imp=0x1d0fdc4f8
+- startTrimmingMediaObjectsInComposition: | types=v24@0:8@16 | imp=0x1d08fc128
+- stickerDetailViewController:deletedStickerWithTransferGUID: | types=v32@0:8@16@24 | imp=0x1d08de434
+- stickerDetailViewController:didRequestSaveSticker: | types=v32@0:8@16@24 | imp=0x1d08de518
+- stickerDetailViewController:selectedStickerPackWithAdamID: | types=v32@0:8@16@24 | imp=0x1d08de43c
+- stickerPreviewTransform | types={CGAffineTransform=dddddd}16@0:8 | imp=0x1d08d94c8
+- stickerTranscriptScrollDelta | types=d16@0:8 | imp=0x1d09369e0
+- stickerTranscriptScrollDisplayLink | types=@16@0:8 | imp=0x1d09369bc
+- stopForcingOrientation | types=v16@0:8 | imp=0x1d090eb84
+- suggestionBannerHeight | types=d16@0:8 | imp=0x1d0936050
+- suggestionBannerTopConstraint | types=@16@0:8 | imp=0x1d0936070
+- suggestionBannerView | types=@16@0:8 | imp=0x1d0936094
+- suggestionPresenter:didDismissViewController: | types=v32@0:8@16@24 | imp=0x1d0924298
+- suggestionPresenter:didPresentViewController: | types=v32@0:8@16@24 | imp=0x1d0924290
+- suggestionPresenter:willDismissViewController: | types=v32@0:8@16@24 | imp=0x1d0924294
+- suggestionPresenter:willPresentViewController: | types=v32@0:8@16@24 | imp=0x1d092428c
+- suggestionPresenterWantsToHideBanner: | types=v24@0:8@16 | imp=0x1d0924148
+- suggestionPresenterWantsToShowBanner: | types=v24@0:8@16 | imp=0x1d092407c
+- suppressEntryViewKeyboardNotifications | types=B16@0:8 | imp=0x1d0935f58
+- systemMinimumLayoutMarginsForFullScreenBalloonViewController: | types={NSDirectionalEdgeInsets=dddd}24@0:8@16 | imp=0x1d091c8d4
+- systemMinimumLayoutMarginsForViewController: | types={NSDirectionalEdgeInsets=dddd}24@0:8@16 | imp=0x1d09050a4
+- tapbackPickerBalloonParentView:didInsertTapback: | types=v32@0:8@16@24 | imp=0x1d0e2ca88
+- tapbackPickerBalloonParentView:requestedPresentPlugin:payloadID: | types=v40@0:8@16@24@32 | imp=0x1d0e2cba8
+- tapbackPickerBalloonParentViewRequestedAppCardDismiss: | types=v24@0:8@16 | imp=0x1d0e2cc98
+- tapbackPickerViewController:didDeselectTapback: | types=v32@0:8@16@24 | imp=0x1d0e2f094
+- tapbackPickerViewController:didSelectTapback: | types=v32@0:8@16@24 | imp=0x1d0e2ed48
+- tapbackPickerViewControllerDidChangePreferredContentSize: | types=v24@0:8@16 | imp=0x1d0e2f108
+- tapbackPickerViewControllerDidRequestDismiss: | types=v24@0:8@16 | imp=0x1d0e2f100
+- tapbackPileViewTapped:asset: | types=v32@0:8@16@24 | imp=0x1d0cc2718
+- targetConversationForChatInputController: | types=@24@0:8@16 | imp=0x1d090db1c
+- targetFirstResponder | types=q16@0:8 | imp=0x1d0935f28
+- testEmphasis | types=v16@0:8 | imp=0x1d0f08ea8
+- textInputContextIdentifier: | types=@24@0:8@16 | imp=0x1d0e2f5d4
+- textInputContextIdentifierForPreviewController: | types=@24@0:8@16 | imp=0x1d0e2f5d8
+- textSelectionActionWithChatItem: | types=@24@0:8@16 | imp=0x1d10af898
+- throwAnimationContainerInsertBelowView: | types=@24@0:8@16 | imp=0x1d0a7eb08
+- throwAnimationContainerSuperview: | types=@24@0:8@16 | imp=0x1d0a7eab0
+- throwAnimationManager:canNowSendMessages: | types=v32@0:8@16@24 | imp=0x1d0a7e7e4
+- throwAnimationManagerPrepareForThrowAnimation:context: | types=v32@0:8@16@24 | imp=0x1d0a7eb7c
+- throwAnimationManagerTopHeaderHeight: | types=d24@0:8@16 | imp=0x1d0a7eb44
+- throwAnimationUsesAnimatedReloadForMessages: | types=B24@0:8@16 | imp=0x1d0a7e698
+- throwSendAnimationManager | types=@16@0:8 | imp=0x1d09366a8
+- timingCollectionSendGelato | types=@16@0:8 | imp=0x1d0935d7c
+- tipManager | types=@16@0:8 | imp=0x1d0936fc8
+- tipManagerDidDismissTranscriptBannerTip | types=v16@0:8 | imp=0x1d09344d4
+- tipManagerDidShowTranscriptBannerTip | types=v16@0:8 | imp=0x1d0934478
+- toggleDetailsFromConversationsMenu: | types=v24@0:8@16 | imp=0x1d09d4994
+- toggleHideAlerts: | types=v24@0:8@16 | imp=0x1d09d53ec
+- toolbarItemForIdentifier: | types=@24@0:8@16 | imp=0x1d086ada4
+- transcriptCollectionViewController:accessoriesForContextMenuWithConfiguration: | types=@32@0:8@16@24 | imp=0x1d088a5d4
+- transcriptCollectionViewController:addToContactsMenuForSenderChatItem: | types=@32@0:8@16@24 | imp=0x1d08fe0e4
+- transcriptCollectionViewController:backgroundScrollVelocityThresholdChanged: | types=v28@0:8@16B24 | imp=0x1d08fe3c8
+- transcriptCollectionViewController:balloonView:didRequestPresentationStyle:forChatItem:allowAllStyles: | types=v52@0:8@16@24Q32@40B48 | imp=0x1d08fecd8
+- transcriptCollectionViewController:balloonView:didRequestReaderViewControllerForChatItem: | types=v40@0:8@16@24@32 | imp=0x1d08fdf84
+- transcriptCollectionViewController:balloonView:doubleTappedItemAtIndexPath: | types=v40@0:8@16@24@32 | imp=0x1d08fdee4
+- transcriptCollectionViewController:balloonView:selectedItemAtIndexPath: | types=v40@0:8@16@24@32 | imp=0x1d08fe598
+- transcriptCollectionViewController:balloonView:shouldSelectChatItem: | types=B40@0:8@16@24@32 | imp=0x1d08fe5ec
+- transcriptCollectionViewController:balloonView:tappedForChatItem: | types=v40@0:8@16@24@32 | imp=0x1d08fd910
+- transcriptCollectionViewController:balloonViewDidRequestCommitPayload:forPlugin:allowAllCommits:error: | types=B52@0:8@16@24@32B40^@44 | imp=0x1d08feddc
+- transcriptCollectionViewController:balloonViewDidRequestCommitSticker:forPlugin:allowAllCommits:error: | types=B52@0:8@16@24@32B40^@44 | imp=0x1d08ff3e0
+- transcriptCollectionViewController:balloonViewDidRequestStartEditingPayload:forPlugin:allowAllCommits:completionHandler: | types=v52@0:8@16@24@32B40@?44 | imp=0x1d08fef0c
+- transcriptCollectionViewController:balloonViewWillDismissEditMenu: | types=v32@0:8@16@24 | imp=0x1d08899b0
+- transcriptCollectionViewController:chatItemForContextMenuWithConfiguration: | types=@32@0:8@16@24 | imp=0x1d088a5cc
+- transcriptCollectionViewController:contextMenuConfigurationForItemAtIndexPath:point:interaction: | types=@56@0:8@16@24{CGPoint=dd}32@48 | imp=0x1d0886e6c
+- transcriptCollectionViewController:didDeselectItemAtIndexPath: | types=v32@0:8@16@24 | imp=0x1d08fd8c0
+- transcriptCollectionViewController:didEndImpactEffectAnimationWithSendAnimationContext: | types=v32@0:8@16@24 | imp=0x1d08fec34
+- transcriptCollectionViewController:didInsertChatItems:associatedChatItems: | types=v40@0:8@16@24@32 | imp=0x1d08fd518
+- transcriptCollectionViewController:didPinchPhotoStackForChatItem:assetReference: | types=v40@0:8@16@24@32 | imp=0x1d0cbe14c
+- transcriptCollectionViewController:didRequestDownloadForTransfer: | types=v32@0:8@16@24 | imp=0x1d08fd8c4
+- transcriptCollectionViewController:didScroll: | types=v40@0:8@16{CGPoint=dd}24 | imp=0x1d08ff69c
+- transcriptCollectionViewController:didSelectItemAtIndexPath: | types=v32@0:8@16@24 | imp=0x1d08fd8bc
+- transcriptCollectionViewController:didTapAttributionButtonForChatItem:parentIndexPath:sender: | types=v48@0:8@16@24@32@40 | imp=0x1d08fd5d4
+- transcriptCollectionViewController:didTapAttributionLinkTextForChatItem:atIndexPath:sender: | types=v48@0:8@16@24@32@40 | imp=0x1d08fd714
+- transcriptCollectionViewController:didTapIntroductionsButton:ofType: | types=v40@0:8@16@24q32 | imp=0x1d0f0f9d8
+- transcriptCollectionViewController:didTapPendingMomentShareForChatItem: | types=v32@0:8@16@24 | imp=0x1d0cbe178
+- transcriptCollectionViewController:didTapPhotoStackAdditionalItemsForChatItem: | types=v32@0:8@16@24 | imp=0x1d0cbe158
+- transcriptCollectionViewController:didTapPhotoStackButtonForChatItem:assetReference: | types=v40@0:8@16@24@32 | imp=0x1d0cbe140
+- transcriptCollectionViewController:didTapPhotoStackButtonForPendingMomentShareChatItem: | types=v32@0:8@16@24 | imp=0x1d0cbe170
+- transcriptCollectionViewController:didTapPhotoStackForChatItem:assetReference: | types=v40@0:8@16@24@32 | imp=0x1d0cbe164
+- transcriptCollectionViewController:didTapPluginStatusButtonForChatItem: | types=v32@0:8@16@24 | imp=0x1d08fd7d0
+- transcriptCollectionViewController:didTapReplyCountStatusButtonForChatItem: | types=v32@0:8@16@24 | imp=0x1d08fd838
+- transcriptCollectionViewController:didTapTruncatedCaptionForRichCard:onBalloonView: | types=v40@0:8@16@24@32 | imp=0x1d08ffcd8
+- transcriptCollectionViewController:previewForDismissingContextMenuWithConfiguration: | types=@32@0:8@16@24 | imp=0x1d0889358
+- transcriptCollectionViewController:previewForHighlightingContextMenuWithConfiguration: | types=@32@0:8@16@24 | imp=0x1d088822c
+- transcriptCollectionViewController:saveLastTappedChatItemWithDataDetector: | types=v32@0:8@16@24 | imp=0x1d08fde80
+- transcriptCollectionViewController:selectedChipAction: | types=v32@0:8@16@24 | imp=0x1d08ffd98
+- transcriptCollectionViewController:selectedPollAddChoice: | types=v32@0:8@16@24 | imp=0x1d08ff040
+- transcriptCollectionViewController:selectedSuggestedReply:messageGUID: | types=v40@0:8@16@24@32 | imp=0x1d08ffde4
+- transcriptCollectionViewController:sendQuickReplyComposition:withSourceView: | types=v40@0:8@16@24@32 | imp=0x1d08ff970
+- transcriptCollectionViewController:shouldCleanupFullscreenEffectUI: | types=B32@0:8@16@24 | imp=0x1d091fffc
+- transcriptCollectionViewController:shouldSetupFullscreenEffectUI: | types=B32@0:8@16@24 | imp=0x1d091ffbc
+- transcriptCollectionViewController:styleForContextMenuWithConfiguration: | types=@32@0:8@16@24 | imp=0x1d0889558
+- transcriptCollectionViewController:targetAlphaForChatItem: | types=d32@0:8@16@24 | imp=0x1d08ff7ec
+- transcriptCollectionViewController:unknownSenderButtonTapped:forChatItem: | types=v40@0:8@16@24@32 | imp=0x1d08fe2e0
+- transcriptCollectionViewController:willDisplayBalloonForGUID:withIndexPath:withOriginY: | types=v48@0:8@16@24@32d40 | imp=0x1d08ff560
+- transcriptCollectionViewController:willDisplayContextMenuWithConfiguration:animator: | types=v40@0:8@16@24@32 | imp=0x1d088a324
+- transcriptCollectionViewController:willDisplayStatusCell: | types=v32@0:8@16@24 | imp=0x1d0931490
+- transcriptCollectionViewController:willEndContextMenuInteractionWithConfiguration:animator: | types=v40@0:8@16@24@32 | imp=0x1d0889b0c
+- transcriptCollectionViewController:willInteractWithURL: | types=v32@0:8@16@24 | imp=0x1d091cd54
+- transcriptCollectionViewController:willPerformPreviewActionForMenuWithConfiguration:animator: | types=v40@0:8@16@24@32 | imp=0x1d0887d58
+- transcriptCollectionViewControllerBottomDockingPadding: | types=d24@0:8@16 | imp=0x1d092f6c8
+- transcriptCollectionViewControllerComputedInsets: | types={UIEdgeInsets=dddd}24@0:8@16 | imp=0x1d092f6c4
+- transcriptCollectionViewControllerDidChangeAssociatedChatItem:chatItemDiff: | types=v32@0:8@16@24 | imp=0x1d08fe814
+- transcriptCollectionViewControllerDidCopySelectedItems: | types=v24@0:8@16 | imp=0x1d091ce00
+- transcriptCollectionViewControllerDidInset: | types=v24@0:8@16 | imp=0x1d08f1d94
+- transcriptCollectionViewControllerDidSetChatItems: | types=v24@0:8@16 | imp=0x1d08fe7a8
+- transcriptCollectionViewControllerDisplaySMSSpamReporting: | types=v24@0:8@16 | imp=0x1d08ff510
+- transcriptCollectionViewControllerOuterEffectPresentingView: | types=@24@0:8@16 | imp=0x1d092001c
+- transcriptCollectionViewControllerPlayingAudioDidChange: | types=v24@0:8@16 | imp=0x1d08fe7a4
+- transcriptCollectionViewControllerShouldPlayAudio: | types=B24@0:8@16 | imp=0x1d08fe770
+- transcriptCollectionViewControllerShouldScrollToBottomForLocalSentMessage: | types=B24@0:8@16 | imp=0x1d08fe740
+- transcriptCollectionViewControllerShouldShouldScrollToTopForStatusBarTap: | types=B24@0:8@16 | imp=0x1d08fe6c0
+- transcriptCollectionViewControllerShouldSuppressDockingBehavior: | types=B24@0:8@16 | imp=0x1d092f7a0
+- transcriptCollectionViewControllerWantsCurrentDesiredIntent: | types=q24@0:8@16 | imp=0x1d08fd78c
+- transcriptCollectionViewControllerWillBeginFullscreenEffectAnimationForOutgoingMessage: | types=v24@0:8@16 | imp=0x1d0920014
+- transcriptCollectionViewControllerWillDisplayLastBalloon: | types=v24@0:8@16 | imp=0x1d08ff7b8
+- transcriptCollectionViewControllerWillUpdateTranscriptChatItems: | types=v24@0:8@16 | imp=0x1d08ffdf0
+- transcriptContentInsetsForMessageEditingViewController: | types={UIEdgeInsets=dddd}24@0:8@16 | imp=0x1d093243c
+- transcriptDockedStateDidChange | types=v16@0:8 | imp=0x1d0904d10
+- transcriptInlineNotificationUpdater | types=@16@0:8 | imp=0x1d0936998
+- transcriptNavigationBar:didChangeTitleDisplayMode: | types=v32@0:8@16q24 | imp=0x1d08f3318
+- transcriptNavigationBar:didTapToPerformAction: | types=v32@0:8@16q24 | imp=0x1d08f308c
+- transcriptNavigationBar:didTapToPerformContextAction: | types=v32@0:8@16q24 | imp=0x1d08f31e0
+- transcriptNavigationBarController | types=@16@0:8 | imp=0x1d09371d0
+- transcriptOverlayViewController:visibleGUIDsDidChange: | types=v32@0:8@16@24 | imp=0x1d09327d0
+- transcriptOverlayViewControllerDidAnimateIn: | types=v24@0:8@16 | imp=0x1d0932d70
+- transcriptOverlayViewControllerDidAnimateOut: | types=v24@0:8@16 | imp=0x1d0933094
+- transcriptOverlayViewControllerIsAnimatingIn: | types=v24@0:8@16 | imp=0x1d0932cd0
+- transcriptOverlayViewControllerIsAnimatingOut: | types=v24@0:8@16 | imp=0x1d0933030
+- transcriptOverlayViewControllerWillAnimateIn: | types=v24@0:8@16 | imp=0x1d0932b04
+- transcriptOverlayViewControllerWillAnimateOut: | types=v24@0:8@16 | imp=0x1d0932f64
+- transcriptScrollWithConfiguration: | types=v24@0:8@16 | imp=0x1d08faedc
+- transcriptWasScrolledToBottomBeforeInlinePresentation | types=B16@0:8 | imp=0x1d0936dc0
+- translateConversationForChatItem: | types=v24@0:8@16 | imp=0x1d0fdd334
+- translateMessagesWithGUIDs:sourceLanguage: | types=v32@0:8@16@24 | imp=0x1d0fdb64c
+- trimController:didFinishTrimmingMediaObject:withReplacementMediaObject: | types=v40@0:8@16@24@32 | imp=0x1d08fc7b4
+- trimControllerDidCancel: | types=v24@0:8@16 | imp=0x1d08fc6c4
+- typingUpdater | types=@16@0:8 | imp=0x1d0935fc0
+- unknownSendersOnboardingControllerDidEnableFiltering: | types=v24@0:8@16 | imp=0x1d09345b0
+- unregisterChatForScreenTime: | types=v24@0:8@16 | imp=0x1d08f07a8
+- updateActiveEntryViewPositioningGuide | types=v16@0:8 | imp=0x1d090cf44
+- updateActiveEntryViewPositioningGuideForInlineReplyController: | types=v24@0:8@16 | imp=0x1d0933164
+- updateChatControllerForRecoveredJunkConversation | types=v16@0:8 | imp=0x1d08f9d3c
+- updateChatItemBalloonViewAndStickerViews:hidden: | types=v28@0:8@16B24 | imp=0x1d090b87c
+- updateCompositionInEntryViewWithComposition: | types=v24@0:8@16 | imp=0x1d09d77cc
+- updateContact:withHandle: | types=v32@0:8@16@24 | imp=0x1d0cef498
+- updateContact:withNicknameUpdate:updateType:addHandleToContact:presentationMode: | types=v52@0:8@16@24Q32B40Q44 | imp=0x1d0ceec98
+- updateContactQuietlyForNicknameUpdate:updateType: | types=v32@0:8@16Q24 | imp=0x1d0cee5c8
+- updateCurrentQLTransferProgressIfNeededForTransfer: | types=v24@0:8@16 | imp=0x1d0ad3198
+- updateDataSourceForPluginPayload:forGUID:withCollaborationMetadata:shareURL: | types=@48@0:8@16@24@32@40 | imp=0x1d0916dd0
+- updateEmphasis | types=v16@0:8 | imp=0x1d0f08400
+- updateEntryViewHeightAnimated: | types=v20@0:8B16 | imp=0x1d091c214
+- updateEntryViewHeightWithContentChange:animated: | types=v24@0:8B16B20 | imp=0x1d091c204
+- updateEntryViewHeightWithContentChange:animated:completionHandler: | types=v32@0:8B16B20@?24 | imp=0x1d091c0d4
+- updateFTButton | types=v16@0:8 | imp=0x1d0b34c50
+- updateFoundInSuggestionPresenter | types=v16@0:8 | imp=0x1d092aad8
+- updateInterfaceSelectedAction:forUpdate: | types=v32@0:8Q16@24 | imp=0x1d0928688
+- updateNumberOfUnknownChatsOpenedIfNeeded | types=v16@0:8 | imp=0x1d0f116bc
+- updateQLPreviewControllerBarButtonItemsIfVisible | types=v16@0:8 | imp=0x1d0ad32fc
+- updateQLPreviewControllerIfVisible | types=v16@0:8 | imp=0x1d0ad2f38
+- updateQLPreviewWithAssetProgress: | types=v24@0:8d16 | imp=0x1d0ad32a0
+- updateRaiseGesture | types=v16@0:8 | imp=0x1d091d3c0
+- updateScreenTimeShieldIfNeededForChat: | types=v24@0:8@16 | imp=0x1d08f0978
+- updateSelectedChatItemsSecurityScopedURLs | types=v16@0:8 | imp=0x1d09d5458
+- updateSendMenuShouldElevateCheckIn | types=v16@0:8 | imp=0x1d0bb2188
+- updateSendProgress:progressColor:animation: | types=v36@0:8d16c24@28 | imp=0x1d0904798
+- updateStyleForCurrentEffect | types=v16@0:8 | imp=0x1d091ff3c
+- updateSupportedInterfaceOrientations: | types=v24@0:8Q16 | imp=0x1d090eb00
+- updateTyping | types=v16@0:8 | imp=0x1d091c2cc
+- updatedFrameMapForTranscriptOverlayViewController: | types=@24@0:8@16 | imp=0x1d0933130
+- verifyCompositionSendForFileProvider:completion: | types=v32@0:8@16@?24 | imp=0x1d091631c
+- video:didFinishSavingWithError:contextInfo: | types=v40@0:8@16@24^v32 | imp=0x1d0bd72c0
+- videoTrimController | types=@16@0:8 | imp=0x1d0936660
+- viewControllerForAlertPresentationFromTranscriptCollectionViewController: | types=@24@0:8@16 | imp=0x1d08fd514
+- viewControllerForChatInputModalPresentation | types=@16@0:8 | imp=0x1d090ddcc
+- viewControllerForPresentingFromBannerByPresenter: | types=@24@0:8@16 | imp=0x1d092429c
+- viewControllerForTranscriptNavigationBarController: | types=@24@0:8@16 | imp=0x1d08f3390
+- viewControllerToPresentFrom | types=@16@0:8 | imp=0x1d0cef224
+- viewDidAppearDeferredSetup | types=v16@0:8 | imp=0x1d08f4488
+- viewDidLayoutSubviewsForTranscriptCollectionViewController: | types=v24@0:8@16 | imp=0x1d08fe098
+- viewDidMoveToWindowAndNeedsToScrollToInsertionTime | types=B16@0:8 | imp=0x1d0936270
+- viewForDragAndChatInputDropTarget | types=@16@0:8 | imp=0x1d090dee8
+- viewToInsertTranscriptCollectionViewBelow | types=@16@0:8 | imp=0x1d08f0ff4
+- virtualToolbarContentInsets | types={UIEdgeInsets=dddd}16@0:8 | imp=0x1d086ae34
+- virtualToolbarPreferredHeight | types=d16@0:8 | imp=0x1d086ae48
+- virtualView | types=@16@0:8 | imp=0x1d086ae4c
+- visibleInputViewHeight | types=d16@0:8 | imp=0x1d090db6c
+- visibleInputViewHeightForInlineReplyController: | types=d24@0:8@16 | imp=0x1d0933180
+- wantsEmojiDetails | types=B16@0:8 | imp=0x1d0936ce4
+- wantsInlineOverlay | types=B16@0:8 | imp=0x1d0936d04
+- wantsMessageRequestsTip | types=B16@0:8 | imp=0x1d0f11514
+- wantsStickerDetails | types=B16@0:8 | imp=0x1d0936cc4
+- wasKeyboardShowingWithApp | types=B16@0:8 | imp=0x1d0935c4c
+- willDismissFunCamera: | types=v24@0:8@16 | imp=0x1d09337ac
+- windowDidResignKey: | types=v24@0:8@16 | imp=0x1d08f063c
+- wolfConfigureNavBarForEditing:animated: | types=v24@0:8B16B20 | imp=0x1d091e56c
++ donateStickerToRecents: | types=v24@0:8@16 | imp=0x1d0910354
++ donateStickerToRecentsWithIdentifier:representations:stickerEffectType:externalURI:name:accessibilityLabel:metadata:ckAttributionInfo: | types=v80@0:8@16@24q32@40@48@56@64@72 | imp=0x1d09105c4
++ representationFromFileURL: | types=@24@0:8@16 | imp=0x1d0910c10
+@end
+@interface CKChatControllerCoordinator : NSObject
+// class_ptr=0x22ea898c8 data=0x223a63580 isa=0x22ea898f0
+ivar CKChatController *_chatController;
+ivar unsigned long long _appCardTransitionState;
+prop chatController CKChatController *
+prop appCardTransitionState unsigned long long 
+- .cxx_destruct | types=v16@0:8 | imp=0x1d0d7e4e8
+- navigationController | types=@16@0:8 | imp=0x1d0d7db58
+- viewDidLayoutSubviews | types=v16@0:8 | imp=0x1d0d7e43c
+- viewDidLoad | types=v16@0:8 | imp=0x1d0d7e440
+- setChatController: | types=v24@0:8@16 | imp=0x1d0d7e4cc
+- appCardOverseer:didInvalidateCurrentPresentedAppCardSheetFrame: | types=v56@0:8@16{CGRect={CGPoint=dd}{CGSize=dd}}24 | imp=0x1d0d7dccc
+- _adjustLayoutToAvoidSheetPresentedAtFrame:completionHandler: | types=v56@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16@?48 | imp=0x1d0d7df48
+- _restoreAdjustedLayout | types=v16@0:8 | imp=0x1d0d7e244
+- _sanitizedSheetWidthFromSheetFrame: | types=d48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16 | imp=0x1d0d7dc5c
+- _shouldAdjustLayoutForAppCard | types=B16@0:8 | imp=0x1d0d7db90
+- appCardTransitionState | types=Q16@0:8 | imp=0x1d0d7e4d8
+- canProcessDismissKeyboardSnapshotRequestForProposal: | types=B20@0:8B16 | imp=0x1d0d7d988
+- canProcessShowKeyboardSnapshotRequestForProposal: | types=B20@0:8B16 | imp=0x1d0d7d980
+- chatController | types=@16@0:8 | imp=0x1d0d7e4b4
+- didDismissAppCard | types=v16@0:8 | imp=0x1d0d7db14
+- initWithChatController: | types=@24@0:8@16 | imp=0x1d0d7d8c8
+- preferredNavigationBarMinimizeBehaviorForProposedMinimizeBehavior: | types=q24@0:8q16 | imp=0x1d0d7d990
+- setAppCardTransitionState: | types=v24@0:8Q16 | imp=0x1d0d7e4e0
+- shouldDismissCardOnKeyboardAppearanceForProposal:inputs: | types=B28@0:8B16@20 | imp=0x1d0d7da38
+- shouldShowNavigationBarForProposal: | types=B20@0:8B16 | imp=0x1d0d7d978
+@end
+@interface CKChatControllerDummyAnimator : NSObject <CAAnimationDelegate, CKPopRendererViewDelegate, CKImpactEffectAnimationProvider>
+// class_ptr=0x22ea86420 data=0x223a52728 isa=0x22ea863f8
+ivar id <CKSendAnimationManager> _animationDelegate;
+ivar CAEmitterLayer *_dustEmitter;
+ivar NSObject<OS_dispatch_group> *_throwAnimationGroup;
+ivar id /* block */ _popAnimationCompletionBlock;
+prop dustEmitter CAEmitterLayer *
+prop throwAnimationGroup NSObject<OS_dispatch_group> *
+prop popAnimationCompletionBlock id /* block */ 
+prop animationDelegate id <CKSendAnimationManager> 
+prop hash unsigned long long 
+prop superclass Class 
+prop description NSString *
+prop debugDescription NSString *
+- .cxx_destruct | types=v16@0:8 | imp=0x1d0ccabc0
+- animationDidStop:finished: | types=v28@0:8@16B24 | imp=0x1d0cc4680
+- animationDelegate | types=@16@0:8 | imp=0x1d0ccab64
+- setAnimationDelegate: | types=v24@0:8@16 | imp=0x1d0ccab7c
+- setPopAnimationCompletionBlock: | types=v24@0:8@?16 | imp=0x1d0ccabb8
+- setDustEmitter: | types=v24@0:8@16 | imp=0x1d0ccab90
+- __beginThrowAnimationWithThrowBalloonViewAttributesCollection:framesOfAddedChatItems:entryViewSize: | types=v48@0:8@16@24{CGSize=dd}32 | imp=0x1d0cc5320
+- _animationCompletionBlockWithSendAnimationContext: | types=@?24@0:8@16 | imp=0x1d0cc4f48
+- _beginFocusAnimationWithContext: | types=v24@0:8@16 | imp=0x1d0cc99f0
+- _beginGentleAnimationWithContext: | types=v24@0:8@16 | imp=0x1d0cca378
+- _beginImpactAnimationWithContext: | types=v24@0:8@16 | imp=0x1d0cc7350
+- _beginLoudAnimationsWithContext: | types=v24@0:8@16 | imp=0x1d0cc8e2c
+- _beginPopAnimationWithContext: | types=v24@0:8@16 | imp=0x1d0cc8a58
+- _beginThrowAnimationWithContext: | types=v24@0:8@16 | imp=0x1d0cc6734
+- _configureQuickReplySendAnimationGroup:withSendAnimationContext: | types=v32@0:8@16@24 | imp=0x1d0cc67c0
+- _prepareToAnimateForSendAnimationContext: | types=v24@0:8@16 | imp=0x1d0cc4ec0
+- addAnimationsForColoredBalloonView:sendAnimationConfiguration: | types=v32@0:8@16@24 | imp=0x1d0eb9f1c
+- addAnimationsForImageBalloonView:sendAnimationConfiguration: | types=v32@0:8@16@24 | imp=0x1d0eba340
+- addAnimationsForPluginBalloonView:sendAnimationConfiguration: | types=v32@0:8@16@24 | imp=0x1d0eba3a4
+- balloonViewFadeInAnimationForConvertedCurrentMediaTime: | types=@24@0:8d16 | imp=0x1d0cc7278
+- beginAnimationWithSendAnimationContext: | types=v24@0:8@16 | imp=0x1d0cc5108
+- beginQuickReplyAnimationWithSendAnimationContext: | types=v24@0:8@16 | imp=0x1d0cc5290
+- dustEmitter | types=@16@0:8 | imp=0x1d0ccab88
+- performPopAnimationCleanUpForPopRendererView: | types=v24@0:8@16 | imp=0x1d0cc8cd4
+- popAnimationCompletionBlock | types=@?16@0:8 | imp=0x1d0ccabb0
+- popRendererViewDidBegin: | types=v24@0:8@16 | imp=0x1d0cc8ca0
+- popRendererViewDidFinish: | types=v24@0:8@16 | imp=0x1d0cc8ccc
+- popRendererViewFailedToPlay: | types=v24@0:8@16 | imp=0x1d0cc8cd0
+- popRendererViewPlaySound: | types=v24@0:8@16 | imp=0x1d0cc8e00
+- setThrowAnimationGroup: | types=v24@0:8@16 | imp=0x1d0ccaba4
+- stopAnimationWithSendAnimationContext: | types=v24@0:8@16 | imp=0x1d0cc46b0
+- throwAnimationGroup | types=@16@0:8 | imp=0x1d0ccab9c
+@end

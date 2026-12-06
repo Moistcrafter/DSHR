@@ -1,0 +1,50 @@
+(lldb) process attach --pid 81792
+Process 81792 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x00000001044a4b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x1044a4b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x1044a4b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x1044a4b64 <+4>: svc    #0x80
+    0x1044a4b68 <+8>: ret    
+Target 0: (MessagesRecreation) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/ACF84970-650D-4146-8646-7BF1DB3160AA/MessagesRecreation.app/MessagesRecreation".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/reset.lldb'
+Executing commands in '/tmp/reset.lldb'.
+(lldb) disassemble -n "-[CKTranscriptTypingIndicatorCell resetTypingView]"
+ChatKit`-[CKTranscriptTypingIndicatorCell resetTypingView]:
+    0x1d0cea9d0 <+0>:   sub    sp, sp, #0x30
+    0x1d0cea9d4 <+4>:   stp    x20, x19, [sp, #0x10]
+    0x1d0cea9d8 <+8>:   stp    x29, x30, [sp, #0x20]
+    0x1d0cea9dc <+12>:  add    x29, sp, #0x20
+    0x1d0cea9e0 <+16>:  mov    x19, x0
+    0x1d0cea9e4 <+20>:  adrp   x8, 384395
+    0x1d0cea9e8 <+24>:  ldrsw  x20, [x8, #0xfd0]
+    0x1d0cea9ec <+28>:  ldr    x0, [x0, x20]
+    0x1d0cea9f0 <+32>:  bl     0x1d1542d00               ; objc_msgSend$removeFromSuperview
+    0x1d0cea9f4 <+36>:  ldr    x8, [x19, x20]
+    0x1d0cea9f8 <+40>:  str    xzr, [x19, x20]
+    0x1d0cea9fc <+44>:  bl     0x1d158be64               ; symbol stub for: objc_release_x8
+    0x1d0ceaa00 <+48>:  mov    x0, x19
+    0x1d0ceaa04 <+52>:  bl     0x1d1504d20               ; objc_msgSend$contentView
+    0x1d0ceaa08 <+56>:  bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0ceaa0c <+60>:  str    x0, [sp, #0x8]
+    0x1d0ceaa10 <+64>:  mov    x0, x19
+    0x1d0ceaa14 <+68>:  bl     0x1d157ba80               ; objc_msgSend$typingView
+    0x1d0ceaa18 <+72>:  bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0ceaa1c <+76>:  mov    x19, x0
+    0x1d0ceaa20 <+80>:  ldr    x0, [sp, #0x8]
+    0x1d0ceaa24 <+84>:  mov    x2, x19
+    0x1d0ceaa28 <+88>:  bl     0x1d14ee560               ; objc_msgSend$addSubview:
+    0x1d0ceaa2c <+92>:  bl     0x1d158bdd4               ; symbol stub for: objc_release_x19
+    0x1d0ceaa30 <+96>:  ldr    x0, [sp, #0x8]
+    0x1d0ceaa34 <+100>: ldp    x29, x30, [sp, #0x20]
+    0x1d0ceaa38 <+104>: ldp    x20, x19, [sp, #0x10]
+    0x1d0ceaa3c <+108>: add    sp, sp, #0x30
+    0x1d0ceaa40 <+112>: b      0x1d158bdb0               ; symbol stub for: objc_release
+(lldb) detach
+Process 81792 detached
+(lldb) quit

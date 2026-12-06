@@ -1,0 +1,220 @@
+Attributes: Application, 0x1033dc8c0, pid: 59085, label: 'ComposerToolbar'
+Element subtree:
+ →Application, 0x1033dc8c0, pid: 59085, label: 'ComposerToolbar'
+    Window (Main), 0x1033dc780, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x1033dd680, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x1033ddf40, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x1033de080, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x1033dde00, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x1033de1c0, {{0.0, 489.0}, {402.0, 57.0}}, identifier: 'MessageEntryView'
+                Other, 0x1033de440, {{0.0, 489.0}, {402.0, 57.0}}
+                  Button, 0x1033de580, {{16.0, 490.0}, {40.0, 40.0}}, label: 'add'
+                Other, 0x1033df0c0, {{0.0, 489.0}, {402.0, 57.0}}
+                  Other, 0x1033df340, {{0.0, 489.0}, {402.0, 57.0}}
+                    Other, 0x1033df480, {{0.0, 489.0}, {402.0, 57.0}}
+                      Other, 0x1033df200, {{0.0, 489.0}, {402.0, 57.0}}
+                        Other, 0x1033df5c0, {{0.0, 489.0}, {402.0, 57.0}}
+                          Other, 0x1033df840, {{0.0, 489.0}, {402.0, 69.0}}
+                      Other, 0x1033df980, {{0.0, 489.0}, {402.0, 57.0}}
+                        Other, 0x1033df700, {{0.0, 489.0}, {402.0, 69.0}}
+                Other, 0x1033dfc00, {{68.0, 489.7}, {318.0, 40.3}}
+                  ScrollView, 0x1033dfe80, {{68.0, 489.7}, {318.0, 40.3}}
+                    TextField, 0x1033dfd40, {{79.0, 489.7}, {262.7, 40.3}}, identifier: 'messageBodyField', label: 'Message', placeholderValue: 'iMessage', Keyboard Focused
+                      Other, 0x1033dc640, {{79.0, 489.7}, {0.0, 0.0}}, identifier: '_UITextSelectionRangeAdjustmentContainerView'
+                        Other, 0x1033dc140, {{79.0, 489.7}, {0.0, 0.0}}, identifier: 'com.apple.text.grabber.leading'
+                          Other, 0x10321b200, {{71.8, 476.2}, {16.5, 16.5}}
+                          Other, 0x10321b480, {{79.0, 489.7}, {2.0, 0.0}}
+                        Other, 0x10321b5c0, {{79.0, 489.7}, {0.0, 0.0}}, identifier: 'com.apple.text.grabber.leading'
+                          Other, 0x10321b340, {{71.8, 476.2}, {16.5, 16.5}}
+                          Other, 0x103218b40, {{79.0, 489.7}, {2.0, 0.0}}
+                      Other, 0x103218a00, {{308.7, 489.7}, {30.0, 40.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                        Other, 0x10321be80, {{335.7, 491.0}, {3.0, 36.0}}
+                      Other, 0x10321a300, {{79.0, 506.8}, {262.7, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                        Other, 0x10321a580, {{82.0, 524.0}, {232.7, 3.0}}
+                    Other, 0x10321a6c0, {{68.0, 489.8}, {313.0, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                      Other, 0x10321a440, {{71.0, 507.0}, {283.0, 3.0}}
+                    Other, 0x10321a800, {{348.0, 506.7}, {30.0, 6.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                      Other, 0x10321aa80, {{375.0, 474.0}, {3.0, 36.0}}
+                    Other, 0x10321abc0, {{348.0, 506.7}, {30.0, 6.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                      Other, 0x10321a940, {{375.0, 474.0}, {3.0, 36.0}}
+                    Other, 0x10321ad00, {{68.0, 489.8}, {313.0, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                      Other, 0x10321af80, {{71.0, 507.0}, {283.0, 3.0}}
+            CollectionView, 0x1069a0000, {{0.0, 0.0}, {402.0, 874.0}}
+              Cell, 0x1069a0140, {{0.0, -23.0}, {402.0, 48.0}}, identifier: 'transcriptMessage', label: 'fixture motion'
+                Other, 0x1069a0280, {{0.0, -23.0}, {402.0, 48.0}}
+                  Other, 0x1069a03c0, {{252.0, -23.0}, {134.0, 48.0}}
+                    TextView, 0x1069a0500, {{261.0, 0.0}, {116.0, 18.2}}, value: fixture motion
+                      TextView, 0x1069a0640, {{266.0, -13.0}, {105.2, 20.3}}, label: 'fixture motion'
+                      Other, 0x1069a0780, {{344.0, 18.2}, {30.0, 20.8}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                        Other, 0x1069a08c0, {{371.0, -20.8}, {3.0, 36.0}}
+                      Other, 0x1069a0a00, {{261.0, -5.4}, {116.0, 20.6}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                        Other, 0x1069a0b40, {{264.0, 12.2}, {110.0, 3.0}}
+              Other, 0x1069a0c80, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x1069a0dc0, {{0.0, 0.0}, {402.0, 102.0}}
+              Other, 0x1069a0f00, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x1069a1040, {{0.0, 0.0}, {402.0, 102.0}}
+              Cell, 0x1069a1180, {{0.0, 25.0}, {402.0, 48.0}}, identifier: 'transcriptMessage', label: 'motion probe'
+                Other, 0x1069a12c0, {{0.0, 25.0}, {402.0, 48.0}}
+                  Other, 0x1069a1400, {{256.0, 25.0}, {130.0, 48.0}}
+                    TextView, 0x1069a1540, {{265.0, 25.0}, {112.0, 41.2}}, value: motion probe
+                      TextView, 0x1069a1680, {{270.0, 35.0}, {101.6, 20.3}}, label: 'motion probe'
+                      Other, 0x1069a17c0, {{344.0, 25.0}, {30.0, 41.2}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                        Other, 0x1069a1900, {{371.0, 27.2}, {3.0, 36.0}}
+                      Other, 0x1069a1a40, {{265.0, 42.6}, {112.0, 20.6}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                        Other, 0x1069a1b80, {{268.0, 60.2}, {106.0, 3.0}}
+              Cell, 0x1069a1cc0, {{0.0, 73.0}, {402.0, 48.0}}, identifier: 'transcriptMessage', label: 'hello from reference'
+                Other, 0x1069a1e00, {{0.0, 73.0}, {402.0, 48.0}}
+                  Other, 0x1069a1f40, {{204.0, 73.0}, {182.0, 48.0}}
+                    TextView, 0x1069a2080, {{213.0, 73.0}, {164.0, 41.2}}, value: hello from reference
+                      TextView, 0x1069a21c0, {{218.0, 83.0}, {153.0, 20.3}}, label: 'hello from reference'
+                      Other, 0x1069a2300, {{344.0, 73.0}, {30.0, 41.2}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                        Other, 0x1069a2440, {{371.0, 34.0}, {3.0, 36.0}}
+                      Other, 0x1069a2580, {{213.0, 90.4}, {164.0, 20.6}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                        Other, 0x1069a26c0, {{174.0, 108.0}, {36.0, 3.0}}
+              Cell, 0x1069a2800, {{0.0, 121.0}, {402.0, 88.0}}, identifier: 'transcriptMessage', label: 'first line
+second line
+third line'
+                Other, 0x1069a2940, {{0.0, 121.0}, {402.0, 88.0}}
+                  Other, 0x1069a2a80, {{271.0, 121.0}, {115.0, 88.0}}
+                    TextView, 0x1069a2bc0, {{280.0, 121.0}, {97.0, 81.2}}, value: first line
+second ...
+                      TextView, 0x1069a2d00, {{285.0, 131.0}, {60.2, 20.3}}, label: 'first line'
+                      TextView, 0x1069a2e40, {{285.0, 151.3}, {86.7, 20.0}}, label: 'second line'
+                      TextView, 0x1069a2f80, {{285.0, 171.3}, {65.6, 20.0}}, label: 'third line'
+                      Other, 0x1069a30c0, {{344.0, 121.0}, {30.0, 81.2}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                        Other, 0x1069a3200, {{371.0, 82.0}, {3.0, 36.0}}
+                      Other, 0x1069a3340, {{280.0, 169.0}, {97.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                        Other, 0x1069a3480, {{241.0, 196.0}, {36.0, 3.0}}
+              Cell, 0x1069a35c0, {{0.0, 209.0}, {402.0, 48.0}}, identifier: 'transcriptMessage', label: 'fixture motion'
+                Other, 0x1069a3700, {{0.0, 209.0}, {402.0, 48.0}}
+                  Other, 0x1069a3840, {{252.0, 209.0}, {134.0, 48.0}}
+                    TextView, 0x1069a3980, {{261.0, 209.0}, {116.0, 41.2}}, value: fixture motion
+                      TextView, 0x1069a3ac0, {{266.0, 219.0}, {105.2, 20.3}}, label: 'fixture motion'
+                      Other, 0x1069a3c00, {{344.0, 209.0}, {30.0, 41.2}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                        Other, 0x1069a3d40, {{371.0, 170.0}, {3.0, 36.0}}
+                      Other, 0x1069a3e80, {{261.0, 226.4}, {116.0, 20.6}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                        Other, 0x1069a8000, {{222.0, 244.0}, {36.0, 3.0}}
+              Cell, 0x1069a8140, {{0.0, 257.0}, {402.0, 48.0}}, identifier: 'transcriptMessage', label: 'motion probe'
+                Other, 0x1069a8280, {{0.0, 257.0}, {402.0, 48.0}}
+                  Other, 0x1069a83c0, {{256.0, 257.0}, {130.0, 48.0}}
+                    TextView, 0x1069a8500, {{265.0, 257.0}, {112.0, 41.2}}, value: motion probe
+                      TextView, 0x1069a8640, {{270.0, 267.0}, {101.6, 20.3}}, label: 'motion probe'
+                      Other, 0x1069a8780, {{344.0, 257.0}, {30.0, 41.2}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                        Other, 0x1069a88c0, {{371.0, 218.0}, {3.0, 36.0}}
+                      Other, 0x1069a8a00, {{265.0, 274.4}, {112.0, 20.6}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                        Other, 0x1069a8b40, {{226.0, 292.0}, {36.0, 3.0}}
+              Cell, 0x1069a8c80, {{0.0, 305.0}, {402.0, 48.0}}, identifier: 'transcriptMessage', label: 'hello from reference'
+                Other, 0x1069a8dc0, {{0.0, 305.0}, {402.0, 48.0}}
+                  Other, 0x1069a8f00, {{204.0, 305.0}, {182.0, 48.0}}
+                    TextView, 0x1069a9040, {{213.0, 305.0}, {164.0, 41.2}}, value: hello from reference
+                      TextView, 0x1069a9180, {{218.0, 315.0}, {153.0, 20.3}}, label: 'hello from reference'
+                      Other, 0x1069a92c0, {{344.0, 305.0}, {30.0, 41.2}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                        Other, 0x1069a9400, {{371.0, 307.2}, {3.0, 36.0}}
+                      Other, 0x1069a9540, {{213.0, 322.6}, {164.0, 20.6}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                        Other, 0x1069a9680, {{216.0, 340.2}, {158.0, 3.0}}
+              Cell, 0x1069a97c0, {{0.0, 353.0}, {402.0, 88.0}}, identifier: 'transcriptMessage', label: 'first line
+second line
+third line'
+                Other, 0x1069a9900, {{0.0, 353.0}, {402.0, 88.0}}
+                  Other, 0x1069a9a40, {{271.0, 353.0}, {115.0, 88.0}}
+                    TextView, 0x1069a9b80, {{280.0, 353.0}, {97.0, 81.2}}, value: first line
+second ...
+                      TextView, 0x1069a9cc0, {{285.0, 363.0}, {60.2, 20.3}}, label: 'first line'
+                      TextView, 0x1069a9e00, {{285.0, 383.3}, {86.7, 20.0}}, label: 'second line'
+                      TextView, 0x1069a9f40, {{285.0, 403.3}, {65.6, 20.0}}, label: 'third line'
+                      Other, 0x1069aa080, {{344.0, 353.0}, {30.0, 81.2}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                        Other, 0x1069aa1c0, {{371.0, 355.9}, {3.0, 75.3}}
+                      Other, 0x1069aa300, {{280.0, 401.2}, {97.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                        Other, 0x1069aa440, {{283.0, 428.2}, {91.0, 3.0}}
+              Cell, 0x1069aa580, {{0.0, 441.0}, {402.0, 48.0}}, identifier: 'transcriptMessage', label: 'motion probe'
+                Other, 0x1069aa6c0, {{0.0, 441.0}, {402.0, 48.0}}
+                  Other, 0x1069aa800, {{256.0, 441.0}, {130.0, 48.0}}
+                    TextView, 0x1069aa940, {{265.0, 441.0}, {112.0, 41.2}}, value: motion probe
+                      TextView, 0x1069aaa80, {{270.0, 451.0}, {101.6, 20.3}}, label: 'motion probe'
+                      Other, 0x1069aabc0, {{344.0, 441.0}, {30.0, 41.2}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                        Other, 0x1069aad00, {{371.0, 402.0}, {3.0, 36.0}}
+                      Other, 0x1069aae40, {{265.0, 458.4}, {112.0, 20.6}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                        Other, 0x1069aaf80, {{226.0, 476.0}, {36.0, 3.0}}
+              Other, 0x1069ab0c0, {{369.0, 62.0}, {30.0, 427.0}}, label: 'Vertical scroll bar, 6 pages', value: 100%
+                Other, 0x1069ab200, {{396.0, 362.0}, {3.0, 124.0}}
+              Other, 0x1069ab340, {{369.0, 62.0}, {30.0, 427.0}}, label: 'Vertical scroll bar, 6 pages', value: 100%
+                Other, 0x1069ab480, {{396.0, 362.0}, {3.0, 124.0}}
+    Window, 0x1069ab5c0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x1069ab700, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x1069ab840, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x1069ab980, {{0.0, 546.0}, {402.0, 328.0}}
+          Other, 0x1069abac0, {{0.0, 546.0}, {402.0, 328.0}}, identifier: 'inputView'
+    Window, 0x1069abc00, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x1069abd40, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x1069abe80, {{0.0, 546.0}, {402.0, 328.0}}
+          Other, 0x1069ac000, {{0.0, 546.0}, {402.0, 44.0}}, identifier: 'SystemInputAssistantView'
+            Other, 0x1069ac140, {{0.0, 546.0}, {402.0, 44.0}}
+              Other, 0x1069ac280, {{0.0, 546.0}, {402.0, 44.0}}, identifier: 'CenterPageView'
+                Other, 0x1069ac3c0, {{0.0, -54.0}, {402.0, 1244.0}}
+                  ScrollView, 0x1069ac500, {{0.0, 546.0}, {402.0, 44.0}}
+                Other, 0x1069ac640, {{0.0, 546.0}, {402.0, 44.0}}
+                  Other, 0x1069ac780, {{0.0, 546.0}, {402.0, 44.0}}
+                    Other, 0x1069ac8c0, {{0.0, 546.0}, {402.0, 44.0}}, label: 'Typing Predictions'
+                      Other, 0x1069aca00, {{0.0, 546.0}, {402.0, 44.0}}
+                        Other, 0x1069acb40, {{0.0, 546.0}, {402.0, 44.0}}
+                          Button, 0x1069acc80, {{0.0, 546.0}, {134.0, 44.0}}, label: 'I'
+                          Button, 0x1069acdc0, {{134.0, 546.0}, {134.0, 44.0}}, label: 'The'
+                          Button, 0x1069acf00, {{268.0, 546.0}, {134.0, 44.0}}, label: 'I’m'
+          Other, 0x1069ad040, {{0.0, 546.0}, {402.0, 329.0}}
+            Other, 0x1069ad180, {{0.0, 546.0}, {402.0, 329.0}}
+              Other, 0x1069ad2c0, {{0.0, 546.0}, {402.0, 329.0}}
+          Other, 0x1069ad400, {{0.0, 590.0}, {402.0, 226.0}}
+            Keyboard, 0x1069ad540, {{0.0, 590.0}, {402.0, 226.0}}
+              Other, 0x1069ad680, {{0.0, 590.0}, {402.0, 226.0}}
+                Other, 0x1069ad7c0, {{0.0, 590.0}, {402.0, 226.0}}, identifier: 'UIKeyboardLayoutStar Preview'
+                  Key, 0x1069ad900, {{0.0, 590.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                  Key, 0x1069ada40, {{4.7, 597.0}, {39.3, 54.0}}, label: 'Q'
+                  Key, 0x1069adb80, {{44.0, 597.0}, {39.7, 54.0}}, label: 'W'
+                  Key, 0x1069adcc0, {{83.7, 597.0}, {39.3, 54.0}}, label: 'E'
+                  Key, 0x1069ade00, {{123.0, 597.0}, {39.7, 54.0}}, label: 'R'
+                  Key, 0x1069adf40, {{162.7, 597.0}, {39.3, 54.0}}, label: 'T'
+                  Key, 0x1069ae080, {{202.0, 597.0}, {39.7, 54.0}}, label: 'Y'
+                  Key, 0x1069ae1c0, {{241.7, 597.0}, {39.3, 54.0}}, label: 'U'
+                  Key, 0x1069ae300, {{281.0, 597.0}, {39.7, 54.0}}, label: 'I'
+                  Key, 0x1069ae440, {{320.7, 597.0}, {39.3, 54.0}}, label: 'O'
+                  Key, 0x1069ae580, {{360.0, 597.0}, {39.7, 54.0}}, label: 'P'
+                  Key, 0x1069ae6c0, {{0.0, 590.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                  Key, 0x1069ae800, {{0.0, 590.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                  Key, 0x1069ae940, {{24.3, 651.0}, {39.3, 54.0}}, label: 'A'
+                  Key, 0x1069aea80, {{63.7, 651.0}, {39.7, 54.0}}, label: 'S'
+                  Key, 0x1069aebc0, {{103.3, 651.0}, {39.3, 54.0}}, label: 'D'
+                  Key, 0x1069aed00, {{142.7, 651.0}, {39.7, 54.0}}, label: 'F'
+                  Key, 0x1069aee40, {{182.3, 651.0}, {39.3, 54.0}}, label: 'G'
+                  Key, 0x1069aef80, {{221.7, 651.0}, {39.7, 54.0}}, label: 'H'
+                  Key, 0x1069af0c0, {{261.3, 651.0}, {39.3, 54.0}}, label: 'J'
+                  Key, 0x1069af200, {{300.7, 651.0}, {39.7, 54.0}}, label: 'K'
+                  Key, 0x1069af340, {{340.3, 651.0}, {39.3, 54.0}}, label: 'L'
+                  Key, 0x1069af480, {{0.0, 590.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                  Button, 0x1069af5c0, {{4.7, 705.0}, {51.3, 54.0}}, identifier: 'shift', label: 'shift', Selected
+                  Key, 0x1069af700, {{0.0, 590.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                  Key, 0x1069af840, {{63.7, 705.0}, {39.7, 54.0}}, label: 'Z'
+                  Key, 0x1069af980, {{103.3, 705.0}, {39.3, 54.0}}, label: 'X'
+                  Key, 0x1069afac0, {{142.7, 705.0}, {39.7, 54.0}}, label: 'C'
+                  Key, 0x1069afc00, {{182.3, 705.0}, {39.3, 54.0}}, label: 'V'
+                  Key, 0x1069afd40, {{221.7, 705.0}, {39.7, 54.0}}, label: 'B'
+                  Key, 0x1069afe80, {{261.3, 705.0}, {39.3, 54.0}}, label: 'N'
+                  Key, 0x1069b0000, {{300.7, 705.0}, {39.7, 54.0}}, label: 'M'
+                  Key, 0x1069b0140, {{0.0, 590.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                  Key, 0x1069b0280, {{348.0, 705.0}, {51.7, 54.0}}, identifier: 'delete', label: 'delete'
+                  Key, 0x1069b03c0, {{4.7, 759.0}, {98.7, 54.0}}, identifier: 'more', label: 'numbers'
+                  Key, 0x1069b0500, {{103.3, 759.0}, {197.3, 54.0}}, identifier: 'space', label: 'space'
+                  Button, 0x1069b0640, {{300.7, 759.0}, {99.0, 54.0}}, identifier: 'Return', label: 'return'
+          Other, 0x1069b0780, {{0.0, 590.0}, {402.0, 284.0}}
+            Button, 0x1069b08c0, {{8.5, 805.7}, {68.1, 68.7}}, label: 'Emoji'
+              StaticText, 0x1069b0a00, {{8.5, 805.7}, {0.0, 0.0}}
+            Button, 0x1069b0b40, {{325.4, 805.4}, {68.1, 68.7}}, identifier: 'dictation', label: 'Dictate'
+              StaticText, 0x1069b0c80, {{325.4, 805.4}, {0.0, 0.0}}
+            Button, 0x1069b0dc0, {{325.4, 805.4}, {68.1, 68.7}}, identifier: 'dictation', label: 'Dictate'
+              StaticText, 0x1069b0f00, {{325.4, 805.4}, {0.0, 0.0}}
+Path to element:
+ →Application, 0x1033dc8c0, pid: 59085, label: 'ComposerToolbar'
+Query chain:
+ →Find: Target Application 'local.recovery.ComposerToolbar'
+  Output: {
+    Application, 0x1069b1040, pid: 59085, label: 'ComposerToolbar'
+  }

@@ -1,0 +1,52 @@
+
+-[CKTranscriptCollectionViewController hideTranscriptTimestampsIfNeeded]:
+0x1d0a8e05c:  ff 43 01 d1   sub	sp, sp, #0x50
+0x1d0a8e060:  f4 4f 03 a9   stp	x20, x19, [sp, #0x30]
+0x1d0a8e064:  fd 7b 04 a9   stp	fp, lr, [sp, #0x40]
+0x1d0a8e068:  fd 03 01 91   add	fp, sp, #0x40
+0x1d0a8e06c:  f3 03 00 aa   mov	x19, x0
+0x1d0a8e070:  4c 69 2a 94   bl	_objc_msgSend$isShowingTranscriptTimestamps
+0x1d0a8e074:  c0 04 00 34   cbz	w0, loc_1d0a8e10c ; ⤵ 0x98
+0x1d0a8e078:  e0 03 13 aa   mov	x0, x19
+0x1d0a8e07c:  09 cb 29 94   bl	_objc_msgSend$collectionView
+0x1d0a8e080:  0d f7 2b 94   bl	0x1d158bcb4
+0x1d0a8e084:  e0 03 00 f9   str	x0, [sp]
+0x1d0a8e088:  66 cb 2b 94   bl	_objc_msgSend$visibleCells
+0x1d0a8e08c:  0a f7 2b 94   bl	0x1d158bcb4
+0x1d0a8e090:  48 80 28 f0   adrp	x8, 0x221a99000
+0x1d0a8e094:  13 d9 43 f9   ldr	x19, [x8, #0x7b0]
+0x1d0a8e098:  e8 81 28 90   adrp	x8, 0x221aca000
+0x1d0a8e09c:  08 09 46 f9   ldr	x8, [x8, #0xc10]
+0x1d0a8e0a0:  e8 07 00 f9   str	x8, [sp, #0x8]
+0x1d0a8e0a4:  08 44 00 f0   adrp	x8, 0x1d1311000
+0x1d0a8e0a8:  00 f5 44 fd   ldr	d0, [x8, #0x9e8]
+0x1d0a8e0ac:  e0 0b 00 fd   str	d0, [sp, #0x10]
+0x1d0a8e0b0:  08 00 00 90   adrp	x8, 0x1d0a8e000
+0x1d0a8e0b4:  08 71 04 91   add	x8, x8, #0x11c ; ___72-[CKTranscriptCollectionViewController hideTranscriptTimestampsIfNeeded]_block_invoke
+0x1d0a8e0b8:  09 77 29 f0   adrp	x9, 0x223971000
+0x1d0a8e0bc:  29 81 0f 91   add	x9, x9, #0x3e0 ; data_2239713e0 (__DATA_CONST.__const)
+0x1d0a8e0c0:  e8 a7 01 a9   stp	x8, x9, [sp, #0x18]
+0x1d0a8e0c4:  e0 17 00 f9   str	x0, [sp, #0x28]
+0x1d0a8e0c8:  6d f7 2b 94   bl	0x1d158be7c
+0x1d0a8e0cc:  f4 03 00 aa   mov	x20, x0
+0x1d0a8e0d0:  00 10 6a 1e   fmov	d0, #0.25000000
+0x1d0a8e0d4:  01 e4 00 6f   movi	v1.2d, #0
+0x1d0a8e0d8:  e3 23 00 91   add	x3, sp, #0x8
+0x1d0a8e0dc:  e0 03 13 aa   mov	x0, x19
+0x1d0a8e0e0:  02 00 80 d2   mov	x2, #0
+0x1d0a8e0e4:  04 00 80 d2   mov	x4, #0
+0x1d0a8e0e8:  46 87 29 94   bl	_objc_msgSend$animateWithDuration:delay:options:animations:completion:
+0x1d0a8e0ec:  e8 17 40 f9   ldr	x8, [sp, #0x28]
+0x1d0a8e0f0:  5d f7 2b 94   bl	0x1d158be64
+0x1d0a8e0f4:  3e f7 2b 94   bl	0x1d158bdec
+0x1d0a8e0f8:  e0 03 40 f9   ldr	x0, [sp]
+0x1d0a8e0fc:  fd 7b 44 a9   ldp	fp, lr, [sp, #0x40]
+0x1d0a8e100:  f4 4f 43 a9   ldp	x20, x19, [sp, #0x30]
+0x1d0a8e104:  ff 43 01 91   add	sp, sp, #0x50
+0x1d0a8e108:  2a f7 2b 14   b	0x1d158bdb0
+0x1d0a8e10c:  ; loc_1d0a8e10c
+0x1d0a8e10c:  fd 7b 44 a9   ldp	fp, lr, [sp, #0x40]
+0x1d0a8e110:  f4 4f 43 a9   ldp	x20, x19, [sp, #0x30]
+0x1d0a8e114:  ff 43 01 91   add	sp, sp, #0x50
+0x1d0a8e118:  c0 03 5f d6   ret
+

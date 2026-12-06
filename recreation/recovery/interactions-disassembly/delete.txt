@@ -1,0 +1,206 @@
+
+-[CKChatController(ClickyOrbConformance) _deleteActionForChatItem:shouldUseTopMostChatItemIfAggregateChatItem:]:
+0x1d088ddf8:  ff 03 06 d1   sub	sp, sp, #0x180
+0x1d088ddfc:  fc 6f 12 a9   stp	x28, x27, [sp, #0x120]
+0x1d088de00:  fa 67 13 a9   stp	x26, x25, [sp, #0x130]
+0x1d088de04:  f8 5f 14 a9   stp	x24, x23, [sp, #0x140]
+0x1d088de08:  f6 57 15 a9   stp	x22, x21, [sp, #0x150]
+0x1d088de0c:  f4 4f 16 a9   stp	x20, x19, [sp, #0x160]
+0x1d088de10:  fd 7b 17 a9   stp	fp, lr, [sp, #0x170]
+0x1d088de14:  fd c3 05 91   add	fp, sp, #0x170
+0x1d088de18:  f6 03 03 aa   mov	x22, x3
+0x1d088de1c:  f4 03 00 aa   mov	x20, x0
+0x1d088de20:  e8 91 28 b0   adrp	x8, 0x221aca000
+0x1d088de24:  08 75 46 f9   ldr	x8, [x8, #0xce8]
+0x1d088de28:  08 01 40 f9   ldr	x8, [x8]
+0x1d088de2c:  a8 03 1a f8   stur	x8, [fp, #-0x60]
+0x1d088de30:  2e f8 33 94   bl	0x1d158bee8
+0x1d088de34:  f3 03 00 aa   mov	x19, x0
+0x1d088de38:  c0 10 00 b4   cbz	x0, loc_1d088e050 ; ⤵ 0x218
+0x1d088de3c:  f4 0b 00 f9   str	x20, [sp, #0x10]
+0x1d088de40:  ad 7d 03 94   bl	_CKFrameworkBundle
+0x1d088de44:  9c f7 33 94   bl	0x1d158bcb4
+0x1d088de48:  f7 03 00 aa   mov	x23, x0
+0x1d088de4c:  e2 89 29 d0   adrp	x2, 0x2239cb000
+0x1d088de50:  42 c0 02 91   add	x2, x2, #0xb0 ; "DELETE_ELLIPSIS"
+0x1d088de54:  e3 89 29 90   adrp	x3, 0x2239c9000
+0x1d088de58:  63 c0 14 91   add	x3, x3, #0x530 ; ""
+0x1d088de5c:  e4 89 29 90   adrp	x4, 0x2239c9000
+0x1d088de60:  84 40 22 91   add	x4, x4, #0x890 ; "ChatKit"
+0x1d088de64:  8f 7d 32 94   bl	_objc_msgSend$localizedStringForKey:value:table:
+0x1d088de68:  93 f7 33 94   bl	0x1d158bcb4
+0x1d088de6c:  f4 03 00 aa   mov	x20, x0
+0x1d088de70:  e8 f7 33 94   bl	0x1d158be10
+0x1d088de74:  16 09 00 37   tbnz	w22, #0, loc_1d088df94 ; ⤵ 0x120
+0x1d088de78:  e8 91 29 b0   adrp	x8, 0x223aca000
+0x1d088de7c:  00 ed 40 f9   ldr	x0, [x8, #0x1d8] ; __got._OBJC_CLASS_$_CKAggregateAttachmentMessagePartChatItem
+0x1d088de80:  bd f7 33 94   bl	0x1d158bd74
+0x1d088de84:  e1 03 00 aa   mov	x1, x0
+0x1d088de88:  e0 03 13 aa   mov	x0, x19
+0x1d088de8c:  bd f7 33 94   bl	0x1d158bd80
+0x1d088de90:  20 08 00 36   tbz	w0, #0, loc_1d088df94 ; ⤵ 0x104
+0x1d088de94:  12 f8 33 94   bl	0x1d158bedc
+0x1d088de98:  00 e4 00 6f   movi	v0.2d, #0
+0x1d088de9c:  e0 83 02 ad   stp	q0, q0, [sp, #0x50]
+0x1d088dea0:  e0 83 03 ad   stp	q0, q0, [sp, #0x70]
+0x1d088dea4:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d088dea8:  16 87 32 94   bl	_objc_msgSend$mediaObjects
+0x1d088deac:  82 f7 33 94   bl	0x1d158bcb4
+0x1d088deb0:  f7 03 00 aa   mov	x23, x0
+0x1d088deb4:  e2 43 01 91   add	x2, sp, #0x50
+0x1d088deb8:  e3 43 02 91   add	x3, sp, #0x90
+0x1d088debc:  04 02 80 52   mov	w4, #0x10
+0x1d088dec0:  00 e5 31 94   bl	_objc_msgSend$countByEnumeratingWithState:objects:count:
+0x1d088dec4:  18 00 80 d2   mov	x24, #0
+0x1d088dec8:  19 00 80 d2   mov	x25, #0
+0x1d088decc:  1a 00 80 d2   mov	x26, #0
+0x1d088ded0:  fb 03 00 aa   mov	x27, x0
+0x1d088ded4:  60 04 00 b4   cbz	x0, loc_1d088df60 ; ⤵ 0x8c
+0x1d088ded8:  e8 33 40 f9   ldr	x8, [sp, #0x60]
+0x1d088dedc:  16 01 40 f9   ldr	x22, [x8]
+0x1d088dee0:  ; loc_1d088dee0
+0x1d088dee0:  15 00 80 d2   mov	x21, #0
+0x1d088dee4:  ; loc_1d088dee4
+0x1d088dee4:  e8 33 40 f9   ldr	x8, [sp, #0x60]
+0x1d088dee8:  08 01 40 f9   ldr	x8, [x8]
+0x1d088deec:  1f 01 16 eb   cmp	x8, x22
+0x1d088def0:  60 00 00 54   b.eq	loc_1d088defc ; ⤵ 0xc
+0x1d088def4:  e0 03 17 aa   mov	x0, x23
+0x1d088def8:  7e f7 33 94   bl	0x1d158bcf0
+0x1d088defc:  ; loc_1d088defc
+0x1d088defc:  e8 2f 40 f9   ldr	x8, [sp, #0x58]
+0x1d088df00:  1c 79 75 f8   ldr	x28, [x8, x21, lsl #0x3]
+0x1d088df04:  e0 03 1c aa   mov	x0, x28
+0x1d088df08:  36 87 32 94   bl	_objc_msgSend$mediaType
+0x1d088df0c:  1f 08 00 71   cmp	w0, #0x2
+0x1d088df10:  61 00 00 54   b.ne	loc_1d088df1c ; ⤵ 0xc
+0x1d088df14:  18 07 00 91   add	x24, x24, #0x1
+0x1d088df18:  08 00 00 14   b	loc_1d088df38 ; ⤵ 0x20
+0x1d088df1c:  ; loc_1d088df1c
+0x1d088df1c:  e0 03 1c aa   mov	x0, x28
+0x1d088df20:  30 87 32 94   bl	_objc_msgSend$mediaType
+0x1d088df24:  1f 0c 00 71   cmp	w0, #0x3
+0x1d088df28:  61 00 00 54   b.ne	loc_1d088df34 ; ⤵ 0xc
+0x1d088df2c:  5a 07 00 91   add	x26, x26, #0x1
+0x1d088df30:  02 00 00 14   b	loc_1d088df38 ; ⤵ 0x8
+0x1d088df34:  ; loc_1d088df34
+0x1d088df34:  39 07 00 91   add	x25, x25, #0x1
+0x1d088df38:  ; loc_1d088df38
+0x1d088df38:  b5 06 00 91   add	x21, x21, #0x1
+0x1d088df3c:  7f 03 15 eb   cmp	x27, x21
+0x1d088df40:  21 fd ff 54   b.ne	loc_1d088dee4 ; ⤴ -0x5c
+0x1d088df44:  e2 43 01 91   add	x2, sp, #0x50
+0x1d088df48:  e3 43 02 91   add	x3, sp, #0x90
+0x1d088df4c:  e0 03 17 aa   mov	x0, x23
+0x1d088df50:  04 02 80 52   mov	w4, #0x10
+0x1d088df54:  db e4 31 94   bl	_objc_msgSend$countByEnumeratingWithState:objects:count:
+0x1d088df58:  fb 03 00 aa   mov	x27, x0
+0x1d088df5c:  20 fc ff b5   cbnz	x0, loc_1d088dee0 ; ⤴ -0x7c
+0x1d088df60:  ; loc_1d088df60
+0x1d088df60:  ac f7 33 94   bl	0x1d158be10
+0x1d088df64:  e0 0b 40 f9   ldr	x0, [sp, #0x10]
+0x1d088df68:  22 00 80 52   mov	w2, #0x1
+0x1d088df6c:  e3 03 1a aa   mov	x3, x26
+0x1d088df70:  e4 03 18 aa   mov	x4, x24
+0x1d088df74:  e5 03 19 aa   mov	x5, x25
+0x1d088df78:  ea 45 31 94   bl	_objc_msgSend$_localizedTitleStringForAggregateAction:numberOfPhotos:numberOfVideos:numberOfOther:
+0x1d088df7c:  4e f7 33 94   bl	0x1d158bcb4
+0x1d088df80:  f7 03 00 aa   mov	x23, x0
+0x1d088df84:  9a f7 33 94   bl	0x1d158bdec
+0x1d088df88:  e8 07 40 f9   ldr	x8, [sp, #0x8]
+0x1d088df8c:  b6 f7 33 94   bl	0x1d158be64
+0x1d088df90:  f4 03 17 aa   mov	x20, x23
+0x1d088df94:  ; loc_1d088df94
+0x1d088df94:  48 90 28 f0   adrp	x8, 0x221a98000
+0x1d088df98:  00 89 47 f9   ldr	x0, [x8, #0xf10]
+0x1d088df9c:  e2 89 29 d0   adrp	x2, 0x2239cb000
+0x1d088dfa0:  42 40 03 91   add	x2, x2, #0xd0 ; "trash"
+0x1d088dfa4:  8f 98 33 94   bl	_objc_msgSend$systemImageNamed:
+0x1d088dfa8:  43 f7 33 94   bl	0x1d158bcb4
+0x1d088dfac:  f6 03 00 aa   mov	x22, x0
+0x1d088dfb0:  e0 23 01 91   add	x0, sp, #0x48
+0x1d088dfb4:  e1 0b 40 f9   ldr	x1, [sp, #0x10]
+0x1d088dfb8:  60 f7 33 94   bl	0x1d158bd38
+0x1d088dfbc:  48 90 28 f0   adrp	x8, 0x221a98000
+0x1d088dfc0:  15 31 45 f9   ldr	x21, [x8, #0xa60]
+0x1d088dfc4:  e8 91 28 b0   adrp	x8, 0x221aca000
+0x1d088dfc8:  08 09 46 f9   ldr	x8, [x8, #0xc10]
+0x1d088dfcc:  e8 0f 00 f9   str	x8, [sp, #0x18]
+0x1d088dfd0:  28 54 00 90   adrp	x8, 0x1d1311000
+0x1d088dfd4:  00 f5 44 fd   ldr	d0, [x8, #0x9e8]
+0x1d088dfd8:  e0 13 00 fd   str	d0, [sp, #0x20]
+0x1d088dfdc:  08 00 00 b0   adrp	x8, 0x1d088e000
+0x1d088dfe0:  08 b1 03 91   add	x8, x8, #0xec ; ___111-[CKChatController(ClickyOrbConformance) _deleteActionForChatItem:shouldUseTopMostChatItemIfAggregateChatItem:]_block_invoke
+0x1d088dfe4:  49 87 29 90   adrp	x9, 0x223975000
+0x1d088dfe8:  29 41 03 91   add	x9, x9, #0xd0 ; data_2239750d0 (__DATA_CONST.__const)
+0x1d088dfec:  e8 a7 02 a9   stp	x8, x9, [sp, #0x28]
+0x1d088dff0:  f7 63 00 91   add	x23, sp, #0x18
+0x1d088dff4:  e0 a2 00 91   add	x0, x23, #0x28
+0x1d088dff8:  e1 23 01 91   add	x1, sp, #0x48
+0x1d088dffc:  34 f7 33 94   bl	0x1d158bccc
+0x1d088e000:  b7 f7 33 94   bl	0x1d158bedc
+0x1d088e004:  e0 1f 00 f9   str	x0, [sp, #0x38]
+0x1d088e008:  e5 63 00 91   add	x5, sp, #0x18
+0x1d088e00c:  e0 03 15 aa   mov	x0, x21
+0x1d088e010:  e2 03 14 aa   mov	x2, x20
+0x1d088e014:  e3 03 16 aa   mov	x3, x22
+0x1d088e018:  04 00 80 d2   mov	x4, #0
+0x1d088e01c:  39 7a 31 94   bl	_objc_msgSend$actionWithTitle:image:identifier:handler:
+0x1d088e020:  25 f7 33 94   bl	0x1d158bcb4
+0x1d088e024:  f5 03 00 aa   mov	x21, x0
+0x1d088e028:  42 00 80 52   mov	w2, #0x2
+0x1d088e02c:  85 fc 32 94   bl	_objc_msgSend$setAttributes:
+0x1d088e030:  e8 1f 40 f9   ldr	x8, [sp, #0x38]
+0x1d088e034:  8c f7 33 94   bl	0x1d158be64
+0x1d088e038:  e0 a2 00 91   add	x0, x23, #0x28
+0x1d088e03c:  27 f7 33 94   bl	0x1d158bcd8
+0x1d088e040:  e0 23 01 91   add	x0, sp, #0x48
+0x1d088e044:  25 f7 33 94   bl	0x1d158bcd8
+0x1d088e048:  6f f7 33 94   bl	0x1d158be04
+0x1d088e04c:  0c 00 00 14   b	loc_1d088e07c ; ⤵ 0x30
+0x1d088e050:  ; loc_1d088e050
+0x1d088e050:  00 57 00 b0   adrp	x0, 0x1d136f000
+0x1d088e054:  00 68 23 91   add	x0, x0, #0x8da ; "CKChatController_ClickyOrb"
+0x1d088e058:  c1 f2 33 94   bl	0x1d158ab5c
+0x1d088e05c:  16 f7 33 94   bl	0x1d158bcb4
+0x1d088e060:  f4 03 00 aa   mov	x20, x0
+0x1d088e064:  01 02 80 52   mov	w1, #0x10
+0x1d088e068:  00 f8 33 94   bl	0x1d158c068
+0x1d088e06c:  60 00 00 34   cbz	w0, loc_1d088e078 ; ⤵ 0xc
+0x1d088e070:  e0 03 14 aa   mov	x0, x20
+0x1d088e074:  7a de 27 94   bl	-[CKChatController(ClickyOrbConformance) _deleteActionForChatItem:shouldUseTopMostChatItemIfAggregateChatItem:].cold.1
+0x1d088e078:  ; loc_1d088e078
+0x1d088e078:  15 00 80 d2   mov	x21, #0
+0x1d088e07c:  ; loc_1d088e07c
+0x1d088e07c:  5c f7 33 94   bl	0x1d158bdec
+0x1d088e080:  55 f7 33 94   bl	0x1d158bdd4
+0x1d088e084:  a8 03 5a f8   ldur	x8, [fp, #-0x60]
+0x1d088e088:  e9 91 28 90   adrp	x9, 0x221aca000
+0x1d088e08c:  29 75 46 f9   ldr	x9, [x9, #0xce8]
+0x1d088e090:  29 01 40 f9   ldr	x9, [x9]
+0x1d088e094:  3f 01 08 eb   cmp	x9, x8
+0x1d088e098:  41 01 00 54   b.ne	loc_1d088e0c0 ; ⤵ 0x28
+0x1d088e09c:  e0 03 15 aa   mov	x0, x21
+0x1d088e0a0:  fd 7b 57 a9   ldp	fp, lr, [sp, #0x170]
+0x1d088e0a4:  f4 4f 56 a9   ldp	x20, x19, [sp, #0x160]
+0x1d088e0a8:  f6 57 55 a9   ldp	x22, x21, [sp, #0x150]
+0x1d088e0ac:  f8 5f 54 a9   ldp	x24, x23, [sp, #0x140]
+0x1d088e0b0:  fa 67 53 a9   ldp	x26, x25, [sp, #0x130]
+0x1d088e0b4:  fc 6f 52 a9   ldp	x28, x27, [sp, #0x120]
+0x1d088e0b8:  ff 03 06 91   add	sp, sp, #0x180
+0x1d088e0bc:  f8 f6 33 14   b	0x1d158bc9c
+0x1d088e0c0:  ; loc_1d088e0c0
+0x1d088e0c0:  b9 f5 33 94   bl	0x1d158b7a4
+0x1d088e0c4:  01 00 00 14   b	loc_1d088e0c8 ; ⤵ 0x4
+0x1d088e0c8:  ; loc_1d088e0c8
+0x1d088e0c8:  f3 03 00 aa   mov	x19, x0
+0x1d088e0cc:  e0 a2 00 91   add	x0, x23, #0x28
+0x1d088e0d0:  02 f7 33 94   bl	0x1d158bcd8
+0x1d088e0d4:  e0 23 01 91   add	x0, sp, #0x48
+0x1d088e0d8:  00 f7 33 94   bl	0x1d158bcd8
+0x1d088e0dc:  02 00 00 14   b	loc_1d088e0e4 ; ⤵ 0x8
+0x1d088e0e0:  f3 03 00 aa   mov	x19, x0
+0x1d088e0e4:  ; loc_1d088e0e4
+0x1d088e0e4:  e0 03 13 aa   mov	x0, x19
+0x1d088e0e8:  97 f5 33 94   bl	0x1d158b744
+

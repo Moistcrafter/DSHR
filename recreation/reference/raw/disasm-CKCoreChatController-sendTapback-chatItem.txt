@@ -1,0 +1,309 @@
+
+sendTapback:chatItem:isRemoval:
+0x1d0fab6e4:  ff 43 01 d1   sub	sp, sp, #0x50
+0x1d0fab6e8:  f8 5f 01 a9   stp	x24, x23, [sp, #0x10]
+0x1d0fab6ec:  f6 57 02 a9   stp	x22, x21, [sp, #0x20]
+0x1d0fab6f0:  f4 4f 03 a9   stp	x20, x19, [sp, #0x30]
+0x1d0fab6f4:  fd 7b 04 a9   stp	fp, lr, [sp, #0x40]
+0x1d0fab6f8:  fd 03 01 91   add	fp, sp, #0x40
+0x1d0fab6fc:  f3 03 04 aa   mov	x19, x4
+0x1d0fab700:  f4 03 03 aa   mov	x20, x3
+0x1d0fab704:  f5 03 00 aa   mov	x21, x0
+0x1d0fab708:  f8 81 17 94   bl	j__objc_retain_x2
+0x1d0fab70c:  f6 03 00 aa   mov	x22, x0
+0x1d0fab710:  f9 81 17 94   bl	j__objc_retain_x20
+0x1d0fab714:  f7 03 00 aa   mov	x23, x0
+0x1d0fab718:  fa 81 17 94   bl	j__objc_retain_x21
+0x1d0fab71c:  e3 03 00 aa   mov	x3, x0
+0x1d0fab720:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d0fab724:  e0 03 16 aa   mov	x0, x22
+0x1d0fab728:  e1 03 17 aa   mov	x1, x23
+0x1d0fab72c:  e2 03 13 aa   mov	x2, x19
+0x1d0fab730:  f4 03 03 aa   mov	x20, x3
+0x1d0fab734:  9a ff ff 97   bl	0x1d0fab59c
+0x1d0fab738:  b3 81 17 94   bl	j__objc_release_x22
+0x1d0fab73c:  b5 81 17 94   bl	j__objc_release_x23
+0x1d0fab740:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d0fab744:  fd 7b 44 a9   ldp	fp, lr, [sp, #0x40]
+0x1d0fab748:  f4 4f 43 a9   ldp	x20, x19, [sp, #0x30]
+0x1d0fab74c:  f6 57 42 a9   ldp	x22, x21, [sp, #0x20]
+0x1d0fab750:  f8 5f 41 a9   ldp	x24, x23, [sp, #0x10]
+0x1d0fab754:  ff 43 01 91   add	sp, sp, #0x50
+0x1d0fab758:  96 81 17 14   b	j__objc_release
+0x1d0fab75c:  fc 6f ba a9   stp	x28, x27, [sp, #-0x60]!
+0x1d0fab760:  fa 67 01 a9   stp	x26, x25, [sp, #0x10]
+0x1d0fab764:  f8 5f 02 a9   stp	x24, x23, [sp, #0x20]
+0x1d0fab768:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0x1d0fab76c:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0x1d0fab770:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0x1d0fab774:  fd 43 01 91   add	fp, sp, #0x50
+0x1d0fab778:  ff 83 00 d1   sub	sp, sp, #0x20
+0x1d0fab77c:  f5 03 14 aa   mov	x21, x20
+0x1d0fab780:  f7 03 00 aa   mov	x23, x0
+0x1d0fab784:  00 00 80 d2   mov	x0, #0
+0x1d0fab788:  6e 67 17 94   bl	j__$s2os6LoggerVMa
+0x1d0fab78c:  f3 03 00 aa   mov	x19, x0
+0x1d0fab790:  1c 80 5f f8   ldur	x28, [x0, #-0x8]
+0x1d0fab794:  88 23 40 f9   ldr	x8, [x28, #0x40]
+0x1d0fab798:  e9 03 00 91   mov	x9, sp
+0x1d0fab79c:  08 3d 00 91   add	x8, x8, #0xf
+0x1d0fab7a0:  08 ed 7c 92   and	x8, x8, #0xfffffffffffffff0
+0x1d0fab7a4:  34 01 08 cb   sub	x20, x9, x8
+0x1d0fab7a8:  9f 02 00 91   mov	sp, x20
+0x1d0fab7ac:  e9 03 00 91   mov	x9, sp
+0x1d0fab7b0:  36 01 08 cb   sub	x22, x9, x8
+0x1d0fab7b4:  df 02 00 91   mov	sp, x22
+0x1d0fab7b8:  e0 03 15 aa   mov	x0, x21
+0x1d0fab7bc:  49 a8 15 94   bl	_objc_msgSend$fullScreenBalloonViewController
+0x1d0fab7c0:  fd 03 1d aa   mov	fp, fp
+0x1d0fab7c4:  b7 81 17 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0fab7c8:  60 1c 00 b4   cbz	x0, loc_1d0fabb54 ; ⤵ 0x38c
+0x1d0fab7cc:  f8 03 00 aa   mov	x24, x0
+0x1d0fab7d0:  64 3f 15 94   bl	_objc_msgSend$chatItem
+0x1d0fab7d4:  fd 03 1d aa   mov	fp, fp
+0x1d0fab7d8:  b2 81 17 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0fab7dc:  f5 03 00 aa   mov	x21, x0
+0x1d0fab7e0:  8f 81 17 94   bl	j__objc_release_x24
+0x1d0fab7e4:  75 1b 00 b4   cbz	x21, loc_1d0fabb50 ; ⤵ 0x36c
+0x1d0fab7e8:  e0 03 15 aa   mov	x0, x21
+0x1d0fab7ec:  2d 9e 14 94   bl	_objc_msgSend$IMChatItem
+0x1d0fab7f0:  fd 03 1d aa   mov	fp, fp
+0x1d0fab7f4:  ab 81 17 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0fab7f8:  80 1e 00 b4   cbz	x0, loc_1d0fabbc8 ; ⤵ 0x3d0
+0x1d0fab7fc:  f8 03 00 aa   mov	x24, x0
+0x1d0fab800:  d0 b1 15 94   bl	_objc_msgSend$guid
+0x1d0fab804:  fd 03 1d aa   mov	fp, fp
+0x1d0fab808:  a6 81 17 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0fab80c:  f9 03 00 aa   mov	x25, x0
+0x1d0fab810:  83 81 17 94   bl	j__objc_release_x24
+0x1d0fab814:  f9 0d 00 b4   cbz	x25, loc_1d0fab9d0 ; ⤵ 0x1bc
+0x1d0fab818:  e0 03 17 aa   mov	x0, x23
+0x1d0fab81c:  e2 03 19 aa   mov	x2, x25
+0x1d0fab820:  a0 3f 15 94   bl	_objc_msgSend$chatItemForGUID:
+0x1d0fab824:  fd 03 1d aa   mov	fp, fp
+0x1d0fab828:  9e 81 17 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0fab82c:  f8 03 00 aa   mov	x24, x0
+0x1d0fab830:  7e 81 17 94   bl	j__objc_release_x25
+0x1d0fab834:  f8 0c 00 b4   cbz	x24, loc_1d0fab9d0 ; ⤵ 0x19c
+0x1d0fab838:  e8 58 29 f0   adrp	x8, 0x223aca000
+0x1d0fab83c:  00 f5 46 f9   ldr	x0, [x8, #0xde8] ; _ptr.CKMessagePartChatItem
+0x1d0fab840:  59 81 17 94   bl	j__objc_opt_self
+0x1d0fab844:  e1 03 00 aa   mov	x1, x0
+0x1d0fab848:  e0 03 18 aa   mov	x0, x24
+0x1d0fab84c:  d0 82 17 94   bl	j__swift_dynamicCastObjCClass
+0x1d0fab850:  e0 0b 00 b4   cbz	x0, loc_1d0fab9cc ; ⤵ 0x17c
+0x1d0fab854:  a0 83 19 f8   stur	x0, [fp, #-0x68]
+0x1d0fab858:  68 d9 2e f0   adrp	x8, 0x22eada000
+0x1d0fab85c:  08 a5 42 f9   ldr	x8, [x8, #0x548] ; data_22eada548 (ChatKit/__DATA.__data)
+0x1d0fab860:  1f 05 00 b1   cmn	x8, #0x1
+0x1d0fab864:  61 1a 00 54   b.ne	loc_1d0fabbb0 ; ⤵ 0x34c
+0x1d0fab868:  a1 db 2e f0   adrp	x1, 0x22eb22000
+0x1d0fab86c:  21 e0 0f 91   add	x1, x1, #0x3f8 ; data_22eb223f8 (ChatKit/__DATA.__common)
+0x1d0fab870:  e0 03 13 aa   mov	x0, x19
+0x1d0fab874:  c6 92 f7 97   bl	___swift_project_value_buffer
+0x1d0fab878:  e1 03 00 aa   mov	x1, x0
+0x1d0fab87c:  88 0b 40 f9   ldr	x8, [x28, #0x10]
+0x1d0fab880:  e0 03 16 aa   mov	x0, x22
+0x1d0fab884:  e2 03 13 aa   mov	x2, x19
+0x1d0fab888:  00 01 3f d6   blr	x8
+0x1d0fab88c:  a6 81 17 94   bl	j__objc_retain_x24
+0x1d0fab890:  f8 03 00 aa   mov	x24, x0
+0x1d0fab894:  f4 03 16 aa   mov	x20, x22
+0x1d0fab898:  24 67 17 94   bl	j__$s2os6LoggerV9logObjectSo03OS_a1_C0Cvg
+0x1d0fab89c:  f4 03 00 aa   mov	x20, x0
+0x1d0fab8a0:  ae 74 17 94   bl	j__$sSo13os_log_type_ta0A0E7defaultABvgZ
+0x1d0fab8a4:  fa 03 00 aa   mov	x26, x0
+0x1d0fab8a8:  01 1c 00 12   and	w1, w0, #0xff
+0x1d0fab8ac:  e0 03 14 aa   mov	x0, x20
+0x1d0fab8b0:  ee 81 17 94   bl	j__os_log_type_enabled
+0x1d0fab8b4:  00 16 00 34   cbz	w0, loc_1d0fabb74 ; ⤵ 0x2c0
+0x1d0fab8b8:  bc 03 1a f8   stur	x28, [fp, #-0x60]
+0x1d0fab8bc:  80 01 80 52   mov	w0, #0xc
+0x1d0fab8c0:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x1d0fab8c4:  a2 83 17 94   bl	j__swift_slowAlloc
+0x1d0fab8c8:  f9 03 00 aa   mov	x25, x0
+0x1d0fab8cc:  00 04 80 52   mov	w0, #0x20
+0x1d0fab8d0:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x1d0fab8d4:  9e 83 17 94   bl	j__swift_slowAlloc
+0x1d0fab8d8:  fb 03 00 aa   mov	x27, x0
+0x1d0fab8dc:  28 1b 00 d0   adrp	x8, 0x1d1311000
+0x1d0fab8e0:  00 7d 47 fd   ldr	d0, [x8, #0xef8]
+0x1d0fab8e4:  a0 83 1a f8   stur	x0, [fp, #-0x58]
+0x1d0fab8e8:  20 03 00 bd   str	s0, [x25]
+0x1d0fab8ec:  a0 83 59 f8   ldur	x0, [fp, #-0x68]
+0x1d0fab8f0:  ec 9d 14 94   bl	_objc_msgSend$IMChatItem
+0x1d0fab8f4:  fd 03 1d aa   mov	fp, fp
+0x1d0fab8f8:  6a 81 17 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0fab8fc:  00 17 00 b4   cbz	x0, loc_1d0fabbdc ; ⤵ 0x2e0
+0x1d0fab900:  f7 03 00 aa   mov	x23, x0
+0x1d0fab904:  b8 03 19 f8   stur	x24, [fp, #-0x70]
+0x1d0fab908:  8e b1 15 94   bl	_objc_msgSend$guid
+0x1d0fab90c:  fd 03 1d aa   mov	fp, fp
+0x1d0fab910:  64 81 17 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0fab914:  fc 03 00 aa   mov	x28, x0
+0x1d0fab918:  3e 81 17 94   bl	j__objc_release_x23
+0x1d0fab91c:  5c 16 00 b4   cbz	x28, loc_1d0fabbe4 ; ⤵ 0x2c8
+0x1d0fab920:  e0 03 1c aa   mov	x0, x28
+0x1d0fab924:  f5 72 17 94   bl	j__$sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ
+0x1d0fab928:  f7 03 00 aa   mov	x23, x0
+0x1d0fab92c:  f8 03 01 aa   mov	x24, x1
+0x1d0fab930:  47 81 17 94   bl	j__objc_release_x28
+0x1d0fab934:  a2 63 01 d1   sub	x2, fp, #0x58
+0x1d0fab938:  e0 03 17 aa   mov	x0, x23
+0x1d0fab93c:  e1 03 18 aa   mov	x1, x24
+0x1d0fab940:  93 a4 f7 97   bl	0x1d0d94b8c
+0x1d0fab944:  f7 03 00 aa   mov	x23, x0
+0x1d0fab948:  e0 03 18 aa   mov	x0, x24
+0x1d0fab94c:  39 82 17 94   bl	j__swift_bridgeObjectRelease
+0x1d0fab950:  37 43 00 f8   stur	x23, [x25, #0x4]
+0x1d0fab954:  a8 03 59 f8   ldur	x8, [fp, #-0x70]
+0x1d0fab958:  43 81 17 94   bl	j__objc_release_x8
+0x1d0fab95c:  40 c5 ff 90   adrp	x0, 0x1d0853000
+0x1d0fab960:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d0fab964:  23 22 00 f0   adrp	x3, 0x1d13f2000
+0x1d0fab968:  63 c0 2c 91   add	x3, x3, #0xb30 ; "transcriptCollectionViewController requested currently focused chatItem for Tapback. Found: %s"
+0x1d0fab96c:  42 1f 00 12   and	w2, w26, #0xff
+0x1d0fab970:  e1 03 14 aa   mov	x1, x20
+0x1d0fab974:  e4 03 19 aa   mov	x4, x25
+0x1d0fab978:  85 01 80 52   mov	w5, #0xc
+0x1d0fab97c:  a5 7f 17 94   bl	j___os_log_impl
+0x1d0fab980:  e0 03 1b aa   mov	x0, x27
+0x1d0fab984:  86 80 f7 97   bl	___swift_destroy_boxed_opaque_existential_0
+0x1d0fab988:  e0 03 1b aa   mov	x0, x27
+0x1d0fab98c:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x1d0fab990:  02 00 80 92   mov	x2, #0xffffffffffffffff
+0x1d0fab994:  71 83 17 94   bl	j__swift_slowDealloc
+0x1d0fab998:  e0 03 19 aa   mov	x0, x25
+0x1d0fab99c:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x1d0fab9a0:  02 00 80 92   mov	x2, #0xffffffffffffffff
+0x1d0fab9a4:  6d 83 17 94   bl	j__swift_slowDealloc
+0x1d0fab9a8:  14 81 17 94   bl	j__objc_release_x21
+0x1d0fab9ac:  10 81 17 94   bl	j__objc_release_x20
+0x1d0fab9b0:  a8 03 5a f8   ldur	x8, [fp, #-0x60]
+0x1d0fab9b4:  08 05 40 f9   ldr	x8, [x8, #0x8]
+0x1d0fab9b8:  e0 03 16 aa   mov	x0, x22
+0x1d0fab9bc:  e1 03 13 aa   mov	x1, x19
+0x1d0fab9c0:  00 01 3f d6   blr	x8
+0x1d0fab9c4:  a0 83 59 f8   ldur	x0, [fp, #-0x68]
+0x1d0fab9c8:  63 00 00 14   b	loc_1d0fabb54 ; ⤵ 0x18c
+0x1d0fab9cc:  ; loc_1d0fab9cc
+0x1d0fab9cc:  14 81 17 94   bl	j__objc_release_x24
+0x1d0fab9d0:  ; loc_1d0fab9d0
+0x1d0fab9d0:  68 d9 2e f0   adrp	x8, 0x22eada000
+0x1d0fab9d4:  08 a5 42 f9   ldr	x8, [x8, #0x548] ; data_22eada548 (ChatKit/__DATA.__data)
+0x1d0fab9d8:  1f 05 00 b1   cmn	x8, #0x1
+0x1d0fab9dc:  e1 0d 00 54   b.ne	loc_1d0fabb98 ; ⤵ 0x1bc
+0x1d0fab9e0:  a1 db 2e f0   adrp	x1, 0x22eb22000
+0x1d0fab9e4:  21 e0 0f 91   add	x1, x1, #0x3f8 ; data_22eb223f8 (ChatKit/__DATA.__common)
+0x1d0fab9e8:  e0 03 13 aa   mov	x0, x19
+0x1d0fab9ec:  68 92 f7 97   bl	___swift_project_value_buffer
+0x1d0fab9f0:  e1 03 00 aa   mov	x1, x0
+0x1d0fab9f4:  88 0b 40 f9   ldr	x8, [x28, #0x10]
+0x1d0fab9f8:  e0 03 14 aa   mov	x0, x20
+0x1d0fab9fc:  e2 03 13 aa   mov	x2, x19
+0x1d0faba00:  00 01 3f d6   blr	x8
+0x1d0faba04:  3f 81 17 94   bl	j__objc_retain_x21
+0x1d0faba08:  f5 03 00 aa   mov	x21, x0
+0x1d0faba0c:  c7 66 17 94   bl	j__$s2os6LoggerV9logObjectSo03OS_a1_C0Cvg
+0x1d0faba10:  f6 03 00 aa   mov	x22, x0
+0x1d0faba14:  51 74 17 94   bl	j__$sSo13os_log_type_ta0A0E7defaultABvgZ
+0x1d0faba18:  f8 03 00 aa   mov	x24, x0
+0x1d0faba1c:  01 1c 00 12   and	w1, w0, #0xff
+0x1d0faba20:  e0 03 16 aa   mov	x0, x22
+0x1d0faba24:  91 81 17 94   bl	j__os_log_type_enabled
+0x1d0faba28:  60 08 00 34   cbz	w0, loc_1d0fabb34 ; ⤵ 0x10c
+0x1d0faba2c:  80 01 80 52   mov	w0, #0xc
+0x1d0faba30:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x1d0faba34:  46 83 17 94   bl	j__swift_slowAlloc
+0x1d0faba38:  f7 03 00 aa   mov	x23, x0
+0x1d0faba3c:  00 04 80 52   mov	w0, #0x20
+0x1d0faba40:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x1d0faba44:  42 83 17 94   bl	j__swift_slowAlloc
+0x1d0faba48:  f9 03 00 aa   mov	x25, x0
+0x1d0faba4c:  28 1b 00 d0   adrp	x8, 0x1d1311000
+0x1d0faba50:  00 7d 47 fd   ldr	d0, [x8, #0xef8]
+0x1d0faba54:  a0 83 1a f8   stur	x0, [fp, #-0x58]
+0x1d0faba58:  e0 02 00 bd   str	s0, [x23]
+0x1d0faba5c:  e0 03 15 aa   mov	x0, x21
+0x1d0faba60:  90 9d 14 94   bl	_objc_msgSend$IMChatItem
+0x1d0faba64:  fd 03 1d aa   mov	fp, fp
+0x1d0faba68:  0e 81 17 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0faba6c:  00 0b 00 b4   cbz	x0, loc_1d0fabbcc ; ⤵ 0x160
+0x1d0faba70:  fb 03 00 aa   mov	x27, x0
+0x1d0faba74:  bc 03 1a f8   stur	x28, [fp, #-0x60]
+0x1d0faba78:  32 b1 15 94   bl	_objc_msgSend$guid
+0x1d0faba7c:  fd 03 1d aa   mov	fp, fp
+0x1d0faba80:  08 81 17 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0faba84:  fa 03 00 aa   mov	x26, x0
+0x1d0faba88:  ee 80 17 94   bl	j__objc_release_x27
+0x1d0faba8c:  5a 0a 00 b4   cbz	x26, loc_1d0fabbd4 ; ⤵ 0x148
+0x1d0faba90:  e0 03 1a aa   mov	x0, x26
+0x1d0faba94:  99 72 17 94   bl	j__$sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ
+0x1d0faba98:  fb 03 00 aa   mov	x27, x0
+0x1d0faba9c:  fc 03 01 aa   mov	x28, x1
+0x1d0fabaa0:  e5 80 17 94   bl	j__objc_release_x26
+0x1d0fabaa4:  a2 63 01 d1   sub	x2, fp, #0x58
+0x1d0fabaa8:  e0 03 1b aa   mov	x0, x27
+0x1d0fabaac:  e1 03 1c aa   mov	x1, x28
+0x1d0fabab0:  37 a4 f7 97   bl	0x1d0d94b8c
+0x1d0fabab4:  fa 03 00 aa   mov	x26, x0
+0x1d0fabab8:  e0 03 1c aa   mov	x0, x28
+0x1d0fababc:  dd 81 17 94   bl	j__swift_bridgeObjectRelease
+0x1d0fabac0:  fa 42 00 f8   stur	x26, [x23, #0x4]
+0x1d0fabac4:  cd 80 17 94   bl	j__objc_release_x21
+0x1d0fabac8:  40 c5 ff 90   adrp	x0, 0x1d0853000
+0x1d0fabacc:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d0fabad0:  23 22 00 f0   adrp	x3, 0x1d13f2000
+0x1d0fabad4:  63 00 2b 91   add	x3, x3, #0xac0 ; "transcriptCollectionViewController requested currently focused chatItem for Tapback: Not found for: %s"
+0x1d0fabad8:  02 1f 00 12   and	w2, w24, #0xff
+0x1d0fabadc:  e1 03 16 aa   mov	x1, x22
+0x1d0fabae0:  e4 03 17 aa   mov	x4, x23
+0x1d0fabae4:  85 01 80 52   mov	w5, #0xc
+0x1d0fabae8:  4a 7f 17 94   bl	j___os_log_impl
+0x1d0fabaec:  e0 03 19 aa   mov	x0, x25
+0x1d0fabaf0:  2b 80 f7 97   bl	___swift_destroy_boxed_opaque_existential_0
+0x1d0fabaf4:  e0 03 19 aa   mov	x0, x25
+0x1d0fabaf8:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x1d0fabafc:  02 00 80 92   mov	x2, #0xffffffffffffffff
+0x1d0fabb00:  16 83 17 94   bl	j__swift_slowDealloc
+0x1d0fabb04:  e0 03 17 aa   mov	x0, x23
+0x1d0fabb08:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0x1d0fabb0c:  02 00 80 92   mov	x2, #0xffffffffffffffff
+0x1d0fabb10:  12 83 17 94   bl	j__swift_slowDealloc
+0x1d0fabb14:  b9 80 17 94   bl	j__objc_release_x21
+0x1d0fabb18:  bb 80 17 94   bl	j__objc_release_x22
+0x1d0fabb1c:  a8 03 5a f8   ldur	x8, [fp, #-0x60]
+0x1d0fabb20:  08 05 40 f9   ldr	x8, [x8, #0x8]
+0x1d0fabb24:  e0 03 14 aa   mov	x0, x20
+0x1d0fabb28:  e1 03 13 aa   mov	x1, x19
+0x1d0fabb2c:  00 01 3f d6   blr	x8
+0x1d0fabb30:  08 00 00 14   b	loc_1d0fabb50 ; ⤵ 0x20
+0x1d0fabb34:  ; loc_1d0fabb34
+0x1d0fabb34:  88 07 40 f9   ldr	x8, [x28, #0x8]
+0x1d0fabb38:  e0 03 14 aa   mov	x0, x20
+0x1d0fabb3c:  e1 03 13 aa   mov	x1, x19
+0x1d0fabb40:  00 01 3f d6   blr	x8
+0x1d0fabb44:  ad 80 17 94   bl	j__objc_release_x21
+0x1d0fabb48:  ac 80 17 94   bl	j__objc_release_x21
+0x1d0fabb4c:  ae 80 17 94   bl	j__objc_release_x22
+0x1d0fabb50:  ; loc_1d0fabb50
+0x1d0fabb50:  00 00 80 d2   mov	x0, #0
+0x1d0fabb54:  ; loc_1d0fabb54
+0x1d0fabb54:  bf 43 01 d1   sub	sp, fp, #0x50
+0x1d0fabb58:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0x1d0fabb5c:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0x1d0fabb60:  f6 57 43 a9   ldp	x22, x21, [sp, #0x30]
+0x1d0fabb64:  f8 5f 42 a9   ldp	x24, x23, [sp, #0x20]
+0x1d0fabb68:  fa 67 41 a9   ldp	x26, x25, [sp, #0x10]
+0x1d0fabb6c:  fc 6f c6 a8   ldp	x28, x27, [sp], #0x60
+0x1d0fabb70:  c0 03 5f d6   ret
+0x1d0fabb74:  ; loc_1d0fabb74
+0x1d0fabb74:  88 07 40 f9   ldr	x8, [x28, #0x8]
+0x1d0fabb78:  e0 03 16 aa   mov	x0, x22
+0x1d0fabb7c:  e1 03 13 aa   mov	x1, x19
+0x1d0fabb80:  00 01 3f d6   blr	x8
+0x1d0fabb84:  a6 80 17 94   bl	j__objc_release_x24
+0x1d0fabb88:  99 80 17 94   bl	j__objc_release_x20
+0x1d0fabb8c:  9b 80 17 94   bl	j__objc_release_x21
+0x1d0fabb90:  a0 83 59 f8   ldur	x0, [fp, #-0x68]
+

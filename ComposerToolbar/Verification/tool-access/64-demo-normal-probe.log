@@ -1,0 +1,22 @@
+(lldb) process attach --pid 46530
+Process 46530 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000100928b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x100928b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x100928b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x100928b64 <+4>: svc    #0x80
+    0x100928b68 <+8>: ret    
+Target 0: (ComposerToolbar) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/ADFD39CE-2FC5-4F13-AA1F-97E850040E8C/ComposerToolbar.app/ComposerToolbar".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/sloplang-composer/demo-normal-probe.lldb'
+Executing commands in '/tmp/sloplang-composer/demo-normal-probe.lldb'.
+(lldb) expression -l objc++ -O -- @import UIKit; ({ UIApplication *pbApp=[UIApplication sharedApplication]; __block UIView *pbField=nil,*pbEntry=nil,*pbCollection=nil; for(UIWindow *pbW in pbApp.windows){ __block void (^pbWalk)(UIView*); pbWalk=^(UIView *v){ NSString *c=NSStringFromClass(v.class); if([c containsString:@"CKMessageEntryRichTextView"]) pbField=v; if([c isEqualToString:@"CKMessageEntryView"]) pbEntry=v; if([c containsString:@"CKTranscriptCollectionView"]) pbCollection=v; for(UIView *s in v.subviews) pbWalk(s); }; pbWalk(pbW); } BOOL pbOk=pbField ? [(UITextView*)pbField becomeFirstResponder] : NO; [[NSRunLoop currentRunLoop] runUntilDate:[NSDate dateWithTimeIntervalSinceNow:1.6]]; UIWindow *pbWin=pbApp.windows.firstObject; id pbGuide=pbWin.keyboardLayoutGuide; (id)[NSString stringWithFormat:@"became=%d field=%@ entry=%@ coll=%@ win=%@ guide=%@ inset=%@", pbOk, pbField, pbEntry, pbCollection, pbWin, pbGuide, pbCollection ? [pbCollection valueForKey:@"contentInset"] : nil]; })
+became=1 field=<CKMessageEntryRichTextView: 0x101fac000; baseClass = UITextView; frame = (11 0; 262.667 40.3333); text = ''; opaque = NO; gestureRecognizers = <NSArray: 0x10caca100>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x101f15bf0>; contentOffset: {0, 0}; contentSize: {262.66666666666669, 40.333333333333336}; adjustedContentInset: {0, 0, 0, 0}> entry=<CKMessageEntryView: 0x101df0780; frame = (0 489; 402 57); opaque = NO; layer = <CALayer: 0x10b44c900>> coll=<CKTranscriptCollectionView: 0x101face00; baseClass = UICollectionView; frame = (0 0; 402 874); clipsToBounds = YES; autoresize = W+H; gestureRecognizers = <NSArray: 0x10b46cfa0>; backgroundColor = <UIDynamicSystemColor: 0x101e57c00; name = systemBackgroundColor>; layer = <CALayer: 0x10b44cf90>; contentOffset: {0, 2872}; contentSize: {402, 2995.9532224121067}; adjustedContentInset: {62, 0, 874, 0} topEdge=<style=automatic backgroundCapture=color<<UIDynamicSystemColor: 0x101e57c00; name = systemBackgroundColor>>>; layout: <CKTranscriptCompositionalLayout: 0x10b450c80>; dataSource: <CKTranscriptCollectionViewController: 0x101d90500>> win=<UIWindow: 0x101db0000; frame = (0 0; 402 874); autoresize = W+H; gestureRecognizers = <NSArray: 0x10b46dde0>; layer = <UIWindowLayer: 0x101e55980>> guide=<UIKeyboardLayoutGuide: 0x10dcd2580 - "UIViewKeyboardLayoutGuide", layoutFrame = {{0, 0}, {0, 0}}, owningView = <UIWindow: 0x101db0000; frame = (0 0; 402 874); autoresize = W+H; gestureRecognizers = <NSArray: 0x10b46dde0>; layer = <UIWindowLayer: 0x101e55980>>> inset=UIEdgeInsets: {62, 0, 874, 0}
+
+(lldb) detach
+Process 46530 detached
+(lldb) quit

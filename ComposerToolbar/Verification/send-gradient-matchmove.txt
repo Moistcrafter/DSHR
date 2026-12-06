@@ -1,0 +1,42 @@
+MATCH settings {
+    additive = 1;
+    appliesX = 1;
+    appliesY = 1;
+    beginTime = 0;
+    beginTimeMode = absolute;
+    duration = inf;
+    keyPath = "contentsRect.origin";
+    sourcePoints =     (
+        "NSPoint: {0, 0}"
+    );
+    targetsSuperlayer = 1;
+    usesNormalizedCoordinates = 0;
+} sourceDelegate=CKGradientReferenceView sourceFrame={{0, 0}, {402, 874}}
+GRAD ChatKit.CKBalloonGradientContentLayer view={{139.97314453125, 489.66666666666669}, {87.02685546875, 47.120810302734355}} hidden=0 opacity=1 contentsRect={{-0.21648471509639303, -0.057675410407263622}, {0.21648471509639303, 0.057675410407263622}} presentation={{0.17264078414104414, 0.60058582655056125}, {0.21648471509639303, 0.057675410407263622}} animations=(
+MATCH settings {
+    additive = 1;
+    appliesX = 1;
+    appliesY = 1;
+    beginTime = 0;
+    beginTimeMode = absolute;
+    duration = inf;
+    keyPath = "contentsRect.origin";
+    sourcePoints =     (
+        "NSPoint: {0, 0}"
+    );
+    targetsSuperlayer = 1;
+    usesNormalizedCoordinates = 0;
+} sourceDelegate=CKGradientReferenceView sourceFrame={{0, 0}, {402, 874}}
+GRAD ChatKit.CKBalloonGradientContentLayer view={{298.66666666666669, 328}, {87.333333333333314, 47.120810302734355}} hidden=0 opacity=1 contentsRect={{-0.21724709784411275, -0.075380041680213436}, {0.21724709784411275, 0.075380041680213436}} presentation={{0.74295190713101156, 0.38843428110297767}, {0.21724709784411275, 0.075380041680213436}} animations=(
+
+Native flight gradient geometry animations:
+GEOMANIM ChatKit.CKBalloonGradientContentLayer bounds.size dur=0.4 speed=2 from=NSSize: {318, 47.120810302734377} to=NSSize: {87.333333333333314, 47.120810302734412}
+GEOMANIM ChatKit.CKBalloonGradientLayer bounds.size dur=0.4 speed=2 from=NSSize: {318, 47.120810302734377} to=NSSize: {87.333333333333314, 47.120810302734412}
+GEOMANIM ChatKit.CKBalloonGradientLayer position dur=0.4 speed=2 from=NSPoint: {159, 23.560405151367188} to=NSPoint: {43.666666666666657, 23.560405151367206}
+
+Standalone live match-move samples (before adding the separately traced gradient width animations):
+GRADIENT flight=1 hidden=0 window={{298, 110}, {88, 48}} localPresentation={{68.05535564137972, 489.66666666666674}, {317.94464435862028, 48}} model={{-0.21890547263681592, -0.0587515299877601}, {0.21890547263681592, 0.0587515299877601}} presentation={{0.16929192945616844, 0.59934720522235818}, {0.21890547263681592, 0.0587515299877601}}
+GRADIENT flight=1 hidden=0 window={{298, 110}, {88, 48}} localPresentation={{75.074067741632462, 489.66666666666674}, {310.92593225836754, 48}} model={{-0.21890547263681592, -0.0587515299877601}, {0.21890547263681592, 0.0587515299877601}} presentation={{0.18675141229261805, 0.59934720522235818}, {0.21890547263681592, 0.0587515299877601}}
+GRADIENT flight=1 hidden=0 window={{298, 110}, {88, 48}} localPresentation={{147.58075076341629, 459.58297971884417}, {238.41924923658371, 48}} model={{-0.21890547263681592, -0.0587515299877601}, {0.21890547263681592, 0.0587515299877601}} presentation={{0.3671162954313838, 0.56252506697532934}, {0.21890547263681592, 0.0587515299877601}}
+GRADIENT flight=1 hidden=0 window={{298, 110}, {88, 48}} localPresentation={{298, 181.51402678092322}, {88, 48}} model={{-0.21890547263681592, -0.0587515299877601}, {0.21890547263681592, 0.0587515299877601}} presentation={{0.74129353233830841, 0.22217139140871875}, {0.21890547263681592, 0.0587515299877601}}
+GRADIENT flight=1 hidden=0 window={{298, 110}, {88, 48}} localPresentation={{298, 99.12601776917775}, {88, 48}} model={{-0.21890547263681592, -0.0587515299877601}, {0.21890547263681592, 0.0587515299877601}} presentation={{0.74129353233830841, 0.12132927511527261}, {0.21890547263681592, 0.0587515299877601}}

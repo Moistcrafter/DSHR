@@ -1,0 +1,26 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "94885142-E3DE-474A-8FC4-31F973A455E3.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "bubble-context-menu-screenshot_0_D2F1D4A9-5DF9-42B0-A0C5-91F485647C38.png",
+        "timestamp" : 1796552410.124
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "91E71495-B0C6-425D-B859-F1C15FE9BC82.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "bubble-context-menu-accessibility_0_1E3A4FBD-2578-4588-A1D1-CA6F7713B3C8.txt",
+        "timestamp" : 1796552410.019
+      }
+    ],
+    "testIdentifier" : "ComposerToolbarTests/testBubbleContextMenu()",
+    "testIdentifierURL" : "test://com.apple.xcode/ComposerToolbar/ComposerToolbarUITests/ComposerToolbarTests/testBubbleContextMenu"
+  }
+]

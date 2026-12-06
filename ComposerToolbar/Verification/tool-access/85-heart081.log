@@ -1,0 +1,22 @@
+(lldb) process attach --pid 52257
+Process 52257 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000104574b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x104574b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x104574b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x104574b64 <+4>: svc    #0x80
+    0x104574b68 <+8>: ret    
+Target 0: (ComposerToolbar) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/03A8AC16-9282-4264-AEF2-3BF524F2D555/ComposerToolbar.app/ComposerToolbar".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/sloplang-composer/save081.lldb'
+Executing commands in '/tmp/sloplang-composer/save081.lldb'.
+(lldb) expression -l objc++ -O -- @import UIKit; @import ObjectiveC; ({ NSError *pbE=nil; Class pbC=NSClassFromString(@"CUICatalog"); id pbA=((id(*)(id,SEL))objc_msgSend)(pbC, NSSelectorFromString(@"alloc")); NSString *pbPath=[NSSearchPathForDirectoriesInDomains(NSDocumentDirectory,NSUserDomainMask,YES)[0] stringByAppendingPathComponent:@"ChatKit.car"]; id pbCat=((id(*)(id,SEL,id,id*))objc_msgSend)(pbA, NSSelectorFromString(@"initWithURL:error:"), [NSURL fileURLWithPath:pbPath], &pbE); id pbI=((id(*)(id,SEL,id,double))objc_msgSend)(pbCat, NSSelectorFromString(@"imageWithName:scaleFactor:"), @"heart_081", 3.0); id pbU=pbI ? ((id(*)(id,SEL))objc_msgSend)(pbI, NSSelectorFromString(@"imageObj")) : nil; if(pbU){ NSData *pbD=UIImagePNGRepresentation((UIImage*)pbU); NSString *pbP=[NSSearchPathForDirectoriesInDomains(NSDocumentDirectory,NSUserDomainMask,YES)[0] stringByAppendingPathComponent:@"heart_081.png"]; [pbD writeToFile:pbP atomically:YES]; } (id)[NSString stringWithFormat:@"img=%@ size=%@ err=%@",pbU,pbU?NSStringFromCGSize(((UIImage*)pbU).size):@"nil",pbE]; })
+img=<UIImage:0x10f512620 anonymous {44, 44} renderingMode=automatic(original)> size={44, 44} err=(null)
+
+(lldb) detach
+Process 52257 detached
+(lldb) quit

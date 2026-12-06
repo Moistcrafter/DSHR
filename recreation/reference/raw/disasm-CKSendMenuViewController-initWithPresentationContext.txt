@@ -1,0 +1,157 @@
+
+initWithPresentationContext:
+0x1d0f01c10:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1d0f01c14:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d0f01c18:  fd 43 00 91   add	fp, sp, #0x10
+0x1d0f01c1c:  f3 03 02 aa   mov	x19, x2
+0x1d0f01c20:  f4 03 00 aa   mov	x20, x0
+0x1d0f01c24:  e0 03 02 aa   mov	x0, x2
+0x1d0f01c28:  02 2b 1a 94   bl	j__swift_unknownObjectRetain
+0x1d0f01c2c:  e0 03 13 aa   mov	x0, x19
+0x1d0f01c30:  7e ff ff 97   bl	_$s7ChatKit22SendMenuViewControllerC19presentationContextACSo026CKSceneOverlayPresentationH0_p_tcfc
+0x1d0f01c34:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d0f01c38:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d0f01c3c:  c0 03 5f d6   ret
+
+initWithCoder:
+0x1d0f01c40:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1d0f01c44:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d0f01c48:  fd 43 00 91   add	fp, sp, #0x10
+0x1d0f01c4c:  f4 03 00 aa   mov	x20, x0
+0x1d0f01c50:  a6 28 1a 94   bl	j__objc_retain_x2
+0x1d0f01c54:  d8 07 00 94   bl	0x1d0f03bb4
+0x1d0f01c58:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d0f01c5c:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d0f01c60:  c0 03 5f d6   ret
+
+loadView
+0x1d0f01c64:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1d0f01c68:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0f01c6c:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0f01c70:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0f01c74:  82 28 1a 94   bl	j__objc_retain
+0x1d0f01c78:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d0f01c7c:  f4 03 00 aa   mov	x20, x0
+0x1d0f01c80:  b6 fe ff 97   bl	0x1d0f01758
+0x1d0f01c84:  f3 03 00 aa   mov	x19, x0
+0x1d0f01c88:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d0f01c8c:  e2 03 13 aa   mov	x2, x19
+0x1d0f01c90:  3c 9a 19 94   bl	_objc_msgSend$setView:
+0x1d0f01c94:  50 28 1a 94   bl	j__objc_release_x19
+0x1d0f01c98:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d0f01c9c:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0f01ca0:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0f01ca4:  ff c3 00 91   add	sp, sp, #0x30
+0x1d0f01ca8:  42 28 1a 14   b	j__objc_release
+0x1d0f01cac:  ff c3 01 d1   sub	sp, sp, #0x70
+0x1d0f01cb0:  fc 6f 01 a9   stp	x28, x27, [sp, #0x10]
+0x1d0f01cb4:  fa 67 02 a9   stp	x26, x25, [sp, #0x20]
+0x1d0f01cb8:  f8 5f 03 a9   stp	x24, x23, [sp, #0x30]
+0x1d0f01cbc:  f6 57 04 a9   stp	x22, x21, [sp, #0x40]
+0x1d0f01cc0:  f4 4f 05 a9   stp	x20, x19, [sp, #0x50]
+0x1d0f01cc4:  fd 7b 06 a9   stp	fp, lr, [sp, #0x60]
+0x1d0f01cc8:  fd 83 01 91   add	fp, sp, #0x60
+0x1d0f01ccc:  00 00 80 d2   mov	x0, #0
+0x1d0f01cd0:  21 07 00 94   bl	_$s7ChatKit22SendMenuViewControllerCMa
+0x1d0f01cd4:  f3 03 00 aa   mov	x19, x0
+0x1d0f01cd8:  28 9b 33 f0   adrp	x8, 0x238268000
+0x1d0f01cdc:  01 25 10 91   add	x1, x8, #0x409 ; viewDidLoad
+0x1d0f01ce0:  f4 03 00 a9   stp	x20, x0, [sp]
+0x1d0f01ce4:  e0 03 00 91   mov	x0, sp
+0x1d0f01ce8:  20 28 1a 94   bl	j__objc_msgSendSuper2
+0x1d0f01cec:  fe fd ff 97   bl	0x1d0f014e4
+0x1d0f01cf0:  f5 03 00 aa   mov	x21, x0
+0x1d0f01cf4:  02 00 80 52   mov	w2, #0
+0x1d0f01cf8:  8a 95 19 94   bl	_objc_msgSend$setTranslatesAutoresizingMaskIntoConstraints:
+0x1d0f01cfc:  3f 28 1a 94   bl	j__objc_release_x21
+0x1d0f01d00:  e0 03 14 aa   mov	x0, x20
+0x1d0f01d04:  47 fa 19 94   bl	_objc_msgSend$view
+0x1d0f01d08:  fd 03 1d aa   mov	fp, fp
+0x1d0f01d0c:  65 28 1a 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0f01d10:  c0 22 00 b4   cbz	x0, loc_1d0f02168 ; ⤵ 0x458
+0x1d0f01d14:  f5 03 00 aa   mov	x21, x0
+0x1d0f01d18:  e8 dd 2e f0   adrp	x8, 0x22eac0000
+0x1d0f01d1c:  1b f5 44 f9   ldr	x27, [x8, #0x9e8]
+0x1d0f01d20:  82 6a 7b f8   ldr	x2, [x20, x27]
+0x1d0f01d24:  0f b2 17 94   bl	_objc_msgSend$addSubview:
+0x1d0f01d28:  34 28 1a 94   bl	j__objc_release_x21
+0x1d0f01d2c:  96 6a 7b f8   ldr	x22, [x20, x27]
+0x1d0f01d30:  a8 5c 28 f0   adrp	x8, 0x221a98000
+0x1d0f01d34:  00 65 46 f9   ldr	x0, [x8, #0xcc8] ; _ptr.UIColor
+0x1d0f01d38:  1b 28 1a 94   bl	j__objc_opt_self
+0x1d0f01d3c:  f5 03 00 aa   mov	x21, x0
+0x1d0f01d40:  73 28 1a 94   bl	j__objc_retain_x22
+0x1d0f01d44:  f6 03 00 aa   mov	x22, x0
+0x1d0f01d48:  e0 03 15 aa   mov	x0, x21
+0x1d0f01d4c:  75 f9 17 94   bl	_objc_msgSend$clearColor
+0x1d0f01d50:  fd 03 1d aa   mov	fp, fp
+0x1d0f01d54:  53 28 1a 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0f01d58:  f5 03 00 aa   mov	x21, x0
+0x1d0f01d5c:  e0 03 16 aa   mov	x0, x22
+0x1d0f01d60:  e2 03 15 aa   mov	x2, x21
+0x1d0f01d64:  4f 2f 19 94   bl	_objc_msgSend$setBackgroundColor:
+0x1d0f01d68:  27 28 1a 94   bl	j__objc_release_x22
+0x1d0f01d6c:  23 28 1a 94   bl	j__objc_release_x21
+0x1d0f01d70:  80 6a 7b f8   ldr	x0, [x20, x27]
+0x1d0f01d74:  02 00 80 52   mov	w2, #0
+0x1d0f01d78:  62 88 19 94   bl	_objc_msgSend$setShowsVerticalScrollIndicator:
+0x1d0f01d7c:  80 6a 7b f8   ldr	x0, [x20, x27]
+0x1d0f01d80:  02 00 80 52   mov	w2, #0
+0x1d0f01d84:  d7 87 19 94   bl	_objc_msgSend$setShowsHorizontalScrollIndicator:
+0x1d0f01d88:  80 6a 7b f8   ldr	x0, [x20, x27]
+0x1d0f01d8c:  02 00 80 52   mov	w2, #0
+0x1d0f01d90:  9c 41 19 94   bl	_objc_msgSend$setDelaysContentTouches:
+0x1d0f01d94:  80 6a 7b f8   ldr	x0, [x20, x27]
+0x1d0f01d98:  9a d6 19 94   bl	_objc_msgSend$topAnchor
+0x1d0f01d9c:  fd 03 1d aa   mov	fp, fp
+0x1d0f01da0:  40 28 1a 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0f01da4:  f5 03 00 aa   mov	x21, x0
+0x1d0f01da8:  e0 03 14 aa   mov	x0, x20
+0x1d0f01dac:  1d fa 19 94   bl	_objc_msgSend$view
+0x1d0f01db0:  fd 03 1d aa   mov	fp, fp
+0x1d0f01db4:  3b 28 1a 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0f01db8:  a0 1d 00 b4   cbz	x0, loc_1d0f0216c ; ⤵ 0x3b4
+0x1d0f01dbc:  f6 03 00 aa   mov	x22, x0
+0x1d0f01dc0:  90 d6 19 94   bl	_objc_msgSend$topAnchor
+0x1d0f01dc4:  fd 03 1d aa   mov	fp, fp
+0x1d0f01dc8:  36 28 1a 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0f01dcc:  f7 03 00 aa   mov	x23, x0
+0x1d0f01dd0:  0d 28 1a 94   bl	j__objc_release_x22
+0x1d0f01dd4:  e0 03 15 aa   mov	x0, x21
+0x1d0f01dd8:  e2 03 17 aa   mov	x2, x23
+0x1d0f01ddc:  f1 06 18 94   bl	_objc_msgSend$constraintEqualToAnchor:
+0x1d0f01de0:  fd 03 1d aa   mov	fp, fp
+0x1d0f01de4:  2f 28 1a 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0f01de8:  f6 03 00 aa   mov	x22, x0
+0x1d0f01dec:  03 28 1a 94   bl	j__objc_release_x21
+0x1d0f01df0:  08 28 1a 94   bl	j__objc_release_x23
+0x1d0f01df4:  e8 dd 2e f0   adrp	x8, 0x22eac0000
+0x1d0f01df8:  18 11 45 f9   ldr	x24, [x8, #0xa20]
+0x1d0f01dfc:  88 6a 78 f8   ldr	x8, [x20, x24]
+0x1d0f01e00:  96 6a 38 f8   str	x22, [x20, x24]
+0x1d0f01e04:  18 28 1a 94   bl	j__objc_release_x8
+0x1d0f01e08:  80 6a 7b f8   ldr	x0, [x20, x27]
+0x1d0f01e0c:  2d d3 17 94   bl	_objc_msgSend$bottomAnchor
+0x1d0f01e10:  fd 03 1d aa   mov	fp, fp
+0x1d0f01e14:  23 28 1a 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0f01e18:  f5 03 00 aa   mov	x21, x0
+0x1d0f01e1c:  e0 03 14 aa   mov	x0, x20
+0x1d0f01e20:  00 fa 19 94   bl	_objc_msgSend$view
+0x1d0f01e24:  fd 03 1d aa   mov	fp, fp
+0x1d0f01e28:  1e 28 1a 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0f01e2c:  20 1a 00 b4   cbz	x0, loc_1d0f02170 ; ⤵ 0x344
+0x1d0f01e30:  f6 03 00 aa   mov	x22, x0
+0x1d0f01e34:  23 d3 17 94   bl	_objc_msgSend$bottomAnchor
+0x1d0f01e38:  fd 03 1d aa   mov	fp, fp
+0x1d0f01e3c:  19 28 1a 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0f01e40:  f7 03 00 aa   mov	x23, x0
+0x1d0f01e44:  f0 27 1a 94   bl	j__objc_release_x22
+0x1d0f01e48:  e0 03 15 aa   mov	x0, x21
+0x1d0f01e4c:  e2 03 17 aa   mov	x2, x23
+0x1d0f01e50:  d4 06 18 94   bl	_objc_msgSend$constraintEqualToAnchor:
+0x1d0f01e54:  fd 03 1d aa   mov	fp, fp
+0x1d0f01e58:  12 28 1a 94   bl	j__objc_retainAutoreleasedReturnValue
+0x1d0f01e5c:  f6 03 00 aa   mov	x22, x0
+0x1d0f01e60:  e6 27 1a 94   bl	j__objc_release_x21
+0x1d0f01e64:  eb 27 1a 94   bl	j__objc_release_x23
+

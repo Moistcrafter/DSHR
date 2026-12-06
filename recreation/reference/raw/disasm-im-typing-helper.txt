@@ -1,0 +1,100 @@
+(lldb) process attach --pid 40045
+Process 40045 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x00000001047e4b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x1047e4b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x1047e4b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x1047e4b64 <+4>: svc    #0x80
+    0x1047e4b68 <+8>: ret    
+Target 0: (MessagesRecreation) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/5FF89378-87F5-4D27-BADD-9CC9B236891B/MessagesRecreation.app/MessagesRecreation".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/typingflag2.lldb'
+Executing commands in '/tmp/typingflag2.lldb'.
+(lldb) disassemble -s 0x1df5fdc00 -c 80
+    0x1df5fdc00: adrp   x1, 365312
+    0x1df5fdc04: add    x1, x1, #0xb62
+    0x1df5fdc08: adrp   x16, 271551
+    0x1df5fdc0c: ldr    x16, [x16, #0x270]
+    0x1df5fdc10: br     x16
+    0x1df5fdc14: brk    #0x1
+    0x1df5fdc18: brk    #0x1
+    0x1df5fdc1c: brk    #0x1
+    0x1df5fdc20: adrp   x1, 365312
+    0x1df5fdc24: add    x1, x1, #0xb98
+    0x1df5fdc28: adrp   x16, 271551
+    0x1df5fdc2c: ldr    x16, [x16, #0x270]
+    0x1df5fdc30: br     x16
+    0x1df5fdc34: brk    #0x1
+    0x1df5fdc38: brk    #0x1
+    0x1df5fdc3c: brk    #0x1
+    0x1df5fdc40: adrp   x1, 365211
+    0x1df5fdc44: add    x1, x1, #0xd84
+    0x1df5fdc48: adrp   x16, 271551
+    0x1df5fdc4c: ldr    x16, [x16, #0x270]
+    0x1df5fdc50: br     x16
+    0x1df5fdc54: brk    #0x1
+    0x1df5fdc58: brk    #0x1
+    0x1df5fdc5c: brk    #0x1
+    0x1df5fdc60: adrp   x1, 365312
+    0x1df5fdc64: add    x1, x1, #0xbb7
+    0x1df5fdc68: adrp   x16, 271551
+    0x1df5fdc6c: ldr    x16, [x16, #0x270]
+    0x1df5fdc70: br     x16
+    0x1df5fdc74: brk    #0x1
+    0x1df5fdc78: brk    #0x1
+    0x1df5fdc7c: brk    #0x1
+    0x1df5fdc80: adrp   x1, 365312
+    0x1df5fdc84: add    x1, x1, #0xbc4
+    0x1df5fdc88: adrp   x16, 271551
+    0x1df5fdc8c: ldr    x16, [x16, #0x270]
+    0x1df5fdc90: br     x16
+    0x1df5fdc94: brk    #0x1
+    0x1df5fdc98: brk    #0x1
+    0x1df5fdc9c: brk    #0x1
+    0x1df5fdca0: adrp   x1, 365312
+    0x1df5fdca4: add    x1, x1, #0xbed
+    0x1df5fdca8: adrp   x16, 271551
+    0x1df5fdcac: ldr    x16, [x16, #0x270]
+    0x1df5fdcb0: br     x16
+    0x1df5fdcb4: brk    #0x1
+    0x1df5fdcb8: brk    #0x1
+    0x1df5fdcbc: brk    #0x1
+    0x1df5fdcc0: adrp   x1, 363066
+    0x1df5fdcc4: add    x1, x1, #0xf49
+    0x1df5fdcc8: adrp   x16, 271551
+    0x1df5fdccc: ldr    x16, [x16, #0x270]
+    0x1df5fdcd0: br     x16
+    0x1df5fdcd4: brk    #0x1
+    0x1df5fdcd8: brk    #0x1
+    0x1df5fdcdc: brk    #0x1
+    0x1df5fdce0: adrp   x1, 364377
+    0x1df5fdce4: add    x1, x1, #0xf0
+    0x1df5fdce8: adrp   x16, 271551
+    0x1df5fdcec: ldr    x16, [x16, #0x270]
+    0x1df5fdcf0: br     x16
+    0x1df5fdcf4: brk    #0x1
+    0x1df5fdcf8: brk    #0x1
+    0x1df5fdcfc: brk    #0x1
+    0x1df5fdd00: adrp   x1, 365312
+    0x1df5fdd04: add    x1, x1, #0xbff
+    0x1df5fdd08: adrp   x16, 271551
+    0x1df5fdd0c: ldr    x16, [x16, #0x270]
+    0x1df5fdd10: br     x16
+    0x1df5fdd14: brk    #0x1
+    0x1df5fdd18: brk    #0x1
+    0x1df5fdd1c: brk    #0x1
+    0x1df5fdd20: adrp   x1, 365312
+    0x1df5fdd24: add    x1, x1, #0xc54
+    0x1df5fdd28: adrp   x16, 271551
+    0x1df5fdd2c: ldr    x16, [x16, #0x270]
+    0x1df5fdd30: br     x16
+    0x1df5fdd34: brk    #0x1
+    0x1df5fdd38: brk    #0x1
+    0x1df5fdd3c: brk    #0x1
+(lldb) detach
+Process 40045 detached
+(lldb) quit

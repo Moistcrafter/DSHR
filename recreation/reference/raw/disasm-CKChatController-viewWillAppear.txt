@@ -1,0 +1,212 @@
+
+-[CKChatController viewWillAppear:]
+0x1d08f3c74:  ff 83 02 d1   sub	sp, sp, #0xa0
+0x1d08f3c78:  fa 67 05 a9   stp	x26, x25, [sp, #0x50]
+0x1d08f3c7c:  f8 5f 06 a9   stp	x24, x23, [sp, #0x60]
+0x1d08f3c80:  f6 57 07 a9   stp	x22, x21, [sp, #0x70]
+0x1d08f3c84:  f4 4f 08 a9   stp	x20, x19, [sp, #0x80]
+0x1d08f3c88:  fd 7b 09 a9   stp	fp, lr, [sp, #0x90]
+0x1d08f3c8c:  fd 43 02 91   add	fp, sp, #0x90
+0x1d08f3c90:  f4 03 02 aa   mov	x20, x2
+0x1d08f3c94:  f3 03 00 aa   mov	x19, x0
+0x1d08f3c98:  b9 8e 29 f0   adrp	x25, 0x223aca000
+0x1d08f3c9c:  20 d7 47 f9   ldr	x0, [x25, #0xfa8] ; _ptr.CKPerfSignpost
+0x1d08f3ca0:  02 00 80 d2   mov	x2, #0
+0x1d08f3ca4:  77 1c 30 94   bl	_objc_msgSend$chatControllerViewWillAppear:
+0x1d08f3ca8:  88 8e 29 b0   adrp	x8, 0x223ac4000
+0x1d08f3cac:  08 e5 40 f9   ldr	x8, [x8, #0x1c8] ; _ptr.CKChatController
+0x1d08f3cb0:  f3 23 04 a9   stp	x19, x8, [sp, #0x40]
+0x1d08f3cb4:  28 bb 33 d0   adrp	x8, 0x238059000
+0x1d08f3cb8:  01 9d 2f 91   add	x1, x8, #0xbe7 ; viewWillAppear:
+0x1d08f3cbc:  e0 03 01 91   add	x0, sp, #0x40
+0x1d08f3cc0:  e2 03 14 aa   mov	x2, x20
+0x1d08f3cc4:  29 60 32 94   bl	j__objc_msgSendSuper2
+0x1d08f3cc8:  e0 03 13 aa   mov	x0, x19
+0x1d08f3ccc:  55 32 32 94   bl	_objc_msgSend$view
+0x1d08f3cd0:  f9 5f 32 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d08f3cd4:  f4 03 00 aa   mov	x20, x0
+0x1d08f3cd8:  9a a1 31 94   bl	_objc_msgSend$setNeedsLayout
+0x1d08f3cdc:  44 60 32 94   bl	j__objc_release_x20
+0x1d08f3ce0:  c8 84 29 d0   adrp	x8, 0x22398d000
+0x1d08f3ce4:  08 81 15 91   add	x8, x8, #0x560 ; _CKScrollViewHoldingScrollGeometryReasonTypeViewControllerNotVisible
+0x1d08f3ce8:  02 01 40 f9   ldr	x2, [x8]
+0x1d08f3cec:  e0 03 13 aa   mov	x0, x19
+0x1d08f3cf0:  a4 72 30 94   bl	_objc_msgSend$endHoldingScrollGeometryUpdatesForReason:
+0x1d08f3cf4:  e0 03 13 aa   mov	x0, x19
+0x1d08f3cf8:  4a d4 30 94   bl	_objc_msgSend$isTransitioningFromQLPreviewToGrid
+0x1d08f3cfc:  c0 00 00 37   tbnz	w0, #0, loc_1d08f3d14 ; ⤵ 0x18
+0x1d08f3d00:  c8 84 29 d0   adrp	x8, 0x22398d000
+0x1d08f3d04:  08 a1 15 91   add	x8, x8, #0x568 ; _CKScrollViewHoldingScrollGeometryReasonTypeShowingPhotoGridOverlay
+0x1d08f3d08:  02 01 40 f9   ldr	x2, [x8]
+0x1d08f3d0c:  e0 03 13 aa   mov	x0, x19
+0x1d08f3d10:  9c 72 30 94   bl	_objc_msgSend$endHoldingScrollGeometryUpdatesForReason:
+0x1d08f3d14:  ; loc_1d08f3d14
+0x1d08f3d14:  e0 03 13 aa   mov	x0, x19
+0x1d08f3d18:  4a 02 31 94   bl	_objc_msgSend$navigationController
+0x1d08f3d1c:  e6 5f 32 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d08f3d20:  f4 03 00 aa   mov	x20, x0
+0x1d08f3d24:  f7 01 31 94   bl	_objc_msgSend$navigationBar
+0x1d08f3d28:  e3 5f 32 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d08f3d2c:  f5 03 00 aa   mov	x21, x0
+0x1d08f3d30:  bc 10 32 94   bl	_objc_msgSend$traitCollection
+0x1d08f3d34:  e0 5f 32 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d08f3d38:  f6 03 00 aa   mov	x22, x0
+0x1d08f3d3c:  39 2f 32 94   bl	_objc_msgSend$userInterfaceIdiom
+0x1d08f3d40:  f7 03 00 aa   mov	x23, x0
+0x1d08f3d44:  30 60 32 94   bl	j__objc_release_x22
+0x1d08f3d48:  2c 60 32 94   bl	j__objc_release_x21
+0x1d08f3d4c:  28 60 32 94   bl	j__objc_release_x20
+0x1d08f3d50:  e8 12 00 d1   sub	x8, x23, #0x4
+0x1d08f3d54:  1f 0d 00 b1   cmn	x8, #0x3
+0x1d08f3d58:  48 03 00 54   b.hi	loc_1d08f3dc0 ; ⤵ 0x68
+0x1d08f3d5c:  e0 03 13 aa   mov	x0, x19
+0x1d08f3d60:  38 02 31 94   bl	_objc_msgSend$navigationController
+0x1d08f3d64:  d4 5f 32 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d08f3d68:  f4 03 00 aa   mov	x20, x0
+0x1d08f3d6c:  e5 01 31 94   bl	_objc_msgSend$navigationBar
+0x1d08f3d70:  d1 5f 32 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d08f3d74:  f5 03 00 aa   mov	x21, x0
+0x1d08f3d78:  e0 03 13 aa   mov	x0, x19
+0x1d08f3d7c:  31 02 31 94   bl	_objc_msgSend$navigationController
+0x1d08f3d80:  cd 5f 32 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d08f3d84:  f6 03 00 aa   mov	x22, x0
+0x1d08f3d88:  de 01 31 94   bl	_objc_msgSend$navigationBar
+0x1d08f3d8c:  ca 5f 32 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d08f3d90:  f7 03 00 aa   mov	x23, x0
+0x1d08f3d94:  cb ef 31 94   bl	_objc_msgSend$standardAppearance
+0x1d08f3d98:  c7 5f 32 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d08f3d9c:  f8 03 00 aa   mov	x24, x0
+0x1d08f3da0:  e0 03 15 aa   mov	x0, x21
+0x1d08f3da4:  e2 03 18 aa   mov	x2, x24
+0x1d08f3da8:  8e b5 31 94   bl	_objc_msgSend$setScrollEdgeAppearance:
+0x1d08f3dac:  1c 60 32 94   bl	j__objc_release_x24
+0x1d08f3db0:  18 60 32 94   bl	j__objc_release_x23
+0x1d08f3db4:  14 60 32 94   bl	j__objc_release_x22
+0x1d08f3db8:  10 60 32 94   bl	j__objc_release_x21
+0x1d08f3dbc:  0c 60 32 94   bl	j__objc_release_x20
+0x1d08f3dc0:  ; loc_1d08f3dc0
+0x1d08f3dc0:  e0 03 13 aa   mov	x0, x19
+0x1d08f3dc4:  ef bf 2f 94   bl	_objc_msgSend$_restoreDraftState
+0x1d08f3dc8:  e0 03 13 aa   mov	x0, x19
+0x1d08f3dcc:  b5 37 31 94   bl	_objc_msgSend$registerForTextInputPayloadHandling
+0x1d08f3dd0:  e0 03 13 aa   mov	x0, x19
+0x1d08f3dd4:  33 52 30 94   bl	_objc_msgSend$currentNavigationBarBasedOnSizeClass
+0x1d08f3dd8:  b7 5f 32 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d08f3ddc:  f4 03 00 aa   mov	x20, x0
+0x1d08f3de0:  00 10 6e 1e   fmov	d0, #1.00000000
+0x1d08f3de4:  97 61 31 94   bl	_objc_msgSend$setAlpha:
+0x1d08f3de8:  01 60 32 94   bl	j__objc_release_x20
+0x1d08f3dec:  e0 03 13 aa   mov	x0, x19
+0x1d08f3df0:  2c 52 30 94   bl	_objc_msgSend$currentNavigationBarBasedOnSizeClass
+0x1d08f3df4:  b0 5f 32 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d08f3df8:  f4 03 00 aa   mov	x20, x0
+0x1d08f3dfc:  c8 8e 29 90   adrp	x8, 0x223acb000
+0x1d08f3e00:  00 8d 43 f9   ldr	x0, [x8, #0x718] ; _ptr.CKUIBehavior
+0x1d08f3e04:  6f d7 31 94   bl	_objc_msgSend$sharedBehaviors
+0x1d08f3e08:  ab 5f 32 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d08f3e0c:  f5 03 00 aa   mov	x21, x0
+0x1d08f3e10:  24 08 32 94   bl	_objc_msgSend$theme
+0x1d08f3e14:  a8 5f 32 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d08f3e18:  f6 03 00 aa   mov	x22, x0
+0x1d08f3e1c:  41 01 31 94   bl	_objc_msgSend$navBarStyle
+0x1d08f3e20:  e2 03 00 aa   mov	x2, x0
+0x1d08f3e24:  e0 03 14 aa   mov	x0, x20
+0x1d08f3e28:  a6 68 31 94   bl	_objc_msgSend$setBarStyle:
+0x1d08f3e2c:  f6 5f 32 94   bl	j__objc_release_x22
+0x1d08f3e30:  f2 5f 32 94   bl	j__objc_release_x21
+0x1d08f3e34:  ee 5f 32 94   bl	j__objc_release_x20
+0x1d08f3e38:  e0 03 13 aa   mov	x0, x19
+0x1d08f3e3c:  c9 cd 2f 94   bl	_objc_msgSend$_showOrHideNicknameBannerIfNeeded
+0x1d08f3e40:  e0 03 13 aa   mov	x0, x19
+0x1d08f3e44:  87 e6 31 94   bl	_objc_msgSend$showOrHideAcceptedContactBannerIfNeeded
+0x1d08f3e48:  7b 5b 32 94   bl	j__IMOSLoggingEnabled
+0x1d08f3e4c:  80 02 00 34   cbz	w0, loc_1d08f3e9c ; ⤵ 0x50
+0x1d08f3e50:  00 54 00 90   adrp	x0, 0x1d1373000
+0x1d08f3e54:  00 bc 31 91   add	x0, x0, #0xc6f ; "CKChatController_NavBar"
+0x1d08f3e58:  00 5d 32 94   bl	j__OSLogHandleForIMFoundationCategory
+0x1d08f3e5c:  96 5f 32 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d08f3e60:  f4 03 00 aa   mov	x20, x0
+0x1d08f3e64:  21 00 80 52   mov	w1, #0x1
+0x1d08f3e68:  80 60 32 94   bl	j__os_log_type_enabled
+0x1d08f3e6c:  60 01 00 34   cbz	w0, loc_1d08f3e98 ; ⤵ 0x2c
+0x1d08f3e70:  ff 63 00 79   strh	wzr, [sp, #0x30]
+0x1d08f3e74:  00 fb ff 90   adrp	x0, 0x1d0853000
+0x1d08f3e78:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d08f3e7c:  e3 55 00 f0   adrp	x3, 0x1d13b2000
+0x1d08f3e80:  63 80 32 91   add	x3, x3, #0xca0 ; "Ready to configure nav bar title view from viewWillAppear:."
+0x1d08f3e84:  e4 c3 00 91   add	x4, sp, #0x30
+0x1d08f3e88:  e1 03 14 aa   mov	x1, x20
+0x1d08f3e8c:  22 00 80 52   mov	w2, #0x1
+0x1d08f3e90:  45 00 80 52   mov	w5, #0x2
+0x1d08f3e94:  5f 5e 32 94   bl	j___os_log_impl
+0x1d08f3e98:  ; loc_1d08f3e98
+0x1d08f3e98:  d5 5f 32 94   bl	j__objc_release_x20
+0x1d08f3e9c:  ; loc_1d08f3e9c
+0x1d08f3e9c:  c8 8e 29 90   adrp	x8, 0x223acb000
+0x1d08f3ea0:  00 11 43 f9   ldr	x0, [x8, #0x620] ; _ptr.CKTranscriptNavigationBarController
+0x1d08f3ea4:  a8 8e 28 f0   adrp	x8, 0x221aca000
+0x1d08f3ea8:  08 09 46 f9   ldr	x8, [x8, #0xc10] ; _ptr.__NSStackBlock__
+0x1d08f3eac:  e8 07 00 f9   str	x8, [sp, #0x8]
+0x1d08f3eb0:  e8 50 00 d0   adrp	x8, 0x1d1311000
+0x1d08f3eb4:  00 f5 44 fd   ldr	d0, [x8, #0x9e8]
+0x1d08f3eb8:  e0 0b 00 fd   str	d0, [sp, #0x10]
+0x1d08f3ebc:  08 00 00 90   adrp	x8, 0x1d08f3000
+0x1d08f3ec0:  08 01 3d 91   add	x8, x8, #0xf40 ; ___35-[CKChatController viewWillAppear:]_block_invoke
+0x1d08f3ec4:  e9 83 29 d0   adrp	x9, 0x223971000
+0x1d08f3ec8:  29 81 0f 91   add	x9, x9, #0x3e0 ; data_2239713e0 (ChatKit/__DATA_CONST.__const)
+0x1d08f3ecc:  e8 a7 01 a9   stp	x8, x9, [sp, #0x18]
+0x1d08f3ed0:  f3 17 00 f9   str	x19, [sp, #0x28]
+0x1d08f3ed4:  e2 23 00 91   add	x2, sp, #0x8
+0x1d08f3ed8:  8a 14 31 94   bl	_objc_msgSend$performWithoutBarButtonAnimations:
+0x1d08f3edc:  e0 03 13 aa   mov	x0, x19
+0x1d08f3ee0:  70 33 30 94   bl	_objc_msgSend$collectionView
+0x1d08f3ee4:  74 5f 32 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d08f3ee8:  f4 03 00 aa   mov	x20, x0
+0x1d08f3eec:  02 02 80 52   mov	w2, #0x10
+0x1d08f3ef0:  a4 06 30 94   bl	_objc_msgSend$beginDisablingTranscriptDynamicsForReason:
+0x1d08f3ef4:  be 5f 32 94   bl	j__objc_release_x20
+0x1d08f3ef8:  e0 03 13 aa   mov	x0, x19
+0x1d08f3efc:  e9 24 31 94   bl	_objc_msgSend$presentLoadingIndicatorCoverIfNeeded
+0x1d08f3f00:  20 d7 47 f9   ldr	x0, [x25, #0xfa8]
+0x1d08f3f04:  22 00 80 52   mov	w2, #0x1
+0x1d08f3f08:  de 1b 30 94   bl	_objc_msgSend$chatControllerViewWillAppear:
+0x1d08f3f0c:  fd 7b 49 a9   ldp	fp, lr, [sp, #0x90]
+0x1d08f3f10:  f4 4f 48 a9   ldp	x20, x19, [sp, #0x80]
+0x1d08f3f14:  f6 57 47 a9   ldp	x22, x21, [sp, #0x70]
+0x1d08f3f18:  f8 5f 46 a9   ldp	x24, x23, [sp, #0x60]
+0x1d08f3f1c:  fa 67 45 a9   ldp	x26, x25, [sp, #0x50]
+0x1d08f3f20:  ff 83 02 91   add	sp, sp, #0xa0
+0x1d08f3f24:  c0 03 5f d6   ret
+0x1d08f3f28:  3f 04 00 71   cmp	w1, #0x1
+0x1d08f3f2c:  81 00 00 54   b.ne	loc_1d08f3f3c ; ⤵ 0x10
+0x1d08f3f30:  5e 5f 32 94   bl	j__objc_begin_catch
+0x1d08f3f34:  6c 5f 32 94   bl	j__objc_end_catch
+0x1d08f3f38:  d9 ff ff 17   b	loc_1d08f3e9c ; ⤴ -0x9c
+0x1d08f3f3c:  ; loc_1d08f3f3c
+0x1d08f3f3c:  02 5e 32 94   bl	j___Unwind_Resume
+
+___35-[CKChatController viewWillAppear:]_block_invoke
+0x1d08f3f40:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1d08f3f44:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d08f3f48:  fd 43 00 91   add	fp, sp, #0x10
+0x1d08f3f4c:  f3 03 00 aa   mov	x19, x0
+0x1d08f3f50:  00 10 40 f9   ldr	x0, [x0, #0x20]
+0x1d08f3f54:  d3 c8 2f 94   bl	_objc_msgSend$_setupModernTranscriptNavigationBar
+0x1d08f3f58:  60 12 40 f9   ldr	x0, [x19, #0x20]
+0x1d08f3f5c:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d08f3f60:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d08f3f64:  ff d9 2f 14   b	_objc_msgSend$_updateNavigationButtons
+
+-[CKChatController viewWillLayoutSubviews]
+0x1d08f3f68:  ff 43 01 d1   sub	sp, sp, #0x50
+0x1d08f3f6c:  e9 23 01 6d   stp	d9, d8, [sp, #0x10]
+0x1d08f3f70:  f6 57 02 a9   stp	x22, x21, [sp, #0x20]
+0x1d08f3f74:  f4 4f 03 a9   stp	x20, x19, [sp, #0x30]
+0x1d08f3f78:  fd 7b 04 a9   stp	fp, lr, [sp, #0x40]
+0x1d08f3f7c:  fd 03 01 91   add	fp, sp, #0x40
+0x1d08f3f80:  f3 03 00 aa   mov	x19, x0
+0x1d08f3f84:  88 8e 29 b0   adrp	x8, 0x223ac4000
+0x1d08f3f88:  08 e5 40 f9   ldr	x8, [x8, #0x1c8] ; _ptr.CKChatController
+0x1d08f3f8c:  e0 23 00 a9   stp	x0, x8, [sp]
+0x1d08f3f90:  a8 cb 33 b0   adrp	x8, 0x238268000
+

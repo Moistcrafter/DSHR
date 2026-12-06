@@ -1,0 +1,17 @@
+
+-[CKUIBehavior balloonResetAnimationDuration]:
+0x1d0a5b6d4:  48 04 2f b0   adrp	x8, 0x22eae4000
+0x1d0a5b6d8:  08 35 44 f9   ldr	x8, [x8, #0x868] ; _balloonResetAnimationDuration.once
+0x1d0a5b6dc:  1f 05 00 b1   cmn	x8, #0x1
+0x1d0a5b6e0:  81 00 00 54   b.ne	loc_1d0a5b6f0 ; ⤵ 0x10
+0x1d0a5b6e4:  ; loc_1d0a5b6e4
+0x1d0a5b6e4:  48 04 2f b0   adrp	x8, 0x22eae4000
+0x1d0a5b6e8:  00 31 44 fd   ldr	d0, [x8, #0x860] ; _balloonResetAnimationDuration.sBehavior
+0x1d0a5b6ec:  c0 03 5f d6   ret
+0x1d0a5b6f0:  ; loc_1d0a5b6f0
+0x1d0a5b6f0:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0x1d0a5b6f4:  fd 03 00 91   mov	fp, sp
+0x1d0a5b6f8:  21 c6 20 94   bl	-[CKUIBehavior balloonResetAnimationDuration].cold.1
+0x1d0a5b6fc:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0x1d0a5b700:  f9 ff ff 17   b	loc_1d0a5b6e4 ; ⤴ -0x1c
+

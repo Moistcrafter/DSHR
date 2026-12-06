@@ -1,0 +1,95 @@
+Attributes: Application, 0x10980d540, pid: 36202, label: 'ComposerToolbar'
+Element subtree:
+ →Application, 0x10980d540, pid: 36202, label: 'ComposerToolbar'
+    Window (Main), 0x10980d040, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10980cc80, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10980d680, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x10980ca00, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x10980e080, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x10980e1c0, {{0.0, 805.0}, {402.0, 69.0}}, identifier: 'MessageEntryView'
+                Other, 0x10980df40, {{0.0, 805.0}, {402.0, 69.0}}
+                  Button, 0x10980e300, {{28.0, 806.0}, {40.0, 40.0}}, label: 'add'
+                Other, 0x10980e580, {{0.0, 805.0}, {402.0, 69.0}}
+                  Other, 0x10980e6c0, {{0.0, 805.0}, {402.0, 69.0}}
+                    Other, 0x10980e440, {{0.0, 805.0}, {402.0, 69.0}}
+                      Other, 0x10980e800, {{0.0, 805.0}, {402.0, 69.0}}
+                        Other, 0x10980ea80, {{0.0, 805.0}, {402.0, 69.0}}
+                          Other, 0x10980ebc0, {{0.0, 805.0}, {402.0, 69.0}}
+                      Other, 0x10980e940, {{0.0, 805.0}, {402.0, 69.0}}
+                        Other, 0x10980ed00, {{0.0, 805.0}, {402.0, 69.0}}
+                Other, 0x10980ef80, {{80.0, 805.7}, {294.0, 40.3}}
+                  ScrollView, 0x10980f0c0, {{80.0, 805.7}, {294.0, 40.3}}
+                    TextField, 0x10980ee40, {{91.0, 805.7}, {238.7, 40.3}}, identifier: 'messageBodyField', label: 'Message', placeholderValue: 'iMessage'
+                      Other, 0x10980f200, {{296.7, 805.7}, {30.0, 40.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                        Other, 0x10980f480, {{323.7, 836.0}, {3.0, 7.0}}
+                      Other, 0x10980f5c0, {{91.0, 822.8}, {238.7, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                        Other, 0x10980f340, {{319.7, 840.0}, {7.0, 3.0}}
+                    Other, 0x10980f700, {{80.0, 799.8}, {273.8, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                      Other, 0x10980f980, {{359.0, 817.0}, {7.0, 3.0}}
+                    Other, 0x10980fac0, {{336.0, 822.7}, {30.0, 0.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                      Other, 0x10980f840, {{363.0, 813.0}, {3.0, 7.0}}
+                    Other, 0x10980fd40, {{336.0, 822.7}, {30.0, 0.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                      Other, 0x10980fe80, {{363.0, 813.0}, {3.0, 7.0}}
+                    Other, 0x10980c640, {{80.0, 799.8}, {273.8, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                      Other, 0x10980c140, {{359.0, 817.0}, {7.0, 3.0}}
+            CollectionView, 0x106a36300, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x106a36440, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x106a366c0, {{0.0, 0.0}, {402.0, 102.0}}
+              Other, 0x106a36800, {{0.0, 0.0}, {402.0, 874.0}}
+              Cell, 0x106a36580, {{0.0, 228.7}, {402.0, 48.0}}, identifier: 'transcriptMessage', label: 'hello from reference'
+                Other, 0x106a34b40, {{0.0, 228.7}, {402.0, 48.0}}
+                  Other, 0x106a36940, {{204.0, 228.7}, {182.0, 48.0}}
+                    TextView, 0x106a36bc0, {{213.0, 228.7}, {164.0, 41.2}}, value: hello from reference
+                      TextView, 0x106a37480, {{218.0, 238.7}, {153.0, 20.3}}, label: 'hello from reference'
+                      Other, 0x106a34c80, {{344.0, 228.7}, {30.0, 41.2}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                        Other, 0x109e0c000, {{371.0, 189.7}, {3.0, 36.0}}
+                      Other, 0x109e0c140, {{213.0, 246.1}, {164.0, 20.6}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                        Other, 0x109e0c280, {{174.0, 263.7}, {36.0, 3.0}}
+              Other, 0x109e0c3c0, {{369.0, 228.7}, {30.0, 576.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                Other, 0x109e0c500, {{396.0, 760.0}, {3.0, 42.0}}
+              Other, 0x109e0c640, {{369.0, 228.7}, {30.0, 576.3}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                Other, 0x109e0c780, {{396.0, 760.0}, {3.0, 42.0}}
+      Other, 0x109e0c8c0, {{0.0, 0.0}, {402.0, 874.0}}
+        Button, 0x109e0ca00, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'PopoverDismissRegion'
+        Other, 0x109e0cb40, {{10.9, 145.6}, {375.1, 127.8}}, identifier: 'TapbackPickerBalloonView'
+          Other, 0x109e0cc80, {{10.9, 145.6}, {375.1, 127.8}}
+          ScrollView, 0x109e0cdc0, {{10.9, 159.4}, {375.1, 64.3}}, identifier: 'TapbackPickerCollectionView'
+            Button, 0x109e0cf00, {{20.9, 169.5}, {44.0, 44.0}}, identifier: 'heart', label: 'Heart'
+              StaticText, 0x109e0d040, {{29.9, 178.5}, {26.0, 26.0}}, label: '❤️'
+            Button, 0x109e0d180, {{69.9, 169.5}, {44.0, 44.0}}, identifier: 'thumbsUp', label: 'Thumbs up'
+              StaticText, 0x109e0d2c0, {{78.9, 178.5}, {26.0, 26.0}}, label: '👍'
+            Button, 0x109e0d400, {{118.9, 169.5}, {44.0, 44.0}}, identifier: 'thumbsDown', label: 'Thumbs down'
+              StaticText, 0x109e0d540, {{127.9, 178.5}, {26.0, 26.0}}, label: '👎'
+            Button, 0x109e0d680, {{167.9, 169.5}, {44.0, 44.0}}, identifier: 'ha', label: 'Ha ha!'
+              StaticText, 0x109e0d7c0, {{176.9, 181.2}, {26.0, 21.0}}, label: 'HA'
+            Button, 0x109e0d900, {{216.9, 169.5}, {44.0, 44.0}}, identifier: 'exclamation', label: 'Exclamation mark'
+              StaticText, 0x109e0da40, {{232.9, 178.5}, {12.0, 26.0}}, label: '!!'
+            Button, 0x109e0db80, {{265.9, 169.5}, {44.0, 44.0}}, identifier: 'questionMark', label: 'Question mark'
+              StaticText, 0x109e0dcc0, {{282.6, 178.5}, {11.0, 26.0}}, label: '?'
+            Button, 0x109e0de00, {{314.9, 169.5}, {44.0, 44.0}}, identifier: 'laugh', label: '😂'
+              StaticText, 0x109e0df40, {{323.9, 178.5}, {26.0, 26.0}}, label: '😂'
+            Button, 0x109e0e080, {{363.9, 169.5}, {44.0, 44.0}}, identifier: 'redHeart', label: '❤️'
+              StaticText, 0x109e0e1c0, {{372.9, 178.5}, {26.0, 26.0}}, label: '❤️'
+            Other, 0x109e0e300, {{353.0, 159.4}, {30.0, 64.3}}, label: 'Vertical scroll bar, 2 pages', value: 0%
+              Other, 0x109e0e440, {{380.0, 162.3}, {3.0, 58.3}}
+            Other, 0x109e0e580, {{353.0, 159.4}, {30.0, 64.3}}, label: 'Vertical scroll bar, 2 pages', value: 0%
+              Other, 0x109e0e6c0, {{380.0, 162.3}, {3.0, 58.3}}
+          Button, 0x109e0e800, {{129.0, 216.0}, {44.0, 44.0}}, label: 'Add custom emoji reaction'
+        Other, 0x109e0e940, {{178.3, 228.7}, {207.7, 54.0}}, identifier: 'Preview', label: 'Preview'
+        Other, 0x109e0ea80, {{136.0, 298.7}, {250.0, 188.0}}, identifier: 'BubbleContextMenu'
+          Other, 0x109e0ebc0, {{136.0, 298.7}, {250.0, 188.0}}
+          Button, 0x109e0ed00, {{136.0, 308.7}, {250.0, 42.0}}, label: 'Copy'
+            StaticText, 0x109e0ee40, {{165.0, 319.3}, {40.0, 21.0}}, label: 'Copy'
+          Button, 0x109e0ef80, {{136.0, 350.7}, {250.0, 42.0}}, label: 'Translate'
+            StaticText, 0x109e0f0c0, {{166.3, 361.3}, {70.0, 21.0}}, label: 'Translate'
+          Button, 0x109e0f200, {{136.0, 392.7}, {250.0, 42.0}}, label: 'Select'
+            StaticText, 0x109e0f340, {{161.7, 403.3}, {48.0, 21.0}}, label: 'Select'
+          Button, 0x109e0f480, {{136.0, 434.7}, {250.0, 42.0}}, label: 'More…'
+            StaticText, 0x109e0f5c0, {{163.7, 445.3}, {53.0, 21.0}}, label: 'More…'
+Path to element:
+ →Application, 0x10980d540, pid: 36202, label: 'ComposerToolbar'
+Query chain:
+ →Find: Target Application 'local.recovery.ComposerToolbar'
+  Output: {
+    Application, 0x109e0f700, pid: 36202, label: 'ComposerToolbar'
+  }

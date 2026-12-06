@@ -1,0 +1,37 @@
+(lldb) process attach --pid 36462
+Process 36462 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000100bc0b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x100bc0b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x100bc0b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x100bc0b64 <+4>: svc    #0x80
+    0x100bc0b68 <+8>: ret    
+Target 0: (MobileSMS) stopped.
+Executable binary set to "/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.PwwoAF/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/Applications/MobileSMS.app/MobileSMS".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) expr -l objc++ -- id $m = ((id (*)(id, SEL))objc_msgSend)((id)NSClassFromString(@"IMBalloonPluginManager"), @selector(sharedInstance))
+(lldb) expr -l objc++ -- id $plugins = ((id (*)(id, SEL))objc_msgSend)($m, @selector(allPlugins))
+(lldb) expr -l objc++ -- id $ids = ((id (*)(id, SEL, id))objc_msgSend)($plugins, @selector(valueForKey:), @"identifier")
+(lldb) expr -l objc++ -- unsigned long $idx = ((unsigned long (*)(id, SEL, id))objc_msgSend)($ids, @selector(indexOfObject:), @"com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.mobileslideshow.PhotosMessagesApp")
+(lldb) expr -l objc++ -- id $p = ((id (*)(id, SEL, unsigned long))objc_msgSend)($plugins, @selector(objectAtIndex:), $idx)
+(lldb) expr -l objc++ -- id $proxy = ((id (*)(id, SEL))objc_msgSend)($p, @selector(proxy))
+(lldb) expr -l objc++ -- id $app = ((id (*)(id, SEL))objc_msgSend)($p, @selector(app))
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($proxy, @selector(bundleURL))
+file:///private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.PwwoAF/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2027.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/ExtensionKit/Extensions/PhotosMessagesApp.appex/
+
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($proxy, @selector(bundleIdentifier))
+com.apple.mobileslideshow.PhotosMessagesApp
+
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($proxy, @selector(pluginIdentifier))
+com.apple.mobileslideshow.PhotosMessagesApp
+
+(lldb) po $app
+<_IMBalloonExtensionApp: 0x105887600>
+
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($app, @selector(bundle))
+          
+error: Expression execution was interrupted: internal ObjC exception breakpoint(-6)..
+The process has been returned to the state before expression evaluation.

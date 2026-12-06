@@ -1,0 +1,69 @@
+iOS 27.3 simulator, TraceProbe with native throw enabled.
+Seeded one incoming message, then sent Tail first and Tail second locally in the probe.
+Samples list CK item class, backing IM item class, contiguousType and hasTail.
+tick 1.7821
+CKLoadMoreChatItem IMLoadMoreChatItem type=0 tail=1
+CKServiceChatItem IMServiceChatItem type=0 tail=1
+CKDateChatItem IMDateChatItem type=0 tail=1
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=0 tail=1
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=1 tail=0
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=3 tail=1
+CKReportSpamChatItem IMReportSpamChatItem type=0 tail=1
+tick 2.0078
+CKLoadMoreChatItem IMLoadMoreChatItem type=0 tail=1
+CKServiceChatItem IMServiceChatItem type=0 tail=1
+CKDateChatItem IMDateChatItem type=0 tail=1
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=0 tail=1
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=1 tail=0
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=3 tail=1
+CKReportSpamChatItem IMReportSpamChatItem type=0 tail=1
+tick 2.2588
+CKLoadMoreChatItem IMLoadMoreChatItem type=0 tail=1
+CKServiceChatItem IMServiceChatItem type=0 tail=1
+CKDateChatItem IMDateChatItem type=0 tail=1
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=0 tail=1
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=0 tail=1
+CKMessageStatusChatItem IMMessageStatusChatItem type=0 tail=1
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=0 tail=1
+CKReportSpamChatItem IMReportSpamChatItem type=0 tail=1
+tick 2.7070
+CKLoadMoreChatItem IMLoadMoreChatItem type=0 tail=1
+CKServiceChatItem IMServiceChatItem type=0 tail=1
+CKDateChatItem IMDateChatItem type=0 tail=1
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=0 tail=1
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=0 tail=1
+CKMessageStatusChatItem IMMessageStatusChatItem type=0 tail=1
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=0 tail=1
+CKReportSpamChatItem IMReportSpamChatItem type=0 tail=1
+
+Longer paired-send capture including statusType:
+tick 2.7152
+CKLoadMoreChatItem IMLoadMoreChatItem type=0 tail=1
+CKServiceChatItem IMServiceChatItem type=0 tail=1
+CKDateChatItem IMDateChatItem type=0 tail=1
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=0 tail=1
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=0 tail=1
+statusType=1
+CKMessageStatusChatItem IMMessageStatusChatItem type=0 tail=1
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=0 tail=1
+CKReportSpamChatItem IMReportSpamChatItem type=0 tail=1
+tick 3.2498
+CKLoadMoreChatItem IMLoadMoreChatItem type=0 tail=1
+CKServiceChatItem IMServiceChatItem type=0 tail=1
+CKDateChatItem IMDateChatItem type=0 tail=1
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=0 tail=1
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=1 tail=0
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=3 tail=1
+statusType=1
+CKMessageStatusChatItem IMMessageStatusChatItem type=0 tail=1
+CKReportSpamChatItem IMReportSpamChatItem type=0 tail=1
+tick 4.7230
+CKLoadMoreChatItem IMLoadMoreChatItem type=0 tail=1
+CKServiceChatItem IMServiceChatItem type=0 tail=1
+CKDateChatItem IMDateChatItem type=0 tail=1
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=0 tail=1
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=1 tail=0
+CKTextMessagePartChatItem IMTextMessagePartChatItem type=3 tail=1
+statusType=1
+CKMessageStatusChatItem IMMessageStatusChatItem type=0 tail=1
+CKReportSpamChatItem IMReportSpamChatItem type=0 tail=1

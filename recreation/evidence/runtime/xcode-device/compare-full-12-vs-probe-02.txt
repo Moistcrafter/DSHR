@@ -1,0 +1,131 @@
+REFERENCE: recon/reference/capture/12-conversation-KB-open/hierarchy.txt
+RECONSTRUCTION: recreation/evidence/runtime/xcode-device/chatkit-probe-02.hierarchy.txt
+
+NODE COUNTS: ref=109 app=86
+EXACT STRUCTURAL NODES (class+frame+identifier multiset): 56
+PARITY: 51.4% of reference nodes
+REF-ONLY: 53
+APP-ONLY: 30
+
+IDENTIFIERS: ref=12 app=11 common=9
+REF-ONLY IDS: ['MessageEntryView', 'Messages', 'heart_108']
+APP-ONLY IDS: ['CKChat', 'entryView']
+  BackButton               EXACT ref=(16.0, 62.0, 44.0, 44.0) app=(16.0, 62.0, 44.0, 44.0) delta=(0.0, 0.0, 0.0, 0.0)
+  CKBalloonTextView        DELTA ref=(25.0, 259.7, 163.3, 40.3) app=(25.0, 277.7, 158.7, 40.3) delta=(0.0, 18.0, -4.6, 0.0)
+  CenterPageView           EXACT ref=(0.0, 874.0, 402.0, 10.0) app=(0.0, 874.0, 402.0, 10.0) delta=(0.0, 0.0, 0.0, 0.0)
+  ConversationTitle        DELTA ref=(104.3, 117.0, 193.3, 32.3) app=(126.5, 117.0, 149.0, 32.3) delta=(22.2, 0.0, -44.3, 0.0)
+  Sticker                  DELTA ref=(16.0, 259.7, 181.3, 47.1) app=(16.0, 277.7, 176.7, 47.1) delta=(0.0, 18.0, -4.6, 0.0)
+  SystemInputAssistantView EXACT ref=(0.0, 874.0, 402.0, 44.0) app=(0.0, 874.0, 402.0, 44.0) delta=(0.0, 0.0, 0.0, 0.0)
+  Toolbar                  EXACT ref=(0.0, 0.0, 402.0, 874.0) app=(0.0, 0.0, 402.0, 874.0) delta=(0.0, 0.0, 0.0, 0.0)
+  TranscriptCollectionView EXACT ref=(0.0, 0.0, 402.0, 874.0) app=(0.0, 0.0, 402.0, 874.0) delta=(0.0, 0.0, 0.0, 0.0)
+  messageBodyField         EXACT ref=(91.0, 805.7, 238.7, 40.3) app=(91.0, 805.7, 238.7, 40.3) delta=(0.0, 0.0, 0.0, 0.0)
+
+CLASS COUNTS
+  ActivityIndicator        ref=0 app=1
+  Button                   ref=5 app=4
+  Cell                     ref=5 app=5
+  CollectionView           ref=1 app=1
+  Image                    ref=2 app=0
+  NavigationBar            ref=1 app=1
+  Other                    ref=79 app=61
+  ScrollView               ref=1 app=1
+  StaticText               ref=7 app=4
+  TextField                ref=1 app=1
+  TextView                 ref=1 app=1
+  Toolbar                  ref=3 app=3
+  Window                   ref=3 app=3
+
+DEPTH COUNTS
+  depth 0  ref=9 app=9
+  depth 1  ref=12 app=11
+  depth 2  ref=12 app=10
+  depth 3  ref=7 app=7
+  depth 4  ref=43 app=36
+  depth 5  ref=26 app=13
+
+REF-ONLY STRUCTURAL NODES (first 60)
+  Other (0.0, 0.0, 402.0, 874.0) id=''
+  NavigationBar (0.0, 62.0, 402.0, 95.3) id='Messages'
+  Button (171.0, 62.0, 60.0, 60.0) id=''
+  Image (171.0, 62.0, 60.0, 60.0) id=''
+  Button (104.3, 117.0, 193.3, 32.3) id='ConversationTitle'
+  Other (0.0, 805.0, 402.0, 69.0) id='MessageEntryView'
+  Other (296.7, 805.7, 30.0, 40.3) id=''
+  Other (323.7, 801.0, 3.0, 36.0) id=''
+  Other (91.0, 816.8, 238.7, 20.2) id=''
+  Other (94.0, 834.0, 232.7, 3.0) id=''
+  Other (80.0, 799.8, 273.8, 20.2) id=''
+  Other (80.0, 799.8, 273.8, 20.2) id=''
+  Other (336.0, 822.7, 30.0, 0.3) id=''
+  Other (336.0, 822.7, 30.0, 0.3) id=''
+  Cell (0.0, 170.7, 402.0, 26.3) id=''
+  Other (0.0, 170.7, 402.0, 26.3) id=''
+  StaticText (16.0, 170.7, 370.0, 26.3) id=''
+  StaticText (16.0, 170.7, 370.0, 26.3) id=''
+  Cell (0.0, 211.7, 402.0, 13.3) id=''
+  Other (0.0, 211.7, 402.0, 13.3) id=''
+  StaticText (16.0, 211.7, 370.0, 13.3) id=''
+  StaticText (16.0, 211.7, 370.0, 13.3) id=''
+  Cell (0.0, 231.9, 402.0, 43.4) id=''
+  Other (0.0, 231.9, 402.0, 43.4) id=''
+  Other (176.3, 231.9, 37.7, 43.7) id='Sticker'
+  Other (176.5, 231.9, 37.5, 43.4) id=''
+  Other (176.5, 231.9, 37.5, 43.4) id=''
+  Other (176.5, 231.9, 35.0, 35.0) id=''
+  Other (177.0, 232.4, 34.0, 34.0) id=''
+  Other (177.0, 232.4, 34.0, 34.0) id=''
+  Other (200.0, 259.6, 10.0, 10.0) id=''
+  Other (209.0, 270.3, 5.0, 5.0) id=''
+  Other (178.0, 233.4, 32.0, 32.0) id=''
+  Image (178.0, 233.4, 32.0, 32.0) id='heart_108'
+  Other (199.5, 259.1, 11.0, 11.0) id=''
+  Other (208.5, 269.8, 6.0, 6.0) id=''
+  Cell (0.0, 259.7, 402.0, 40.3) id=''
+  Other (16.0, 259.7, 181.3, 47.1) id='Sticker'
+  TextView (25.0, 259.7, 163.3, 40.3) id='CKBalloonTextView'
+  Other (25.0, 259.7, 163.3, 40.3) id=''
+  Other (25.0, 259.7, 163.3, 40.3) id=''
+  Other (25.0, 259.7, 163.3, 40.3) id=''
+  Other (19.0, 268.7, 206.0, 22.0) id=''
+  Cell (0.0, 316.0, 402.0, 70.0) id=''
+  Other (0.0, 316.0, 402.0, 70.0) id=''
+  StaticText (20.3, 316.0, 360.8, 26.3) id=''
+  StaticText (20.3, 316.0, 360.8, 26.3) id=''
+  Button (155.3, 352.3, 91.0, 23.3) id=''
+  StaticText (165.3, 357.3, 71.0, 13.3) id=''
+  Other (369.0, 157.3, 30.0, 647.7) id=''
+  Other (369.0, 157.3, 30.0, 647.7) id=''
+  Other (396.0, 563.3, 3.0, 238.7) id=''
+  Other (396.0, 563.3, 3.0, 238.7) id=''
+
+APP-ONLY STRUCTURAL NODES (first 60)
+  Other (0.0, 805.0, 402.0, 69.0) id='entryView'
+  Other (323.7, 807.0, 3.0, 36.0) id=''
+  Other (94.0, 840.0, 232.7, 3.0) id=''
+  Cell (0.0, 173.0, 402.0, 20.0) id=''
+  Other (0.0, 173.0, 402.0, 20.0) id=''
+  ActivityIndicator (191.0, 173.0, 20.0, 20.0) id=''
+  Cell (0.0, 216.3, 402.0, 26.3) id=''
+  Other (0.0, 216.3, 402.0, 26.3) id=''
+  Other (16.0, 216.3, 370.0, 26.3) id=''
+  StaticText (16.0, 216.3, 370.0, 26.3) id=''
+  Cell (0.0, 257.3, 402.0, 13.3) id=''
+  Other (0.0, 257.3, 402.0, 13.3) id=''
+  Other (16.0, 257.3, 370.0, 13.3) id=''
+  StaticText (16.0, 257.3, 370.0, 13.3) id=''
+  Cell (0.0, 277.7, 402.0, 40.3) id=''
+  Other (16.0, 277.7, 176.7, 47.1) id='Sticker'
+  TextView (25.0, 277.7, 158.7, 40.3) id='CKBalloonTextView'
+  Other (25.0, 277.7, 158.7, 40.3) id=''
+  Other (25.0, 277.7, 158.7, 40.3) id=''
+  Other (19.0, 286.7, 202.0, 22.0) id=''
+  Cell (0.0, 334.0, 402.0, 70.0) id=''
+  Other (0.0, 334.0, 402.0, 70.0) id=''
+  Other (20.3, 334.0, 360.8, 26.3) id=''
+  StaticText (20.3, 334.0, 360.8, 26.3) id=''
+  Button (155.3, 370.3, 91.0, 23.3) id=''
+  StaticText (165.3, 375.3, 71.0, 13.3) id=''
+  Other (396.0, 545.3, 3.0, 256.7) id=''
+  Other (396.0, 545.3, 3.0, 256.7) id=''
+  NavigationBar (0.0, 62.0, 402.0, 95.3) id='CKChat'
+  Button (126.5, 117.0, 149.0, 32.3) id='ConversationTitle'

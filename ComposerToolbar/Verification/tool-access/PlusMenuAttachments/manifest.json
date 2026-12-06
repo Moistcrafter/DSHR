@@ -1,0 +1,110 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "01A10248-3A20-4C66-8716-CAAB4A4260B7.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "menu-screenshot_0_360F850D-A4BC-4C8C-9209-0447900A7899.png",
+        "timestamp" : 1796549231.898
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "27933115-9FF8-4F93-A6D6-8611B7D5B720.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "menu-accessibility_0_5B42ECA2-50E8-46E9-916D-E27BB6B12828.txt",
+        "timestamp" : 1796549231.782
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "ABF5392C-30FF-49AB-9023-BCF5C1952ED2.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "typed-screenshot_0_085F522E-BEAE-4BD0-B7E4-73C03CBB53E5.png",
+        "timestamp" : 1796549226.856
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "D13B6A79-7711-4A34-9806-245577384B75.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "typed-accessibility_0_E8001C86-93A3-499D-AB52-50D560D2F645.txt",
+        "timestamp" : 1796549226.747
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "AAAC75AF-639A-4853-A870-DDEDC7D0455E.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "empty-screenshot_0_819108A4-C1ED-4C1A-9D11-51982B7F3A91.png",
+        "timestamp" : 1796549222.905
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "057351EF-0C37-4947-BDFE-5366A418AB16.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "empty-accessibility_0_9753899C-AA25-44A2-8B88-49A88DC20EEF.txt",
+        "timestamp" : 1796549222.761
+      }
+    ],
+    "testIdentifier" : "ComposerToolbarTests/testComposer()",
+    "testIdentifierURL" : "test://com.apple.xcode/ComposerToolbar/ComposerToolbarUITests/ComposerToolbarTests/testComposer"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "60F43D2B-59E1-48BD-AC4B-B8AA57A88720.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "menu-closed-screenshot_0_E14F1BDE-0405-4A2E-B085-F3C49AD29EE8.png",
+        "timestamp" : 1796549245.652
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "4F746B26-B301-43B2-B03E-7CBFE9848201.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "menu-closed-accessibility_0_21DE2412-0D8E-4802-B185-0353DAB0B93B.txt",
+        "timestamp" : 1796549245.554
+      }
+    ],
+    "testIdentifier" : "ComposerToolbarTests/testSendMenuPlacementKeyboardClosed()",
+    "testIdentifierURL" : "test://com.apple.xcode/ComposerToolbar/ComposerToolbarUITests/ComposerToolbarTests/testSendMenuPlacementKeyboardClosed"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "5D97F845-828D-438A-82A5-8851F3848AA3.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "menu-open-screenshot_0_FC05B8E0-A0D6-4416-BD20-E237EA886403.png",
+        "timestamp" : 1796549257.073
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "64A86C9F-43BB-4879-97AD-AE2208A7DC11",
+        "deviceName" : "Recreation Verify",
+        "exportedFileName" : "8A33F660-28E9-4153-A28B-22C7C8102A84.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "menu-open-accessibility_0_42B679FF-C449-4864-81B6-AEF862E23867.txt",
+        "timestamp" : 1796549256.965
+      }
+    ],
+    "testIdentifier" : "ComposerToolbarTests/testSendMenuPlacementKeyboardOpen()",
+    "testIdentifierURL" : "test://com.apple.xcode/ComposerToolbar/ComposerToolbarUITests/ComposerToolbarTests/testSendMenuPlacementKeyboardOpen"
+  }
+]

@@ -1,0 +1,102 @@
+
+___118-[CKTranscriptCollectionViewController _animateChatItemInsertion:inserted:wantsScrollToBottom:scrollToBottomDuration:]_block_invoke_3:
+0x1d0aaa1e4:  ff 03 02 d1   sub	sp, sp, #0x80
+0x1d0aaa1e8:  f6 57 05 a9   stp	x22, x21, [sp, #0x50]
+0x1d0aaa1ec:  f4 4f 06 a9   stp	x20, x19, [sp, #0x60]
+0x1d0aaa1f0:  fd 7b 07 a9   stp	fp, lr, [sp, #0x70]
+0x1d0aaa1f4:  fd c3 01 91   add	fp, sp, #0x70
+0x1d0aaa1f8:  f5 03 02 aa   mov	x21, x2
+0x1d0aaa1fc:  f4 03 00 aa   mov	x20, x0
+0x1d0aaa200:  2e 87 2b 94   bl	0x1d158beb8
+0x1d0aaa204:  f3 03 00 aa   mov	x19, x0
+0x1d0aaa208:  82 1e 40 f9   ldr	x2, [x20, #0x38]
+0x1d0aaa20c:  fd b5 2a 94   bl	_objc_msgSend$setInsertionType:
+0x1d0aaa210:  80 22 40 fd   ldr	d0, [x20, #0x40]
+0x1d0aaa214:  e0 03 13 aa   mov	x0, x19
+0x1d0aaa218:  f2 b5 2a 94   bl	_objc_msgSend$setInsertionDuration:
+0x1d0aaa21c:  88 1a 40 f9   ldr	x8, [x20, #0x30]
+0x1d0aaa220:  08 05 40 f9   ldr	x8, [x8, #0x8]
+0x1d0aaa224:  00 0d 40 fd   ldr	d0, [x8, #0x18]
+0x1d0aaa228:  e0 03 13 aa   mov	x0, x19
+0x1d0aaa22c:  e5 b5 2a 94   bl	_objc_msgSend$setInsertionBeginTime:
+0x1d0aaa230:  80 12 40 f9   ldr	x0, [x20, #0x20]
+0x1d0aaa234:  e2 03 13 aa   mov	x2, x19
+0x1d0aaa238:  02 b0 28 94   bl	_objc_msgSend$_animateAvatarFromGroupTypingIndicatorToIncomingCell:
+0x1d0aaa23c:  88 26 40 f9   ldr	x8, [x20, #0x48]
+0x1d0aaa240:  09 00 f0 92   mov	x9, #0x7fffffffffffffff
+0x1d0aaa244:  1f 01 09 eb   cmp	x8, x9
+0x1d0aaa248:  20 01 00 54   b.eq	loc_1d0aaa26c ; ⤵ 0x24
+0x1d0aaa24c:  e0 03 13 aa   mov	x0, x19
+0x1d0aaa250:  22 00 80 52   mov	w2, #0x1
+0x1d0aaa254:  d3 b5 2a 94   bl	_objc_msgSend$setInsertingWithReplyPreview:
+0x1d0aaa258:  88 26 40 f9   ldr	x8, [x20, #0x48]
+0x1d0aaa25c:  bf 02 08 eb   cmp	x21, x8
+0x1d0aaa260:  e2 27 9f 1a   cset	w2, cc
+0x1d0aaa264:  e0 03 13 aa   mov	x0, x19
+0x1d0aaa268:  be b5 2a 94   bl	_objc_msgSend$setInsertingBeforeReplyPreview:
+0x1d0aaa26c:  ; loc_1d0aaa26c
+0x1d0aaa26c:  72 82 2b 94   bl	0x1d158ac34
+0x1d0aaa270:  00 03 00 34   cbz	w0, loc_1d0aaa2d0 ; ⤵ 0x60
+0x1d0aaa274:  a0 46 00 f0   adrp	x0, 0x1d1381000
+0x1d0aaa278:  00 f0 0d 91   add	x0, x0, #0x37c ; "Transcript_UpdateAnimationGroup"
+0x1d0aaa27c:  f7 83 2b 94   bl	0x1d158b258
+0x1d0aaa280:  8d 86 2b 94   bl	0x1d158bcb4
+0x1d0aaa284:  f5 03 00 aa   mov	x21, x0
+0x1d0aaa288:  21 00 80 52   mov	w1, #0x1
+0x1d0aaa28c:  77 87 2b 94   bl	0x1d158c068
+0x1d0aaa290:  e0 01 00 34   cbz	w0, loc_1d0aaa2cc ; ⤵ 0x3c
+0x1d0aaa294:  88 12 40 f9   ldr	x8, [x20, #0x20]
+0x1d0aaa298:  29 43 00 f0   adrp	x9, 0x1d1311000
+0x1d0aaa29c:  20 35 45 fd   ldr	d0, [x9, #0xa68]
+0x1d0aaa2a0:  a0 03 1d bc   stur	s0, [fp, #-0x30]
+0x1d0aaa2a4:  a8 43 1d f8   stur	x8, [fp, #-0x2c]
+0x1d0aaa2a8:  40 ed ff b0   adrp	x0, 0x1d0853000
+0x1d0aaa2ac:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d0aaa2b0:  e3 48 00 b0   adrp	x3, 0x1d13c7000
+0x1d0aaa2b4:  63 84 0e 91   add	x3, x3, #0x3a1 ; "%p enter updateAnimationGroup: in _animateChatItemInsertion – will call performInsertion:"
+0x1d0aaa2b8:  a4 c3 00 d1   sub	x4, fp, #0x30
+0x1d0aaa2bc:  e1 03 15 aa   mov	x1, x21
+0x1d0aaa2c0:  22 00 80 52   mov	w2, #0x1
+0x1d0aaa2c4:  85 01 80 52   mov	w5, #0xc
+0x1d0aaa2c8:  52 85 2b 94   bl	0x1d158b810
+0x1d0aaa2cc:  ; loc_1d0aaa2cc
+0x1d0aaa2cc:  cb 86 2b 94   bl	0x1d158bdf8
+0x1d0aaa2d0:  ; loc_1d0aaa2d0
+0x1d0aaa2d0:  80 16 40 f9   ldr	x0, [x20, #0x28]
+0x1d0aaa2d4:  af 85 2b 94   bl	0x1d158b990
+0x1d0aaa2d8:  08 81 28 90   adrp	x8, 0x221aca000
+0x1d0aaa2dc:  08 09 46 f9   ldr	x8, [x8, #0xc10]
+0x1d0aaa2e0:  e8 0b 00 f9   str	x8, [sp, #0x10]
+0x1d0aaa2e4:  28 43 00 f0   adrp	x8, 0x1d1311000
+0x1d0aaa2e8:  00 f5 44 fd   ldr	d0, [x8, #0x9e8]
+0x1d0aaa2ec:  e0 0f 00 fd   str	d0, [sp, #0x18]
+0x1d0aaa2f0:  08 00 00 90   adrp	x8, 0x1d0aaa000
+0x1d0aaa2f4:  08 81 0d 91   add	x8, x8, #0x360 ; ___118-[CKTranscriptCollectionViewController _animateChatItemInsertion:inserted:wantsScrollToBottom:scrollToBottomDuration:]_block_invoke.1101
+0x1d0aaa2f8:  69 76 29 90   adrp	x9, 0x223976000
+0x1d0aaa2fc:  29 61 0b 91   add	x9, x9, #0x2d8 ; data_2239762d8 (__DATA_CONST.__const)
+0x1d0aaa300:  e8 27 02 a9   stp	x8, x9, [sp, #0x20]
+0x1d0aaa304:  88 16 40 f9   ldr	x8, [x20, #0x28]
+0x1d0aaa308:  80 0a c0 3d   ldr	q0, [x20, #0x20]
+0x1d0aaa30c:  e0 03 80 3d   str	q0, [sp]
+0x1d0aaa310:  23 87 2b 94   bl	0x1d158bf9c
+0x1d0aaa314:  e0 03 c0 3d   ldr	q0, [sp]
+0x1d0aaa318:  e0 0f 80 3d   str	q0, [sp, #0x30]
+0x1d0aaa31c:  e2 43 00 91   add	x2, sp, #0x10
+0x1d0aaa320:  e0 03 13 aa   mov	x0, x19
+0x1d0aaa324:  47 3a 2a 94   bl	_objc_msgSend$performInsertion:
+0x1d0aaa328:  e8 1f 40 f9   ldr	x8, [sp, #0x38]
+0x1d0aaa32c:  ce 86 2b 94   bl	0x1d158be64
+0x1d0aaa330:  a9 86 2b 94   bl	0x1d158bdd4
+0x1d0aaa334:  fd 7b 47 a9   ldp	fp, lr, [sp, #0x70]
+0x1d0aaa338:  f4 4f 46 a9   ldp	x20, x19, [sp, #0x60]
+0x1d0aaa33c:  f6 57 45 a9   ldp	x22, x21, [sp, #0x50]
+0x1d0aaa340:  ff 03 02 91   add	sp, sp, #0x80
+0x1d0aaa344:  c0 03 5f d6   ret
+0x1d0aaa348:  3f 04 00 71   cmp	w1, #0x1
+0x1d0aaa34c:  81 00 00 54   b.ne	loc_1d0aaa35c ; ⤵ 0x10
+0x1d0aaa350:  56 86 2b 94   bl	0x1d158bca8
+0x1d0aaa354:  64 86 2b 94   bl	0x1d158bce4
+0x1d0aaa358:  de ff ff 17   b	loc_1d0aaa2d0 ; ⤴ -0x88
+0x1d0aaa35c:  ; loc_1d0aaa35c
+0x1d0aaa35c:  fa 84 2b 94   bl	0x1d158b744
+

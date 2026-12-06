@@ -1,0 +1,11 @@
+
+sub_1d0e2ec7c:
+0x1d0e2ec7c:  42 5b 29 d0   adrp	x2, 0x223998000
+0x1d0e2ec80:  42 80 1a 91   add	x2, x2, #0x6a0 ; data_2239986a0 (__DATA_CONST.__const)
+0x1d0e2ec84:  04 00 00 b0   adrp	x4, 0x1d0e2f000
+0x1d0e2ec88:  84 c0 0b 91   add	x4, x4, #0x2f0
+0x1d0e2ec8c:  05 2e 00 90   adrp	x5, 0x1d13ee000
+0x1d0e2ec90:  a5 c0 37 91   add	x5, x5, #0xdf0 ; "didSelectTapback: nil guid on captured chatItem; skipping send during orb"
+0x1d0e2ec94:  03 00 80 52   mov	w3, #0
+0x1d0e2ec98:  4e 00 00 14   b	0x1d0e2edd0
+

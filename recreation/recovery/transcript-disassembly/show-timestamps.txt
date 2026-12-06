@@ -1,0 +1,30 @@
+
+-[CKTranscriptCollectionViewController showTranscriptTimestamps]:
+0x1d0a8e24c:  ff 03 01 d1   sub	sp, sp, #0x40
+0x1d0a8e250:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0a8e254:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0a8e258:  48 80 28 f0   adrp	x8, 0x221a99000
+0x1d0a8e25c:  08 d9 43 f9   ldr	x8, [x8, #0x7b0]
+0x1d0a8e260:  e9 81 28 90   adrp	x9, 0x221aca000
+0x1d0a8e264:  29 09 46 f9   ldr	x9, [x9, #0xc10]
+0x1d0a8e268:  e9 07 00 f9   str	x9, [sp, #0x8]
+0x1d0a8e26c:  09 44 00 f0   adrp	x9, 0x1d1311000
+0x1d0a8e270:  20 f5 44 fd   ldr	d0, [x9, #0x9e8]
+0x1d0a8e274:  e0 0b 00 fd   str	d0, [sp, #0x10]
+0x1d0a8e278:  09 00 00 90   adrp	x9, 0x1d0a8e000
+0x1d0a8e27c:  29 e1 0a 91   add	x9, x9, #0x2b8 ; ___64-[CKTranscriptCollectionViewController showTranscriptTimestamps]_block_invoke
+0x1d0a8e280:  0a 77 29 f0   adrp	x10, 0x223971000
+0x1d0a8e284:  4a 81 0f 91   add	x10, x10, #0x3e0 ; data_2239713e0 (__DATA_CONST.__const)
+0x1d0a8e288:  e9 ab 01 a9   stp	x9, x10, [sp, #0x18]
+0x1d0a8e28c:  e0 17 00 f9   str	x0, [sp, #0x28]
+0x1d0a8e290:  00 10 6a 1e   fmov	d0, #0.25000000
+0x1d0a8e294:  01 e4 00 6f   movi	v1.2d, #0
+0x1d0a8e298:  e3 23 00 91   add	x3, sp, #0x8
+0x1d0a8e29c:  e0 03 08 aa   mov	x0, x8
+0x1d0a8e2a0:  02 00 80 d2   mov	x2, #0
+0x1d0a8e2a4:  04 00 80 d2   mov	x4, #0
+0x1d0a8e2a8:  d6 86 29 94   bl	_objc_msgSend$animateWithDuration:delay:options:animations:completion:
+0x1d0a8e2ac:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0a8e2b0:  ff 03 01 91   add	sp, sp, #0x40
+0x1d0a8e2b4:  c0 03 5f d6   ret
+

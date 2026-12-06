@@ -1,0 +1,137 @@
+0x1d0c24f60:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1d0c24f64:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d0c24f68:  fd 43 00 91   add	fp, sp, #0x10
+0x1d0c24f6c:  f3 03 00 aa   mov	x19, x0
+0x1d0c24f70:  00 c0 00 91   add	x0, x0, #0x30
+0x1d0c24f74:  74 9b 25 94   bl	0x1d158bd44
+0x1d0c24f78:  f4 03 00 aa   mov	x20, x0
+0x1d0c24f7c:  e2 03 13 aa   mov	x2, x19
+0x1d0c24f80:  e8 58 23 94   bl	0x1d14fb320 ; _objc_msgSend$chatInputControllerShouldEndDeferringSystemNavigationPopGestureForPlusButton:
+0x1d0c24f84:  9a 9b 25 94   bl	0x1d158bdec
+0x1d0c24f88:  e0 03 13 aa   mov	x0, x19
+0x1d0c24f8c:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d0c24f90:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d0c24f94:  63 22 25 14   b	0x1d156d920 ; _objc_msgSend$showPhotosExtension
+0x1d0c24f98:  ff 43 04 d1   sub	sp, sp, #0x110
+0x1d0c24f9c:  fc 6f 0b a9   stp	x28, x27, [sp, #0xb0]
+0x1d0c24fa0:  fa 67 0c a9   stp	x26, x25, [sp, #0xc0]
+0x1d0c24fa4:  f8 5f 0d a9   stp	x24, x23, [sp, #0xd0]
+0x1d0c24fa8:  f6 57 0e a9   stp	x22, x21, [sp, #0xe0]
+0x1d0c24fac:  f4 4f 0f a9   stp	x20, x19, [sp, #0xf0]
+0x1d0c24fb0:  fd 7b 10 a9   stp	fp, lr, [sp, #0x100]
+0x1d0c24fb4:  fd 03 04 91   add	fp, sp, #0x100
+0x1d0c24fb8:  f4 03 00 aa   mov	x20, x0
+0x1d0c24fbc:  e9 9b 25 94   bl	0x1d158bf60
+0x1d0c24fc0:  fb 03 00 aa   mov	x27, x0
+0x1d0c24fc4:  e0 6d 29 f0   adrp	x0, 0x2239e3000
+0x1d0c24fc8:  00 40 3b 91   add	x0, x0, #0xed0
+0x1d0c24fcc:  e1 6d 29 f0   adrp	x1, 0x2239e3000
+0x1d0c24fd0:  21 c0 3b 91   add	x1, x1, #0xef0
+0x1d0c24fd4:  3b 98 25 94   bl	0x1d158b0c0
+0x1d0c24fd8:  e1 03 00 aa   mov	x1, x0
+0x1d0c24fdc:  e0 03 1b aa   mov	x0, x27
+0x1d0c24fe0:  68 9b 25 94   bl	0x1d158bd80
+0x1d0c24fe4:  80 0d 00 36   tbz	w0, #0, 0x1d0c25194
+0x1d0c24fe8:  02 d8 ff 97   bl	0x1d0c1aff0 ; _CKChatInputControllerLogHandle
+0x1d0c24fec:  32 9b 25 94   bl	0x1d158bcb4
+0x1d0c24ff0:  f5 03 00 aa   mov	x21, x0
+0x1d0c24ff4:  21 00 80 52   mov	w1, #0x1
+0x1d0c24ff8:  1c 9c 25 94   bl	0x1d158c068
+0x1d0c24ffc:  60 01 00 34   cbz	w0, 0x1d0c25028
+0x1d0c25000:  ff c3 00 79   strh	wzr, [sp, #0x60]
+0x1d0c25004:  60 e1 ff d0   adrp	x0, 0x1d0853000
+0x1d0c25008:  00 00 00 91   add	x0, x0, #0
+0x1d0c2500c:  a3 3d 00 b0   adrp	x3, 0x1d13da000
+0x1d0c25010:  63 5c 18 91   add	x3, x3, #0x617
+0x1d0c25014:  e4 83 01 91   add	x4, sp, #0x60
+0x1d0c25018:  e1 03 15 aa   mov	x1, x21
+0x1d0c2501c:  22 00 80 52   mov	w2, #0x1
+0x1d0c25020:  45 00 80 52   mov	w5, #0x2
+0x1d0c25024:  fb 99 25 94   bl	0x1d158b810
+0x1d0c25028:  74 9b 25 94   bl	0x1d158bdf8
+0x1d0c2502c:  48 6f 28 f0   adrp	x8, 0x221a10000
+0x1d0c25030:  08 05 40 f9   ldr	x8, [x8, #0x8]
+0x1d0c25034:  16 01 40 f9   ldr	x22, [x8]
+0x1d0c25038:  e0 03 16 aa   mov	x0, x22
+0x1d0c2503c:  78 95 25 94   bl	0x1d158a61c
+0x1d0c25040:  1d 9b 25 94   bl	0x1d158bcb4
+0x1d0c25044:  f5 03 00 aa   mov	x21, x0
+0x1d0c25048:  b1 9b 25 94   bl	0x1d158bf0c
+0x1d0c2504c:  f6 03 00 aa   mov	x22, x0
+0x1d0c25050:  33 75 29 b0   adrp	x19, 0x223aca000
+0x1d0c25054:  60 02 42 f9   ldr	x0, [x19, #0x400]
+0x1d0c25058:  62 13 25 94   bl	0x1d1569de0 ; _objc_msgSend$sharedInstance
+0x1d0c2505c:  16 9b 25 94   bl	0x1d158bcb4
+0x1d0c25060:  f8 03 00 aa   mov	x24, x0
+0x1d0c25064:  e2 03 15 aa   mov	x2, x21
+0x1d0c25068:  c6 6d 25 94   bl	0x1d1580780 ; _objc_msgSend$viewControllerForPluginIdentifier:
+0x1d0c2506c:  12 9b 25 94   bl	0x1d158bcb4
+0x1d0c25070:  f7 03 00 aa   mov	x23, x0
+0x1d0c25074:  6a 9b 25 94   bl	0x1d158be1c
+0x1d0c25078:  88 68 28 d0   adrp	x8, 0x221937000
+0x1d0c2507c:  00 c1 46 f9   ldr	x0, [x8, #0xd80]
+0x1d0c25080:  90 9b 23 94   bl	0x1d150bec0 ; _objc_msgSend$dictionary
+0x1d0c25084:  0c 9b 25 94   bl	0x1d158bcb4
+0x1d0c25088:  f8 03 00 aa   mov	x24, x0
+0x1d0c2508c:  e8 a1 33 b0   adrp	x8, 0x238062000
+0x1d0c25090:  01 f5 1e 91   add	x1, x8, #0x7bd
+0x1d0c25094:  e0 03 1b aa   mov	x0, x27
+0x1d0c25098:  40 9b 25 94   bl	0x1d158bd98
+0x1d0c2509c:  60 01 00 36   tbz	w0, #0, 0x1d0c250c8
+0x1d0c250a0:  e0 03 1b aa   mov	x0, x27
+0x1d0c250a4:  cf 52 24 94   bl	0x1d1539be0 ; _objc_msgSend$photosQueryData
+0x1d0c250a8:  03 9b 25 94   bl	0x1d158bcb4
+0x1d0c250ac:  f9 03 00 aa   mov	x25, x0
+0x1d0c250b0:  e3 6d 29 d0   adrp	x3, 0x2239e3000
+0x1d0c250b4:  63 40 3c 91   add	x3, x3, #0xf10
+0x1d0c250b8:  e0 03 18 aa   mov	x0, x24
+0x1d0c250bc:  e2 03 19 aa   mov	x2, x25
+0x1d0c250c0:  d8 de 24 94   bl	0x1d155cc20 ; _objc_msgSend$setObject:forKeyedSubscript:
+0x1d0c250c4:  59 9b 25 94   bl	0x1d158be28
+0x1d0c250c8:  08 c9 33 d0   adrp	x8, 0x238547000
+0x1d0c250cc:  01 19 27 91   add	x1, x8, #0x9c6
+0x1d0c250d0:  e0 03 17 aa   mov	x0, x23
+0x1d0c250d4:  31 9b 25 94   bl	0x1d158bd98
+0x1d0c250d8:  80 03 00 36   tbz	w0, #0, 0x1d0c25148
+0x1d0c250dc:  e0 03 17 aa   mov	x0, x23
+0x1d0c250e0:  e2 03 14 aa   mov	x2, x20
+0x1d0c250e4:  df f3 24 94   bl	0x1d1562060 ; _objc_msgSend$setSendDelegate:
+0x1d0c250e8:  e0 03 18 aa   mov	x0, x24
+0x1d0c250ec:  ed 87 23 94   bl	0x1d15070a0 ; _objc_msgSend$copy
+0x1d0c250f0:  f9 03 00 aa   mov	x25, x0
+0x1d0c250f4:  68 37 00 90   adrp	x8, 0x1d1311000
+0x1d0c250f8:  00 f5 44 fd   ldr	d0, [x8, #0x9e8]
+0x1d0c250fc:  28 75 28 b0   adrp	x8, 0x221aca000
+0x1d0c25100:  08 09 46 f9   ldr	x8, [x8, #0xc10]
+0x1d0c25104:  e8 3f 00 f9   str	x8, [sp, #0x78]
+0x1d0c25108:  e0 43 00 fd   str	d0, [sp, #0x80]
+0x1d0c2510c:  08 00 00 90   adrp	x8, 0x1d0c25000
+0x1d0c25110:  08 f1 16 91   add	x8, x8, #0x5bc
+0x1d0c25114:  89 6a 29 b0   adrp	x9, 0x223976000
+0x1d0c25118:  29 61 0b 91   add	x9, x9, #0x2d8
+0x1d0c2511c:  e8 a7 08 a9   stp	x8, x9, [sp, #0x88]
+0x1d0c25120:  78 9b 25 94   bl	0x1d158bf00
+0x1d0c25124:  e0 d3 09 a9   stp	x0, x20, [sp, #0x98]
+0x1d0c25128:  e4 e3 01 91   add	x4, sp, #0x78
+0x1d0c2512c:  e0 03 17 aa   mov	x0, x23
+0x1d0c25130:  e2 03 19 aa   mov	x2, x25
+0x1d0c25134:  e3 03 16 aa   mov	x3, x22
+0x1d0c25138:  ea cc 23 94   bl	0x1d15184e0 ; _objc_msgSend$handleTextInputPayload:withPayloadID:completion:
+0x1d0c2513c:  3b 9b 25 94   bl	0x1d158be28
+0x1d0c25140:  e8 4f 40 f9   ldr	x8, [sp, #0x98]
+0x1d0c25144:  48 9b 25 94   bl	0x1d158be64
+0x1d0c25148:  60 02 42 f9   ldr	x0, [x19, #0x400]
+0x1d0c2514c:  25 13 25 94   bl	0x1d1569de0 ; _objc_msgSend$sharedInstance
+0x1d0c25150:  d9 9a 25 94   bl	0x1d158bcb4
+0x1d0c25154:  f9 03 00 aa   mov	x25, x0
+0x1d0c25158:  e2 03 15 aa   mov	x2, x21
+0x1d0c2515c:  e9 57 24 94   bl	0x1d153b100 ; _objc_msgSend$pluginForExtensionIdentifier:
+0x1d0c25160:  d5 9a 25 94   bl	0x1d158bcb4
+0x1d0c25164:  fa 03 00 aa   mov	x26, x0
+0x1d0c25168:  e0 03 14 aa   mov	x0, x20
+0x1d0c2516c:  e2 03 1a aa   mov	x2, x26
+0x1d0c25170:  03 00 80 d2   mov	x3, #0
+0x1d0c25174:  24 00 80 52   mov	w4, #0x1
+0x1d0c25178:  62 60 24 94   bl	0x1d153d300 ; _objc_msgSend$presentModernCardForPlugin:dataSource:presentationStyle:
+0x1d0c2517c:  2e 9b 25 94   bl	0x1d158be34
+

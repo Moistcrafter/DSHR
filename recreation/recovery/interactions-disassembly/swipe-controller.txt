@@ -1,0 +1,196 @@
+
+-[CKBalloonSwipeController swipeToReplyGestureHandler:]:
+0x1d0d7234c:  ff 83 01 d1   sub	sp, sp, #0x60
+0x1d0d72350:  f8 5f 02 a9   stp	x24, x23, [sp, #0x20]
+0x1d0d72354:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0x1d0d72358:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0x1d0d7235c:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0x1d0d72360:  fd 43 01 91   add	fp, sp, #0x50
+0x1d0d72364:  f4 03 00 aa   mov	x20, x0
+0x1d0d72368:  e0 66 20 94   bl	0x1d158bee8
+0x1d0d7236c:  f3 03 00 aa   mov	x19, x0
+0x1d0d72370:  e0 03 14 aa   mov	x0, x20
+0x1d0d72374:  2b 1f 1e 94   bl	_objc_msgSend$cell
+0x1d0d72378:  4f 66 20 94   bl	0x1d158bcb4
+0x1d0d7237c:  f5 03 00 aa   mov	x21, x0
+0x1d0d72380:  9e 66 20 94   bl	0x1d158bdf8
+0x1d0d72384:  15 07 00 b4   cbz	x21, loc_1d0d72464 ; ⤵ 0xe0
+0x1d0d72388:  e0 03 13 aa   mov	x0, x19
+0x1d0d7238c:  bd f8 1f 94   bl	_objc_msgSend$state
+0x1d0d72390:  08 0c 00 d1   sub	x8, x0, #0x3
+0x1d0d72394:  1f 0d 00 f1   cmp	x8, #0x3
+0x1d0d72398:  22 09 00 54   b.hs	loc_1d0d724bc ; ⤵ 0x124
+0x1d0d7239c:  26 62 20 94   bl	0x1d158ac34
+0x1d0d723a0:  00 05 00 34   cbz	w0, loc_1d0d72440 ; ⤵ 0xa0
+0x1d0d723a4:  20 31 00 90   adrp	x0, 0x1d1396000
+0x1d0d723a8:  00 14 3e 91   add	x0, x0, #0xf85 ; "CKBalloonSwipeController"
+0x1d0d723ac:  ab 63 20 94   bl	0x1d158b258
+0x1d0d723b0:  41 66 20 94   bl	0x1d158bcb4
+0x1d0d723b4:  f5 03 00 aa   mov	x21, x0
+0x1d0d723b8:  21 00 80 52   mov	w1, #0x1
+0x1d0d723bc:  2b 67 20 94   bl	0x1d158c068
+0x1d0d723c0:  e0 03 00 34   cbz	w0, loc_1d0d7243c ; ⤵ 0x7c
+0x1d0d723c4:  e0 03 14 aa   mov	x0, x20
+0x1d0d723c8:  16 1f 1e 94   bl	_objc_msgSend$cell
+0x1d0d723cc:  3a 66 20 94   bl	0x1d158bcb4
+0x1d0d723d0:  f6 03 00 aa   mov	x22, x0
+0x1d0d723d4:  e0 03 14 aa   mov	x0, x20
+0x1d0d723d8:  12 1f 1e 94   bl	_objc_msgSend$cell
+0x1d0d723dc:  36 66 20 94   bl	0x1d158bcb4
+0x1d0d723e0:  f7 03 00 aa   mov	x23, x0
+0x1d0d723e4:  4f 0b 1e 94   bl	_objc_msgSend$balloonView
+0x1d0d723e8:  33 66 20 94   bl	0x1d158bcb4
+0x1d0d723ec:  f8 03 00 aa   mov	x24, x0
+0x1d0d723f0:  e8 2c 00 f0   adrp	x8, 0x1d1311000
+0x1d0d723f4:  00 c5 47 fd   ldr	d0, [x8, #0xf88]
+0x1d0d723f8:  e0 03 00 bd   str	s0, [sp]
+0x1d0d723fc:  f6 43 00 f8   stur	x22, [sp, #0x4]
+0x1d0d72400:  08 00 81 52   mov	w8, #0x800
+0x1d0d72404:  e8 1b 00 79   strh	w8, [sp, #0xc]
+0x1d0d72408:  e0 e3 00 f8   stur	x0, [sp, #0xe]
+0x1d0d7240c:  00 d7 ff b0   adrp	x0, 0x1d0853000
+0x1d0d72410:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d0d72414:  c3 33 00 b0   adrp	x3, 0x1d13eb000
+0x1d0d72418:  63 10 01 91   add	x3, x3, #0x44 ; "CKBalloonSwipeController detected end swipe on balloon <%p> in cell <%p>."
+0x1d0d7241c:  e4 03 00 91   mov	x4, sp
+0x1d0d72420:  e1 03 15 aa   mov	x1, x21
+0x1d0d72424:  22 00 80 52   mov	w2, #0x1
+0x1d0d72428:  c5 02 80 52   mov	w5, #0x16
+0x1d0d7242c:  f9 64 20 94   bl	0x1d158b810
+0x1d0d72430:  7b 66 20 94   bl	0x1d158be1c
+0x1d0d72434:  77 66 20 94   bl	0x1d158be10
+0x1d0d72438:  73 66 20 94   bl	0x1d158be04
+0x1d0d7243c:  ; loc_1d0d7243c
+0x1d0d7243c:  6f 66 20 94   bl	0x1d158bdf8
+0x1d0d72440:  ; loc_1d0d72440
+0x1d0d72440:  e0 03 14 aa   mov	x0, x20
+0x1d0d72444:  f7 1e 1e 94   bl	_objc_msgSend$cell
+0x1d0d72448:  1b 66 20 94   bl	0x1d158bcb4
+0x1d0d7244c:  f5 03 00 aa   mov	x21, x0
+0x1d0d72450:  e0 03 14 aa   mov	x0, x20
+0x1d0d72454:  e2 03 13 aa   mov	x2, x19
+0x1d0d72458:  e3 03 15 aa   mov	x3, x21
+0x1d0d7245c:  09 a9 1d 94   bl	_objc_msgSend$_gestureFinished:forCell:
+0x1d0d72460:  55 00 00 14   b	loc_1d0d725b4 ; ⤵ 0x154
+0x1d0d72464:  ; loc_1d0d72464
+0x1d0d72464:  f4 61 20 94   bl	0x1d158ac34
+0x1d0d72468:  80 0a 00 34   cbz	w0, loc_1d0d725b8 ; ⤵ 0x150
+0x1d0d7246c:  20 31 00 90   adrp	x0, 0x1d1396000
+0x1d0d72470:  00 14 3e 91   add	x0, x0, #0xf85 ; "CKBalloonSwipeController"
+0x1d0d72474:  79 63 20 94   bl	0x1d158b258
+0x1d0d72478:  0f 66 20 94   bl	0x1d158bcb4
+0x1d0d7247c:  f4 03 00 aa   mov	x20, x0
+0x1d0d72480:  21 00 80 52   mov	w1, #0x1
+0x1d0d72484:  f9 66 20 94   bl	0x1d158c068
+0x1d0d72488:  60 01 00 34   cbz	w0, loc_1d0d724b4 ; ⤵ 0x2c
+0x1d0d7248c:  ff 03 00 79   strh	wzr, [sp]
+0x1d0d72490:  00 d7 ff b0   adrp	x0, 0x1d0853000
+0x1d0d72494:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d0d72498:  c3 33 00 90   adrp	x3, 0x1d13ea000
+0x1d0d7249c:  63 bc 3e 91   add	x3, x3, #0xfaf ; "CKBalloonSwipeController's cell was deallocated. Gesture is now a no-op."
+0x1d0d724a0:  e4 03 00 91   mov	x4, sp
+0x1d0d724a4:  e1 03 14 aa   mov	x1, x20
+0x1d0d724a8:  22 00 80 52   mov	w2, #0x1
+0x1d0d724ac:  45 00 80 52   mov	w5, #0x2
+0x1d0d724b0:  d8 64 20 94   bl	0x1d158b810
+0x1d0d724b4:  ; loc_1d0d724b4
+0x1d0d724b4:  4e 66 20 94   bl	0x1d158bdec
+0x1d0d724b8:  40 00 00 14   b	loc_1d0d725b8 ; ⤵ 0x100
+0x1d0d724bc:  ; loc_1d0d724bc
+0x1d0d724bc:  1f 08 00 f1   cmp	x0, #0x2
+0x1d0d724c0:  a0 06 00 54   b.eq	loc_1d0d72594 ; ⤵ 0xd4
+0x1d0d724c4:  1f 04 00 f1   cmp	x0, #0x1
+0x1d0d724c8:  81 07 00 54   b.ne	loc_1d0d725b8 ; ⤵ 0xf0
+0x1d0d724cc:  da 61 20 94   bl	0x1d158ac34
+0x1d0d724d0:  00 05 00 34   cbz	w0, loc_1d0d72570 ; ⤵ 0xa0
+0x1d0d724d4:  20 31 00 90   adrp	x0, 0x1d1396000
+0x1d0d724d8:  00 14 3e 91   add	x0, x0, #0xf85 ; "CKBalloonSwipeController"
+0x1d0d724dc:  5f 63 20 94   bl	0x1d158b258
+0x1d0d724e0:  f5 65 20 94   bl	0x1d158bcb4
+0x1d0d724e4:  f5 03 00 aa   mov	x21, x0
+0x1d0d724e8:  21 00 80 52   mov	w1, #0x1
+0x1d0d724ec:  df 66 20 94   bl	0x1d158c068
+0x1d0d724f0:  e0 03 00 34   cbz	w0, loc_1d0d7256c ; ⤵ 0x7c
+0x1d0d724f4:  e0 03 14 aa   mov	x0, x20
+0x1d0d724f8:  ca 1e 1e 94   bl	_objc_msgSend$cell
+0x1d0d724fc:  ee 65 20 94   bl	0x1d158bcb4
+0x1d0d72500:  f6 03 00 aa   mov	x22, x0
+0x1d0d72504:  e0 03 14 aa   mov	x0, x20
+0x1d0d72508:  c6 1e 1e 94   bl	_objc_msgSend$cell
+0x1d0d7250c:  ea 65 20 94   bl	0x1d158bcb4
+0x1d0d72510:  f7 03 00 aa   mov	x23, x0
+0x1d0d72514:  03 0b 1e 94   bl	_objc_msgSend$balloonView
+0x1d0d72518:  e7 65 20 94   bl	0x1d158bcb4
+0x1d0d7251c:  f8 03 00 aa   mov	x24, x0
+0x1d0d72520:  e8 2c 00 f0   adrp	x8, 0x1d1311000
+0x1d0d72524:  00 c5 47 fd   ldr	d0, [x8, #0xf88]
+0x1d0d72528:  e0 03 00 bd   str	s0, [sp]
+0x1d0d7252c:  f6 43 00 f8   stur	x22, [sp, #0x4]
+0x1d0d72530:  08 00 81 52   mov	w8, #0x800
+0x1d0d72534:  e8 1b 00 79   strh	w8, [sp, #0xc]
+0x1d0d72538:  e0 e3 00 f8   stur	x0, [sp, #0xe]
+0x1d0d7253c:  00 d7 ff b0   adrp	x0, 0x1d0853000
+0x1d0d72540:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x1d0d72544:  c3 33 00 90   adrp	x3, 0x1d13ea000
+0x1d0d72548:  63 e0 3f 91   add	x3, x3, #0xff8 ; "CKBalloonSwipeController detected begin swipe on balloon <%p> in cell <%p>."
+0x1d0d7254c:  e4 03 00 91   mov	x4, sp
+0x1d0d72550:  e1 03 15 aa   mov	x1, x21
+0x1d0d72554:  22 00 80 52   mov	w2, #0x1
+0x1d0d72558:  c5 02 80 52   mov	w5, #0x16
+0x1d0d7255c:  ad 64 20 94   bl	0x1d158b810
+0x1d0d72560:  2f 66 20 94   bl	0x1d158be1c
+0x1d0d72564:  2b 66 20 94   bl	0x1d158be10
+0x1d0d72568:  27 66 20 94   bl	0x1d158be04
+0x1d0d7256c:  ; loc_1d0d7256c
+0x1d0d7256c:  23 66 20 94   bl	0x1d158bdf8
+0x1d0d72570:  ; loc_1d0d72570
+0x1d0d72570:  e0 03 14 aa   mov	x0, x20
+0x1d0d72574:  ab 1e 1e 94   bl	_objc_msgSend$cell
+0x1d0d72578:  cf 65 20 94   bl	0x1d158bcb4
+0x1d0d7257c:  f5 03 00 aa   mov	x21, x0
+0x1d0d72580:  e0 03 14 aa   mov	x0, x20
+0x1d0d72584:  e2 03 13 aa   mov	x2, x19
+0x1d0d72588:  e3 03 15 aa   mov	x3, x21
+0x1d0d7258c:  ad a8 1d 94   bl	_objc_msgSend$_gestureBegan:forCell:
+0x1d0d72590:  09 00 00 14   b	loc_1d0d725b4 ; ⤵ 0x24
+0x1d0d72594:  ; loc_1d0d72594
+0x1d0d72594:  e0 03 14 aa   mov	x0, x20
+0x1d0d72598:  a2 1e 1e 94   bl	_objc_msgSend$cell
+0x1d0d7259c:  c6 65 20 94   bl	0x1d158bcb4
+0x1d0d725a0:  f5 03 00 aa   mov	x21, x0
+0x1d0d725a4:  e0 03 14 aa   mov	x0, x20
+0x1d0d725a8:  e2 03 13 aa   mov	x2, x19
+0x1d0d725ac:  e3 03 15 aa   mov	x3, x21
+0x1d0d725b0:  ac a8 1d 94   bl	_objc_msgSend$_gestureChanged:forCell:
+0x1d0d725b4:  ; loc_1d0d725b4
+0x1d0d725b4:  11 66 20 94   bl	0x1d158bdf8
+0x1d0d725b8:  ; loc_1d0d725b8
+0x1d0d725b8:  07 66 20 94   bl	0x1d158bdd4
+0x1d0d725bc:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0x1d0d725c0:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0x1d0d725c4:  f6 57 43 a9   ldp	x22, x21, [sp, #0x30]
+0x1d0d725c8:  f8 5f 42 a9   ldp	x24, x23, [sp, #0x20]
+0x1d0d725cc:  ff 83 01 91   add	sp, sp, #0x60
+0x1d0d725d0:  c0 03 5f d6   ret
+0x1d0d725d4:  01 00 00 14   b	loc_1d0d725d8 ; ⤵ 0x4
+0x1d0d725d8:  ; loc_1d0d725d8
+0x1d0d725d8:  3f 04 00 71   cmp	w1, #0x1
+0x1d0d725dc:  e1 01 00 54   b.ne	loc_1d0d72618 ; ⤵ 0x3c
+0x1d0d725e0:  b2 65 20 94   bl	0x1d158bca8
+0x1d0d725e4:  c0 65 20 94   bl	0x1d158bce4
+0x1d0d725e8:  e2 ff ff 17   b	loc_1d0d72570 ; ⤴ -0x78
+0x1d0d725ec:  06 00 00 14   b	loc_1d0d72604 ; ⤵ 0x18
+0x1d0d725f0:  3f 04 00 71   cmp	w1, #0x1
+0x1d0d725f4:  21 01 00 54   b.ne	loc_1d0d72618 ; ⤵ 0x24
+0x1d0d725f8:  ac 65 20 94   bl	0x1d158bca8
+0x1d0d725fc:  ba 65 20 94   bl	0x1d158bce4
+0x1d0d72600:  ee ff ff 17   b	loc_1d0d725b8 ; ⤴ -0x48
+0x1d0d72604:  ; loc_1d0d72604
+0x1d0d72604:  3f 04 00 71   cmp	w1, #0x1
+0x1d0d72608:  81 00 00 54   b.ne	loc_1d0d72618 ; ⤵ 0x10
+0x1d0d7260c:  a7 65 20 94   bl	0x1d158bca8
+0x1d0d72610:  b5 65 20 94   bl	0x1d158bce4
+0x1d0d72614:  8b ff ff 17   b	loc_1d0d72440 ; ⤴ -0x1d4
+0x1d0d72618:  ; loc_1d0d72618
+0x1d0d72618:  4b 64 20 94   bl	0x1d158b744
+

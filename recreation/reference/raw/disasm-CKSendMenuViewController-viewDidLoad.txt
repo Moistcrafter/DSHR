@@ -1,0 +1,310 @@
+
+viewDidLoad
+0x1d0f021bc:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1d0f021c0:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0f021c4:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0f021c8:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0f021cc:  2c 27 1a 94   bl	j__objc_retain
+0x1d0f021d0:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d0f021d4:  f4 03 00 aa   mov	x20, x0
+0x1d0f021d8:  b5 fe ff 97   bl	0x1d0f01cac
+0x1d0f021dc:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d0f021e0:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0f021e4:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0f021e8:  ff c3 00 91   add	sp, sp, #0x30
+0x1d0f021ec:  f1 26 1a 14   b	j__objc_release
+0x1d0f021f0:  f8 5f bc a9   stp	x24, x23, [sp, #-0x40]!
+0x1d0f021f4:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1d0f021f8:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0f021fc:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0f02200:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0f02204:  ff 43 00 d1   sub	sp, sp, #0x10
+0x1d0f02208:  f6 03 00 aa   mov	x22, x0
+0x1d0f0220c:  e0 dd 2e d0   adrp	x0, 0x22eac0000
+0x1d0f02210:  00 20 29 91   add	x0, x0, #0xa48 ; data_22eac0a48 (ChatKit/__DATA.__data)
+0x1d0f02214:  21 21 00 b0   adrp	x1, 0x1d1327000
+0x1d0f02218:  21 00 19 91   add	x1, x1, #0x640
+0x1d0f0221c:  b9 02 fa 97   bl	___swift_instantiateConcreteTypeFromMangledNameV2
+0x1d0f02220:  f3 03 00 aa   mov	x19, x0
+0x1d0f02224:  17 80 5f f8   ldur	x23, [x0, #-0x8]
+0x1d0f02228:  e8 22 40 f9   ldr	x8, [x23, #0x40]
+0x1d0f0222c:  08 3d 00 91   add	x8, x8, #0xf
+0x1d0f02230:  08 ed 7c 92   and	x8, x8, #0xfffffffffffffff0
+0x1d0f02234:  e9 03 00 91   mov	x9, sp
+0x1d0f02238:  35 01 08 cb   sub	x21, x9, x8
+0x1d0f0223c:  bf 02 00 91   mov	sp, x21
+0x1d0f02240:  00 00 80 d2   mov	x0, #0
+0x1d0f02244:  c4 05 00 94   bl	_$s7ChatKit22SendMenuViewControllerCMa
+0x1d0f02248:  a8 8a 33 f0   adrp	x8, 0x238059000
+0x1d0f0224c:  01 9d 2f 91   add	x1, x8, #0xbe7 ; viewWillAppear:
+0x1d0f02250:  b4 03 3c a9   stp	x20, x0, [fp, #-0x40]
+0x1d0f02254:  a0 03 01 d1   sub	x0, fp, #0x40
+0x1d0f02258:  c2 02 00 12   and	w2, w22, #0x1
+0x1d0f0225c:  c3 26 1a 94   bl	j__objc_msgSendSuper2
+0x1d0f02260:  e8 dd 2e d0   adrp	x8, 0x22eac0000
+0x1d0f02264:  08 f9 44 f9   ldr	x8, [x8, #0x9f0]
+0x1d0f02268:  89 6a 68 38   ldrb	w9, [x20, x8]
+0x1d0f0226c:  49 02 00 37   tbnz	w9, #0, loc_1d0f022b4 ; ⤵ 0x48
+0x1d0f02270:  29 00 80 52   mov	w9, #0x1
+0x1d0f02274:  89 6a 28 38   strb	w9, [x20, x8]
+0x1d0f02278:  e8 03 15 aa   mov	x8, x21
+0x1d0f0227c:  20 00 80 52   mov	w0, #0x1
+0x1d0f02280:  13 da 01 94   bl	0x1d0f78acc
+0x1d0f02284:  18 fd ff 97   bl	0x1d0f016e4
+0x1d0f02288:  f4 03 00 aa   mov	x20, x0
+0x1d0f0228c:  e0 03 15 aa   mov	x0, x21
+0x1d0f02290:  01 00 80 52   mov	w1, #0
+0x1d0f02294:  02 00 80 d2   mov	x2, #0
+0x1d0f02298:  03 00 80 d2   mov	x3, #0
+0x1d0f0229c:  60 0d 1a 94   bl	j__$s5UIKit34UICollectionViewDiffableDataSourceC5apply_20animatingDifferences10completionyAA010NSDiffableeF8SnapshotVyxq_G_SbyycSgtFTj
+0x1d0f022a0:  d3 26 1a 94   bl	j__objc_release_x20
+0x1d0f022a4:  e8 06 40 f9   ldr	x8, [x23, #0x8]
+0x1d0f022a8:  e0 03 15 aa   mov	x0, x21
+0x1d0f022ac:  e1 03 13 aa   mov	x1, x19
+0x1d0f022b0:  00 01 3f d6   blr	x8
+0x1d0f022b4:  ; loc_1d0f022b4
+0x1d0f022b4:  bf c3 00 d1   sub	sp, fp, #0x30
+0x1d0f022b8:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0f022bc:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0f022c0:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0x1d0f022c4:  f8 5f c4 a8   ldp	x24, x23, [sp], #0x40
+0x1d0f022c8:  c0 03 5f d6   ret
+
+viewWillAppear:
+0x1d0f022cc:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1d0f022d0:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0f022d4:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0f022d8:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0f022dc:  f3 03 02 aa   mov	x19, x2
+0x1d0f022e0:  e7 26 1a 94   bl	j__objc_retain
+0x1d0f022e4:  e1 03 00 aa   mov	x1, x0
+0x1d0f022e8:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d0f022ec:  e0 03 13 aa   mov	x0, x19
+0x1d0f022f0:  f4 03 01 aa   mov	x20, x1
+0x1d0f022f4:  bf ff ff 97   bl	0x1d0f021f0
+0x1d0f022f8:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d0f022fc:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0f02300:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0f02304:  ff c3 00 91   add	sp, sp, #0x30
+0x1d0f02308:  aa 26 1a 14   b	j__objc_release
+0x1d0f0230c:  f8 5f bc a9   stp	x24, x23, [sp, #-0x40]!
+0x1d0f02310:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1d0f02314:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0f02318:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0f0231c:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0f02320:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1d0f02324:  f3 03 14 aa   mov	x19, x20
+0x1d0f02328:  f4 03 00 aa   mov	x20, x0
+0x1d0f0232c:  e0 dd 2e d0   adrp	x0, 0x22eac0000
+0x1d0f02330:  00 20 29 91   add	x0, x0, #0xa48 ; data_22eac0a48 (ChatKit/__DATA.__data)
+0x1d0f02334:  21 21 00 b0   adrp	x1, 0x1d1327000
+0x1d0f02338:  21 00 19 91   add	x1, x1, #0x640
+0x1d0f0233c:  71 02 fa 97   bl	___swift_instantiateConcreteTypeFromMangledNameV2
+0x1d0f02340:  f5 03 00 aa   mov	x21, x0
+0x1d0f02344:  17 80 5f f8   ldur	x23, [x0, #-0x8]
+0x1d0f02348:  e8 22 40 f9   ldr	x8, [x23, #0x40]
+0x1d0f0234c:  08 3d 00 91   add	x8, x8, #0xf
+0x1d0f02350:  08 ed 7c 92   and	x8, x8, #0xfffffffffffffff0
+0x1d0f02354:  e9 03 00 91   mov	x9, sp
+0x1d0f02358:  36 01 08 cb   sub	x22, x9, x8
+0x1d0f0235c:  df 02 00 91   mov	sp, x22
+0x1d0f02360:  00 00 80 d2   mov	x0, #0
+0x1d0f02364:  7c 05 00 94   bl	_$s7ChatKit22SendMenuViewControllerCMa
+0x1d0f02368:  28 9b 33 d0   adrp	x8, 0x238268000
+0x1d0f0236c:  01 b1 0e 91   add	x1, x8, #0x3ac ; viewDidAppear:
+0x1d0f02370:  b3 03 3c a9   stp	x19, x0, [fp, #-0x40]
+0x1d0f02374:  a0 03 01 d1   sub	x0, fp, #0x40
+0x1d0f02378:  82 02 00 12   and	w2, w20, #0x1
+0x1d0f0237c:  7b 26 1a 94   bl	j__objc_msgSendSuper2
+0x1d0f02380:  e8 dd 2e d0   adrp	x8, 0x22eac0000
+0x1d0f02384:  08 f9 44 f9   ldr	x8, [x8, #0x9f0]
+0x1d0f02388:  69 6a 68 38   ldrb	w9, [x19, x8]
+0x1d0f0238c:  69 02 00 37   tbnz	w9, #0, loc_1d0f023d8 ; ⤵ 0x4c
+0x1d0f02390:  29 00 80 52   mov	w9, #0x1
+0x1d0f02394:  69 6a 28 38   strb	w9, [x19, x8]
+0x1d0f02398:  e8 03 16 aa   mov	x8, x22
+0x1d0f0239c:  20 00 80 52   mov	w0, #0x1
+0x1d0f023a0:  f4 03 13 aa   mov	x20, x19
+0x1d0f023a4:  ca d9 01 94   bl	0x1d0f78acc
+0x1d0f023a8:  cf fc ff 97   bl	0x1d0f016e4
+0x1d0f023ac:  f4 03 00 aa   mov	x20, x0
+0x1d0f023b0:  e0 03 16 aa   mov	x0, x22
+0x1d0f023b4:  01 00 80 52   mov	w1, #0
+0x1d0f023b8:  02 00 80 d2   mov	x2, #0
+0x1d0f023bc:  03 00 80 d2   mov	x3, #0
+0x1d0f023c0:  17 0d 1a 94   bl	j__$s5UIKit34UICollectionViewDiffableDataSourceC5apply_20animatingDifferences10completionyAA010NSDiffableeF8SnapshotVyxq_G_SbyycSgtFTj
+0x1d0f023c4:  8a 26 1a 94   bl	j__objc_release_x20
+0x1d0f023c8:  e8 06 40 f9   ldr	x8, [x23, #0x8]
+0x1d0f023cc:  e0 03 16 aa   mov	x0, x22
+0x1d0f023d0:  e1 03 15 aa   mov	x1, x21
+0x1d0f023d4:  00 01 3f d6   blr	x8
+0x1d0f023d8:  ; loc_1d0f023d8
+0x1d0f023d8:  e8 e0 2e f0   adrp	x8, 0x22eb21000
+0x1d0f023dc:  14 b1 42 f9   ldr	x20, [x8, #0x560]
+0x1d0f023e0:  60 02 14 8b   add	x0, x19, x20
+0x1d0f023e4:  a1 63 01 d1   sub	x1, fp, #0x58
+0x1d0f023e8:  02 00 80 d2   mov	x2, #0
+0x1d0f023ec:  03 00 80 d2   mov	x3, #0
+0x1d0f023f0:  8d 27 1a 94   bl	j__swift_beginAccess
+0x1d0f023f4:  60 02 14 8b   add	x0, x19, x20
+0x1d0f023f8:  26 29 1a 94   bl	j__swift_unknownObjectWeakLoadStrong
+0x1d0f023fc:  80 01 00 b4   cbz	x0, loc_1d0f0242c ; ⤵ 0x30
+0x1d0f02400:  f4 03 00 aa   mov	x20, x0
+0x1d0f02404:  e8 dd 2e d0   adrp	x8, 0x22eac0000
+0x1d0f02408:  08 1d 45 f9   ldr	x8, [x8, #0xa38] ; data_22eac0a38 (ChatKit/__DATA.__data)
+0x1d0f0240c:  60 6a 68 f8   ldr	x0, [x19, x8]
+0x1d0f02410:  8c ed 18 94   bl	_objc_msgSend$presentationStyle
+0x1d0f02414:  e3 03 00 aa   mov	x3, x0
+0x1d0f02418:  e0 03 14 aa   mov	x0, x20
+0x1d0f0241c:  e2 03 13 aa   mov	x2, x19
+0x1d0f02420:  a8 1f 19 94   bl	_objc_msgSend$sendMenuDidAppear:presentationStyle:
+0x1d0f02424:  e0 03 14 aa   mov	x0, x20
+0x1d0f02428:  fc 28 1a 94   bl	j__swift_unknownObjectRelease
+0x1d0f0242c:  ; loc_1d0f0242c
+0x1d0f0242c:  bf c3 00 d1   sub	sp, fp, #0x30
+0x1d0f02430:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0f02434:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0f02438:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0x1d0f0243c:  f8 5f c4 a8   ldp	x24, x23, [sp], #0x40
+0x1d0f02440:  c0 03 5f d6   ret
+
+viewDidAppear:
+0x1d0f02444:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1d0f02448:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0f0244c:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0f02450:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0f02454:  f3 03 02 aa   mov	x19, x2
+0x1d0f02458:  89 26 1a 94   bl	j__objc_retain
+0x1d0f0245c:  e1 03 00 aa   mov	x1, x0
+0x1d0f02460:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d0f02464:  e0 03 13 aa   mov	x0, x19
+0x1d0f02468:  f4 03 01 aa   mov	x20, x1
+0x1d0f0246c:  a8 ff ff 97   bl	0x1d0f0230c
+0x1d0f02470:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d0f02474:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0f02478:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0f0247c:  ff c3 00 91   add	sp, sp, #0x30
+0x1d0f02480:  4c 26 1a 14   b	j__objc_release
+0x1d0f02484:  eb 2b bc 6d   stp	d11, d10, [sp, #-0x40]!
+0x1d0f02488:  e9 23 01 6d   stp	d9, d8, [sp, #0x10]
+0x1d0f0248c:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0f02490:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0f02494:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0f02498:  13 fc ff 97   bl	0x1d0f014e4
+0x1d0f0249c:  f3 03 00 aa   mov	x19, x0
+0x1d0f024a0:  40 11 19 94   bl	_objc_msgSend$safeAreaInsets
+0x1d0f024a4:  08 1c a0 4e   mov	v8.16b, v0.16b
+0x1d0f024a8:  29 1c a1 4e   mov	v9.16b, v1.16b
+0x1d0f024ac:  4a 1c a2 4e   mov	v10.16b, v2.16b
+0x1d0f024b0:  6b 1c a3 4e   mov	v11.16b, v3.16b
+0x1d0f024b4:  48 26 1a 94   bl	j__objc_release_x19
+0x1d0f024b8:  00 1d a8 4e   mov	v0.16b, v8.16b
+0x1d0f024bc:  21 1d a9 4e   mov	v1.16b, v9.16b
+0x1d0f024c0:  42 1d aa 4e   mov	v2.16b, v10.16b
+0x1d0f024c4:  63 1d ab 4e   mov	v3.16b, v11.16b
+0x1d0f024c8:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0f024cc:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0f024d0:  e9 23 41 6d   ldp	d9, d8, [sp, #0x10]
+0x1d0f024d4:  eb 2b c4 6c   ldp	d11, d10, [sp], #0x40
+0x1d0f024d8:  c0 03 5f d6   ret
+0x1d0f024dc:  ff 03 01 d1   sub	sp, sp, #0x40
+0x1d0f024e0:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0f024e4:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0f024e8:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0f024ec:  e8 e0 2e f0   adrp	x8, 0x22eb21000
+0x1d0f024f0:  08 c5 42 f9   ldr	x8, [x8, #0x588]
+0x1d0f024f4:  93 02 08 8b   add	x19, x20, x8
+0x1d0f024f8:  e1 23 00 91   add	x1, sp, #0x8
+0x1d0f024fc:  e0 03 13 aa   mov	x0, x19
+0x1d0f02500:  02 00 80 d2   mov	x2, #0
+0x1d0f02504:  03 00 80 d2   mov	x3, #0
+0x1d0f02508:  47 27 1a 94   bl	j__swift_beginAccess
+0x1d0f0250c:  60 06 40 6d   ldp	d0, d1, [x19]
+0x1d0f02510:  62 0e 41 6d   ldp	d2, d3, [x19, #0x10]
+0x1d0f02514:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0f02518:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0f0251c:  ff 03 01 91   add	sp, sp, #0x40
+0x1d0f02520:  c0 03 5f d6   ret
+0x1d0f02524:  ff 83 01 d1   sub	sp, sp, #0x60
+0x1d0f02528:  eb 2b 02 6d   stp	d11, d10, [sp, #0x20]
+0x1d0f0252c:  e9 23 03 6d   stp	d9, d8, [sp, #0x30]
+0x1d0f02530:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0x1d0f02534:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0x1d0f02538:  fd 43 01 91   add	fp, sp, #0x50
+0x1d0f0253c:  68 1c a3 4e   mov	v8.16b, v3.16b
+0x1d0f02540:  49 1c a2 4e   mov	v9.16b, v2.16b
+0x1d0f02544:  2a 1c a1 4e   mov	v10.16b, v1.16b
+0x1d0f02548:  0b 1c a0 4e   mov	v11.16b, v0.16b
+0x1d0f0254c:  e8 e0 2e f0   adrp	x8, 0x22eb21000
+0x1d0f02550:  08 c5 42 f9   ldr	x8, [x8, #0x588]
+0x1d0f02554:  93 02 08 8b   add	x19, x20, x8
+0x1d0f02558:  e1 23 00 91   add	x1, sp, #0x8
+0x1d0f0255c:  e0 03 13 aa   mov	x0, x19
+0x1d0f02560:  22 00 80 52   mov	w2, #0x1
+0x1d0f02564:  03 00 80 d2   mov	x3, #0
+0x1d0f02568:  2f 27 1a 94   bl	j__swift_beginAccess
+0x1d0f0256c:  6b 2a 00 6d   stp	d11, d10, [x19]
+0x1d0f02570:  69 22 01 6d   stp	d9, d8, [x19, #0x10]
+0x1d0f02574:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0x1d0f02578:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0x1d0f0257c:  e9 23 43 6d   ldp	d9, d8, [sp, #0x30]
+0x1d0f02580:  eb 2b 42 6d   ldp	d11, d10, [sp, #0x20]
+0x1d0f02584:  ff 83 01 91   add	sp, sp, #0x60
+0x1d0f02588:  c0 03 5f d6   ret
+0x1d0f0258c:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1d0f02590:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d0f02594:  fd 43 00 91   add	fp, sp, #0x10
+0x1d0f02598:  e1 03 00 aa   mov	x1, x0
+0x1d0f0259c:  e8 e0 2e f0   adrp	x8, 0x22eb21000
+0x1d0f025a0:  13 c5 42 f9   ldr	x19, [x8, #0x588]
+0x1d0f025a4:  80 02 13 8b   add	x0, x20, x19
+0x1d0f025a8:  22 04 80 52   mov	w2, #0x21
+0x1d0f025ac:  03 00 80 d2   mov	x3, #0
+0x1d0f025b0:  1d 27 1a 94   bl	j__swift_beginAccess
+0x1d0f025b4:  20 f5 ff b0   adrp	x0, 0x1d0da7000
+0x1d0f025b8:  00 d0 08 91   add	x0, x0, #0x234
+0x1d0f025bc:  81 02 13 8b   add	x1, x20, x19
+0x1d0f025c0:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d0f025c4:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d0f025c8:  c0 03 5f d6   ret
+0x1d0f025cc:  ff 03 01 d1   sub	sp, sp, #0x40
+0x1d0f025d0:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0f025d4:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0f025d8:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0f025dc:  e8 e0 2e f0   adrp	x8, 0x22eb21000
+0x1d0f025e0:  13 c9 42 f9   ldr	x19, [x8, #0x590]
+0x1d0f025e4:  80 02 13 8b   add	x0, x20, x19
+0x1d0f025e8:  e1 23 00 91   add	x1, sp, #0x8
+0x1d0f025ec:  02 00 80 d2   mov	x2, #0
+0x1d0f025f0:  03 00 80 d2   mov	x3, #0
+0x1d0f025f4:  0c 27 1a 94   bl	j__swift_beginAccess
+0x1d0f025f8:  80 6a 73 38   ldrb	w0, [x20, x19]
+0x1d0f025fc:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0f02600:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0f02604:  ff 03 01 91   add	sp, sp, #0x40
+0x1d0f02608:  c0 03 5f d6   ret
+0x1d0f0260c:  ff 43 01 d1   sub	sp, sp, #0x50
+0x1d0f02610:  f6 57 02 a9   stp	x22, x21, [sp, #0x20]
+0x1d0f02614:  f4 4f 03 a9   stp	x20, x19, [sp, #0x30]
+0x1d0f02618:  fd 7b 04 a9   stp	fp, lr, [sp, #0x40]
+0x1d0f0261c:  fd 03 01 91   add	fp, sp, #0x40
+0x1d0f02620:  f3 03 00 aa   mov	x19, x0
+0x1d0f02624:  e8 e0 2e f0   adrp	x8, 0x22eb21000
+0x1d0f02628:  15 c9 42 f9   ldr	x21, [x8, #0x590]
+0x1d0f0262c:  80 02 15 8b   add	x0, x20, x21
+0x1d0f02630:  e1 23 00 91   add	x1, sp, #0x8
+0x1d0f02634:  22 00 80 52   mov	w2, #0x1
+0x1d0f02638:  03 00 80 d2   mov	x3, #0
+0x1d0f0263c:  fa 26 1a 94   bl	j__swift_beginAccess
+0x1d0f02640:  93 6a 35 38   strb	w19, [x20, x21]
+0x1d0f02644:  fd 7b 44 a9   ldp	fp, lr, [sp, #0x40]
+0x1d0f02648:  f4 4f 43 a9   ldp	x20, x19, [sp, #0x30]
+0x1d0f0264c:  f6 57 42 a9   ldp	x22, x21, [sp, #0x20]
+0x1d0f02650:  ff 43 01 91   add	sp, sp, #0x50
+0x1d0f02654:  c0 03 5f d6   ret
+0x1d0f02658:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1d0f0265c:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d0f02660:  fd 43 00 91   add	fp, sp, #0x10
+0x1d0f02664:  e1 03 00 aa   mov	x1, x0
+0x1d0f02668:  e8 e0 2e f0   adrp	x8, 0x22eb21000
+

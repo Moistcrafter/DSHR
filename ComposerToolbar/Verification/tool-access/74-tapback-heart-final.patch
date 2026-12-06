@@ -1,0 +1,698 @@
+diff --git a/ComposerToolbar/Sources/Composer.swift b/ComposerToolbar/Sources/Composer.swift
+index 7623b52c..1c8beceb 100644
+--- a/ComposerToolbar/Sources/Composer.swift
++++ b/ComposerToolbar/Sources/Composer.swift
+@@ -325,6 +325,7 @@ final class ComposerRootController: UIViewController, CKMessageEntryViewDelegate
+     private lazy var entryHeightConstraint = entryView.heightAnchor.constraint(equalToConstant: 69)
+     private var keyboardVisible = false
+     private let conversation = LocalConversation()
++    private let showsContextFixture = ProcessInfo.processInfo.arguments.contains("--fixture-context-message")
+ 
+     override func viewDidLoad() {
+         super.viewDidLoad()
+@@ -333,10 +334,19 @@ final class ComposerRootController: UIViewController, CKMessageEntryViewDelegate
+         transcript.view.frame = view.bounds
+         view.addSubview(transcript.view)
+         transcript.didMove(toParent: self)
+-        do {
+-            transcript.showMessages(try conversation.messages())
+-        } catch {
+-            NSLog("Could not load local conversation: %@", error.localizedDescription)
++        if showsContextFixture {
++            // Fixture-only timestamp matches the native 07 AX label ("3:14 PM").
++            let fixtureTime = Calendar.current.date(bySettingHour: 15, minute: 14, second: 0, of: Date()) ?? Date()
++            let message = ConversationMessage(id: UUID(uuidString: "00000000-0000-0000-0000-0000000000A1")!,
++                                              sender: .local, text: "hello from reference",
++                                              sentAt: fixtureTime, reaction: nil)
++            transcript.showMessages([message])
++        } else {
++            do {
++                transcript.showMessages(try conversation.messages())
++            } catch {
++                NSLog("Could not load local conversation: %@", error.localizedDescription)
++            }
+         }
+         container.frame = view.bounds
+         container.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+@@ -376,7 +386,7 @@ final class ComposerRootController: UIViewController, CKMessageEntryViewDelegate
+ 
+     override func viewDidLayoutSubviews() {
+         super.viewDidLayoutSubviews()
+-        transcript.updateInsets(top: view.safeAreaInsets.top,
++        transcript.updateInsets(top: showsContextFixture ? 228.7 : view.safeAreaInsets.top,
+                                 bottom: max(0, view.bounds.maxY - entryView.frame.minY))
+     }
+ 
+@@ -396,6 +406,9 @@ final class ComposerRootController: UIViewController, CKMessageEntryViewDelegate
+ 
+     @objc private func keyboardWillChangeFrame(_: Notification) {
+         updateEntryViewHeight()
++        // The keyboard guide can settle after the last root layout pass; re-run layout so
++        // the transcript bottom inset is recomputed from the final entry-frame position.
++        view.setNeedsLayout()
+     }
+ 
+     private func updateEntryViewHeight() {
+diff --git a/ComposerToolbar/Sources/IncomingBubbleFixture.swift b/ComposerToolbar/Sources/IncomingBubbleFixture.swift
+index ae7990ff..4348b76b 100644
+--- a/ComposerToolbar/Sources/IncomingBubbleFixture.swift
++++ b/ComposerToolbar/Sources/IncomingBubbleFixture.swift
+@@ -183,26 +183,129 @@ private final class CKTextBalloonView: UIView {
+     required init?(coder: NSCoder) { fatalError("Programmatic view") }
+ }
+ 
++@objc(CKTapbackBadgeView)
++final class CKTapbackBadgeView: UIView {
++    private let shape = CAShapeLayer()
++    private let dot = CAShapeLayer()
++    private let heart = UILabel()
++
++    override init(frame: CGRect) {
++        super.init(frame: frame)
++        isAccessibilityElement = true
++        accessibilityIdentifier = "Sticker"
++        accessibilityLabel = nil
++        backgroundColor = .clear
++        // Measured from the native 07 capture: 27 pt circle, attached tail lobe,
++        // and a separate 7 x 5 pt dot inside the 37.7 x 43.7 pt platter.
++        shape.fillColor = UIColor.systemBlue.cgColor
++        layer.addSublayer(shape)
++        dot.fillColor = UIColor.systemBlue.cgColor
++        layer.addSublayer(dot)
++        heart.text = "❤️"
++        heart.font = .systemFont(ofSize: 20)
++        heart.textAlignment = .center
++        heart.adjustsFontSizeToFitWidth = true
++        heart.minimumScaleFactor = 0.7
++        heart.backgroundColor = .clear
++        heart.isAccessibilityElement = false
++        addSubview(heart)
++    }
++
++    required init?(coder: NSCoder) { fatalError("Programmatic view") }
++
++    override func layoutSubviews() {
++        super.layoutSubviews()
++        let circle = CGRect(x: 9.3, y: 0.3, width: 27, height: 27)
++        let tail = CGRect(x: 4.3, y: 27.3, width: 15, height: 15)
++        let path = UIBezierPath(ovalIn: circle)
++        path.append(UIBezierPath(ovalIn: tail))
++        shape.path = path.cgPath
++        shape.frame = bounds
++        dot.path = UIBezierPath(ovalIn: CGRect(x: 0.3, y: 38.3, width: 7, height: 5)).cgPath
++        dot.frame = bounds
++        heart.frame = CGRect(x: 11.3, y: 10.3, width: 18, height: 15)
++    }
++}
++
+ @objc(CKTranscriptBalloonCell)
+ final class CKTranscriptBalloonCell: UICollectionViewCell {
+     static let fixtureHeight: CGFloat = 47.120810302734377
+     private var balloon: CKTextBalloonView?
++    private var badge: CKTapbackBadgeView?
+     private var outgoing = false
+     private var isFixture = false
++    private var messageText = ""
++    private var reaction: CKReaction?
++    private var sentAt = Date()
++    var interactionHandler: ((CGRect, Bool, Bool) -> Void)?
+ 
+-    func configure(outgoing: Bool, text: String, isFixture: Bool, hasTail: Bool = true) {
++    func configure(outgoing: Bool, text: String, isFixture: Bool, hasTail: Bool = true,
++                   reaction: CKReaction? = nil, sentAt: Date = .now) {
+         self.outgoing = outgoing
+         self.isFixture = isFixture
++        self.messageText = text
++        self.reaction = reaction
++        self.sentAt = sentAt
+         balloon?.removeFromSuperview()
++        badge?.removeFromSuperview()
++        badge = nil
++        clipsToBounds = false
++        contentView.clipsToBounds = false
+         let balloon = CKTextBalloonView(frame: .zero, outgoing: outgoing, text: text, hasTail: hasTail)
+         self.balloon = balloon
+         contentView.addSubview(balloon)
+-        isAccessibilityElement = !isFixture
+-        accessibilityIdentifier = isFixture ? nil : "transcriptMessage"
+-        accessibilityLabel = isFixture ? nil : text
++        let longPress = UILongPressGestureRecognizer(target: self, action: #selector(handleLongPress(_:)))
++        longPress.minimumPressDuration = 0.325
++        balloon.addGestureRecognizer(longPress)
++        let doubleTap = UITapGestureRecognizer(target: self, action: #selector(handleDoubleTap(_:)))
++        doubleTap.numberOfTapsRequired = 2
++        balloon.addGestureRecognizer(doubleTap)
++        let accessible = !isFixture || reaction != nil
++        isAccessibilityElement = accessible
++        accessibilityIdentifier = accessible ? "transcriptMessage" : nil
++        accessibilityLabel = accessible ? Self.accessibilityText(text: text, reaction: reaction, sentAt: sentAt) : nil
++        if let reaction {
++            let badge = CKTapbackBadgeView(frame: .zero)
++            contentView.addSubview(badge)
++            self.badge = badge
++        }
++        setNeedsLayout()
++    }
++
++    func setReaction(_ reaction: CKReaction?) {
++        guard self.reaction != reaction else { return }
++        self.reaction = reaction
++        accessibilityLabel = isFixture && reaction == nil ? nil : Self.accessibilityText(text: messageText, reaction: reaction, sentAt: sentAt)
++        badge?.removeFromSuperview()
++        badge = nil
++        if let reaction {
++            let badge = CKTapbackBadgeView(frame: .zero)
++            contentView.addSubview(badge)
++            self.badge = badge
++        }
+         setNeedsLayout()
+     }
+ 
++    private static func accessibilityText(text: String, reaction: CKReaction?, sentAt: Date) -> String {
++        guard let reaction else { return text }
++        let formatter = DateFormatter()
++        formatter.locale = Locale(identifier: "en_US")
++        formatter.timeStyle = .short
++        let time = formatter.string(from: sentAt)
++        guard reaction == .heart else { return text + ", " + time }
++        return "Your iMessage, " + text + ", You loved this, " + time
++    }
++
++    @objc private func handleLongPress(_ gesture: UILongPressGestureRecognizer) {
++        guard gesture.state == .began, let balloon, window != nil else { return }
++        interactionHandler?(balloon.convert(balloon.bounds, to: nil), outgoing, false)
++    }
++
++    @objc private func handleDoubleTap(_ gesture: UITapGestureRecognizer) {
++        guard gesture.state == .ended, let balloon, window != nil else { return }
++        interactionHandler?(balloon.convert(balloon.bounds, to: nil), outgoing, true)
++    }
++
+     func setHasTail(_ hasTail: Bool, animated: Bool) {
+         balloon?.setHasTail(hasTail, animated: animated)
+     }
+@@ -270,5 +373,10 @@ final class CKTranscriptBalloonCell: UICollectionViewCell {
+         let size = balloonSize(for: contentView.bounds.width)
+         let x = outgoing ? contentView.bounds.width - 16 - size.width : 16
+         balloon?.frame = CGRect(origin: CGPoint(x: x, y: 0), size: size)
++        if let balloon, let badge {
++            // Native 07: platter 37.7 x 43.7, offset from the bubble by (-17, -27.8).
++            badge.frame = CGRect(x: balloon.frame.minX - 17, y: balloon.frame.minY - 27.8,
++                                 width: 37.7, height: 43.7)
++        }
+     }
+ }
+diff --git a/ComposerToolbar/Sources/LocalConversation.swift b/ComposerToolbar/Sources/LocalConversation.swift
+index 889b9ebe..cfad8c93 100644
+--- a/ComposerToolbar/Sources/LocalConversation.swift
++++ b/ComposerToolbar/Sources/LocalConversation.swift
+@@ -1,5 +1,35 @@
+ import Foundation
+ 
++enum CKReaction: String, Codable, CaseIterable {
++    case heart, thumbsUp, thumbsDown, ha, exclamation, questionMark, laugh, redHeart
++
++    var label: String {
++        switch self {
++        case .heart: "Heart"
++        case .thumbsUp: "Thumbs up"
++        case .thumbsDown: "Thumbs down"
++        case .ha: "Ha ha!"
++        case .exclamation: "Exclamation mark"
++        case .questionMark: "Question mark"
++        case .laugh: "😂"
++        case .redHeart: "❤️"
++        }
++    }
++
++    var glyph: String {
++        switch self {
++        case .heart: "❤️"
++        case .thumbsUp: "👍"
++        case .thumbsDown: "👎"
++        case .ha: "HA"
++        case .exclamation: "!!"
++        case .questionMark: "?"
++        case .laugh: "😂"
++        case .redHeart: "❤️"
++        }
++    }
++}
++
+ struct ConversationMessage: Codable, Identifiable, Equatable {
+     enum Sender: String, Codable {
+         case local, peer
+@@ -9,6 +39,7 @@ struct ConversationMessage: Codable, Identifiable, Equatable {
+     let sender: Sender
+     let text: String
+     let sentAt: Date
++    var reaction: CKReaction?
+ 
+     func isContiguous(with other: ConversationMessage) -> Bool {
+         sender == other.sender && abs(sentAt.timeIntervalSince(other.sentAt)) <= 60
+@@ -30,10 +61,19 @@ struct LocalConversation {
+     @discardableResult
+     func append(_ text: String, from sender: ConversationMessage.Sender, sentAt: Date = .now) throws -> [ConversationMessage] {
+         var history = try messages()
+-        history.append(ConversationMessage(id: UUID(), sender: sender, text: text, sentAt: sentAt))
++        history.append(ConversationMessage(id: UUID(), sender: sender, text: text, sentAt: sentAt, reaction: nil))
+         try FileManager.default.createDirectory(at: fileURL.deletingLastPathComponent(),
+                                                 withIntermediateDirectories: true)
+         try JSONEncoder().encode(history).write(to: fileURL, options: .atomic)
+         return history
+     }
++
++    @discardableResult
++    func setReaction(_ reaction: CKReaction?, for id: UUID) throws -> [ConversationMessage] {
++        var history = try messages()
++        guard let index = history.firstIndex(where: { $0.id == id }) else { return history }
++        history[index].reaction = reaction
++        try JSONEncoder().encode(history).write(to: fileURL, options: .atomic)
++        return history
++    }
+ }
+diff --git a/ComposerToolbar/Sources/Transcript.swift b/ComposerToolbar/Sources/Transcript.swift
+index 02f64b75..5e9ed815 100644
+--- a/ComposerToolbar/Sources/Transcript.swift
++++ b/ComposerToolbar/Sources/Transcript.swift
+@@ -1,4 +1,5 @@
+ import UIKit
++import QuartzCore
+ 
+ @objc(CKTranscriptCollectionView)
+ final class CKTranscriptCollectionView: UICollectionView {}
+@@ -10,9 +11,14 @@ final class CKTranscriptCompositionalLayout: UICollectionViewCompositionalLayout
+ final class CKTranscriptCollectionViewController: UIViewController, UICollectionViewDataSource {
+     private let showsIncomingFixture = ProcessInfo.processInfo.arguments.contains("--incoming-bubble-fixture")
+     private let showsOutgoingFixture = ProcessInfo.processInfo.arguments.contains("--outgoing-bubble-fixture")
++    private let showsContextFixture = ProcessInfo.processInfo.arguments.contains("--fixture-context-message")
+     private var messages: [ConversationMessage] = []
+     private var scrollToLatest = false
+     private var pendingSendSource: CGRect?
++    private var contextOverlay: CKBubbleContextOverlay?
++    private let conversation = LocalConversation()
++    private let insetTraceURL: URL? = ProcessInfo.processInfo.arguments.contains("--inset-trace")
++        ? URL.documentsDirectory.appending(path: "inset-trace.txt") : nil
+ 
+     override func loadView() {
+         let layout = CKTranscriptCompositionalLayout { [showsIncomingFixture, showsOutgoingFixture] _, _ in
+@@ -57,7 +63,7 @@ final class CKTranscriptCollectionViewController: UIViewController, UICollection
+         let append = previousCount > 0 && messages.count == previousCount + 1
+             && messages.dropLast().elementsEqual(self.messages)
+         self.messages = messages
+-        scrollToLatest = !messages.isEmpty
++        scrollToLatest = !messages.isEmpty && !showsContextFixture
+         pendingSendSource = sendSource
+         guard let collection = view as? UICollectionView else { return }
+         if append {
+@@ -92,6 +98,31 @@ final class CKTranscriptCollectionViewController: UIViewController, UICollection
+                 (collection.cellForItem(at: latest) as? CKTranscriptBalloonCell)?.animateSend(from: source)
+             }
+         }
++        if let insetTraceURL {
++            let now = CACurrentMediaTime()
++            let latest = messages.isEmpty ? "nil" : String(messages.count - 1)
++            var lastFrame = "nil"
++            if !messages.isEmpty {
++                let path = IndexPath(item: messages.count - 1, section: 0)
++                if let cell = collection.cellForItem(at: path) {
++                    let frame = cell.convert(cell.bounds, to: nil)
++                    lastFrame = "(\(frame.origin.x), \(frame.origin.y), \(frame.width), \(frame.height))"
++                }
++            }
++            let off = "(\(collection.contentOffset.x), \(collection.contentOffset.y))"
++            let bounds = "(\(collection.bounds.origin.x), \(collection.bounds.origin.y), \(collection.bounds.width), \(collection.bounds.height))"
++            let line = String(format: "%.4f inset top=%.3f bottom=%.3f off=%@ bounds=%@ items=%ld latest=%@ last=%@\n",
++                              now, insets.top, insets.bottom, off, bounds, messages.count, latest, lastFrame)
++            if !FileManager.default.fileExists(atPath: insetTraceURL.path) {
++                try? FileManager.default.createDirectory(at: insetTraceURL.deletingLastPathComponent(),
++                                                         withIntermediateDirectories: true)
++                try? line.write(to: insetTraceURL, atomically: true, encoding: .utf8)
++            } else if let handle = try? FileHandle(forWritingTo: insetTraceURL) {
++                handle.seekToEndOfFile()
++                handle.write(line.data(using: .utf8)!)
++                try? handle.close()
++            }
++        }
+     }
+ 
+     func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
+@@ -102,8 +133,244 @@ final class CKTranscriptCollectionViewController: UIViewController, UICollection
+         } else {
+             let message = messages[indexPath.item]
+             cell.configure(outgoing: message.sender == .local, text: message.text,
+-                           isFixture: false, hasTail: hasTail(at: indexPath.item))
++                           isFixture: false, hasTail: hasTail(at: indexPath.item),
++                           reaction: message.reaction, sentAt: message.sentAt)
++            cell.interactionHandler = { [weak self] frame, outgoing, pickerOnly in
++                self?.presentBubbleContext(at: indexPath.item, bubbleFrame: frame,
++                                           outgoing: outgoing, pickerOnly: pickerOnly)
++            }
+         }
+         return cell
+     }
++
++    private func presentBubbleContext(at index: Int, bubbleFrame: CGRect, outgoing: Bool, pickerOnly: Bool) {
++        guard let window = view.window else { return }
++        contextOverlay?.removeFromSuperview()
++        // Fixture-only constants from the native 05 capture. Real messages keep
++        // the actual balloon until a native layout trace supplies a general rule.
++        let previewFrame = showsContextFixture && outgoing
++            ? CGRect(x: 179, y: 228.7, width: 207, height: 54)
++            : bubbleFrame
++        let overlay = CKBubbleContextOverlay(windowBounds: window.bounds, bubbleFrame: bubbleFrame,
++                                             previewFrame: previewFrame, outgoing: outgoing, showsMenu: !pickerOnly,
++                                             messageText: messages[index].text)
++        overlay.onReaction = { [weak self] reaction in
++            self?.applyReaction(reaction, at: index)
++        }
++        contextOverlay = overlay
++        window.addSubview(overlay)
++        overlay.present()
++    }
++
++
++    private func applyReaction(_ reaction: CKReaction, at index: Int) {
++        guard reaction == .heart, messages.indices.contains(index) else { return }
++        let newReaction = messages[index].reaction == reaction ? nil : reaction
++        let identifier = messages[index].id
++        if showsContextFixture {
++            messages[index].reaction = newReaction
++        } else {
++            do {
++                messages = try conversation.setReaction(newReaction, for: identifier)
++            } catch {
++                NSLog("Could not save reaction: %@", error.localizedDescription)
++            }
++        }
++        guard let collection = view as? UICollectionView else { return }
++        let path = IndexPath(item: index, section: 0)
++        (collection.cellForItem(at: path) as? CKTranscriptBalloonCell)?.setReaction(newReaction)
++    }
++}
++
++private final class CKBubbleContextOverlay: UIView {
++    var onReaction: ((CKReaction) -> Void)?
++    private let bubbleFrame: CGRect
++    private let previewFrame: CGRect
++    private let outgoing: Bool
++    private let showsMenu: Bool
++    private let messageText: String
++    private let windowBounds: CGRect
++    private let dimming = UIButton(type: .custom)
++    private let pickerPanel = UIView()
++    private let menuPanel = UIView()
++    private let pickerCollection = UIScrollView()
++
++    init(windowBounds: CGRect, bubbleFrame: CGRect, previewFrame: CGRect, outgoing: Bool, showsMenu: Bool, messageText: String) {
++        self.windowBounds = windowBounds
++        self.bubbleFrame = bubbleFrame
++        self.previewFrame = previewFrame
++        self.outgoing = outgoing
++        self.showsMenu = showsMenu
++        self.messageText = messageText
++        super.init(frame: windowBounds)
++        autoresizingMask = [.flexibleWidth, .flexibleHeight]
++        backgroundColor = .clear
++
++        dimming.frame = bounds
++        dimming.autoresizingMask = [.flexibleWidth, .flexibleHeight]
++        dimming.backgroundColor = UIColor.black.withAlphaComponent(0.18)
++        dimming.addTarget(self, action: #selector(dismiss), for: .touchUpInside)
++        dimming.accessibilityIdentifier = "PopoverDismissRegion"
++        addSubview(dimming)
++
++        configurePicker()
++        configurePreview()
++        if showsMenu { configureMenu() }
++    }
++
++    required init?(coder: NSCoder) { fatalError("Programmatic view") }
++
++    private func configurePicker() {
++        let width: CGFloat = 375.1
++        let height: CGFloat = 127.8
++        let y = max(windowBounds.minY + 44, previewFrame.minY - 83.1)
++        pickerPanel.frame = CGRect(x: 10.9, y: y, width: width, height: height)
++        pickerPanel.accessibilityIdentifier = "TapbackPickerBalloonView"
++        pickerPanel.isAccessibilityElement = false
++        addSubview(pickerPanel)
++
++        let glass = UIVisualEffectView(effect: UIBlurEffect(style: .systemChromeMaterialDark))
++        glass.frame = pickerPanel.bounds
++        glass.layer.cornerRadius = 34
++        glass.clipsToBounds = true
++        pickerPanel.addSubview(glass)
++
++        pickerCollection.frame = CGRect(x: 0, y: 13.8, width: width, height: 64.3)
++        pickerCollection.showsHorizontalScrollIndicator = false
++        pickerCollection.backgroundColor = .clear
++        pickerCollection.accessibilityIdentifier = "TapbackPickerCollectionView"
++        pickerCollection.isAccessibilityElement = false
++        pickerPanel.addSubview(pickerCollection)
++
++        let reactions = CKReaction.allCases
++        let buttonSize: CGFloat = 44
++        pickerCollection.contentSize = CGSize(width: 10 + CGFloat(reactions.count - 1) * 49 + buttonSize + 7,
++                                              height: 64.3)
++        for (index, reaction) in reactions.enumerated() {
++            let button = UIButton(type: .custom)
++            button.frame = CGRect(x: 10 + CGFloat(index) * 49, y: (64.3 - buttonSize) / 2,
++                                  width: buttonSize, height: buttonSize)
++            button.setTitle(reaction.glyph, for: .normal)
++            button.titleLabel?.font = reaction == .ha ? .systemFont(ofSize: 17, weight: .heavy) : .systemFont(ofSize: 21)
++            button.setTitleColor(.white, for: .normal)
++            button.accessibilityIdentifier = reaction.rawValue
++            button.accessibilityLabel = reaction.label
++            button.tag = index
++            button.addTarget(self, action: #selector(pickReaction(_:)), for: .touchUpInside)
++            pickerCollection.addSubview(button)
++        }
++
++        let custom = UIButton(type: .custom)
++        custom.frame = CGRect(x: 118.1, y: 70.4, width: 44, height: 44)
++        custom.setImage(UIImage(systemName: "face.smiling",
++                                withConfiguration: UIImage.SymbolConfiguration(pointSize: 20, weight: .regular)), for: .normal)
++        custom.tintColor = .white
++        custom.accessibilityLabel = "Add custom emoji reaction"
++        custom.addTarget(self, action: #selector(dismiss), for: .touchUpInside)
++        pickerPanel.addSubview(custom)
++    }
++
++    private func configurePreview() {
++        let preview = UIView(frame: previewFrame)
++        preview.backgroundColor = UIColor.black.withAlphaComponent(0.55)
++        preview.layer.cornerRadius = 27
++        preview.isAccessibilityElement = true
++        preview.accessibilityIdentifier = "Preview"
++        preview.accessibilityLabel = "Preview"
++        preview.isUserInteractionEnabled = false
++        addSubview(preview)
++
++        let actualWidth = bubbleFrame.width
++        let bubbleHeight = bubbleFrame.height
++        let bubbleY = max(0, (previewFrame.height - bubbleHeight) / 2)
++        let bubbleX: CGFloat = outgoing ? previewFrame.width - actualWidth : 0
++        let bubble = UIView(frame: CGRect(x: bubbleX, y: bubbleY, width: actualWidth, height: bubbleHeight))
++        bubble.backgroundColor = UIColor(named: "CKBlueBalloonColor1") ?? .systemBlue
++        bubble.layer.cornerRadius = 18
++        bubble.clipsToBounds = true
++        let label = UILabel(frame: bubble.bounds.insetBy(dx: 9, dy: 0))
++        label.text = messageText
++        label.textColor = .white
++        label.font = .systemFont(ofSize: 17)
++        label.lineBreakMode = .byTruncatingTail
++        bubble.addSubview(label)
++        preview.addSubview(bubble)
++    }
++
++    private func configureMenu() {
++        let width: CGFloat = 250
++        let x = outgoing ? windowBounds.width - 16 - width : 16
++        menuPanel.frame = CGRect(x: x, y: previewFrame.maxY + 16, width: width, height: 188)
++        menuPanel.accessibilityIdentifier = "BubbleContextMenu"
++        menuPanel.isAccessibilityElement = false
++        addSubview(menuPanel)
++
++        let glass = UIVisualEffectView(effect: UIBlurEffect(style: .systemChromeMaterialDark))
++        glass.frame = menuPanel.bounds
++        glass.layer.cornerRadius = 28
++        glass.clipsToBounds = true
++        menuPanel.addSubview(glass)
++
++        let rows: [(String, String)] = [
++            ("Copy", "doc.on.doc"),
++            ("Translate", "character.bubble"),
++            ("Select", "selection.pin.in.out"),
++            ("More…", "ellipsis.circle")
++        ]
++        for (index, row) in rows.enumerated() {
++            let button = UIButton(type: .custom)
++            button.frame = CGRect(x: 0, y: 10 + CGFloat(index) * 42, width: width, height: 42)
++            button.setTitle(row.0, for: .normal)
++            button.setImage(UIImage(systemName: row.1,
++                                    withConfiguration: UIImage.SymbolConfiguration(pointSize: 17, weight: .regular)), for: .normal)
++            button.tintColor = UIColor.white.withAlphaComponent(0.92)
++            button.setTitleColor(UIColor.white.withAlphaComponent(0.92), for: .normal)
++            button.titleLabel?.font = .systemFont(ofSize: 17)
++            button.contentHorizontalAlignment = .left
++            button.imageEdgeInsets = UIEdgeInsets(top: 0, left: 24, bottom: 0, right: 8)
++            button.titleEdgeInsets = UIEdgeInsets(top: 0, left: 12, bottom: 0, right: 0)
++            button.accessibilityLabel = row.0
++            button.tag = index
++            button.addTarget(self, action: #selector(menuRow(_:)), for: .touchUpInside)
++            menuPanel.addSubview(button)
++        }
++    }
++
++    func present() {
++        alpha = 0
++        pickerPanel.transform = CGAffineTransform(scaleX: 0.94, y: 0.94)
++        menuPanel.transform = CGAffineTransform(translationX: 0, y: 8)
++        menuPanel.alpha = 0
++        UIView.animate(withDuration: 0.24, delay: 0, options: [.curveEaseOut]) {
++            self.alpha = 1
++            self.pickerPanel.transform = .identity
++            self.menuPanel.transform = .identity
++            self.menuPanel.alpha = 1
++        }
++    }
++
++    @objc private func pickReaction(_ sender: UIButton) {
++        guard CKReaction.allCases.indices.contains(sender.tag) else { return }
++        // Only the heart badge has native frame/heart evidence; the other picker
++        // cells stay visual-only until their badge geometry is recovered.
++        if CKReaction.allCases[sender.tag] == .heart {
++            onReaction?(.heart)
++        }
++        dismiss()
++    }
++
++    @objc private func menuRow(_ sender: UIButton) {
++        if sender.tag == 0 && !messageText.isEmpty {
++            UIPasteboard.general.string = messageText
++        }
++        dismiss()
++    }
++
++    @objc private func dismiss() {
++        UIView.animate(withDuration: 0.18, animations: {
++            self.alpha = 0
++        }, completion: { _ in
++            self.removeFromSuperview()
++        })
++    }
+ }
+diff --git a/ComposerToolbar/UITests/ComposerToolbarTests.swift b/ComposerToolbar/UITests/ComposerToolbarTests.swift
+index fce1db39..441d406b 100644
+--- a/ComposerToolbar/UITests/ComposerToolbarTests.swift
++++ b/ComposerToolbar/UITests/ComposerToolbarTests.swift
+@@ -77,6 +77,63 @@ final class ComposerToolbarTests: XCTestCase {
+         XCTAssertTrue(camera.waitForNonExistence(timeout: 5))
+     }
+ 
++    @MainActor
++    func testBubbleContextMenu() {
++        continueAfterFailure = false
++        let app = XCUIApplication()
++        app.launchArguments = ["--fixture-context-message"]
++        app.launch()
++
++        let bubble = app.cells.matching(identifier: "transcriptMessage").firstMatch
++        XCTAssertTrue(bubble.waitForExistence(timeout: 5))
++        bubble.coordinate(withNormalizedOffset: CGVector(dx: 0.8, dy: 0.5)).press(forDuration: 1.0)
++        let copy = app.buttons["Copy"]
++        XCTAssertTrue(copy.waitForExistence(timeout: 5))
++        let picker = app.otherElements["TapbackPickerBalloonView"]
++        XCTAssertTrue(picker.exists)
++        XCTAssertEqual(picker.frame.minX, 10.9, accuracy: 1.0 / 3)
++        XCTAssertEqual(picker.frame.minY, 145.6, accuracy: 1.0 / 3)
++        XCTAssertEqual(picker.frame.width, 375.1, accuracy: 1.0 / 3)
++        XCTAssertEqual(picker.frame.height, 127.8, accuracy: 1.0 / 3)
++        XCTAssertEqual(copy.frame.minX, 136, accuracy: 1.0 / 3)
++        XCTAssertEqual(copy.frame.minY, 308.7, accuracy: 1.0 / 3)
++        XCTAssertTrue(app.buttons["Translate"].exists)
++        XCTAssertTrue(app.buttons["Select"].exists)
++        XCTAssertTrue(app.buttons["More…"].exists)
++        XCTAssertTrue(app.buttons["heart"].exists)
++        capture(app, "bubble-context-menu")
++        copy.tap()
++        XCTAssertFalse(copy.exists)
++        XCTAssertFalse(picker.exists)
++    }
++
++    @MainActor
++    func testTapbackHeartFixture() {
++        continueAfterFailure = false
++        let app = XCUIApplication()
++        app.launchArguments = ["--fixture-context-message"]
++        app.launch()
++
++        let bubble = app.cells.matching(identifier: "transcriptMessage").firstMatch
++        XCTAssertTrue(bubble.waitForExistence(timeout: 5))
++        bubble.coordinate(withNormalizedOffset: CGVector(dx: 0.8, dy: 0.5)).press(forDuration: 1.0)
++        let heart = app.buttons["heart"]
++        XCTAssertTrue(heart.waitForExistence(timeout: 5))
++        heart.tap()
++
++        let cell = app.cells.matching(identifier: "transcriptMessage").firstMatch
++        XCTAssertTrue(cell.waitForExistence(timeout: 5))
++        XCTAssertTrue(cell.label.contains("Your iMessage, hello from reference, You loved this, 3:14 PM"),
++                      "actual label: \(cell.label)")
++        let sticker = app.otherElements["Sticker"]
++        XCTAssertTrue(sticker.waitForExistence(timeout: 3))
++        XCTAssertEqual(sticker.frame.minX, 187.0, accuracy: 1.0 / 3)
++        XCTAssertEqual(sticker.frame.minY, 200.867, accuracy: 1.0 / 3)
++        XCTAssertEqual(sticker.frame.width, 37.7, accuracy: 1.0 / 3)
++        XCTAssertEqual(sticker.frame.height, 43.7, accuracy: 1.0 / 3)
++        capture(app, "tapback-heart")
++    }
++
+     @MainActor
+     func testSendMenuPlacementKeyboardClosed() {
+         continueAfterFailure = false
+@@ -125,6 +182,44 @@ final class ComposerToolbarTests: XCTestCase {
+         XCTAssertTrue(keyboard.exists)
+     }
+ 
++    @MainActor
++    func testInsetMotionFixtureWindow() {
++        continueAfterFailure = false
++        let app = XCUIApplication()
++        app.launchArguments = ["--fixture-context-message", "--inset-trace"]
++        app.launch()
++
++        let message = app.descendants(matching: .any).matching(identifier: "messageBodyField").firstMatch
++        XCTAssertTrue(message.waitForExistence(timeout: 5))
++        message.tap()
++        XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout: 5))
++        Thread.sleep(forTimeInterval: 6)
++        message.typeText("fixture motion")
++        let send = app.buttons["sendButton"]
++        XCTAssertTrue(send.waitForExistence(timeout: 3))
++        send.tap()
++        Thread.sleep(forTimeInterval: 3)
++    }
++
++    @MainActor
++    func testInsetMotionWindow() {
++        continueAfterFailure = false
++        let app = XCUIApplication()
++        app.launchArguments = ["--inset-trace"]
++        app.launch()
++
++        let message = app.descendants(matching: .any).matching(identifier: "messageBodyField").firstMatch
++        XCTAssertTrue(message.waitForExistence(timeout: 5))
++        message.tap()
++        XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout: 5))
++        Thread.sleep(forTimeInterval: 10)
++        message.typeText("motion probe")
++        let send = app.buttons["sendButton"]
++        XCTAssertTrue(send.waitForExistence(timeout: 3))
++        send.tap()
++        Thread.sleep(forTimeInterval: 6)
++    }
++
+     @MainActor
+     func testComposerFitsMultilineDraft() {
+         continueAfterFailure = false

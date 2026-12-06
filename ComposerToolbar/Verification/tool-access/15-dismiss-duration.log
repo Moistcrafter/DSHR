@@ -1,0 +1,22 @@
+(lldb) process attach --pid 34245
+Process 34245 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x000000010249cb5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x10249cb5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x10249cb60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x10249cb64 <+4>: svc    #0x80
+    0x10249cb68 <+8>: ret    
+Target 0: (ComposerToolbar) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/7849EE7C-E31C-4830-94F6-5B0D09DF59D9/ComposerToolbar.app/ComposerToolbar".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/sloplang-composer/dismiss-duration.lldb'
+Executing commands in '/tmp/sloplang-composer/dismiss-duration.lldb'.
+(lldb) expression -l objc++ -O -- @import UIKit; @import ObjectiveC; ({ __block UIView *pbPlus=nil,*pbField=nil; for(UIWindow *w in [UIApplication sharedApplication].windows){ __block void (^walk)(UIView*); walk=^(UIView *v){ NSString *c=NSStringFromClass(v.class); if([c containsString:@"GlassSendMenuButton"]) pbPlus=v; if([c containsString:@"CKMessageEntryRichTextView"]) pbField=v; for(UIView *s in v.subviews) walk(s); }; walk(w);} [pbField becomeFirstResponder]; [[NSRunLoop currentRunLoop] runUntilDate:[NSDate dateWithTimeIntervalSinceNow:1.0]]; [pbPlus sendActionsForControlEvents:UIControlEventTouchUpInside]; [[NSRunLoop currentRunLoop] runUntilDate:[NSDate dateWithTimeIntervalSinceNow:0.8]]; __block UIViewController *pbPop=nil; __block void (^find)(UIViewController*); find=^(UIViewController *vc){ if([NSStringFromClass(vc.class) containsString:@"CKSendMenuPopoverContainerViewController"]) pbPop=vc; for(UIViewController *ch in vc.childViewControllers) find(ch); if(vc.presentedViewController) find(vc.presentedViewController); }; find([UIApplication sharedApplication].keyWindow.rootViewController); UIPopoverPresentationController *pc=pbPop.popoverPresentationController; SEL sel=NSSelectorFromString(@"_dismissalAnimationDuration"); double dur=-1; if(pc && [pc respondsToSelector:sel]) dur=((double(*)(id,SEL))objc_msgSend)(pc,sel); (id)[NSString stringWithFormat:@"popover=%@ dismissalDuration=%.4f", pbPop, dur]; })
+popover=<ComposerToolbar.CKSendMenuPopoverContainerViewController: 0x1039c3c00> dismissalDuration=0.3500
+
+(lldb) detach
+Process 34245 detached
+(lldb) quit

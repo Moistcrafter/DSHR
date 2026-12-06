@@ -1,0 +1,370 @@
+--- disasm-CKChatController-initWithConversation
+  24 defaultCenter
+  24 addObserver:selector:name:object:
+   3 initWithTarget:action:
+   2 sharedFeatureFlags
+   1 supportsFoundInSuggestions
+   1 sharedBehaviors
+   1 setUpdateSynchronouslyIfPossible:
+   1 setTypingUpdater:
+   1 setTargetFirstResponder:
+   1 setDisplayModeProvider:
+   1 setDelegate:
+   1 setCoordinator:
+   1 setAutorotationUpdater:
+   1 isNonBlockingAttachmentSendEnabled
+_ptr.CKChatController
+_ptr.CKChatControllerCoordinator
+_ptr.CKScheduledUpdater
+_ptr.CKTranscriptNavigationBarTitleDisplayModeProvider
+_ptr.CKUIBehavior
+--- disasm-CKChatController-setConversation-forceReload
+   5 chat
+   4 conversation
+   3 inputController
+   2 view
+   2 messageEditingViewController
+   2 isShowingLockoutView
+   2 isContactLimitsFeatureEnabled
+   2 inputViewController
+   2 inlineReplyController
+   2 guid
+   2 chatControllerSetConversation:
+   1 unregisterChatForScreenTime:
+   1 transcriptNavigationBarController
+   1 shouldPresentBlockingDowntimeViewController
+_ptr.CKChatController
+_ptr.CKKeyboardContentViewController
+_ptr.CKPerfSignpost
+--- disasm-CKChatController-showPhotoPickerWithSourceType
+   3 beginHoldingAutorotationForKey:
+   2 view
+   2 sourceType
+   2 isActive
+   2 entryView
+   2 contentView
+   1 updateRaiseGesture
+   1 sharedInstance
+   1 sharedBehaviors
+   1 setTargetFirstResponder:
+   1 setImagePickerController:
+   1 presentViewController:fromViewController:presentationHandler:dismissalHandler:animated:completion:
+   1 presentViewController:animated:completion:
+   1 imagePickerController
+_ptr.CKAdaptivePresentationController
+_ptr.CKChatController
+_ptr.CKUIBehavior
+--- disasm-CKChatController-updateTyping
+   4 conversation
+   3 pluginBundleID
+   3 composition
+   2 shelfPluginPayload
+   2 isEqualToIgnoringCase:
+   1 sharedInstance
+   1 setLocalUserIsTyping:
+   1 setLocalUserIsRecording:
+   1 setLocalUserIsComposing:typingIndicatorIcon:
+   1 isRecording
+   1 isEqualToString:
+   1 hasContent
+   1 entryView
+   1 collectionViewController
+--- disasm-CKChatController-viewDidLoad
+   8 notificationBannerView
+   7 view
+   7 notificationBannerType
+   4 conversation
+   4 _updateNotificationBannerOfType:show:
+   3 setNotificationBannerView:
+   2 transcriptNavigationBarController
+   2 traitCollection
+   2 sharedFeatureFlags
+   2 sharedBehaviors
+   2 setNotificationBannerType:
+   2 sendingService
+   2 removeFromSuperview
+   2 registerForTraitChanges:withHandler:
+_ptr.CKBalloonPluginManager
+_ptr.CKChatController
+_ptr.CKComposeChatController
+_ptr.CKEntryViewPositioningGuideProvider
+_ptr.CKSystemUserInterfaceStyleTrait
+_ptr.CKTranscriptBackgroundActiveTrait
+_ptr.CKUIBehavior
+--- disasm-CKChatController-viewWillAppear
+   3 navigationController
+   3 navigationBar
+   2 endHoldingScrollGeometryUpdatesForReason:
+   2 currentNavigationBarBasedOnSizeClass
+   2 chatControllerViewWillAppear:
+   1 view
+   1 userInterfaceIdiom
+   1 traitCollection
+   1 theme
+   1 standardAppearance
+   1 showOrHideAcceptedContactBannerIfNeeded
+   1 sharedBehaviors
+   1 setScrollEdgeAppearance:
+   1 setNeedsLayout
+_ptr.CKChatController
+_ptr.CKPerfSignpost
+_ptr.CKTranscriptNavigationBarController
+_ptr.CKUIBehavior
+--- disasm-CKChatInputController-didSelectPlugin
+   4 identifier
+   3 delegate
+   3 appCardPresentationOverseer
+   2 isPresentingCard
+   1 viewControllerForChatInputModalPresentation
+   1 updateSupportedInterfaceOrientations:
+   1 updateLaunchTimeForPlugin:
+   1 traitCollection
+   1 switcherViewControllerDidSelectAppManager:shouldRestoreAppSwitcher:
+   1 stopForcingOrientation
+   1 showBrowserForPlugin:dataSource:style:
+   1 shouldInterfaceBeRestrictedToPortraitForPluginID:
+   1 sharedInstance
+   1 sceneInterfaceOrientation
+_ptr.CKBalloonPluginManager
+--- disasm-CKChatInputController-presentSendMenu
+   8 delegate
+   3 updateActiveEntryViewPositioningGuide
+   3 hasStickerReactionSession
+   3 appCardPresentationOverseer
+   2 entryView
+   1 textView
+   1 stopForcingOrientation
+   1 setIsDismissingAppCardForKeyboardPresentation:
+   1 setIsAppCardUsingPopoverPresentation:
+   1 sendMenuModalPresentationStyleDidChange:
+   1 isRepresentingSendLaterAppCard
+   1 isPreventingKeyboardPresentation
+   1 isDelayingAppCardPresentation
+   1 isAppCardUsingPopoverPresentation
+--- disasm-CKChatInputController-showFunCamera
+   3 sharedInstance
+   3 delegate
+   2 chatInputControllerDidSelectFunCamera:
+   2 balloonPluginForBundleID:
+   1 showBrowserForPlugin:dataSource:style:
+   1 sendLaterView
+   1 preWarmConnection
+   1 isAppCardPresented
+   1 entryView
+   1 dismissSendMenuAndPresentFunCamera
+   1 dismissAppCardIfNecessaryAnimated:completion:
+   1 dismissAnimated:completion:
+   1 contentView
+   1 activeSendMenuPresentationForChatInputController:
+--- disasm-CKChatInputController-showPhotosBrowserCollapsingEntryField
+   2 showFunCamera:
+   2 entryView
+   2 currentInputViewController
+   1 shouldPromptUserForFunCameraConsent
+   1 setBrowserPluginDataSource:
+   1 setBrowserPlugin:
+   1 sendMenuViewController
+   1 presentFromViewController:presentedBlock:confirmBlock:cancelBlock:
+   1 isInputViewVisible
+   1 isEqualToString:
+   1 identifier
+   1 dismissBrowserViewController
+   1 delegate
+   1 activeSendMenuPresentationForChatInputController:
+_ptr.CKFunCameraUserConsentManager
+_ptr.CKKeyboardContentViewController
+--- disasm-CKConversation-editMessageItem
+   3 chat
+   2 localizedStringForKey:value:table:localization:
+   2 length
+   2 firstObject
+   2 _backwardCompatabilityTextForEditedMessagePartText:
+   1 superFormatTranslation
+   1 superFormatText:
+   1 sourceLanguageID
+   1 resendEditedMessageItem:forPartIndex:withBackwardCompatabilityText:
+   1 removeAttribute:range:
+   1 primaryLanguage
+   1 preferredLocalizationsFromArray:forPreferences:
+   1 preferredLocalizations
+   1 mutableCopy
+--- disasm-CKConversation-sendMessage-newComposition
+   5 chat
+   2 initWithMessageGUID:prefix:partNumber:
+   2 index
+   2 guid
+   2 encodedMessagePartGUID
+   2 defaultPrefix
+   2 countByEnumeratingWithState:objects:count:
+   2 _backwardCompatabilityTextForEditedMessagePartText:
+   1 superFormatTranslation
+   1 superFormatText:
+   1 sourceLanguageID
+   1 sendingService
+   1 sendMessage:onService:newComposition:
+   1 retractScheduledMessagePartIndexes:fromChatItem:
+--- disasm-CKCoreChatController-initWithConversation
+   4 view
+   2 registerForTraitChanges:withHandler:
+   2 isTranscriptBackgroundActive
+   2 copy
+   1 windowScene
+   1 window
+   1 transcriptBackgroundColor
+   1 traitCollection
+   1 theme
+   1 systemTraitsAffectingColorAppearance
+   1 sharedInstance
+   1 sharedBehaviors
+   1 setView:
+   1 setRefreshServiceForSendingUpdater:
+_ptr.CKCoreChatController
+_ptr.CKGradientReferenceView
+_ptr.CKScheduledUpdater
+_ptr.CKTranscriptBackgroundActiveTrait
+_ptr.CKUIBehavior
+--- disasm-CKCoreChatController-sendComposition
+  11 conversation
+   5 chat
+   2 hasReplyEnabled
+   2 hasLeftGroupChat
+   2 delegate
+   2 _shouldAllowReplyFromLockScreen
+   1 view
+   1 splitViewController
+   1 shouldConfigureChatControllerAsCollapsed
+   1 sharedInstance
+   1 sendingService
+   1 recipients
+   1 isUnderFirstDataProtectionLock
+   1 isTextMessageExtensionEnabled
+--- disasm-CKCoreChatController-sendTapback-chatItem
+   3 guid
+   3 IMChatItem
+   1 fullScreenBalloonViewController
+   1 chatItemForGUID:
+   1 chatItem
+_ptr.CKMessagePartChatItem
+--- disasm-CKCoreChatController-setConversation-forceReload
+   5 chat
+   3 conversation
+   3 collectionViewController
+   2 transcriptIdentifier
+   2 sharedInstance
+   2 previewingChatForScreenTime
+   2 guid
+   1 unregisterPhotoLibraryPersistenceManagerSession:
+   1 transitionedFromComposing
+   1 transcriptControllerClass
+   1 setTransitionedFromComposing:
+   1 setHandleStatusAssertion:
+   1 setGradientReferenceView:
+   1 setFrame:
+--- disasm-CKCoreChatController-viewDidLoad
+   4 macToolbarController
+   4 collectionViewController
+   4 _markAsReadIfNecessary
+   3 resume
+   2 sharedBehaviors
+   2 setViewIsVisible:
+   2 fullScreenBalloonViewController
+   2 conformsToProtocol:
+   2 collectionView
+   2 _registerSendProgressDelegate
+   2 _deregisterSendProgressDelegate
+   1 useMacToolbar
+   1 unanimated
+   1 transcriptPreviewCache
+_ptr.CKCoreChatController
+_ptr.CKPreviewDispatchCache
+_ptr.CKScrollViewAnimationProperties
+_ptr.CKUIBehavior
+--- disasm-CKMessageEditingViewController-initWithTransitionContext
+   6 conversation
+   5 chat
+   4 view
+   2 setDelegate:
+   2 messageEditingView
+   2 messageEditingBalloonView
+   2 messageEditingBalloonTextView
+   2 localeWithLocaleIdentifier:
+   2 length
+   2 isAutomaticTranslationEnabled
+   1 userTranslationLanguageCode
+   1 translationLanguageCode
+   1 supportsCapabilities:
+   1 setTranscriptOverlayView:
+_ptr.CKMentionsController
+_ptr.CKMessageEditingView
+_ptr.CKMessageEditingViewController
+--- disasm-CKMessageEntryView-glassSendButton
+--- disasm-CKMessageEntryView-initWithFrame
+  13 sharedBehaviors
+  10 addSubview:
+   7 setOpaque:
+   6 contentClipView
+   6 addTarget:action:forEvents:
+   5 defaultCenter
+   5 conversation
+   5 addObserver:selector:name:object:
+   4 setExclusiveTouch:
+   4 initWithFrame:
+   4 accessibilitySetIdentification:
+   3 setText:
+   3 addTarget:action:forControlEvents:
+   2 theme
+_ptr.CKAudioRecorder
+_ptr.CKEntryViewButton
+_ptr.CKGlassSendButton
+_ptr.CKMessageEntryContentView
+_ptr.CKMessageEntryView
+_ptr.CKUIBehavior
+--- disasm-CKMessageEntryView-touchUpInsideSendButton
+   2 setUserInteractionEnabled:
+   1 updateLayout
+   1 standardUserDefaults
+   1 setEnabled:
+   1 postNotificationName:object:
+   1 messageEntryViewSendButtonHit:
+   1 glassSendButton
+   1 doubleForKey:
+   1 dictationButton
+   1 delegate
+   1 defaultCenter
+   1 contentView
+   1 collapseTextFieldsIfInPencilMode
+   1 audioButton
+--- disasm-CKMessagesController-showConversation-animate
+   4 sharedConversationList
+   3 groupID
+   2 showConversation:animate:keepAllCurrentlyLoadedMessages:
+   2 showConversation:animate:forceToTranscript:keepAllCurrentlyLoadedMessages:
+   2 conversationForExistingChatWithGUID:
+   2 chatController
+   1 updateConversationListsAndSortIfEnabled:
+   1 topViewController
+   1 showConversationListWithAnimation:didDismissController:
+   1 showConversationAndMessageForChatGUID:messageGUID:withInlineReplyOverlay:animate:
+   1 showConversation:animate:forceToTranscript:keepAllCurrentlyLoadedMessages:userInitiated:
+   1 sharedRegistry
+   1 setNeedsUpdateOfSupportedInterfaceOrientations
+   1 scrollToMessageWith:in:withInlineReplyOverlay:
+_ptr.CKConversationList
+--- disasm-CKSendMenuViewController-initWithPresentationContext
+   3 view
+   2 topAnchor
+   2 constraintEqualToAnchor:
+   2 bottomAnchor
+   1 setView:
+   1 setTranslatesAutoresizingMaskIntoConstraints:
+   1 setShowsVerticalScrollIndicator:
+   1 setShowsHorizontalScrollIndicator:
+   1 setDelaysContentTouches:
+   1 setBackgroundColor:
+   1 clearColor
+   1 addSubview:
+--- disasm-CKSendMenuViewController-viewDidLoad
+   1 sendMenuDidAppear:presentationStyle:
+   1 safeAreaInsets
+   1 presentationStyle
+--- disasm-CKTranscriptCollectionViewController-setConversation

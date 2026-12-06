@@ -1,0 +1,22 @@
+(lldb) process attach --pid 48650
+Process 48650 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000104624b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x104624b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x104624b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x104624b64 <+4>: svc    #0x80
+    0x104624b68 <+8>: ret    
+Target 0: (ComposerToolbar) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/1C66E921-D9C9-49C2-B79B-6F67C87516C7/ComposerToolbar.app/ComposerToolbar".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/sloplang-composer/heart-probe.lldb'
+Executing commands in '/tmp/sloplang-composer/heart-probe.lldb'.
+(lldb) expression -l objc++ -O -- @import UIKit; ({ NSBundle *pbB=[NSBundle bundleWithPath:@"/System/Library/PrivateFrameworks/ChatKit.framework"]; NSMutableString *pbOut=[NSMutableString new]; for(NSString *pbN in @[@"heart_108",@"heart_107",@"heart_064",@"heart_047",@"Acknowledgments-Menu-Heart"]){ UIImage *pbI=[UIImage imageNamed:pbN inBundle:pbB compatibleWithTraitCollection:nil]; [pbOut appendFormat:@"%@=%@ ", pbN, pbI ? NSStringFromCGSize(pbI.size) : @"nil"]; if(pbI){ NSData *pbD=UIImagePNGRepresentation(pbI); NSString *pbP=[NSSearchPathForDirectoriesInDomains(NSDocumentDirectory,NSUserDomainMask,YES)[0] stringByAppendingPathComponent:[pbN stringByAppendingString:@".png"]]; [pbD writeToFile:pbP atomically:YES]; } } (id)pbOut; })
+heart_108=nil heart_107=nil heart_064=nil heart_047=nil Acknowledgments-Menu-Heart=nil 
+
+(lldb) detach
+Process 48650 detached
+(lldb) quit

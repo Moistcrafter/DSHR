@@ -130,6 +130,23 @@ void CKSetContinuousCornerRadius(UIView *view, CGFloat radius) {
     [view _setContinuousCornerRadius:radius];
 }
 
+void CKSetSendPlaceholderBlur(CALayer *layer, BOOL enabled) {
+    NSMutableArray *filters = [NSMutableArray arrayWithArray:layer.filters ?: @[]];
+    for (id filter in [filters copy]) {
+        if ([[filter valueForKey:@"name"] isEqual:@"ckSendPlaceholderBlur"]) {
+            [filters removeObjectIdenticalTo:filter];
+        }
+    }
+    if (enabled) {
+        id blur = [[NSClassFromString(@"CAFilter") alloc] initWithType:@"gaussianBlur"];
+        if (!blur) return;
+        [blur setValue:@"ckSendPlaceholderBlur" forKey:@"name"];
+        [blur setValue:@0 forKey:@"inputRadius"];
+        [filters addObject:blur];
+    }
+    layer.filters = filters.count ? filters : nil;
+}
+
 typedef struct { float values[20]; } CAColorMatrix;
 
 @interface NSValue (ComposerColorMatrix)
@@ -211,9 +228,39 @@ NSString *CKHierarchy(UIView *view) {
 - (void)setBackgroundEffect:(UIVisualEffect *)effect;
 @end
 
+@interface UIView (ComposerSendMenuKeyboard)
++ (UIView *)activeKeyboard;
++ (BOOL)usesInputSystemUI;
++ (void)setKeyboardAlpha:(CGFloat)alpha;
+@end
+
+UIView *CKAddSendMenuKeyboardSnapshot(UIWindow *window) {
+    Class keyboard = NSClassFromString(@"UIKeyboard");
+    if (![keyboard respondsToSelector:@selector(activeKeyboard)] ||
+        ![keyboard respondsToSelector:@selector(usesInputSystemUI)] ||
+        ![keyboard respondsToSelector:@selector(setKeyboardAlpha:)] ||
+        [keyboard usesInputSystemUI]) return nil;
+
+    UIView *target = [keyboard activeKeyboard].superview.superview;
+    if (!target.window || CGRectIsEmpty(target.bounds)) return nil;
+    // Capture the keyboard host in-process, then bottom-align it in the menu's window.
+    UIView *snapshot = [target snapshotViewAfterScreenUpdates:NO];
+    if (!snapshot) return nil;
+    snapshot.userInteractionEnabled = NO;
+    snapshot.frame = CGRectOffset(snapshot.bounds, 0, CGRectGetHeight(window.bounds) - CGRectGetHeight(snapshot.bounds));
+    [keyboard setKeyboardAlpha:0];
+    [window addSubview:snapshot];
+    return snapshot;
+}
+
+void CKRemoveSendMenuKeyboardSnapshot(UIView *snapshot) {
+    [NSClassFromString(@"UIKeyboard") setKeyboardAlpha:1];
+    [snapshot removeFromSuperview];
+}
+
 void CKApplySendMenuPopoverChrome(UIPopoverPresentationController *popover) {
     [popover _setShouldHideArrow:YES];
-    // CKChatSceneDelegate and CKMessagesController both return YES at 0x1d08989ec / 0x1d0d47648.
+    // CKChatSceneDelegate and CKMessagesController return YES for this setting.
     [popover _setIgnoresKeyboardNotifications:YES];
     if ([popover respondsToSelector:@selector(setBackgroundEffect:)]) {
         id glass = [[NSClassFromString(@"_UIViewGlass") alloc] initWithVariant:0];

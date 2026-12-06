@@ -1,0 +1,2 @@
+(lldb) process attach --pid 33966
+error: attach failed: tried to attach to process already being debugged

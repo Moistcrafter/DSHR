@@ -1,0 +1,60 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.apple.springboard
+Application UI orientation: Portrait
+Application, pid: 76953, label: ' '
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Alert, {{41.0, 96.0}, {320.0, 416.0}}, identifier: 'kTCCServicePhotos-staged-alert', label: 'Allow “Messages Recreation” to access your photo library?', hitPoint: {201.0, 304.0}
+    Other, {{41.0, 96.0}, {320.0, 416.0}}, hitPoint: {201.0, 304.0}
+     Other, {{41.0, 96.0}, {320.0, 416.0}}, hitPoint: {201.0, 304.0}
+      Other, {{41.0, 96.0}, {320.0, 416.0}}, hitPoint: {201.0, 304.0}
+      Other, {{41.0, 96.0}, {320.0, 416.0}}, hitPoint: {201.0, 304.0}
+       ScrollView, {{41.0, 96.0}, {320.0, 249.7}}, hitPoint: {201.0, 220.8}
+        Other, {{41.0, 96.0}, {320.0, 388.0}}, hitPoint: {201.0, 290.0}
+         Other, {{67.0, 96.0}, {268.0, 89.0}}, hitPoint: {201.0, 140.5}
+          Other, {{67.0, 96.0}, {268.0, 89.0}}, hitPoint: {201.0, 140.5}
+           Image, {{67.0, 116.0}, {69.0, 69.0}}, hitPoint: {101.5, 150.5}
+         StaticText, {{71.0, 189.7}, {260.0, 42.3}}, label: 'Allow “Messages Recreation” to access your photo library?', hitPoint: {201.0, 210.8}
+         StaticText, {{71.0, 232.3}, {260.0, 58.0}}, label: 'Messages uses the photo library to attach photos to the test conversation.', hitPoint: {201.0, 261.3}
+         Other, {{57.0, 306.7}, {288.0, 169.3}}, hitPoint: {201.0, 391.3}
+          Other, {{57.0, 306.7}, {288.0, 169.3}}, hitPoint: {201.0, 391.3}
+           Other, {{57.0, 306.7}, {288.0, 169.3}}, hitPoint: {201.0, 391.3}
+            Other, {{57.0, 306.7}, {288.0, 169.3}}, hitPoint: {201.0, 391.3}
+             Other, {{0.0, 0.0}, {288.0, 169.3}}, hitPoint: {144.0, 84.7}
+              Other, {{57.0, 306.7}, {288.0, 169.3}}, hitPoint: {201.0, 391.3}
+               Other, {{57.0, 306.7}, {288.0, 169.3}}, hitPoint: {201.0, 391.3}
+        Other, {{41.0, 343.7}, {320.0, 2.0}}, hitPoint: {201.0, 344.7}
+        Other, {{328.0, 96.0}, {30.0, 249.7}}, label: 'Vertical scroll bar, 2 pages', value: 0%, hitPoint: {343.0, 220.8}
+         Other, {{355.0, 99.0}, {3.0, 641.0}}, hitPoint: {356.5, 419.5}
+        Other, {{41.0, 312.7}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {201.0, 327.7}
+         Other, {{44.0, 339.7}, {93.0, 3.0}}, hitPoint: {90.5, 341.2}
+        Other, {{328.0, 96.0}, {30.0, 249.7}}, label: 'Vertical scroll bar, 2 pages', value: 0%, hitPoint: {343.0, 220.8}
+         Other, {{355.0, 99.0}, {3.0, 641.0}}, hitPoint: {356.5, 419.5}
+        Other, {{41.0, 312.7}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {201.0, 327.7}
+         Other, {{44.0, 339.7}, {93.0, 3.0}}, hitPoint: {90.5, 341.2}
+       ScrollView, {{41.0, 345.7}, {320.0, 166.3}}, hitPoint: {201.0, 428.8}
+        Other, {{41.0, 345.7}, {320.0, 192.0}}, hitPoint: {201.0, 441.7}
+         Other, {{57.0, 361.7}, {288.0, 160.0}}, hitPoint: {201.0, 441.7}
+          Button, {{57.0, 361.7}, {288.0, 48.0}}, identifier: 'kTCCServicePhotos-limited-button', label: 'Select Photos', hitPoint: {201.0, 385.7}
+           Button, {{57.0, 361.7}, {288.0, 48.0}}, identifier: 'kTCCServicePhotos-limited-button', label: 'Select Photos', hitPoint: {201.0, 385.7}
+          Button, {{57.0, 417.7}, {288.0, 48.0}}, identifier: 'kTCCServicePhotos-allow-button', label: 'Allow Full Access', hitPoint: {201.0, 441.7}
+           Button, {{57.0, 417.7}, {288.0, 48.0}}, identifier: 'kTCCServicePhotos-allow-button', label: 'Allow Full Access', hitPoint: {201.0, 441.7}
+          Button, {{57.0, 473.7}, {288.0, 48.0}}, identifier: 'kTCCServicePhotos-deny-button', label: 'Don’t Allow', hitPoint: {201.0, 497.7}
+           Button, {{57.0, 473.7}, {288.0, 48.0}}, identifier: 'kTCCServicePhotos-deny-button', label: 'Don’t Allow', hitPoint: {201.0, 497.7}
+        Other, {{328.0, 345.7}, {30.0, 166.3}}, label: 'Vertical scroll bar, 2 pages', value: 0%, hitPoint: {343.0, 428.8}
+         Other, {{355.0, 348.7}, {3.0, 36.0}}, hitPoint: {356.5, 366.7}
+        Other, {{41.0, 479.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {201.0, 494.0}
+         Other, {{80.0, 506.0}, {57.0, 3.0}}, hitPoint: {108.5, 507.5}
+        Other, {{328.0, 345.7}, {30.0, 166.3}}, label: 'Vertical scroll bar, 2 pages', value: 0%, hitPoint: {343.0, 428.8}
+         Other, {{355.0, 348.7}, {3.0, 36.0}}, hitPoint: {356.5, 366.7}
+        Other, {{41.0, 479.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {201.0, 494.0}
+         Other, {{80.0, 506.0}, {57.0, 3.0}}, hitPoint: {108.5, 507.5}
+    Other, {{41.0, 96.0}, {320.0, 416.0}}, hitPoint: {201.0, 304.0}
+     Other, {{41.0, 96.0}, {320.0, 416.0}}, hitPoint: {201.0, 304.0}
+      Other, {{41.0, 96.0}, {320.0, 416.0}}, hitPoint: {201.0, 304.0}
+       Other, {{41.0, 96.0}, {320.0, 416.0}}, hitPoint: {201.0, 304.0}
+        Other, {{41.0, 96.0}, {320.0, 416.0}}, hitPoint: {201.0, 304.0}
+         Other, {{41.0, 96.0}, {102.0, 874.0}}, hitPoint: {92.0, 485.0}
+       Other, {{41.0, 96.0}, {320.0, 416.0}}, hitPoint: {201.0, 304.0}
+        Other, {{41.0, 96.0}, {102.0, 874.0}}, hitPoint: {92.0, 485.0}

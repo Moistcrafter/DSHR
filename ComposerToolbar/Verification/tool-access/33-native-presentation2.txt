@@ -1,0 +1,17 @@
+0.000310 containerY=0.000 containerH=874.000 bubbleY=74.667 bubbleH=40.333 offY=-157.333
+0.094509 containerY=0.000 containerH=874.000 bubbleY=74.667 bubbleH=40.333 offY=-157.333
+0.289696 containerY=0.000 containerH=874.000 bubbleY=74.667 bubbleH=40.333 offY=-157.333
+0.478908 containerY=0.000 containerH=874.000 bubbleY=74.667 bubbleH=40.333 offY=-157.333
+0.589403 containerY=0.000 containerH=874.000 bubbleY=74.667 bubbleH=40.333 offY=-157.333
+0.714118 containerY=0.000 containerH=874.000 bubbleY=74.667 bubbleH=40.333 offY=-157.333
+0.795103 containerY=0.000 containerH=874.000 bubbleY=74.667 bubbleH=40.333 offY=-157.333
+0.848877 containerY=0.000 containerH=874.000 bubbleY=74.667 bubbleH=40.333 offY=-157.333
+0.994611 containerY=0.000 containerH=874.000 bubbleY=74.667 bubbleH=40.333 offY=-157.333
+1.202625 containerY=0.000 containerH=874.000 bubbleY=74.667 bubbleH=40.333 offY=-157.333
+1.395997 containerY=0.000 containerH=874.000 bubbleY=74.667 bubbleH=40.333 offY=-157.333
+1.589603 containerY=0.000 containerH=874.000 bubbleY=74.667 bubbleH=40.333 offY=-157.333
+1.770545 containerY=0.000 containerH=874.000 bubbleY=74.667 bubbleH=40.333 offY=-157.333
+1.963307 containerY=0.000 containerH=874.000 bubbleY=74.667 bubbleH=40.333 offY=-157.333
+2.157603 containerY=0.000 containerH=874.000 bubbleY=74.667 bubbleH=40.333 offY=-157.333
+2.301022 containerY=0.000 containerH=874.000 bubbleY=74.667 bubbleH=40.333 offY=-157.333
+2.500513 containerY=0.000 containerH=874.000 bubbleY=74.667 bubbleH=40.333 offY=-157.333

@@ -1,0 +1,21 @@
+
+-[CKUIBehavior transcriptDrawerOverlapForMarginInsets:]:
+0x1d0a49be4:  e9 23 bd 6d   stp	d9, d8, [sp, #-0x30]!
+0x1d0a49be8:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0a49bec:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0a49bf0:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0a49bf4:  68 1c a3 4e   mov	v8.16b, v3.16b
+0x1d0a49bf8:  f3 03 00 aa   mov	x19, x0
+0x1d0a49bfc:  11 ad 2a 94   bl	_objc_msgSend$balloonTranscriptInsets
+0x1d0a49c00:  08 29 63 1e   fadd	d8, d8, d3
+0x1d0a49c04:  e0 03 13 aa   mov	x0, x19
+0x1d0a49c08:  7e ab 2a 94   bl	_objc_msgSend$balloonMaskTailWidth
+0x1d0a49c0c:  08 28 68 1e   fadd	d8, d0, d8
+0x1d0a49c10:  e0 03 13 aa   mov	x0, x19
+0x1d0a49c14:  1b bf 2c 94   bl	_objc_msgSend$transcriptDrawerSpace
+0x1d0a49c18:  00 39 60 1e   fsub	d0, d8, d0
+0x1d0a49c1c:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0a49c20:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0a49c24:  e9 23 c3 6c   ldp	d9, d8, [sp], #0x30
+0x1d0a49c28:  c0 03 5f d6   ret
+

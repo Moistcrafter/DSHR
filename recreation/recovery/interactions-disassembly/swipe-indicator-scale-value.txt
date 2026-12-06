@@ -1,0 +1,9 @@
+
+___42-[CKUIBehavior initialReplyIndicatorScale]_block_invoke:
+0x1d0a5b4ec:  e8 e7 01 b2   mov	x8, #0x9999999999999999
+0x1d0a5b4f0:  48 33 93 f2   movk	x8, #0x999a
+0x1d0a5b4f4:  28 fb e7 f2   movk	x8, #0x3fd9, lsl #0x30
+0x1d0a5b4f8:  49 04 2f b0   adrp	x9, 0x22eae4000
+0x1d0a5b4fc:  28 f1 03 f9   str	x8, [x9, #0x7e0]
+0x1d0a5b500:  c0 03 5f d6   ret
+

@@ -1,0 +1,17 @@
+
+-[CKUIBehavior swipeToReplyConfirmThreshold]:
+0x1d0a5b5c8:  48 04 2f b0   adrp	x8, 0x22eae4000
+0x1d0a5b5cc:  08 15 44 f9   ldr	x8, [x8, #0x828] ; _swipeToReplyConfirmThreshold.once
+0x1d0a5b5d0:  1f 05 00 b1   cmn	x8, #0x1
+0x1d0a5b5d4:  81 00 00 54   b.ne	loc_1d0a5b5e4 ; ⤵ 0x10
+0x1d0a5b5d8:  ; loc_1d0a5b5d8
+0x1d0a5b5d8:  48 04 2f b0   adrp	x8, 0x22eae4000
+0x1d0a5b5dc:  00 11 44 fd   ldr	d0, [x8, #0x820] ; _swipeToReplyConfirmThreshold.sBehavior
+0x1d0a5b5e0:  c0 03 5f d6   ret
+0x1d0a5b5e4:  ; loc_1d0a5b5e4
+0x1d0a5b5e4:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0x1d0a5b5e8:  fd 03 00 91   mov	fp, sp
+0x1d0a5b5ec:  50 c6 20 94   bl	-[CKUIBehavior swipeToReplyConfirmThreshold].cold.1
+0x1d0a5b5f0:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0x1d0a5b5f4:  f9 ff ff 17   b	loc_1d0a5b5d8 ; ⤴ -0x1c
+

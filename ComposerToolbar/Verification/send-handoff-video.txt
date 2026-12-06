@@ -1,0 +1,28 @@
+iOS 27.3, 402 x 874 pt at 3x. Same synthetic text in native TraceProbe and standalone.
+H.264 screen recording, x = 378 pt, median RGB over middle third of the newest blue band.
+Compare final, near-stationary frames across each candidate handoff window.
+Tolerance: no missing blue band and adjacent decoded frames within 4 channel values.
+Timestamps are relative to recording start, and identical band samples are omitted.
+Video does not provide a layer-swap timestamp. Final positions differ between the apps.
+
+native: points = 8, largest adjacent RGB-channel step = 0
+('10.0433', 329.0, 31.3, (40, 150, 253))
+('10.0600', 328.7, 31.3, (40, 150, 253))
+('10.0750', 328.3, 31.7, (40, 150, 253))
+('10.0917', 328.0, 31.7, (40, 150, 253))
+('10.1100', 328.0, 31.3, (40, 150, 253))
+('10.1300', 328.0, 31.3, (40, 150, 253))
+('10.2917', 327.7, 31.7, (40, 150, 253))
+('10.3433', 328.0, 31.3, (40, 150, 253))
+
+standalone: points = 10, largest adjacent RGB-channel step = 0
+('6.6417', 160.0, 32.7, (51, 151, 252))
+('6.6583', 160.7, 32.7, (51, 151, 252))
+('6.6767', 161.3, 32.3, (51, 151, 252))
+('6.6917', 161.7, 32.3, (51, 151, 252))
+('6.7100', 162.0, 32.7, (51, 151, 252))
+('6.7417', 162.7, 32.0, (51, 151, 252))
+('6.7583', 162.7, 32.3, (51, 151, 252))
+('6.7750', 162.7, 32.7, (51, 151, 252))
+('6.9267', 162.7, 32.3, (51, 151, 252))
+('6.9433', 162.3, 32.3, (51, 151, 252))

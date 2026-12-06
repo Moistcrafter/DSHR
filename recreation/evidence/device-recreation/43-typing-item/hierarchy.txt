@@ -1,0 +1,120 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: local.sloplang.MessagesRecreation
+Application UI orientation: Portrait
+Application, pid: 41428, label: 'Messages Recreation'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+            Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+               Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                Other, {{0.0, 489.0}, {402.0, 57.0}}, identifier: 'entryView', hitPoint: {201.0, 517.5}
+                 Other, {{0.0, 489.0}, {402.0, 57.0}}, hitPoint: {201.0, 517.5}
+                  Button, {{16.0, 490.0}, {40.0, 40.0}}, label: 'add', hitPoint: {36.0, 510.0}
+                 Other, {{0.0, 489.0}, {402.0, 57.0}}, hitPoint: {201.0, 517.5}
+                  Other, {{0.0, 489.0}, {402.0, 57.0}}, hitPoint: {201.0, 517.5}
+                   Other, {{0.0, 489.0}, {402.0, 57.0}}, hitPoint: {201.0, 517.5}
+                    Other, {{0.0, 489.0}, {402.0, 57.0}}, hitPoint: {201.0, 517.5}
+                     Other, {{0.0, 489.0}, {402.0, 57.0}}, hitPoint: {201.0, 517.5}
+                    Other, {{0.0, 489.0}, {402.0, 57.0}}, hitPoint: {201.0, 517.5}
+                 Other, {{68.0, 489.7}, {318.0, 40.3}}, hitPoint: {227.0, 509.8}
+                  ScrollView, {{68.0, 489.7}, {318.0, 40.3}}, hitPoint: {227.0, 509.8}
+                   TextField, {{79.0, 489.7}, {262.7, 40.3}}, identifier: 'messageBodyField', label: 'Message', placeholderValue: 'iMessage', Keyboard Focused, hitPoint: {210.3, 509.8}
+                      Other, {{71.8, 476.2}, {16.5, 16.5}}, hitPoint: {80.0, 484.4}
+                      Other, {{71.8, 476.2}, {16.5, 16.5}}, hitPoint: {80.0, 484.4}
+                     Other, {{335.7, 491.0}, {3.0, 36.0}}, hitPoint: {337.2, 509.0}
+                     Other, {{82.0, 524.0}, {232.7, 3.0}}, hitPoint: {198.3, 525.5}
+                    Other, {{375.0, 474.0}, {3.0, 36.0}}, hitPoint: {376.5, 492.0}
+                    Other, {{71.0, 507.0}, {283.0, 3.0}}, hitPoint: {212.5, 508.5}
+                    Other, {{375.0, 474.0}, {3.0, 36.0}}, hitPoint: {376.5, 492.0}
+                    Other, {{71.0, 507.0}, {283.0, 3.0}}, hitPoint: {212.5, 508.5}
+               CollectionView, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'TranscriptCollectionView', label: 'Messages', hitPoint: {201.0, 437.0}
+                Other, {{0.0, -0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                 Other, {{0.0, 0.0}, {402.0, 197.3}}, hitPoint: {201.0, 98.7}
+                 Other, {{0.0, 449.0}, {402.0, 137.0}}, hitPoint: {201.0, 517.5}
+                Other, {{0.0, -0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                 Other, {{396.0, 479.0}, {3.0, 7.0}}, hitPoint: {397.5, 482.5}
+                 Other, {{396.0, 479.0}, {3.0, 7.0}}, hitPoint: {397.5, 482.5}
+            Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         NavigationBar, {{0.0, 62.0}, {402.0, 95.3}}, identifier: 'CKChat', hitPoint: {201.0, 109.7}
+          Button, {{171.0, 62.0}, {60.0, 60.0}}, identifier: 'ConversationAvatar', label: 'Contact photo for Trace Contact', hitPoint: {201.0, 92.0}
+          StaticText, {{139.5, 123.0}, {114.7, 20.3}}, identifier: 'ConversationNameText', label: 'Trace Contact', hitPoint: {196.8, 133.2}
+       Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 546.0}, {402.0, 328.0}}, hitPoint: {201.0, 710.0}
+    Other, {{0.0, 546.0}, {402.0, 328.0}}, identifier: 'inputView', hitPoint: {201.0, 710.0}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 546.0}, {402.0, 328.0}}, hitPoint: {201.0, 710.0}
+    Other, {{0.0, 546.0}, {402.0, 44.0}}, identifier: 'SystemInputAssistantView', hitPoint: {201.0, 568.0}
+     Other, {{0.0, 546.0}, {402.0, 44.0}}, hitPoint: {201.0, 568.0}
+      Other, {{0.0, 546.0}, {402.0, 44.0}}, identifier: 'CenterPageView', hitPoint: {201.0, 568.0}
+       Other, {{0.0, -54.0}, {402.0, 1244.0}}, hitPoint: {201.0, 437.0}
+        ScrollView, {{0.0, 546.0}, {402.0, 44.0}}, hitPoint: {201.0, 568.0}
+       Other, {{0.0, 546.0}, {402.0, 44.0}}, hitPoint: {201.0, 568.0}
+        Other, {{0.0, 546.0}, {402.0, 44.0}}, hitPoint: {201.0, 568.0}
+         Other, {{0.0, 546.0}, {402.0, 44.0}}, label: 'Typing Predictions', hitPoint: {201.0, 568.0}
+          Other, {{0.0, 546.0}, {402.0, 44.0}}, hitPoint: {201.0, 568.0}
+           Other, {{0.0, 546.0}, {402.0, 44.0}}, hitPoint: {201.0, 568.0}
+            Button, {{0.0, 546.0}, {134.0, 44.0}}, label: 'I', hitPoint: {67.0, 568.0}
+            Button, {{134.0, 546.0}, {134.0, 44.0}}, label: 'The', hitPoint: {201.0, 568.0}
+            Button, {{268.0, 546.0}, {134.0, 44.0}}, label: 'I’m', hitPoint: {335.0, 568.0}
+    Other, {{0.0, 546.0}, {402.0, 329.0}}, hitPoint: {201.0, 710.0}
+     Other, {{0.0, 546.0}, {402.0, 329.0}}, hitPoint: {201.0, 710.0}
+      Other, {{0.0, 546.0}, {402.0, 329.0}}, hitPoint: {201.0, 710.0}
+    Other, {{0.0, 590.0}, {402.0, 226.0}}, hitPoint: {201.0, 703.0}
+     Keyboard, {{0.0, 590.0}, {402.0, 226.0}}, hitPoint: {201.0, 703.0}
+      Other, {{0.0, 590.0}, {402.0, 226.0}}, hitPoint: {201.0, 703.0}
+       Other, {{0.0, 590.0}, {402.0, 226.0}}, identifier: 'UIKeyboardLayoutStar Preview', hitPoint: {201.0, 703.0}
+        Key, {{4.7, 597.0}, {39.3, 54.0}}, label: 'Q', hitPoint: {24.3, 624.0}
+        Key, {{44.0, 597.0}, {39.7, 54.0}}, label: 'W', hitPoint: {63.8, 624.0}
+        Key, {{83.7, 597.0}, {39.3, 54.0}}, label: 'E', hitPoint: {103.3, 624.0}
+        Key, {{123.0, 597.0}, {39.7, 54.0}}, label: 'R', hitPoint: {142.8, 624.0}
+        Key, {{162.7, 597.0}, {39.3, 54.0}}, label: 'T', hitPoint: {182.3, 624.0}
+        Key, {{202.0, 597.0}, {39.7, 54.0}}, label: 'Y', hitPoint: {221.8, 624.0}
+        Key, {{241.7, 597.0}, {39.3, 54.0}}, label: 'U', hitPoint: {261.3, 624.0}
+        Key, {{281.0, 597.0}, {39.7, 54.0}}, label: 'I', hitPoint: {300.8, 624.0}
+        Key, {{320.7, 597.0}, {39.3, 54.0}}, label: 'O', hitPoint: {340.3, 624.0}
+        Key, {{360.0, 597.0}, {39.7, 54.0}}, label: 'P', hitPoint: {379.8, 624.0}
+        Key, {{24.3, 651.0}, {39.3, 54.0}}, label: 'A', hitPoint: {44.0, 678.0}
+        Key, {{63.7, 651.0}, {39.7, 54.0}}, label: 'S', hitPoint: {83.5, 678.0}
+        Key, {{103.3, 651.0}, {39.3, 54.0}}, label: 'D', hitPoint: {123.0, 678.0}
+        Key, {{142.7, 651.0}, {39.7, 54.0}}, label: 'F', hitPoint: {162.5, 678.0}
+        Key, {{182.3, 651.0}, {39.3, 54.0}}, label: 'G', hitPoint: {202.0, 678.0}
+        Key, {{221.7, 651.0}, {39.7, 54.0}}, label: 'H', hitPoint: {241.5, 678.0}
+        Key, {{261.3, 651.0}, {39.3, 54.0}}, label: 'J', hitPoint: {281.0, 678.0}
+        Key, {{300.7, 651.0}, {39.7, 54.0}}, label: 'K', hitPoint: {320.5, 678.0}
+        Key, {{340.3, 651.0}, {39.3, 54.0}}, label: 'L', hitPoint: {360.0, 678.0}
+        Button, {{4.7, 705.0}, {51.3, 54.0}}, identifier: 'shift', label: 'shift', Selected, hitPoint: {30.3, 732.0}
+        Key, {{63.7, 705.0}, {39.7, 54.0}}, label: 'Z', hitPoint: {83.5, 732.0}
+        Key, {{103.3, 705.0}, {39.3, 54.0}}, label: 'X', hitPoint: {123.0, 732.0}
+        Key, {{142.7, 705.0}, {39.7, 54.0}}, label: 'C', hitPoint: {162.5, 732.0}
+        Key, {{182.3, 705.0}, {39.3, 54.0}}, label: 'V', hitPoint: {202.0, 732.0}
+        Key, {{221.7, 705.0}, {39.7, 54.0}}, label: 'B', hitPoint: {241.5, 732.0}
+        Key, {{261.3, 705.0}, {39.3, 54.0}}, label: 'N', hitPoint: {281.0, 732.0}
+        Key, {{300.7, 705.0}, {39.7, 54.0}}, label: 'M', hitPoint: {320.5, 732.0}
+        Key, {{348.0, 705.0}, {51.7, 54.0}}, identifier: 'delete', label: 'delete', hitPoint: {373.8, 732.0}
+        Key, {{4.7, 759.0}, {98.7, 54.0}}, identifier: 'more', label: 'numbers', hitPoint: {54.0, 786.0}
+        Key, {{103.3, 759.0}, {197.3, 54.0}}, identifier: 'space', label: 'space', hitPoint: {202.0, 786.0}
+        Button, {{300.7, 759.0}, {99.0, 54.0}}, identifier: 'Return', label: 'return', hitPoint: {350.2, 786.0}
+    Other, {{0.0, 590.0}, {402.0, 284.0}}, hitPoint: {201.0, 732.0}
+     Button, {{8.5, 805.7}, {68.1, 68.7}}, hitPoint: {42.5, 839.8}
+     Button, {{325.4, 805.4}, {68.1, 68.7}}, hitPoint: {359.5, 839.7}

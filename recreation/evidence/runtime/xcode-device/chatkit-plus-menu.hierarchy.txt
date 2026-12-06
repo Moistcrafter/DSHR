@@ -1,0 +1,44 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: local.sloplang.TraceProbe
+Application UI orientation: Portrait
+Application, pid: 35977, label: 'TraceProbe'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'PopoverDismissRegion', label: 'dismiss popup', hitPoint: {201.0, 437.0}
+   Popover, {{28.0, 389.3}, {320.0, 456.6}}, hitPoint: {188.0, 617.6}
+    Other, {{28.0, 389.3}, {320.0, 456.6}}, hitPoint: {188.0, 617.6}
+     Other, {{28.0, 389.3}, {320.0, 456.6}}, hitPoint: {188.0, 617.6}
+      Other, {{28.0, 389.3}, {320.0, 456.6}}, hitPoint: {188.0, 617.6}
+       Other, {{28.0, 389.3}, {320.0, 456.3}}, hitPoint: {188.0, 617.5}
+        CollectionView, {{28.0, 389.3}, {320.0, 456.3}}, hitPoint: {188.0, 617.5}
+         Cell, {{28.0, 410.3}, {320.0, 66.0}}, identifier: 'com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.FunCamera.MessagesExtension', label: 'Camera', hitPoint: {188.0, 443.3}
+          Other, {{28.0, 410.3}, {320.0, 66.0}}, hitPoint: {188.0, 443.3}
+           Other, {{28.0, 410.3}, {320.0, 66.0}}, hitPoint: {188.0, 443.3}
+            Image, {{55.0, 416.3}, {54.0, 54.0}}, identifier: 'send-menu-camera-glass-calistoga', hitPoint: {82.0, 443.3}
+           Other, {{28.0, 410.3}, {320.0, 66.0}}, hitPoint: {188.0, 443.3}
+            StaticText, {{127.0, 429.0}, {81.3, 28.7}}, label: 'Camera', hitPoint: {167.7, 443.3}
+         Cell, {{28.0, 476.3}, {320.0, 66.0}}, identifier: 'com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.siri.AudioMessagesApp.AudioMessagesExtension', label: 'Audio', hitPoint: {188.0, 509.3}
+          Other, {{28.0, 476.3}, {320.0, 66.0}}, hitPoint: {188.0, 509.3}
+           Other, {{28.0, 476.3}, {320.0, 66.0}}, hitPoint: {188.0, 509.3}
+            Image, {{55.0, 482.3}, {54.0, 54.0}}, identifier: 'send-menu-audio-glass-calistoga', hitPoint: {82.0, 509.3}
+           Other, {{28.0, 476.3}, {320.0, 66.0}}, hitPoint: {188.0, 509.3}
+            StaticText, {{127.0, 495.0}, {60.0, 28.7}}, label: 'Audio', hitPoint: {157.0, 509.3}
+    Other, {{28.0, 389.3}, {320.0, 456.6}}, hitPoint: {188.0, 617.6}
+     Other, {{28.0, 389.3}, {320.0, 456.6}}, hitPoint: {188.0, 617.6}
+      Other, {{28.0, 389.3}, {320.0, 456.6}}, hitPoint: {188.0, 617.6}
+       Other, {{28.0, 389.3}, {320.0, 456.3}}, hitPoint: {188.0, 617.5}
+        Other, {{28.0, 389.3}, {320.0, 456.3}}, hitPoint: {188.0, 617.5}
+         Other, {{28.0, 389.3}, {320.0, 456.3}}, hitPoint: {188.0, 617.5}
+       Other, {{28.0, 389.3}, {320.0, 456.3}}, hitPoint: {188.0, 617.5}
+        Other, {{28.0, 389.3}, {320.0, 456.3}}, hitPoint: {188.0, 617.5}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 874.0}, {402.0, 270.0}}
+    Other, {{0.0, 874.0}, {402.0, 44.0}}, identifier: 'SystemInputAssistantView'
+     Other, {{0.0, 874.0}, {402.0, 44.0}}
+      Other, {{0.0, 874.0}, {402.0, 10.0}}, identifier: 'CenterPageView'
+       Other, {{0.0, 274.0}, {402.0, 1210.0}}, hitPoint: {201.0, 574.0}

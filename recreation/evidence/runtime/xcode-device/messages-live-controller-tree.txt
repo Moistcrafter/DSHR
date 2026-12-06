@@ -1,0 +1,29 @@
+(lldb) process attach --pid 36462
+Process 36462 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000100bc0b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x100bc0b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x100bc0b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x100bc0b64 <+4>: svc    #0x80
+    0x100bc0b68 <+8>: ret    
+Target 0: (MobileSMS) stopped.
+Executable binary set to "/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.PwwoAF/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/Applications/MobileSMS.app/MobileSMS".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) po [[[[UIApplication sharedApplication] keyWindow] rootViewController] _printHierarchy]
+<CKMessagesController: 0x10543c000>, state: appeared, view: <UIView: 0x105463b80>
+   | <CKNavigationController: 0x10543c600>, state: appeared, view: <UILayoutContainerView: 0x1055bb200>
+   |    | <CKConversationListCollectionViewController: 0x102161c00>, state: disappeared, view: <UICollectionViewControllerWrapperView: 0x105af6d80> not in the window
+   |    | <CKNavigationController: 0x10543d200>, state: appeared, view: <UILayoutContainerView: 0x1055bb600>
+   |    |    | <CKChatController: 0x114984000>, state: appeared, view: <CKGradientReferenceView: 0x10555e000>
+   |    |    |    | <CKTranscriptCollectionViewController: 0x102162300>, state: appeared, view: <CKTranscriptCollectionView: 0x10547d000>
+   + <CKAppCardContainerViewController: 0x116d00500>, state: appeared, view: <UIView: 0x116e1c1c0>, presented with: <_UIPageSheetPresentationController: 0x115d69e00>
+   |    | <MSMessageExtensionBrowserViewController: 0x116d00a00>, state: appeared, view: <UIView: 0x1168bd180>
+   |    |    | <_MSMessageExtensionRemoteViewController: 0x116d00000>, state: appeared, view: <UIView: 0x116e1d500>
+   |    |    |    | <_UISceneHostingViewController: 0x116cf4000>, state: appeared, view: <_UISceneHostingView: 0x105508000>
+
+(lldb) process detach
+Process 36462 detached
+(lldb) quit

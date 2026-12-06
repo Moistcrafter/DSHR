@@ -1,0 +1,1726 @@
+(lldb) process attach --pid 77671
+Process 77671 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000100a5cb5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x100a5cb5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x100a5cb60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x100a5cb64 <+4>: svc    #0x80
+    0x100a5cb68 <+8>: ret    
+Target 0: (MessagesRecreation) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/35B8C0D9-8818-4052-B802-C40673CFDA22/MessagesRecreation.app/MessagesRecreation".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/cfgcell.lldb'
+Executing commands in '/tmp/cfgcell.lldb'.
+(lldb) disassemble -n "-[CKTranscriptCollectionViewController configureCell:forCKChatItem:atIndexPath:animated:animationDuration:animationCurve:]"
+ChatKit`-[CKTranscriptCollectionViewController configureCell:forCKChatItem:atIndexPath:animated:animationDuration:animationCurve:]:
+    0x1d0a9d2a8 <+0>:    sub    sp, sp, #0x160
+    0x1d0a9d2ac <+4>:    stp    d13, d12, [sp, #0xd0]
+    0x1d0a9d2b0 <+8>:    stp    d11, d10, [sp, #0xe0]
+    0x1d0a9d2b4 <+12>:   stp    d9, d8, [sp, #0xf0]
+    0x1d0a9d2b8 <+16>:   stp    x28, x27, [sp, #0x100]
+    0x1d0a9d2bc <+20>:   stp    x26, x25, [sp, #0x110]
+    0x1d0a9d2c0 <+24>:   stp    x24, x23, [sp, #0x120]
+    0x1d0a9d2c4 <+28>:   stp    x22, x21, [sp, #0x130]
+    0x1d0a9d2c8 <+32>:   stp    x20, x19, [sp, #0x140]
+    0x1d0a9d2cc <+36>:   stp    x29, x30, [sp, #0x150]
+    0x1d0a9d2d0 <+40>:   add    x29, sp, #0x150
+    0x1d0a9d2d4 <+44>:   mov    x26, x6
+    0x1d0a9d2d8 <+48>:   mov.16b v8, v0
+    0x1d0a9d2dc <+52>:   str    w5, [sp, #0x18]
+    0x1d0a9d2e0 <+56>:   mov    x21, x4
+    0x1d0a9d2e4 <+60>:   mov    x20, x3
+    0x1d0a9d2e8 <+64>:   mov    x22, x0
+    0x1d0a9d2ec <+68>:   bl     0x1d158bee8               ; symbol stub for: objc_retain_x2
+    0x1d0a9d2f0 <+72>:   mov    x19, x0
+    0x1d0a9d2f4 <+76>:   bl     0x1d158bef4               ; symbol stub for: objc_retain_x20
+    0x1d0a9d2f8 <+80>:   mov    x20, x0
+    0x1d0a9d2fc <+84>:   bl     0x1d158bf00               ; symbol stub for: objc_retain_x21
+    0x1d0a9d300 <+88>:   mov    x28, x0
+    0x1d0a9d304 <+92>:   bl     0x1d1548d80               ; objc_msgSend$section
+    0x1d0a9d308 <+96>:   adrp   x25, 340014
+    0x1d0a9d30c <+100>:  cbnz   x0, 0x1d0a9d33c           ; <+148>
+    0x1d0a9d310 <+104>:  ldr    x0, [x25, #0x588]
+    0x1d0a9d314 <+108>:  bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9d318 <+112>:  mov    x1, x0
+    0x1d0a9d31c <+116>:  mov    x0, x19
+    0x1d0a9d320 <+120>:  bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9d324 <+124>:  tbz    w0, #0x0, 0x1d0a9d33c     ; <+148>
+    0x1d0a9d328 <+128>:  bl     0x1d158bedc               ; symbol stub for: objc_retain_x19
+    0x1d0a9d32c <+132>:  mov    x23, x0
+    0x1d0a9d330 <+136>:  mov    x2, x22
+    0x1d0a9d334 <+140>:  bl     0x1d1565d40               ; objc_msgSend$setTextEffectsDelegate:
+    0x1d0a9d338 <+144>:  bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9d33c <+148>:  mov    x0, x22
+    0x1d0a9d340 <+152>:  mov    x2, x19
+    0x1d0a9d344 <+156>:  bl     0x1d14d90a0               ; objc_msgSend$_configureEditMarginInsetsForCell:
+    0x1d0a9d348 <+160>:  mov    x0, x28
+    0x1d0a9d34c <+164>:  bl     0x1d1529580               ; objc_msgSend$item
+    0x1d0a9d350 <+168>:  str    x0, [sp, #0x28]
+    0x1d0a9d354 <+172>:  mov    x0, x22
+    0x1d0a9d358 <+176>:  bl     0x1d1578020               ; objc_msgSend$traitCollection
+    0x1d0a9d35c <+180>:  bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d360 <+184>:  mov    x23, x0
+    0x1d0a9d364 <+188>:  mov    x0, x20
+    0x1d0a9d368 <+192>:  mov    x2, x23
+    0x1d0a9d36c <+196>:  bl     0x1d1567060               ; objc_msgSend$setTranscriptTraitCollection:
+    0x1d0a9d370 <+200>:  bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9d374 <+204>:  adrp   x8, 331637
+    0x1d0a9d378 <+208>:  ldr    x0, [x8, #0x300]
+    0x1d0a9d37c <+212>:  bl     0x1d1569d40               ; objc_msgSend$sharedFeatureFlags
+    0x1d0a9d380 <+216>:  bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d384 <+220>:  mov    x23, x0
+    0x1d0a9d388 <+224>:  bl     0x1d1524b00               ; objc_msgSend$isDiffableTranscriptDataSourceEnabled
+    0x1d0a9d38c <+228>:  mov    x24, x0
+    0x1d0a9d390 <+232>:  bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9d394 <+236>:  tbnz   w24, #0x0, 0x1d0a9d3c4    ; <+284>
+    0x1d0a9d398 <+240>:  ldr    x0, [x25, #0x588]
+    0x1d0a9d39c <+244>:  bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9d3a0 <+248>:  mov    x1, x0
+    0x1d0a9d3a4 <+252>:  mov    x0, x19
+    0x1d0a9d3a8 <+256>:  bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9d3ac <+260>:  tbz    w0, #0x0, 0x1d0a9d3c4     ; <+284>
+    0x1d0a9d3b0 <+264>:  mov    x0, x22
+    0x1d0a9d3b4 <+268>:  bl     0x1d1526e20               ; objc_msgSend$isPerformingRegenerateOrReloadOnlyUpdate
+    0x1d0a9d3b8 <+272>:  eor    w2, w0, #0x1
+    0x1d0a9d3bc <+276>:  mov    x0, x19
+    0x1d0a9d3c0 <+280>:  bl     0x1d155b180               ; objc_msgSend$setMayReparentPluginViews:
+    0x1d0a9d3c4 <+284>:  adrp   x8, 340014
+    0x1d0a9d3c8 <+288>:  ldr    x0, [x8, #0x658]
+    0x1d0a9d3cc <+292>:  bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9d3d0 <+296>:  mov    x1, x0
+    0x1d0a9d3d4 <+300>:  mov    x0, x20
+    0x1d0a9d3d8 <+304>:  bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9d3dc <+308>:  str    x28, [sp, #0x20]
+    0x1d0a9d3e0 <+312>:  tbz    w0, #0x0, 0x1d0a9d434     ; <+396>
+    0x1d0a9d3e4 <+316>:  bl     0x1d158bef4               ; symbol stub for: objc_retain_x20
+    0x1d0a9d3e8 <+320>:  mov    x21, x0
+    0x1d0a9d3ec <+324>:  mov    x0, x22
+    0x1d0a9d3f0 <+328>:  bl     0x1d1579aa0               ; objc_msgSend$transcriptIdentifier
+    0x1d0a9d3f4 <+332>:  bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d3f8 <+336>:  mov    x23, x0
+    0x1d0a9d3fc <+340>:  str    x21, [sp, #0x30]
+    0x1d0a9d400 <+344>:  mov    x0, x21
+    0x1d0a9d404 <+348>:  mov    x2, x23
+    0x1d0a9d408 <+352>:  bl     0x1d1512760               ; objc_msgSend$extensibleViewControllerForContext:
+    0x1d0a9d40c <+356>:  bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d410 <+360>:  mov    x27, x0
+    0x1d0a9d414 <+364>:  bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9d418 <+368>:  cbz    x27, 0x1d0a9d568          ; <+704>
+    0x1d0a9d41c <+372>:  mov    x0, x27
+    0x1d0a9d420 <+376>:  bl     0x1d1537b60               ; objc_msgSend$parentViewController
+    0x1d0a9d424 <+380>:  bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d428 <+384>:  cbz    x0, 0x1d0a9d43c           ; <+404>
+    0x1d0a9d42c <+388>:  bl     0x1d158bdb0               ; symbol stub for: objc_release
+    0x1d0a9d430 <+392>:  b      0x1d0a9d55c               ; <+692>
+    0x1d0a9d434 <+396>:  str    xzr, [sp, #0x30]
+    0x1d0a9d438 <+400>:  b      0x1d0a9d56c               ; <+708>
+    0x1d0a9d43c <+404>:  mov    x0, x27
+    0x1d0a9d440 <+408>:  bl     0x1d1580620               ; objc_msgSend$view
+    0x1d0a9d444 <+412>:  bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d448 <+416>:  mov    x23, x0
+    0x1d0a9d44c <+420>:  bl     0x1d15826c0               ; objc_msgSend$window
+    0x1d0a9d450 <+424>:  bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d454 <+428>:  mov    x24, x0
+    0x1d0a9d458 <+432>:  bl     0x1d158be1c               ; symbol stub for: objc_release_x24
+    0x1d0a9d45c <+436>:  bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9d460 <+440>:  cbz    x24, 0x1d0a9d55c          ; <+692>
+    0x1d0a9d464 <+444>:  bl     0x1d158ac34               ; symbol stub for: IMOSLoggingEnabled
+    0x1d0a9d468 <+448>:  cbz    w0, 0x1d0a9d544           ; <+668>
+    0x1d0a9d46c <+452>:  adrp   x0, 2260
+    0x1d0a9d470 <+456>:  add    x0, x0, #0x78e            ; "Transcript"
+    0x1d0a9d474 <+460>:  bl     0x1d158b258               ; symbol stub for: OSLogHandleForIMFoundationCategory
+    0x1d0a9d478 <+464>:  bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d47c <+468>:  mov    x23, x0
+    0x1d0a9d480 <+472>:  mov    w1, #0x1                  ; =1 
+    0x1d0a9d484 <+476>:  bl     0x1d158c068               ; symbol stub for: os_log_type_enabled
+    0x1d0a9d488 <+480>:  cbz    w0, 0x1d0a9d540           ; <+664>
+    0x1d0a9d48c <+484>:  mov    x0, x27
+    0x1d0a9d490 <+488>:  bl     0x1d1580620               ; objc_msgSend$view
+    0x1d0a9d494 <+492>:  bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d498 <+496>:  str    x0, [sp, #0x10]
+    0x1d0a9d49c <+500>:  mov    x0, x27
+    0x1d0a9d4a0 <+504>:  bl     0x1d1580620               ; objc_msgSend$view
+    0x1d0a9d4a4 <+508>:  bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d4a8 <+512>:  mov    x24, x0
+    0x1d0a9d4ac <+516>:  bl     0x1d1572a80               ; objc_msgSend$superview
+    0x1d0a9d4b0 <+520>:  bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d4b4 <+524>:  mov    x21, x0
+    0x1d0a9d4b8 <+528>:  mov    x0, x22
+    0x1d0a9d4bc <+532>:  bl     0x1d1580620               ; objc_msgSend$view
+    0x1d0a9d4c0 <+536>:  bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d4c4 <+540>:  mov    x28, x0
+    0x1d0a9d4c8 <+544>:  adrp   x8, 2164
+    0x1d0a9d4cc <+548>:  ldr    d0, [x8, #0xee0]
+    0x1d0a9d4d0 <+552>:  str    s0, [sp, #0x90]
+    0x1d0a9d4d4 <+556>:  stur   x27, [sp, #0x94]
+    0x1d0a9d4d8 <+560>:  mov    w8, #0x840                ; =2112 
+    0x1d0a9d4dc <+564>:  strh   w8, [sp, #0x9c]
+    0x1d0a9d4e0 <+568>:  str    x24, [sp, #0x8]
+    0x1d0a9d4e4 <+572>:  ldr    x24, [sp, #0x10]
+    0x1d0a9d4e8 <+576>:  stur   x24, [sp, #0x9e]
+    0x1d0a9d4ec <+580>:  strh   w8, [sp, #0xa6]
+    0x1d0a9d4f0 <+584>:  str    x21, [sp, #0xa8]
+    0x1d0a9d4f4 <+588>:  strh   w8, [sp, #0xb0]
+    0x1d0a9d4f8 <+592>:  stur   x22, [sp, #0xb2]
+    0x1d0a9d4fc <+596>:  strh   w8, [sp, #0xba]
+    0x1d0a9d500 <+600>:  stur   x0, [sp, #0xbc]
+    0x1d0a9d504 <+604>:  adrp   x0, -586
+    0x1d0a9d508 <+608>:  add    x0, x0, #0x0
+    0x1d0a9d50c <+612>:  adrp   x3, 2344
+    0x1d0a9d510 <+616>:  add    x3, x3, #0xacf            ; "Adding detached view controller %@ (view:%@, superview:%@) to transcript collection view controller %@ (view:%@)"
+    0x1d0a9d514 <+620>:  add    x4, sp, #0x90
+    0x1d0a9d518 <+624>:  mov    x1, x23
+    0x1d0a9d51c <+628>:  mov    w2, #0x1                  ; =1 
+    0x1d0a9d520 <+632>:  mov    w5, #0x34                 ; =52 
+    0x1d0a9d524 <+636>:  bl     0x1d158b810               ; symbol stub for: _os_log_impl
+    0x1d0a9d528 <+640>:  bl     0x1d158be4c               ; symbol stub for: objc_release_x28
+    0x1d0a9d52c <+644>:  bl     0x1d158bdf8               ; symbol stub for: objc_release_x21
+    0x1d0a9d530 <+648>:  ldr    x8, [sp, #0x8]
+    0x1d0a9d534 <+652>:  bl     0x1d158be64               ; symbol stub for: objc_release_x8
+    0x1d0a9d538 <+656>:  bl     0x1d158be1c               ; symbol stub for: objc_release_x24
+    0x1d0a9d53c <+660>:  ldr    x28, [sp, #0x20]
+    0x1d0a9d540 <+664>:  bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9d544 <+668>:  mov    x0, x27
+    0x1d0a9d548 <+672>:  bl     0x1d1580620               ; objc_msgSend$view
+    0x1d0a9d54c <+676>:  bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d550 <+680>:  mov    x23, x0
+    0x1d0a9d554 <+684>:  bl     0x1d1542d00               ; objc_msgSend$removeFromSuperview
+    0x1d0a9d558 <+688>:  bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9d55c <+692>:  mov    x0, x22
+    0x1d0a9d560 <+696>:  mov    x2, x27
+    0x1d0a9d564 <+700>:  bl     0x1d14ed9c0               ; objc_msgSend$addChildViewController:
+    0x1d0a9d568 <+704>:  bl     0x1d158be40               ; symbol stub for: objc_release_x27
+    0x1d0a9d56c <+708>:  adrp   x8, 340013
+    0x1d0a9d570 <+712>:  ldr    x0, [x8, #0x3f0]
+    0x1d0a9d574 <+716>:  bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9d578 <+720>:  mov    x1, x0
+    0x1d0a9d57c <+724>:  mov    x0, x20
+    0x1d0a9d580 <+728>:  bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9d584 <+732>:  tbz    w0, #0x0, 0x1d0a9d598     ; <+752>
+    0x1d0a9d588 <+736>:  mov    x0, x20
+    0x1d0a9d58c <+740>:  bl     0x1d1525880               ; objc_msgSend$isFromMe
+    0x1d0a9d590 <+744>:  eor    w23, w0, #0x1
+    0x1d0a9d594 <+748>:  b      0x1d0a9d59c               ; <+756>
+    0x1d0a9d598 <+752>:  mov    w23, #0x1                 ; =1 
+    0x1d0a9d59c <+756>:  mov    x0, x22
+    0x1d0a9d5a0 <+760>:  bl     0x1d14d8120               ; objc_msgSend$_chatEligibleForContactImageLayout
+    0x1d0a9d5a4 <+764>:  mov    x24, x0
+    0x1d0a9d5a8 <+768>:  adrp   x8, 424544
+    0x1d0a9d5ac <+772>:  add    x1, x8, #0xdb6
+    0x1d0a9d5b0 <+776>:  mov    x0, x19
+    0x1d0a9d5b4 <+780>:  bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9d5b8 <+784>:  tbz    w0, #0x0, 0x1d0a9d5c8     ; <+800>
+    0x1d0a9d5bc <+788>:  mov    x0, x19
+    0x1d0a9d5c0 <+792>:  mov    x2, x24
+    0x1d0a9d5c4 <+796>:  bl     0x1d154f820               ; objc_msgSend$setChatEligibleForContactImage:
+    0x1d0a9d5c8 <+800>:  cbz    w24, 0x1d0a9d7a4          ; <+1276>
+    0x1d0a9d5cc <+804>:  adrp   x8, 424688
+    0x1d0a9d5d0 <+808>:  add    x1, x8, #0xf12
+    0x1d0a9d5d4 <+812>:  mov    x0, x19
+    0x1d0a9d5d8 <+816>:  bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9d5dc <+820>:  tbz    w0, #0x0, 0x1d0a9d5ec     ; <+836>
+    0x1d0a9d5e0 <+824>:  mov    x0, x19
+    0x1d0a9d5e4 <+828>:  mov    x2, x23
+    0x1d0a9d5e8 <+832>:  bl     0x1d1568980               ; objc_msgSend$setWantsContactImageLayout:
+    0x1d0a9d5ec <+836>:  adrp   x8, 424685
+    0x1d0a9d5f0 <+840>:  add    x1, x8, #0x368
+    0x1d0a9d5f4 <+844>:  mov    x0, x19
+    0x1d0a9d5f8 <+848>:  bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9d5fc <+852>:  tbz    w0, #0x0, 0x1d0a9d7a4     ; <+1276>
+    0x1d0a9d600 <+856>:  adrp   x8, 340013
+    0x1d0a9d604 <+860>:  ldr    x0, [x8, #0x3f0]
+    0x1d0a9d608 <+864>:  bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9d60c <+868>:  mov    x1, x0
+    0x1d0a9d610 <+872>:  mov    x0, x20
+    0x1d0a9d614 <+876>:  bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9d618 <+880>:  tbnz   w0, #0x0, 0x1d0a9d638     ; <+912>
+    0x1d0a9d61c <+884>:  adrp   x8, 340014
+    0x1d0a9d620 <+888>:  ldr    x0, [x8, #0x658]
+    0x1d0a9d624 <+892>:  bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9d628 <+896>:  mov    x1, x0
+    0x1d0a9d62c <+900>:  mov    x0, x20
+    0x1d0a9d630 <+904>:  bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9d634 <+908>:  tbz    w0, #0x0, 0x1d0a9d7a4     ; <+1276>
+    0x1d0a9d638 <+912>:  mov    x0, x20
+    0x1d0a9d63c <+916>:  bl     0x1d1519740               ; objc_msgSend$hasTail
+    0x1d0a9d640 <+920>:  mov    x24, x0
+    0x1d0a9d644 <+924>:  adrp   x8, 340014
+    0x1d0a9d648 <+928>:  ldr    x0, [x8, #0x658]
+    0x1d0a9d64c <+932>:  bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9d650 <+936>:  mov    x1, x0
+    0x1d0a9d654 <+940>:  mov    x0, x20
+    0x1d0a9d658 <+944>:  bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9d65c <+948>:  tbz    w0, #0x0, 0x1d0a9d66c     ; <+964>
+    0x1d0a9d660 <+952>:  mov    x0, x20
+    0x1d0a9d664 <+956>:  bl     0x1d156bda0               ; objc_msgSend$shouldShowGroupAvatar
+    0x1d0a9d668 <+960>:  mov    x24, x0
+    0x1d0a9d66c <+964>:  and    w28, w23, w24
+    0x1d0a9d670 <+968>:  cmp    w28, #0x1
+    0x1d0a9d674 <+972>:  b.ne   0x1d0a9d694               ; <+1004>
+    0x1d0a9d678 <+976>:  mov    x0, x20
+    0x1d0a9d67c <+980>:  bl     0x1d1503be0               ; objc_msgSend$contact
+    0x1d0a9d680 <+984>:  bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d684 <+988>:  bl     0x1d158be7c               ; symbol stub for: objc_retain
+    0x1d0a9d688 <+992>:  mov    x27, x0
+    0x1d0a9d68c <+996>:  bl     0x1d158be40               ; symbol stub for: objc_release_x27
+    0x1d0a9d690 <+1000>: b      0x1d0a9d698               ; <+1008>
+    0x1d0a9d694 <+1004>: mov    x27, #0x0                 ; =0 
+    0x1d0a9d698 <+1008>: mov    x0, x20
+    0x1d0a9d69c <+1012>: bl     0x1d154aa40               ; objc_msgSend$sender
+    0x1d0a9d6a0 <+1016>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d6a4 <+1020>: mov    x24, x0
+    0x1d0a9d6a8 <+1024>: bl     0x1d14d2fe0               ; objc_msgSend$ID
+    0x1d0a9d6ac <+1028>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d6b0 <+1032>: mov    x23, x0
+    0x1d0a9d6b4 <+1036>: bl     0x1d158be1c               ; symbol stub for: objc_release_x24
+    0x1d0a9d6b8 <+1040>: adrp   x8, 340014
+    0x1d0a9d6bc <+1044>: ldr    x0, [x8, #0x658]
+    0x1d0a9d6c0 <+1048>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9d6c4 <+1052>: mov    x1, x0
+    0x1d0a9d6c8 <+1056>: mov    x0, x20
+    0x1d0a9d6cc <+1060>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9d6d0 <+1064>: tbz    w0, #0x0, 0x1d0a9d730     ; <+1160>
+    0x1d0a9d6d4 <+1068>: mov    x21, x26
+    0x1d0a9d6d8 <+1072>: mov    x0, x22
+    0x1d0a9d6dc <+1076>: bl     0x1d1579aa0               ; objc_msgSend$transcriptIdentifier
+    0x1d0a9d6e0 <+1080>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d6e4 <+1084>: mov    x26, x0
+    0x1d0a9d6e8 <+1088>: mov    x0, x20
+    0x1d0a9d6ec <+1092>: mov    x2, x26
+    0x1d0a9d6f0 <+1096>: bl     0x1d14f4760               ; objc_msgSend$balloonControllerForContext:
+    0x1d0a9d6f4 <+1100>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d6f8 <+1104>: mov    x24, x0
+    0x1d0a9d6fc <+1108>: bl     0x1d158be34               ; symbol stub for: objc_release_x26
+    0x1d0a9d700 <+1112>: adrp   x8, 424715
+    0x1d0a9d704 <+1116>: add    x1, x8, #0xd06
+    0x1d0a9d708 <+1120>: mov    x0, x24
+    0x1d0a9d70c <+1124>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9d710 <+1128>: tbz    w0, #0x0, 0x1d0a9d720     ; <+1144>
+    0x1d0a9d714 <+1132>: mov    x0, x24
+    0x1d0a9d718 <+1136>: bl     0x1d15818a0               ; objc_msgSend$wantsTranscriptGroupMonograms
+    0x1d0a9d71c <+1140>: b      0x1d0a9d724               ; <+1148>
+    0x1d0a9d720 <+1144>: mov    w0, #0x0                  ; =0 
+    0x1d0a9d724 <+1148>: and    w28, w28, w0
+    0x1d0a9d728 <+1152>: bl     0x1d158be1c               ; symbol stub for: objc_release_x24
+    0x1d0a9d72c <+1156>: mov    x26, x21
+    0x1d0a9d730 <+1160>: adrp   x8, 340013
+    0x1d0a9d734 <+1164>: ldr    x0, [x8, #0xf08]
+    0x1d0a9d738 <+1168>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9d73c <+1172>: mov    x1, x0
+    0x1d0a9d740 <+1176>: mov    x0, x20
+    0x1d0a9d744 <+1180>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9d748 <+1184>: tbz    w0, #0x0, 0x1d0a9d780     ; <+1240>
+    0x1d0a9d74c <+1188>: bl     0x1d158bef4               ; symbol stub for: objc_retain_x20
+    0x1d0a9d750 <+1192>: mov    x24, x0
+    0x1d0a9d754 <+1196>: cbz    w28, 0x1d0a9d77c          ; <+1236>
+    0x1d0a9d758 <+1200>: mov    x0, x24
+    0x1d0a9d75c <+1204>: bl     0x1d152b860               ; objc_msgSend$layoutRecipe
+    0x1d0a9d760 <+1208>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d764 <+1212>: mov    x21, x26
+    0x1d0a9d768 <+1216>: mov    x26, x0
+    0x1d0a9d76c <+1220>: bl     0x1d1526460               ; objc_msgSend$isLastItem
+    0x1d0a9d770 <+1224>: mov    x28, x0
+    0x1d0a9d774 <+1228>: bl     0x1d158be34               ; symbol stub for: objc_release_x26
+    0x1d0a9d778 <+1232>: mov    x26, x21
+    0x1d0a9d77c <+1236>: bl     0x1d158be1c               ; symbol stub for: objc_release_x24
+    0x1d0a9d780 <+1240>: mov    x0, x19
+    0x1d0a9d784 <+1244>: mov    x2, x28
+    0x1d0a9d788 <+1248>: mov    x3, x27
+    0x1d0a9d78c <+1252>: mov    x4, x23
+    0x1d0a9d790 <+1256>: mov    x5, x22
+    0x1d0a9d794 <+1260>: bl     0x1d15638a0               ; objc_msgSend$setShowAvatarView:withContact:preferredHandle:messageCellAvatarDelegate:
+    0x1d0a9d798 <+1264>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9d79c <+1268>: bl     0x1d158be40               ; symbol stub for: objc_release_x27
+    0x1d0a9d7a0 <+1272>: ldr    x28, [sp, #0x20]
+    0x1d0a9d7a4 <+1276>: adrp   x8, 340014
+    0x1d0a9d7a8 <+1280>: ldr    x0, [x8, #0x6a8]
+    0x1d0a9d7ac <+1284>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9d7b0 <+1288>: mov    x1, x0
+    0x1d0a9d7b4 <+1292>: mov    x0, x19
+    0x1d0a9d7b8 <+1296>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9d7bc <+1300>: tbz    w0, #0x0, 0x1d0a9d7fc     ; <+1364>
+    0x1d0a9d7c0 <+1304>: bl     0x1d158bedc               ; symbol stub for: objc_retain_x19
+    0x1d0a9d7c4 <+1308>: mov    x23, x0
+    0x1d0a9d7c8 <+1312>: mov    x0, x22
+    0x1d0a9d7cc <+1316>: bl     0x1d14fb8a0               ; objc_msgSend$chatItems
+    0x1d0a9d7d0 <+1320>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d7d4 <+1324>: mov    x24, x0
+    0x1d0a9d7d8 <+1328>: mov    x0, x22
+    0x1d0a9d7dc <+1332>: ldr    x2, [sp, #0x28]
+    0x1d0a9d7e0 <+1336>: mov    x3, x24
+    0x1d0a9d7e4 <+1340>: bl     0x1d14e6a00               ; objc_msgSend$_shouldOffsetStatusCellForReplyLineAtIndex:inChatItems:
+    0x1d0a9d7e8 <+1344>: mov    x2, x0
+    0x1d0a9d7ec <+1348>: mov    x0, x23
+    0x1d0a9d7f0 <+1352>: bl     0x1d1568ae0               ; objc_msgSend$setWantsOffsetForReplyLine:
+    0x1d0a9d7f4 <+1356>: bl     0x1d158be1c               ; symbol stub for: objc_release_x24
+    0x1d0a9d7f8 <+1360>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9d7fc <+1364>: adrp   x21, 340014
+    0x1d0a9d800 <+1368>: ldr    x0, [x21, #0x8d0]
+    0x1d0a9d804 <+1372>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9d808 <+1376>: mov    x1, x0
+    0x1d0a9d80c <+1380>: mov    x0, x19
+    0x1d0a9d810 <+1384>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9d814 <+1388>: tbz    w0, #0x0, 0x1d0a9d854     ; <+1452>
+    0x1d0a9d818 <+1392>: bl     0x1d158bedc               ; symbol stub for: objc_retain_x19
+    0x1d0a9d81c <+1396>: mov    x23, x0
+    0x1d0a9d820 <+1400>: mov    x0, x22
+    0x1d0a9d824 <+1404>: bl     0x1d14fb8a0               ; objc_msgSend$chatItems
+    0x1d0a9d828 <+1408>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d82c <+1412>: mov    x24, x0
+    0x1d0a9d830 <+1416>: mov    x0, x22
+    0x1d0a9d834 <+1420>: ldr    x2, [sp, #0x28]
+    0x1d0a9d838 <+1424>: mov    x3, x24
+    0x1d0a9d83c <+1428>: bl     0x1d14e6a00               ; objc_msgSend$_shouldOffsetStatusCellForReplyLineAtIndex:inChatItems:
+    0x1d0a9d840 <+1432>: mov    x2, x0
+    0x1d0a9d844 <+1436>: mov    x0, x23
+    0x1d0a9d848 <+1440>: bl     0x1d1568ae0               ; objc_msgSend$setWantsOffsetForReplyLine:
+    0x1d0a9d84c <+1444>: bl     0x1d158be1c               ; symbol stub for: objc_release_x24
+    0x1d0a9d850 <+1448>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9d854 <+1452>: adrp   x8, 340014
+    0x1d0a9d858 <+1456>: ldr    x0, [x8, #0x278]
+    0x1d0a9d85c <+1460>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9d860 <+1464>: mov    x1, x0
+    0x1d0a9d864 <+1468>: mov    x0, x19
+    0x1d0a9d868 <+1472>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9d86c <+1476>: tbz    w0, #0x0, 0x1d0a9d88c     ; <+1508>
+    0x1d0a9d870 <+1480>: bl     0x1d158bedc               ; symbol stub for: objc_retain_x19
+    0x1d0a9d874 <+1484>: mov    x23, x0
+    0x1d0a9d878 <+1488>: mov    x0, x22
+    0x1d0a9d87c <+1492>: mov    x2, x23
+    0x1d0a9d880 <+1496>: mov    x3, x28
+    0x1d0a9d884 <+1500>: bl     0x1d14d9480               ; objc_msgSend$_configureScheduledDateCell:forItemAtIndexPath:
+    0x1d0a9d888 <+1504>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9d88c <+1508>: adrp   x8, 340014
+    0x1d0a9d890 <+1512>: ldr    x0, [x8, #0x5a0]
+    0x1d0a9d894 <+1516>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9d898 <+1520>: mov    x1, x0
+    0x1d0a9d89c <+1524>: mov    x0, x19
+    0x1d0a9d8a0 <+1528>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9d8a4 <+1532>: tbz    w0, #0x0, 0x1d0a9d924     ; <+1660>
+    0x1d0a9d8a8 <+1536>: bl     0x1d158bedc               ; symbol stub for: objc_retain_x19
+    0x1d0a9d8ac <+1540>: mov    x23, x0
+    0x1d0a9d8b0 <+1544>: mov    x0, x22
+    0x1d0a9d8b4 <+1548>: bl     0x1d1515dc0               ; objc_msgSend$fullscreenEffectManager
+    0x1d0a9d8b8 <+1552>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d8bc <+1556>: mov    x24, x0
+    0x1d0a9d8c0 <+1560>: bl     0x1d1508280               ; objc_msgSend$currentEffect
+    0x1d0a9d8c4 <+1564>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d8c8 <+1568>: mov    x21, x26
+    0x1d0a9d8cc <+1572>: mov    x26, x0
+    0x1d0a9d8d0 <+1576>: bl     0x1d150f4e0               ; objc_msgSend$effectIsDark
+    0x1d0a9d8d4 <+1580>: mov    x27, x0
+    0x1d0a9d8d8 <+1584>: bl     0x1d158be34               ; symbol stub for: objc_release_x26
+    0x1d0a9d8dc <+1588>: bl     0x1d158be1c               ; symbol stub for: objc_release_x24
+    0x1d0a9d8e0 <+1592>: mov    x0, x23
+    0x1d0a9d8e4 <+1596>: mov    x2, x27
+    0x1d0a9d8e8 <+1600>: bl     0x1d1562d60               ; objc_msgSend$setShouldConfigureForDarkFSM:
+    0x1d0a9d8ec <+1604>: mov    x0, x22
+    0x1d0a9d8f0 <+1608>: bl     0x1d1579aa0               ; objc_msgSend$transcriptIdentifier
+    0x1d0a9d8f4 <+1612>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d8f8 <+1616>: mov    x24, x0
+    0x1d0a9d8fc <+1620>: mov    x0, x23
+    0x1d0a9d900 <+1624>: mov    x2, x20
+    0x1d0a9d904 <+1628>: mov    x3, x24
+    0x1d0a9d908 <+1632>: ldr    w4, [sp, #0x18]
+    0x1d0a9d90c <+1636>: mov.16b v0, v8
+    0x1d0a9d910 <+1640>: mov    x5, x21
+    0x1d0a9d914 <+1644>: adrp   x21, 340014
+    0x1d0a9d918 <+1648>: bl     0x1d1502d00               ; objc_msgSend$configureForChatItem:context:animated:animationDuration:animationCurve:
+    0x1d0a9d91c <+1652>: bl     0x1d158be1c               ; symbol stub for: objc_release_x24
+    0x1d0a9d920 <+1656>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9d924 <+1660>: ldr    x0, [x25, #0x588]
+    0x1d0a9d928 <+1664>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9d92c <+1668>: mov    x1, x0
+    0x1d0a9d930 <+1672>: mov    x0, x19
+    0x1d0a9d934 <+1676>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9d938 <+1680>: tbz    w0, #0x0, 0x1d0a9d950     ; <+1704>
+    0x1d0a9d93c <+1684>: bl     0x1d158bedc               ; symbol stub for: objc_retain_x19
+    0x1d0a9d940 <+1688>: mov    x23, x0
+    0x1d0a9d944 <+1692>: mov    x2, x22
+    0x1d0a9d948 <+1696>: bl     0x1d154dd80               ; objc_msgSend$setBalloonCellDelegate:
+    0x1d0a9d94c <+1700>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9d950 <+1704>: adrp   x8, 340014
+    0x1d0a9d954 <+1708>: ldr    x0, [x8, #0x600]
+    0x1d0a9d958 <+1712>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9d95c <+1716>: mov    x1, x0
+    0x1d0a9d960 <+1720>: mov    x0, x19
+    0x1d0a9d964 <+1724>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9d968 <+1728>: tbz    w0, #0x0, 0x1d0a9d980     ; <+1752>
+    0x1d0a9d96c <+1732>: bl     0x1d158bedc               ; symbol stub for: objc_retain_x19
+    0x1d0a9d970 <+1736>: mov    x23, x0
+    0x1d0a9d974 <+1740>: mov    x2, x22
+    0x1d0a9d978 <+1744>: bl     0x1d1554800               ; objc_msgSend$setFailureButtonDelegate:
+    0x1d0a9d97c <+1748>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9d980 <+1752>: ldr    x8, [sp, #0x30]
+    0x1d0a9d984 <+1756>: cbz    x8, 0x1d0a9da4c           ; <+1956>
+    0x1d0a9d988 <+1760>: mov    x0, x22
+    0x1d0a9d98c <+1764>: bl     0x1d1579aa0               ; objc_msgSend$transcriptIdentifier
+    0x1d0a9d990 <+1768>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d994 <+1772>: mov    x24, x0
+    0x1d0a9d998 <+1776>: ldr    x0, [sp, #0x30]
+    0x1d0a9d99c <+1780>: mov    x2, x24
+    0x1d0a9d9a0 <+1784>: bl     0x1d1512760               ; objc_msgSend$extensibleViewControllerForContext:
+    0x1d0a9d9a4 <+1788>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d9a8 <+1792>: mov    x23, x0
+    0x1d0a9d9ac <+1796>: bl     0x1d158be1c               ; symbol stub for: objc_release_x24
+    0x1d0a9d9b0 <+1800>: cbz    x23, 0x1d0a9da48          ; <+1952>
+    0x1d0a9d9b4 <+1804>: mov    x0, x22
+    0x1d0a9d9b8 <+1808>: bl     0x1d1579aa0               ; objc_msgSend$transcriptIdentifier
+    0x1d0a9d9bc <+1812>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d9c0 <+1816>: mov    x26, x0
+    0x1d0a9d9c4 <+1820>: ldr    x0, [sp, #0x30]
+    0x1d0a9d9c8 <+1824>: mov    x2, x26
+    0x1d0a9d9cc <+1828>: bl     0x1d1512780               ; objc_msgSend$extensibleViewForContext:
+    0x1d0a9d9d0 <+1832>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9d9d4 <+1836>: mov    x24, x0
+    0x1d0a9d9d8 <+1840>: bl     0x1d158be34               ; symbol stub for: objc_release_x26
+    0x1d0a9d9dc <+1844>: adrp   x8, 424597
+    0x1d0a9d9e0 <+1848>: add    x1, x8, #0xbad
+    0x1d0a9d9e4 <+1852>: mov    x0, x24
+    0x1d0a9d9e8 <+1856>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9d9ec <+1860>: tbz    w0, #0x0, 0x1d0a9d9f8     ; <+1872>
+    0x1d0a9d9f0 <+1864>: mov    x0, x24
+    0x1d0a9d9f4 <+1868>: bl     0x1d1502de0               ; objc_msgSend$configureForDisplay
+    0x1d0a9d9f8 <+1872>: mov    x0, x23
+    0x1d0a9d9fc <+1876>: mov    x2, x22
+    0x1d0a9da00 <+1880>: bl     0x1d150c460               ; objc_msgSend$didMoveToParentViewController:
+    0x1d0a9da04 <+1884>: adrp   x8, 423279
+    0x1d0a9da08 <+1888>: add    x1, x8, #0x367
+    0x1d0a9da0c <+1892>: mov    x0, x23
+    0x1d0a9da10 <+1896>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9da14 <+1900>: tbz    w0, #0x0, 0x1d0a9da24     ; <+1916>
+    0x1d0a9da18 <+1904>: mov    x0, x23
+    0x1d0a9da1c <+1908>: mov    x2, x22
+    0x1d0a9da20 <+1912>: bl     0x1d1552460               ; objc_msgSend$setDelegate:
+    0x1d0a9da24 <+1916>: adrp   x8, 424687
+    0x1d0a9da28 <+1920>: add    x1, x8, #0x2a1
+    0x1d0a9da2c <+1924>: mov    x0, x23
+    0x1d0a9da30 <+1928>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9da34 <+1932>: tbz    w0, #0x0, 0x1d0a9da44     ; <+1948>
+    0x1d0a9da38 <+1936>: mov    x0, x23
+    0x1d0a9da3c <+1940>: mov    x2, x22
+    0x1d0a9da40 <+1944>: bl     0x1d1566420               ; objc_msgSend$setTintColorDelegate:
+    0x1d0a9da44 <+1948>: bl     0x1d158be1c               ; symbol stub for: objc_release_x24
+    0x1d0a9da48 <+1952>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9da4c <+1956>: mov    x0, x19
+    0x1d0a9da50 <+1960>: bl     0x1d15047c0               ; objc_msgSend$contentAlignmentRect
+    0x1d0a9da54 <+1964>: mov    x0, x22
+    0x1d0a9da58 <+1968>: mov    x2, x20
+    0x1d0a9da5c <+1972>: mov    x3, #0x0                  ; =0 
+    0x1d0a9da60 <+1976>: mov    x4, #0x0                  ; =0 
+    0x1d0a9da64 <+1980>: bl     0x1d14d7080               ; objc_msgSend$_balloonHorizontalOffsetForParentChatItem:contentAlignmentRect:responsibleChatItems:individualOffsets:
+    0x1d0a9da68 <+1984>: mov.16b v8, v0
+    0x1d0a9da6c <+1988>: mov    x0, x22
+    0x1d0a9da70 <+1992>: bl     0x1d152ea40               ; objc_msgSend$marginInsets
+    0x1d0a9da74 <+1996>: mov.16b v10, v1
+    0x1d0a9da78 <+2000>: mov.16b v9, v3
+    0x1d0a9da7c <+2004>: adrp   x27, 340014
+    0x1d0a9da80 <+2008>: ldr    x0, [x27, #0x718]
+    0x1d0a9da84 <+2012>: bl     0x1d1569bc0               ; objc_msgSend$sharedBehaviors
+    0x1d0a9da88 <+2016>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9da8c <+2020>: mov    x23, x0
+    0x1d0a9da90 <+2024>: bl     0x1d1533060               ; objc_msgSend$minTranscriptMarginInsets
+    0x1d0a9da94 <+2028>: mov.16b v12, v1
+    0x1d0a9da98 <+2032>: mov.16b v11, v3
+    0x1d0a9da9c <+2036>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9daa0 <+2040>: mov    x0, x20
+    0x1d0a9daa4 <+2044>: bl     0x1d1579d60               ; objc_msgSend$transcriptOrientation
+    0x1d0a9daa8 <+2048>: cbz    w0, 0x1d0a9dad8           ; <+2096>
+    0x1d0a9daac <+2052>: mov    x0, x20
+    0x1d0a9dab0 <+2056>: bl     0x1d1579d60               ; objc_msgSend$transcriptOrientation
+    0x1d0a9dab4 <+2060>: cmp    w0, #0x2
+    0x1d0a9dab8 <+2064>: b.ne   0x1d0a9daec               ; <+2116>
+    0x1d0a9dabc <+2068>: fcmp   d9, d11
+    0x1d0a9dac0 <+2072>: fcsel  d0, d11, d9, mi
+    0x1d0a9dac4 <+2076>: fadd   d0, d8, d0
+    0x1d0a9dac8 <+2080>: fcmp   d0, #0.0
+    0x1d0a9dacc <+2084>: movi.2d v1, #0000000000000000
+    0x1d0a9dad0 <+2088>: fcsel  d8, d1, d0, gt
+    0x1d0a9dad4 <+2092>: b      0x1d0a9daec               ; <+2116>
+    0x1d0a9dad8 <+2096>: fcmp   d10, d12
+    0x1d0a9dadc <+2100>: fcsel  d0, d12, d10, mi
+    0x1d0a9dae0 <+2104>: fsub   d0, d8, d0
+    0x1d0a9dae4 <+2108>: movi.2d v1, #0000000000000000
+    0x1d0a9dae8 <+2112>: fmaxnm d8, d0, d1
+    0x1d0a9daec <+2116>: mov    x0, x19
+    0x1d0a9daf0 <+2120>: mov.16b v0, v8
+    0x1d0a9daf4 <+2124>: bl     0x1d154cf80               ; objc_msgSend$setAssociatedItemOffset:
+    0x1d0a9daf8 <+2128>: ldr    x0, [x25, #0x588]
+    0x1d0a9dafc <+2132>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9db00 <+2136>: mov    x1, x0
+    0x1d0a9db04 <+2140>: mov    x0, x19
+    0x1d0a9db08 <+2144>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9db0c <+2148>: tbz    w0, #0x0, 0x1d0a9db74     ; <+2252>
+    0x1d0a9db10 <+2152>: bl     0x1d158bedc               ; symbol stub for: objc_retain_x19
+    0x1d0a9db14 <+2156>: mov    x23, x0
+    0x1d0a9db18 <+2160>: mov    w2, #0x1                  ; =1 
+    0x1d0a9db1c <+2164>: bl     0x1d155b180               ; objc_msgSend$setMayReparentPluginViews:
+    0x1d0a9db20 <+2168>: mov    x0, x23
+    0x1d0a9db24 <+2172>: bl     0x1d14f5120               ; objc_msgSend$balloonView
+    0x1d0a9db28 <+2176>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9db2c <+2180>: mov    x24, x0
+    0x1d0a9db30 <+2184>: adrp   x8, 340013
+    0x1d0a9db34 <+2188>: ldr    x0, [x8, #0xef0]
+    0x1d0a9db38 <+2192>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9db3c <+2196>: mov    x1, x0
+    0x1d0a9db40 <+2200>: mov    x0, x24
+    0x1d0a9db44 <+2204>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9db48 <+2208>: tbz    w0, #0x0, 0x1d0a9db6c     ; <+2244>
+    0x1d0a9db4c <+2212>: bl     0x1d158bf24               ; symbol stub for: objc_retain_x24
+    0x1d0a9db50 <+2216>: mov    x26, x0
+    0x1d0a9db54 <+2220>: mov    x2, x22
+    0x1d0a9db58 <+2224>: bl     0x1d155cca0               ; objc_msgSend$setObscurableBalloonDelegate:
+    0x1d0a9db5c <+2228>: mov    x0, x26
+    0x1d0a9db60 <+2232>: mov    x2, x20
+    0x1d0a9db64 <+2236>: bl     0x1d157e240               ; objc_msgSend$updateObscuredStateForChatItem:
+    0x1d0a9db68 <+2240>: bl     0x1d158be34               ; symbol stub for: objc_release_x26
+    0x1d0a9db6c <+2244>: bl     0x1d158be1c               ; symbol stub for: objc_release_x24
+    0x1d0a9db70 <+2248>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9db74 <+2252>: adrp   x8, 340014
+    0x1d0a9db78 <+2256>: ldr    x0, [x8, #0x650]
+    0x1d0a9db7c <+2260>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9db80 <+2264>: mov    x1, x0
+    0x1d0a9db84 <+2268>: mov    x0, x20
+    0x1d0a9db88 <+2272>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9db8c <+2276>: tbz    w0, #0x0, 0x1d0a9dbc8     ; <+2336>
+    0x1d0a9db90 <+2280>: mov    x0, x20
+    0x1d0a9db94 <+2284>: bl     0x1d153e840               ; objc_msgSend$previousPluginChatItem
+    0x1d0a9db98 <+2288>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9db9c <+2292>: mov    x23, x0
+    0x1d0a9dba0 <+2296>: cbz    x0, 0x1d0a9dbc4           ; <+2332>
+    0x1d0a9dba4 <+2300>: mov    x0, x22
+    0x1d0a9dba8 <+2304>: bl     0x1d156f080               ; objc_msgSend$snapshotOfPluginBeingReplacedByBreadcrumb
+    0x1d0a9dbac <+2308>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9dbb0 <+2312>: mov    x24, x0
+    0x1d0a9dbb4 <+2316>: mov    x0, x19
+    0x1d0a9dbb8 <+2320>: mov    x2, x24
+    0x1d0a9dbbc <+2324>: bl     0x1d155fbc0               ; objc_msgSend$setPreviousPluginSnapshot:
+    0x1d0a9dbc0 <+2328>: bl     0x1d158be1c               ; symbol stub for: objc_release_x24
+    0x1d0a9dbc4 <+2332>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9dbc8 <+2336>: adrp   x8, 384982
+    0x1d0a9dbcc <+2340>: ldrsw  x8, [x8, #0x958]
+    0x1d0a9dbd0 <+2344>: ldr    x8, [x22, x8]
+    0x1d0a9dbd4 <+2348>: cbz    x8, 0x1d0a9dc00           ; <+2392>
+    0x1d0a9dbd8 <+2352>: adrp   x8, 340014
+    0x1d0a9dbdc <+2356>: ldr    x0, [x8, #0x6a0]
+    0x1d0a9dbe0 <+2360>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9dbe4 <+2364>: mov    x1, x0
+    0x1d0a9dbe8 <+2368>: mov    x0, x19
+    0x1d0a9dbec <+2372>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9dbf0 <+2376>: tbz    w0, #0x0, 0x1d0a9dc00     ; <+2392>
+    0x1d0a9dbf4 <+2380>: mov    x0, x19
+    0x1d0a9dbf8 <+2384>: mov    x2, x22
+    0x1d0a9dbfc <+2388>: bl     0x1d1564600               ; objc_msgSend$setStampCellLayoutDelegate:
+    0x1d0a9dc00 <+2392>: mov    x0, x22
+    0x1d0a9dc04 <+2396>: bl     0x1d1500ca0               ; objc_msgSend$collectionView
+    0x1d0a9dc08 <+2400>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9dc0c <+2404>: mov    x24, x0
+    0x1d0a9dc10 <+2408>: bl     0x1d152ea40               ; objc_msgSend$marginInsets
+    0x1d0a9dc14 <+2412>: mov.16b v9, v0
+    0x1d0a9dc18 <+2416>: mov.16b v10, v1
+    0x1d0a9dc1c <+2420>: mov.16b v11, v2
+    0x1d0a9dc20 <+2424>: mov.16b v8, v3
+    0x1d0a9dc24 <+2428>: adrp   x8, 340014
+    0x1d0a9dc28 <+2432>: ldr    x0, [x8, #0x658]
+    0x1d0a9dc2c <+2436>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9dc30 <+2440>: mov    x1, x0
+    0x1d0a9dc34 <+2444>: mov    x0, x20
+    0x1d0a9dc38 <+2448>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9dc3c <+2452>: tbz    w0, #0x0, 0x1d0a9dc84     ; <+2524>
+    0x1d0a9dc40 <+2456>: mov    x0, x22
+    0x1d0a9dc44 <+2460>: bl     0x1d1579aa0               ; objc_msgSend$transcriptIdentifier
+    0x1d0a9dc48 <+2464>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9dc4c <+2468>: mov    x23, x0
+    0x1d0a9dc50 <+2472>: mov    x0, x20
+    0x1d0a9dc54 <+2476>: mov    x2, x23
+    0x1d0a9dc58 <+2480>: bl     0x1d14f4760               ; objc_msgSend$balloonControllerForContext:
+    0x1d0a9dc5c <+2484>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9dc60 <+2488>: mov    x26, x0
+    0x1d0a9dc64 <+2492>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9dc68 <+2496>: mov    x0, x26
+    0x1d0a9dc6c <+2500>: bl     0x1d15818c0               ; objc_msgSend$wantsTranscriptTimestampDrawer
+    0x1d0a9dc70 <+2504>: mov    x23, x0
+    0x1d0a9dc74 <+2508>: bl     0x1d158be34               ; symbol stub for: objc_release_x26
+    0x1d0a9dc78 <+2512>: tbnz   w23, #0x0, 0x1d0a9dc90    ; <+2536>
+    0x1d0a9dc7c <+2516>: mov    w23, #0x0                 ; =0 
+    0x1d0a9dc80 <+2520>: b      0x1d0a9dd08               ; <+2656>
+    0x1d0a9dc84 <+2524>: mov    x0, x20
+    0x1d0a9dc88 <+2528>: bl     0x1d1581480               ; objc_msgSend$wantsDrawerLayout
+    0x1d0a9dc8c <+2532>: cbz    w0, 0x1d0a9dc7c           ; <+2516>
+    0x1d0a9dc90 <+2536>: ldr    x0, [x27, #0x718]
+    0x1d0a9dc94 <+2540>: bl     0x1d1569bc0               ; objc_msgSend$sharedBehaviors
+    0x1d0a9dc98 <+2544>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9dc9c <+2548>: mov    x26, x0
+    0x1d0a9dca0 <+2552>: mov    x0, x22
+    0x1d0a9dca4 <+2556>: bl     0x1d1580620               ; objc_msgSend$view
+    0x1d0a9dca8 <+2560>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9dcac <+2564>: mov    x27, x0
+    0x1d0a9dcb0 <+2568>: bl     0x1d15826c0               ; objc_msgSend$window
+    0x1d0a9dcb4 <+2572>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9dcb8 <+2576>: mov    x28, x0
+    0x1d0a9dcbc <+2580>: bl     0x1d1582720               ; objc_msgSend$windowScene
+    0x1d0a9dcc0 <+2584>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9dcc4 <+2588>: mov    x25, x0
+    0x1d0a9dcc8 <+2592>: mov    x0, x26
+    0x1d0a9dccc <+2596>: mov.16b v0, v9
+    0x1d0a9dcd0 <+2600>: mov.16b v1, v10
+    0x1d0a9dcd4 <+2604>: mov.16b v2, v11
+    0x1d0a9dcd8 <+2608>: mov.16b v3, v8
+    0x1d0a9dcdc <+2612>: mov    x2, x25
+    0x1d0a9dce0 <+2616>: bl     0x1d15798c0               ; objc_msgSend$transcriptDrawerWidthForMarginInsets:inWindowScene:
+    0x1d0a9dce4 <+2620>: fsub   d0, d0, d8
+    0x1d0a9dce8 <+2624>: fcmp   d8, d0
+    0x1d0a9dcec <+2628>: cset   w23, ls
+    0x1d0a9dcf0 <+2632>: bl     0x1d158be28               ; symbol stub for: objc_release_x25
+    0x1d0a9dcf4 <+2636>: bl     0x1d158be4c               ; symbol stub for: objc_release_x28
+    0x1d0a9dcf8 <+2640>: ldr    x28, [sp, #0x20]
+    0x1d0a9dcfc <+2644>: bl     0x1d158be40               ; symbol stub for: objc_release_x27
+    0x1d0a9dd00 <+2648>: adrp   x27, 340014
+    0x1d0a9dd04 <+2652>: bl     0x1d158be34               ; symbol stub for: objc_release_x26
+    0x1d0a9dd08 <+2656>: mov    x0, x19
+    0x1d0a9dd0c <+2660>: mov    x2, x23
+    0x1d0a9dd10 <+2664>: bl     0x1d15689a0               ; objc_msgSend$setWantsDrawerLayout:
+    0x1d0a9dd14 <+2668>: adrp   x8, 424677
+    0x1d0a9dd18 <+2672>: add    x1, x8, #0x887
+    0x1d0a9dd1c <+2676>: mov    x0, x19
+    0x1d0a9dd20 <+2680>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9dd24 <+2684>: tbz    w0, #0x0, 0x1d0a9dd4c     ; <+2724>
+    0x1d0a9dd28 <+2688>: adrp   x8, 340013
+    0x1d0a9dd2c <+2692>: ldr    x0, [x8, #0xe10]
+    0x1d0a9dd30 <+2696>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9dd34 <+2700>: mov    x1, x0
+    0x1d0a9dd38 <+2704>: mov    x0, x20
+    0x1d0a9dd3c <+2708>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9dd40 <+2712>: and    w2, w0, #0x1
+    0x1d0a9dd44 <+2716>: mov    x0, x19
+    0x1d0a9dd48 <+2720>: bl     0x1d1558ba0               ; objc_msgSend$setIsRetractionStamp:
+    0x1d0a9dd4c <+2724>: adrp   x8, 424646
+    0x1d0a9dd50 <+2728>: add    x1, x8, #0xc55
+    0x1d0a9dd54 <+2732>: mov    x0, x19
+    0x1d0a9dd58 <+2736>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9dd5c <+2740>: tbz    w0, #0x0, 0x1d0a9dd88     ; <+2784>
+    0x1d0a9dd60 <+2744>: mov    x0, x19
+    0x1d0a9dd64 <+2748>: bl     0x1d1535660               ; objc_msgSend$notifyAnywayButton
+    0x1d0a9dd68 <+2752>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9dd6c <+2756>: mov    x23, x0
+    0x1d0a9dd70 <+2760>: adrp   x8, 424703
+    0x1d0a9dd74 <+2764>: add    x3, x8, #0xddf
+    0x1d0a9dd78 <+2768>: mov    x2, x22
+    0x1d0a9dd7c <+2772>: mov    w4, #0x40                 ; =64 
+    0x1d0a9dd80 <+2776>: bl     0x1d14ee620               ; objc_msgSend$addTarget:action:forControlEvents:
+    0x1d0a9dd84 <+2780>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9dd88 <+2784>: adrp   x8, 424703
+    0x1d0a9dd8c <+2788>: add    x1, x8, #0x538
+    0x1d0a9dd90 <+2792>: mov    x0, x19
+    0x1d0a9dd94 <+2796>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9dd98 <+2800>: tbz    w0, #0x0, 0x1d0a9ddc4     ; <+2844>
+    0x1d0a9dd9c <+2804>: mov    x0, x19
+    0x1d0a9dda0 <+2808>: bl     0x1d15773a0               ; objc_msgSend$toggleButton
+    0x1d0a9dda4 <+2812>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9dda8 <+2816>: mov    x23, x0
+    0x1d0a9ddac <+2820>: adrp   x8, 424703
+    0x1d0a9ddb0 <+2824>: add    x3, x8, #0xe00
+    0x1d0a9ddb4 <+2828>: mov    x2, x22
+    0x1d0a9ddb8 <+2832>: mov    w4, #0x40                 ; =64 
+    0x1d0a9ddbc <+2836>: bl     0x1d14ee620               ; objc_msgSend$addTarget:action:forControlEvents:
+    0x1d0a9ddc0 <+2840>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9ddc4 <+2844>: adrp   x8, 340013
+    0x1d0a9ddc8 <+2848>: ldr    x0, [x8, #0x3a0]
+    0x1d0a9ddcc <+2852>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9ddd0 <+2856>: mov    x1, x0
+    0x1d0a9ddd4 <+2860>: mov    x0, x19
+    0x1d0a9ddd8 <+2864>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9dddc <+2868>: tbz    w0, #0x0, 0x1d0a9ddec     ; <+2884>
+    0x1d0a9dde0 <+2872>: mov    x0, x19
+    0x1d0a9dde4 <+2876>: mov    x2, x22
+    0x1d0a9dde8 <+2880>: bl     0x1d1552460               ; objc_msgSend$setDelegate:
+    0x1d0a9ddec <+2884>: adrp   x8, 340014
+    0x1d0a9ddf0 <+2888>: ldr    x0, [x8, #0x350]
+    0x1d0a9ddf4 <+2892>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9ddf8 <+2896>: mov    x1, x0
+    0x1d0a9ddfc <+2900>: mov    x0, x20
+    0x1d0a9de00 <+2904>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9de04 <+2908>: tbz    w0, #0x0, 0x1d0a9df2c     ; <+3204>
+    0x1d0a9de08 <+2912>: mov    x0, x20
+    0x1d0a9de0c <+2916>: bl     0x1d15813c0               ; objc_msgSend$wantsAddToContactsButton
+    0x1d0a9de10 <+2920>: cbz    w0, 0x1d0a9df2c           ; <+3204>
+    0x1d0a9de14 <+2924>: bl     0x1d158bef4               ; symbol stub for: objc_retain_x20
+    0x1d0a9de18 <+2928>: mov    x23, x0
+    0x1d0a9de1c <+2932>: adrp   x8, 424682
+    0x1d0a9de20 <+2936>: add    x1, x8, #0x70b
+    0x1d0a9de24 <+2940>: mov    x0, x19
+    0x1d0a9de28 <+2944>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9de2c <+2948>: tbz    w0, #0x0, 0x1d0a9de98     ; <+3056>
+    0x1d0a9de30 <+2952>: mov    x0, x22
+    0x1d0a9de34 <+2956>: bl     0x1d150a680               ; objc_msgSend$delegate
+    0x1d0a9de38 <+2960>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9de3c <+2964>: mov    x25, x0
+    0x1d0a9de40 <+2968>: adrp   x8, 424704
+    0x1d0a9de44 <+2972>: add    x1, x8, #0xdf4
+    0x1d0a9de48 <+2976>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9de4c <+2980>: mov    x26, x0
+    0x1d0a9de50 <+2984>: bl     0x1d158be28               ; symbol stub for: objc_release_x25
+    0x1d0a9de54 <+2988>: tbz    w26, #0x0, 0x1d0a9de98    ; <+3056>
+    0x1d0a9de58 <+2992>: mov    x0, x22
+    0x1d0a9de5c <+2996>: bl     0x1d150a680               ; objc_msgSend$delegate
+    0x1d0a9de60 <+3000>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9de64 <+3004>: mov    x25, x0
+    0x1d0a9de68 <+3008>: mov    x2, x22
+    0x1d0a9de6c <+3012>: mov    x3, x23
+    0x1d0a9de70 <+3016>: bl     0x1d15788e0               ; objc_msgSend$transcriptCollectionViewController:addToContactsMenuForSenderChatItem:
+    0x1d0a9de74 <+3020>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9de78 <+3024>: mov    x26, x0
+    0x1d0a9de7c <+3028>: bl     0x1d158be28               ; symbol stub for: objc_release_x25
+    0x1d0a9de80 <+3032>: cbz    x26, 0x1d0a9de98          ; <+3056>
+    0x1d0a9de84 <+3036>: mov    x0, x19
+    0x1d0a9de88 <+3040>: mov    x2, x26
+    0x1d0a9de8c <+3044>: bl     0x1d155fc80               ; objc_msgSend$setPrimaryButtonMenu:
+    0x1d0a9de90 <+3048>: bl     0x1d158be34               ; symbol stub for: objc_release_x26
+    0x1d0a9de94 <+3052>: b      0x1d0a9df28               ; <+3200>
+    0x1d0a9de98 <+3056>: adrp   x8, 424680
+    0x1d0a9de9c <+3060>: add    x1, x8, #0x6b7
+    0x1d0a9dea0 <+3064>: mov    x0, x19
+    0x1d0a9dea4 <+3068>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9dea8 <+3072>: tbz    w0, #0x0, 0x1d0a9df28     ; <+3200>
+    0x1d0a9deac <+3076>: mov    x25, x24
+    0x1d0a9deb0 <+3080>: add    x0, sp, #0x90
+    0x1d0a9deb4 <+3084>: mov    x1, x22
+    0x1d0a9deb8 <+3088>: bl     0x1d158bd38               ; symbol stub for: objc_initWeak
+    0x1d0a9debc <+3092>: adrp   x8, 331821
+    0x1d0a9dec0 <+3096>: ldr    x8, [x8, #0xc10]
+    0x1d0a9dec4 <+3100>: str    x8, [sp, #0x60]
+    0x1d0a9dec8 <+3104>: adrp   x8, 2164
+    0x1d0a9decc <+3108>: ldr    d0, [x8, #0x9e8]
+    0x1d0a9ded0 <+3112>: str    d0, [sp, #0x68]
+    0x1d0a9ded4 <+3116>: adrp   x8, 1
+    0x1d0a9ded8 <+3120>: add    x8, x8, #0xd4c            ; __122-[CKTranscriptCollectionViewController configureCell:forCKChatItem:atIndexPath:animated:animationDuration:animationCurve:]_block_invoke
+    0x1d0a9dedc <+3124>: adrp   x9, 339687
+    0x1d0a9dee0 <+3128>: add    x9, x9, #0xb08            ; __block_descriptor_48_e8_32s40w_e38_v16?0"CKTranscriptLegibilityButton"8lw40l8s32l8 + 8
+    0x1d0a9dee4 <+3132>: stp    x8, x9, [sp, #0x70]
+    0x1d0a9dee8 <+3136>: add    x24, sp, #0x60
+    0x1d0a9deec <+3140>: add    x0, x24, #0x28
+    0x1d0a9def0 <+3144>: add    x1, sp, #0x90
+    0x1d0a9def4 <+3148>: bl     0x1d158bccc               ; symbol stub for: objc_copyWeak
+    0x1d0a9def8 <+3152>: bl     0x1d158bf18               ; symbol stub for: objc_retain_x23
+    0x1d0a9defc <+3156>: str    x0, [sp, #0x80]
+    0x1d0a9df00 <+3160>: add    x2, sp, #0x60
+    0x1d0a9df04 <+3164>: mov    x0, x19
+    0x1d0a9df08 <+3168>: bl     0x1d155cee0               ; objc_msgSend$setOnButtonTapBlock:
+    0x1d0a9df0c <+3172>: ldr    x8, [sp, #0x80]
+    0x1d0a9df10 <+3176>: bl     0x1d158be64               ; symbol stub for: objc_release_x8
+    0x1d0a9df14 <+3180>: add    x0, x24, #0x28
+    0x1d0a9df18 <+3184>: bl     0x1d158bcd8               ; symbol stub for: objc_destroyWeak
+    0x1d0a9df1c <+3188>: add    x0, sp, #0x90
+    0x1d0a9df20 <+3192>: bl     0x1d158bcd8               ; symbol stub for: objc_destroyWeak
+    0x1d0a9df24 <+3196>: mov    x24, x25
+    0x1d0a9df28 <+3200>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9df2c <+3204>: adrp   x8, 424537
+    0x1d0a9df30 <+3208>: add    x1, x8, #0xb57
+    0x1d0a9df34 <+3212>: mov    x0, x19
+    0x1d0a9df38 <+3216>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9df3c <+3220>: tbz    w0, #0x0, 0x1d0a9df68     ; <+3264>
+    0x1d0a9df40 <+3224>: mov    x0, x19
+    0x1d0a9df44 <+3228>: bl     0x1d15708e0               ; objc_msgSend$statusButton
+    0x1d0a9df48 <+3232>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9df4c <+3236>: mov    x23, x0
+    0x1d0a9df50 <+3240>: adrp   x8, 424703
+    0x1d0a9df54 <+3244>: add    x3, x8, #0xda7
+    0x1d0a9df58 <+3248>: mov    x2, x22
+    0x1d0a9df5c <+3252>: mov    w4, #0x40                 ; =64 
+    0x1d0a9df60 <+3256>: bl     0x1d14ee620               ; objc_msgSend$addTarget:action:forControlEvents:
+    0x1d0a9df64 <+3260>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9df68 <+3264>: adrp   x8, 424696
+    0x1d0a9df6c <+3268>: add    x1, x8, #0x750
+    0x1d0a9df70 <+3272>: mov    x0, x19
+    0x1d0a9df74 <+3276>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9df78 <+3280>: tbz    w0, #0x0, 0x1d0a9dfa4     ; <+3324>
+    0x1d0a9df7c <+3284>: mov    x0, x19
+    0x1d0a9df80 <+3288>: bl     0x1d156fc60               ; objc_msgSend$stampButton
+    0x1d0a9df84 <+3292>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9df88 <+3296>: mov    x23, x0
+    0x1d0a9df8c <+3300>: adrp   x8, 424703
+    0x1d0a9df90 <+3304>: add    x3, x8, #0xd89
+    0x1d0a9df94 <+3308>: mov    x2, x22
+    0x1d0a9df98 <+3312>: mov    w4, #0x40                 ; =64 
+    0x1d0a9df9c <+3316>: bl     0x1d14ee620               ; objc_msgSend$addTarget:action:forControlEvents:
+    0x1d0a9dfa0 <+3320>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9dfa4 <+3324>: ldr    x0, [x21, #0x8d0]
+    0x1d0a9dfa8 <+3328>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9dfac <+3332>: mov    x1, x0
+    0x1d0a9dfb0 <+3336>: mov    x0, x19
+    0x1d0a9dfb4 <+3340>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9dfb8 <+3344>: tbz    w0, #0x0, 0x1d0a9dfd0     ; <+3368>
+    0x1d0a9dfbc <+3348>: bl     0x1d158bedc               ; symbol stub for: objc_retain_x19
+    0x1d0a9dfc0 <+3352>: mov    x23, x0
+    0x1d0a9dfc4 <+3356>: mov    x2, x22
+    0x1d0a9dfc8 <+3360>: bl     0x1d154cee0               ; objc_msgSend$setAssistantActionSuggestionDelegate:
+    0x1d0a9dfcc <+3364>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9dfd0 <+3368>: adrp   x8, 424661
+    0x1d0a9dfd4 <+3372>: add    x1, x8, #0x5e2
+    0x1d0a9dfd8 <+3376>: mov    x0, x19
+    0x1d0a9dfdc <+3380>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9dfe0 <+3384>: tbz    w0, #0x0, 0x1d0a9e00c     ; <+3428>
+    0x1d0a9dfe4 <+3388>: mov    x0, x19
+    0x1d0a9dfe8 <+3392>: bl     0x1d1544b80               ; objc_msgSend$reportSpamButton
+    0x1d0a9dfec <+3396>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9dff0 <+3400>: mov    x23, x0
+    0x1d0a9dff4 <+3404>: adrp   x8, 424703
+    0x1d0a9dff8 <+3408>: add    x3, x8, #0xd66
+    0x1d0a9dffc <+3412>: mov    x2, x22
+    0x1d0a9e000 <+3416>: mov    w4, #0x40                 ; =64 
+    0x1d0a9e004 <+3420>: bl     0x1d14ee620               ; objc_msgSend$addTarget:action:forControlEvents:
+    0x1d0a9e008 <+3424>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e00c <+3428>: adrp   x8, 424634
+    0x1d0a9e010 <+3432>: add    x1, x8, #0xa2c
+    0x1d0a9e014 <+3436>: mov    x0, x19
+    0x1d0a9e018 <+3440>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9e01c <+3444>: tbz    w0, #0x0, 0x1d0a9e060     ; <+3512>
+    0x1d0a9e020 <+3448>: mov    x0, x19
+    0x1d0a9e024 <+3452>: bl     0x1d152bd20               ; objc_msgSend$leaveConversationButton
+    0x1d0a9e028 <+3456>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e02c <+3460>: mov    x23, x0
+    0x1d0a9e030 <+3464>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e034 <+3468>: cbz    x23, 0x1d0a9e060          ; <+3512>
+    0x1d0a9e038 <+3472>: mov    x0, x19
+    0x1d0a9e03c <+3476>: bl     0x1d152bd20               ; objc_msgSend$leaveConversationButton
+    0x1d0a9e040 <+3480>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e044 <+3484>: mov    x23, x0
+    0x1d0a9e048 <+3488>: adrp   x8, 424702
+    0x1d0a9e04c <+3492>: add    x3, x8, #0xd3c
+    0x1d0a9e050 <+3496>: mov    x2, x22
+    0x1d0a9e054 <+3500>: mov    w4, #0x40                 ; =64 
+    0x1d0a9e058 <+3504>: bl     0x1d14ee620               ; objc_msgSend$addTarget:action:forControlEvents:
+    0x1d0a9e05c <+3508>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e060 <+3512>: adrp   x8, 424583
+    0x1d0a9e064 <+3516>: add    x1, x8, #0xf29
+    0x1d0a9e068 <+3520>: mov    x0, x19
+    0x1d0a9e06c <+3524>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9e070 <+3528>: tbz    w0, #0x0, 0x1d0a9e0d4     ; <+3628>
+    0x1d0a9e074 <+3532>: mov    x0, x19
+    0x1d0a9e078 <+3536>: bl     0x1d14f8000               ; objc_msgSend$buttonsContainer
+    0x1d0a9e07c <+3540>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e080 <+3544>: mov    x23, x0
+    0x1d0a9e084 <+3548>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e088 <+3552>: cbz    x23, 0x1d0a9e0d4          ; <+3628>
+    0x1d0a9e08c <+3556>: mov    x0, x22
+    0x1d0a9e090 <+3560>: bl     0x1d15053a0               ; objc_msgSend$conversation
+    0x1d0a9e094 <+3564>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e098 <+3568>: mov    x23, x0
+    0x1d0a9e09c <+3572>: mov    x0, x22
+    0x1d0a9e0a0 <+3576>: mov    x2, x23
+    0x1d0a9e0a4 <+3580>: bl     0x1d15161e0               ; objc_msgSend$generateConversationFooterActions:
+    0x1d0a9e0a8 <+3584>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e0ac <+3588>: mov    x25, x0
+    0x1d0a9e0b0 <+3592>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e0b4 <+3596>: mov    x0, x19
+    0x1d0a9e0b8 <+3600>: bl     0x1d14f8000               ; objc_msgSend$buttonsContainer
+    0x1d0a9e0bc <+3604>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e0c0 <+3608>: mov    x23, x0
+    0x1d0a9e0c4 <+3612>: mov    x2, x25
+    0x1d0a9e0c8 <+3616>: bl     0x1d1503500               ; objc_msgSend$configureWithActions:
+    0x1d0a9e0cc <+3620>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e0d0 <+3624>: bl     0x1d158be28               ; symbol stub for: objc_release_x25
+    0x1d0a9e0d4 <+3628>: adrp   x8, 424582
+    0x1d0a9e0d8 <+3632>: add    x1, x8, #0x7ce
+    0x1d0a9e0dc <+3636>: mov    x0, x19
+    0x1d0a9e0e0 <+3640>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9e0e4 <+3644>: tbz    w0, #0x0, 0x1d0a9e110     ; <+3688>
+    0x1d0a9e0e8 <+3648>: mov    x0, x19
+    0x1d0a9e0ec <+3652>: bl     0x1d14f6420               ; objc_msgSend$blockContactButton
+    0x1d0a9e0f0 <+3656>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e0f4 <+3660>: mov    x23, x0
+    0x1d0a9e0f8 <+3664>: adrp   x8, 424702
+    0x1d0a9e0fc <+3668>: add    x3, x8, #0xd17
+    0x1d0a9e100 <+3672>: mov    x2, x22
+    0x1d0a9e104 <+3676>: mov    w4, #0x40                 ; =64 
+    0x1d0a9e108 <+3680>: bl     0x1d14ee620               ; objc_msgSend$addTarget:action:forControlEvents:
+    0x1d0a9e10c <+3684>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e110 <+3688>: adrp   x8, 424543
+    0x1d0a9e114 <+3692>: add    x1, x8, #0x8a6
+    0x1d0a9e118 <+3696>: mov    x0, x19
+    0x1d0a9e11c <+3700>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9e120 <+3704>: tbz    w0, #0x0, 0x1d0a9e190     ; <+3816>
+    0x1d0a9e124 <+3708>: mov    x21, x24
+    0x1d0a9e128 <+3712>: add    x0, sp, #0x90
+    0x1d0a9e12c <+3716>: mov    x1, x22
+    0x1d0a9e130 <+3720>: bl     0x1d158bd38               ; symbol stub for: objc_initWeak
+    0x1d0a9e134 <+3724>: adrp   x8, 331820
+    0x1d0a9e138 <+3728>: ldr    x8, [x8, #0xc10]
+    0x1d0a9e13c <+3732>: str    x8, [sp, #0x38]
+    0x1d0a9e140 <+3736>: adrp   x8, 2163
+    0x1d0a9e144 <+3740>: ldr    d0, [x8, #0x9e8]
+    0x1d0a9e148 <+3744>: str    d0, [sp, #0x40]
+    0x1d0a9e14c <+3748>: adrp   x8, 0
+    0x1d0a9e150 <+3752>: add    x8, x8, #0xd98            ; __122-[CKTranscriptCollectionViewController configureCell:forCKChatItem:atIndexPath:animated:animationDuration:animationCurve:]_block_invoke_2
+    0x1d0a9e154 <+3756>: adrp   x9, 339686
+    0x1d0a9e158 <+3760>: add    x9, x9, #0xb30            ; __block_descriptor_40_e8_32w_e29_v16?0"CKQuickActionButton"8lw32l8 + 8
+    0x1d0a9e15c <+3764>: stp    x8, x9, [sp, #0x48]
+    0x1d0a9e160 <+3768>: add    x24, sp, #0x38
+    0x1d0a9e164 <+3772>: add    x0, x24, #0x20
+    0x1d0a9e168 <+3776>: add    x1, sp, #0x90
+    0x1d0a9e16c <+3780>: bl     0x1d158bccc               ; symbol stub for: objc_copyWeak
+    0x1d0a9e170 <+3784>: add    x2, sp, #0x38
+    0x1d0a9e174 <+3788>: mov    x0, x19
+    0x1d0a9e178 <+3792>: bl     0x1d1560320               ; objc_msgSend$setQuickActionButtonTappedCallback:
+    0x1d0a9e17c <+3796>: add    x0, x24, #0x20
+    0x1d0a9e180 <+3800>: bl     0x1d158bcd8               ; symbol stub for: objc_destroyWeak
+    0x1d0a9e184 <+3804>: add    x0, sp, #0x90
+    0x1d0a9e188 <+3808>: bl     0x1d158bcd8               ; symbol stub for: objc_destroyWeak
+    0x1d0a9e18c <+3812>: mov    x24, x21
+    0x1d0a9e190 <+3816>: adrp   x8, 340013
+    0x1d0a9e194 <+3820>: ldr    x0, [x8, #0x6a8]
+    0x1d0a9e198 <+3824>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9e19c <+3828>: mov    x1, x0
+    0x1d0a9e1a0 <+3832>: mov    x0, x19
+    0x1d0a9e1a4 <+3836>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9e1a8 <+3840>: tbz    w0, #0x0, 0x1d0a9e260     ; <+4024>
+    0x1d0a9e1ac <+3844>: ldr    x8, [sp, #0x28]
+    0x1d0a9e1b0 <+3848>: cbz    x8, 0x1d0a9e260           ; <+4024>
+    0x1d0a9e1b4 <+3852>: bl     0x1d158bedc               ; symbol stub for: objc_retain_x19
+    0x1d0a9e1b8 <+3856>: mov    x26, x0
+    0x1d0a9e1bc <+3860>: str    x22, [sp, #0x18]
+    0x1d0a9e1c0 <+3864>: mov    x0, x22
+    0x1d0a9e1c4 <+3868>: bl     0x1d14fb8a0               ; objc_msgSend$chatItems
+    0x1d0a9e1c8 <+3872>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e1cc <+3876>: mov    x23, x0
+    0x1d0a9e1d0 <+3880>: ldr    x8, [sp, #0x28]
+    0x1d0a9e1d4 <+3884>: sub    x27, x8, #0x1
+    0x1d0a9e1d8 <+3888>: mov    x2, x27
+    0x1d0a9e1dc <+3892>: bl     0x1d1535d20               ; objc_msgSend$objectAtIndex:
+    0x1d0a9e1e0 <+3896>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e1e4 <+3900>: mov    x25, x0
+    0x1d0a9e1e8 <+3904>: adrp   x8, 340012
+    0x1d0a9e1ec <+3908>: ldr    x0, [x8, #0xe20]
+    0x1d0a9e1f0 <+3912>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9e1f4 <+3916>: mov    x1, x0
+    0x1d0a9e1f8 <+3920>: mov    x22, x20
+    0x1d0a9e1fc <+3924>: mov    x0, x20
+    0x1d0a9e200 <+3928>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9e204 <+3932>: tbz    w0, #0x0, 0x1d0a9e224     ; <+3964>
+    0x1d0a9e208 <+3936>: adrp   x8, 340012
+    0x1d0a9e20c <+3940>: ldr    x0, [x8, #0x3f0]
+    0x1d0a9e210 <+3944>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9e214 <+3948>: mov    x1, x0
+    0x1d0a9e218 <+3952>: mov    x0, x25
+    0x1d0a9e21c <+3956>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9e220 <+3960>: tbz    w0, #0x0, 0x1d0a9e444     ; <+4508>
+    0x1d0a9e224 <+3964>: adrp   x27, 340013
+    0x1d0a9e228 <+3968>: mov    x20, x22
+    0x1d0a9e22c <+3972>: ldr    x22, [sp, #0x18]
+    0x1d0a9e230 <+3976>: mov    x0, x25
+    0x1d0a9e234 <+3980>: bl     0x1d156e6e0               ; objc_msgSend$size
+    0x1d0a9e238 <+3984>: mov    x0, x26
+    0x1d0a9e23c <+3988>: bl     0x1d155f8a0               ; objc_msgSend$setPrevBalloonWidth:
+    0x1d0a9e240 <+3992>: mov    x0, x25
+    0x1d0a9e244 <+3996>: bl     0x1d1529720               ; objc_msgSend$itemIsReplyContextPreview
+    0x1d0a9e248 <+4000>: mov    x2, x0
+    0x1d0a9e24c <+4004>: mov    x0, x26
+    0x1d0a9e250 <+4008>: bl     0x1d155fb40               ; objc_msgSend$setPreviousBalloonIsReplyContextPreview:
+    0x1d0a9e254 <+4012>: bl     0x1d158be28               ; symbol stub for: objc_release_x25
+    0x1d0a9e258 <+4016>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e25c <+4020>: bl     0x1d158be34               ; symbol stub for: objc_release_x26
+    0x1d0a9e260 <+4024>: ldr    x0, [x27, #0x718]
+    0x1d0a9e264 <+4028>: bl     0x1d1569bc0               ; objc_msgSend$sharedBehaviors
+    0x1d0a9e268 <+4032>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e26c <+4036>: mov    x23, x0
+    0x1d0a9e270 <+4040>: bl     0x1d150ce20               ; objc_msgSend$disableTranscriptTimestamps
+    0x1d0a9e274 <+4044>: tbnz   w0, #0x0, 0x1d0a9e344     ; <+4252>
+    0x1d0a9e278 <+4048>: adrp   x8, 424672
+    0x1d0a9e27c <+4052>: add    x1, x8, #0x5fa
+    0x1d0a9e280 <+4056>: mov    x0, x19
+    0x1d0a9e284 <+4060>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9e288 <+4064>: mov    x25, x0
+    0x1d0a9e28c <+4068>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e290 <+4072>: tbz    w25, #0x0, 0x1d0a9e348    ; <+4256>
+    0x1d0a9e294 <+4076>: mov    x0, x22
+    0x1d0a9e298 <+4080>: bl     0x1d1500ca0               ; objc_msgSend$collectionView
+    0x1d0a9e29c <+4084>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e2a0 <+4088>: mov    x23, x0
+    0x1d0a9e2a4 <+4092>: bl     0x1d152ea40               ; objc_msgSend$marginInsets
+    0x1d0a9e2a8 <+4096>: mov.16b v8, v0
+    0x1d0a9e2ac <+4100>: mov.16b v9, v1
+    0x1d0a9e2b0 <+4104>: mov.16b v10, v2
+    0x1d0a9e2b4 <+4108>: mov.16b v11, v3
+    0x1d0a9e2b8 <+4112>: ldr    x0, [x27, #0x718]
+    0x1d0a9e2bc <+4116>: bl     0x1d1569bc0               ; objc_msgSend$sharedBehaviors
+    0x1d0a9e2c0 <+4120>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e2c4 <+4124>: mov    x25, x0
+    0x1d0a9e2c8 <+4128>: mov    x0, x22
+    0x1d0a9e2cc <+4132>: bl     0x1d1580620               ; objc_msgSend$view
+    0x1d0a9e2d0 <+4136>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e2d4 <+4140>: mov    x26, x0
+    0x1d0a9e2d8 <+4144>: bl     0x1d15826c0               ; objc_msgSend$window
+    0x1d0a9e2dc <+4148>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e2e0 <+4152>: mov    x27, x0
+    0x1d0a9e2e4 <+4156>: bl     0x1d1582720               ; objc_msgSend$windowScene
+    0x1d0a9e2e8 <+4160>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e2ec <+4164>: mov    x28, x0
+    0x1d0a9e2f0 <+4168>: mov    x0, x25
+    0x1d0a9e2f4 <+4172>: mov.16b v0, v8
+    0x1d0a9e2f8 <+4176>: mov.16b v1, v9
+    0x1d0a9e2fc <+4180>: mov.16b v2, v10
+    0x1d0a9e300 <+4184>: mov.16b v3, v11
+    0x1d0a9e304 <+4188>: mov    x2, x28
+    0x1d0a9e308 <+4192>: bl     0x1d1579840               ; objc_msgSend$transcriptDrawerMaxContentOffsetXForMarginInsets:inWindowScene:
+    0x1d0a9e30c <+4196>: mov.16b v8, v0
+    0x1d0a9e310 <+4200>: bl     0x1d158be4c               ; symbol stub for: objc_release_x28
+    0x1d0a9e314 <+4204>: bl     0x1d158be40               ; symbol stub for: objc_release_x27
+    0x1d0a9e318 <+4208>: bl     0x1d158be34               ; symbol stub for: objc_release_x26
+    0x1d0a9e31c <+4212>: bl     0x1d158be28               ; symbol stub for: objc_release_x25
+    0x1d0a9e320 <+4216>: movi.2d v0, #0000000000000000
+    0x1d0a9e324 <+4220>: fcmp   d8, #0.0
+    0x1d0a9e328 <+4224>: b.le   0x1d0a9e338               ; <+4240>
+    0x1d0a9e32c <+4228>: mov    x0, x23
+    0x1d0a9e330 <+4232>: bl     0x1d1504b00               ; objc_msgSend$contentOffset
+    0x1d0a9e334 <+4236>: fdiv   d0, d0, d8
+    0x1d0a9e338 <+4240>: mov    x0, x19
+    0x1d0a9e33c <+4244>: bl     0x1d1553360               ; objc_msgSend$setDrawerPercentRevealed:
+    0x1d0a9e340 <+4248>: ldr    x28, [sp, #0x20]
+    0x1d0a9e344 <+4252>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e348 <+4256>: adrp   x8, 340013
+    0x1d0a9e34c <+4260>: ldr    x0, [x8, #0x5d0]
+    0x1d0a9e350 <+4264>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9e354 <+4268>: mov    x1, x0
+    0x1d0a9e358 <+4272>: mov    x0, x19
+    0x1d0a9e35c <+4276>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9e360 <+4280>: tbz    w0, #0x0, 0x1d0a9e7bc     ; <+5396>
+    0x1d0a9e364 <+4284>: adrp   x8, 340012
+    0x1d0a9e368 <+4288>: ldr    x0, [x8, #0xaa0]
+    0x1d0a9e36c <+4292>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9e370 <+4296>: mov    x1, x0
+    0x1d0a9e374 <+4300>: mov    x0, x20
+    0x1d0a9e378 <+4304>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9e37c <+4308>: tbz    w0, #0x0, 0x1d0a9e7bc     ; <+5396>
+    0x1d0a9e380 <+4312>: mov    x0, x22
+    0x1d0a9e384 <+4316>: bl     0x1d14fa8a0               ; objc_msgSend$chat
+    0x1d0a9e388 <+4320>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e38c <+4324>: mov    x23, x0
+    0x1d0a9e390 <+4328>: bl     0x1d157ba40               ; objc_msgSend$typingTrackingController
+    0x1d0a9e394 <+4332>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e398 <+4336>: mov    x21, x0
+    0x1d0a9e39c <+4340>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e3a0 <+4344>: bl     0x1d158bedc               ; symbol stub for: objc_retain_x19
+    0x1d0a9e3a4 <+4348>: mov    x26, x0
+    0x1d0a9e3a8 <+4352>: cbz    x0, 0x1d0a9e4a0           ; <+4600>
+    0x1d0a9e3ac <+4356>: mov    x0, x21
+    0x1d0a9e3b0 <+4360>: bl     0x1d1508c20               ; objc_msgSend$currentTypingHandles
+    0x1d0a9e3b4 <+4364>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e3b8 <+4368>: mov    x27, x0
+    0x1d0a9e3bc <+4372>: mov    x0, x21
+    0x1d0a9e3c0 <+4376>: bl     0x1d1518540               ; objc_msgSend$handleToRemoveViaAnimation
+    0x1d0a9e3c4 <+4380>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e3c8 <+4384>: mov    x23, x0
+    0x1d0a9e3cc <+4388>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e3d0 <+4392>: bl     0x1d158ac34               ; symbol stub for: IMOSLoggingEnabled
+    0x1d0a9e3d4 <+4396>: cbz    x23, 0x1d0a9e4f8          ; <+4688>
+    0x1d0a9e3d8 <+4400>: cbz    w0, 0x1d0a9e434           ; <+4492>
+    0x1d0a9e3dc <+4404>: adrp   x0, 2309
+    0x1d0a9e3e0 <+4408>: add    x0, x0, #0x580            ; "GroupTypingAvatarAnimation"
+    0x1d0a9e3e4 <+4412>: bl     0x1d158b258               ; symbol stub for: OSLogHandleForIMFoundationCategory
+    0x1d0a9e3e8 <+4416>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e3ec <+4420>: mov    x23, x0
+    0x1d0a9e3f0 <+4424>: mov    w1, #0x1                  ; =1 
+    0x1d0a9e3f4 <+4428>: bl     0x1d158c068               ; symbol stub for: os_log_type_enabled
+    0x1d0a9e3f8 <+4432>: cbz    w0, 0x1d0a9e430           ; <+4488>
+    0x1d0a9e3fc <+4436>: adrp   x8, 2163
+    0x1d0a9e400 <+4440>: ldr    d0, [x8, #0xa00]
+    0x1d0a9e404 <+4444>: str    s0, [sp, #0x90]
+    0x1d0a9e408 <+4448>: stur   x27, [sp, #0x94]
+    0x1d0a9e40c <+4452>: adrp   x0, -587
+    0x1d0a9e410 <+4456>: add    x0, x0, #0x0
+    0x1d0a9e414 <+4460>: adrp   x3, 2343
+    0x1d0a9e418 <+4464>: add    x3, x3, #0xb40            ; "Preparing for group typing avatar animation with new handles: %@"
+    0x1d0a9e41c <+4468>: add    x4, sp, #0x90
+    0x1d0a9e420 <+4472>: mov    x1, x23
+    0x1d0a9e424 <+4476>: mov    w2, #0x1                  ; =1 
+    0x1d0a9e428 <+4480>: mov    w5, #0xc                  ; =12 
+    0x1d0a9e42c <+4484>: bl     0x1d158b810               ; symbol stub for: _os_log_impl
+    0x1d0a9e430 <+4488>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e434 <+4492>: mov    x0, x26
+    0x1d0a9e438 <+4496>: mov    x2, x27
+    0x1d0a9e43c <+4500>: bl     0x1d153ca20               ; objc_msgSend$prepareForAvatarAnimationWithNewHandles:
+    0x1d0a9e440 <+4504>: b      0x1d0a9e660               ; <+5048>
+    0x1d0a9e444 <+4508>: str    x24, [sp, #0x28]
+    0x1d0a9e448 <+4512>: mov    x24, x25
+    0x1d0a9e44c <+4516>: mov    x28, x27
+    0x1d0a9e450 <+4520>: mov    x0, x23
+    0x1d0a9e454 <+4524>: mov    x2, x27
+    0x1d0a9e458 <+4528>: bl     0x1d1535d20               ; objc_msgSend$objectAtIndex:
+    0x1d0a9e45c <+4532>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e460 <+4536>: mov    x25, x0
+    0x1d0a9e464 <+4540>: bl     0x1d158be1c               ; symbol stub for: objc_release_x24
+    0x1d0a9e468 <+4544>: adrp   x8, 340012
+    0x1d0a9e46c <+4548>: ldr    x0, [x8, #0x3f0]
+    0x1d0a9e470 <+4552>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9e474 <+4556>: mov    x1, x0
+    0x1d0a9e478 <+4560>: mov    x0, x25
+    0x1d0a9e47c <+4564>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9e480 <+4568>: tbnz   w0, #0x0, 0x1d0a9e48c     ; <+4580>
+    0x1d0a9e484 <+4572>: sub    x27, x28, #0x1
+    0x1d0a9e488 <+4576>: cbnz   x28, 0x1d0a9e448          ; <+4512>
+    0x1d0a9e48c <+4580>: mov    x20, x22
+    0x1d0a9e490 <+4584>: cbz    x28, 0x1d0a9e630          ; <+5000>
+    0x1d0a9e494 <+4588>: ldp    x28, x24, [sp, #0x20]
+    0x1d0a9e498 <+4592>: adrp   x27, 340013
+    0x1d0a9e49c <+4596>: b      0x1d0a9e22c               ; <+3972>
+    0x1d0a9e4a0 <+4600>: bl     0x1d158ac34               ; symbol stub for: IMOSLoggingEnabled
+    0x1d0a9e4a4 <+4604>: cbz    w0, 0x1d0a9e740           ; <+5272>
+    0x1d0a9e4a8 <+4608>: adrp   x0, 2274
+    0x1d0a9e4ac <+4612>: add    x0, x0, #0xa16            ; "CKTranscriptCollectionViewController"
+    0x1d0a9e4b0 <+4616>: bl     0x1d158b258               ; symbol stub for: OSLogHandleForIMFoundationCategory
+    0x1d0a9e4b4 <+4620>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e4b8 <+4624>: mov    x23, x0
+    0x1d0a9e4bc <+4628>: mov    w1, #0x1                  ; =1 
+    0x1d0a9e4c0 <+4632>: bl     0x1d158c068               ; symbol stub for: os_log_type_enabled
+    0x1d0a9e4c4 <+4636>: cbz    w0, 0x1d0a9e4f0           ; <+4680>
+    0x1d0a9e4c8 <+4640>: strh   wzr, [sp, #0x90]
+    0x1d0a9e4cc <+4644>: adrp   x0, -587
+    0x1d0a9e4d0 <+4648>: add    x0, x0, #0x0
+    0x1d0a9e4d4 <+4652>: adrp   x3, 2343
+    0x1d0a9e4d8 <+4656>: add    x3, x3, #0xc04            ; "groupCollectionViewCell is nil."
+    0x1d0a9e4dc <+4660>: add    x4, sp, #0x90
+    0x1d0a9e4e0 <+4664>: mov    x1, x23
+    0x1d0a9e4e4 <+4668>: mov    w2, #0x1                  ; =1 
+    0x1d0a9e4e8 <+4672>: mov    w5, #0x2                  ; =2 
+    0x1d0a9e4ec <+4676>: bl     0x1d158b810               ; symbol stub for: _os_log_impl
+    0x1d0a9e4f0 <+4680>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e4f4 <+4684>: b      0x1d0a9e740               ; <+5272>
+    0x1d0a9e4f8 <+4688>: cbz    w0, 0x1d0a9e554           ; <+4780>
+    0x1d0a9e4fc <+4692>: adrp   x0, 2309
+    0x1d0a9e500 <+4696>: add    x0, x0, #0x580            ; "GroupTypingAvatarAnimation"
+    0x1d0a9e504 <+4700>: bl     0x1d158b258               ; symbol stub for: OSLogHandleForIMFoundationCategory
+    0x1d0a9e508 <+4704>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e50c <+4708>: mov    x23, x0
+    0x1d0a9e510 <+4712>: mov    w1, #0x1                  ; =1 
+    0x1d0a9e514 <+4716>: bl     0x1d158c068               ; symbol stub for: os_log_type_enabled
+    0x1d0a9e518 <+4720>: cbz    w0, 0x1d0a9e550           ; <+4776>
+    0x1d0a9e51c <+4724>: adrp   x8, 2163
+    0x1d0a9e520 <+4728>: ldr    d0, [x8, #0xa00]
+    0x1d0a9e524 <+4732>: str    s0, [sp, #0x90]
+    0x1d0a9e528 <+4736>: stur   x27, [sp, #0x94]
+    0x1d0a9e52c <+4740>: adrp   x0, -587
+    0x1d0a9e530 <+4744>: add    x0, x0, #0x0
+    0x1d0a9e534 <+4748>: adrp   x3, 2343
+    0x1d0a9e538 <+4752>: add    x3, x3, #0xb81            ; "Setting group typing avatars with new handles: %@"
+    0x1d0a9e53c <+4756>: add    x4, sp, #0x90
+    0x1d0a9e540 <+4760>: mov    x1, x23
+    0x1d0a9e544 <+4764>: mov    w2, #0x1                  ; =1 
+    0x1d0a9e548 <+4768>: mov    w5, #0xc                  ; =12 
+    0x1d0a9e54c <+4772>: bl     0x1d158b810               ; symbol stub for: _os_log_impl
+    0x1d0a9e550 <+4776>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e554 <+4780>: mov    x0, x27
+    0x1d0a9e558 <+4784>: bl     0x1d15072a0               ; objc_msgSend$count
+    0x1d0a9e55c <+4788>: cmp    x0, #0x1
+    0x1d0a9e560 <+4792>: b.ne   0x1d0a9e644               ; <+5020>
+    0x1d0a9e564 <+4796>: mov    x0, x21
+    0x1d0a9e568 <+4800>: bl     0x1d153b2c0               ; objc_msgSend$pluginPayloads
+    0x1d0a9e56c <+4804>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e570 <+4808>: mov    x25, x0
+    0x1d0a9e574 <+4812>: mov    x0, x27
+    0x1d0a9e578 <+4816>: bl     0x1d1514380               ; objc_msgSend$firstObject
+    0x1d0a9e57c <+4820>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e580 <+4824>: str    x27, [sp, #0x28]
+    0x1d0a9e584 <+4828>: mov    x27, x0
+    0x1d0a9e588 <+4832>: bl     0x1d14d2fe0               ; objc_msgSend$ID
+    0x1d0a9e58c <+4836>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e590 <+4840>: mov    x28, x0
+    0x1d0a9e594 <+4844>: mov    x0, x25
+    0x1d0a9e598 <+4848>: mov    x2, x28
+    0x1d0a9e59c <+4852>: bl     0x1d1535e00               ; objc_msgSend$objectForKey:
+    0x1d0a9e5a0 <+4856>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e5a4 <+4860>: mov    x23, x0
+    0x1d0a9e5a8 <+4864>: bl     0x1d158be4c               ; symbol stub for: objc_release_x28
+    0x1d0a9e5ac <+4868>: bl     0x1d158be40               ; symbol stub for: objc_release_x27
+    0x1d0a9e5b0 <+4872>: bl     0x1d158be28               ; symbol stub for: objc_release_x25
+    0x1d0a9e5b4 <+4876>: adrp   x8, 340013
+    0x1d0a9e5b8 <+4880>: ldr    x8, [x8, #0x708]
+    0x1d0a9e5bc <+4884>: str    x8, [sp, #0x18]
+    0x1d0a9e5c0 <+4888>: mov    x0, x23
+    0x1d0a9e5c4 <+4892>: bl     0x1d153ae40               ; objc_msgSend$pluginBundleID
+    0x1d0a9e5c8 <+4896>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e5cc <+4900>: mov    x25, x0
+    0x1d0a9e5d0 <+4904>: str    x0, [sp, #0x10]
+    0x1d0a9e5d4 <+4908>: mov    x0, x23
+    0x1d0a9e5d8 <+4912>: bl     0x1d157b8a0               ; objc_msgSend$type
+    0x1d0a9e5dc <+4916>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e5e0 <+4920>: mov    x28, x0
+    0x1d0a9e5e4 <+4924>: mov    x0, x23
+    0x1d0a9e5e8 <+4928>: bl     0x1d157b9c0               ; objc_msgSend$typingIndicatorIcon
+    0x1d0a9e5ec <+4932>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e5f0 <+4936>: mov    x27, x0
+    0x1d0a9e5f4 <+4940>: ldr    x0, [sp, #0x18]
+    0x1d0a9e5f8 <+4944>: mov    x2, x25
+    0x1d0a9e5fc <+4948>: mov    x3, x28
+    0x1d0a9e600 <+4952>: mov    x4, x27
+    0x1d0a9e604 <+4956>: bl     0x1d151c4c0               ; objc_msgSend$indicatorLayerForPluginBundleID:type:typingIndicatorData:
+    0x1d0a9e608 <+4960>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e60c <+4964>: mov    x25, x0
+    0x1d0a9e610 <+4968>: bl     0x1d158be40               ; symbol stub for: objc_release_x27
+    0x1d0a9e614 <+4972>: ldr    x27, [sp, #0x28]
+    0x1d0a9e618 <+4976>: bl     0x1d158be4c               ; symbol stub for: objc_release_x28
+    0x1d0a9e61c <+4980>: ldr    x28, [sp, #0x20]
+    0x1d0a9e620 <+4984>: ldr    x8, [sp, #0x10]
+    0x1d0a9e624 <+4988>: bl     0x1d158be64               ; symbol stub for: objc_release_x8
+    0x1d0a9e628 <+4992>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e62c <+4996>: b      0x1d0a9e648               ; <+5024>
+    0x1d0a9e630 <+5000>: mov    w2, #0x0                  ; =0 
+    0x1d0a9e634 <+5004>: ldp    x28, x24, [sp, #0x20]
+    0x1d0a9e638 <+5008>: adrp   x27, 340013
+    0x1d0a9e63c <+5012>: ldr    x22, [sp, #0x18]
+    0x1d0a9e640 <+5016>: b      0x1d0a9e24c               ; <+4004>
+    0x1d0a9e644 <+5020>: mov    x25, #0x0                 ; =0 
+    0x1d0a9e648 <+5024>: mov    x0, x26
+    0x1d0a9e64c <+5028>: mov    x2, x27
+    0x1d0a9e650 <+5032>: mov    x3, x25
+    0x1d0a9e654 <+5036>: mov    w4, #0x1                  ; =1 
+    0x1d0a9e658 <+5040>: bl     0x1d1567660               ; objc_msgSend$setTypingHandles:pluginIconLayer:shouldAnimateRemovals:
+    0x1d0a9e65c <+5044>: bl     0x1d158be28               ; symbol stub for: objc_release_x25
+    0x1d0a9e660 <+5048>: mov    x0, x26
+    0x1d0a9e664 <+5052>: bl     0x1d1555ac0               ; objc_msgSend$setGroupAvatarViewFromCurrentViewController
+    0x1d0a9e668 <+5056>: bl     0x1d158ac34               ; symbol stub for: IMOSLoggingEnabled
+    0x1d0a9e66c <+5060>: cbz    w0, 0x1d0a9e73c           ; <+5268>
+    0x1d0a9e670 <+5064>: adrp   x0, 2274
+    0x1d0a9e674 <+5068>: add    x0, x0, #0xa16            ; "CKTranscriptCollectionViewController"
+    0x1d0a9e678 <+5072>: bl     0x1d158b258               ; symbol stub for: OSLogHandleForIMFoundationCategory
+    0x1d0a9e67c <+5076>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e680 <+5080>: mov    x23, x0
+    0x1d0a9e684 <+5084>: mov    w1, #0x1                  ; =1 
+    0x1d0a9e688 <+5088>: bl     0x1d158c068               ; symbol stub for: os_log_type_enabled
+    0x1d0a9e68c <+5092>: cbz    w0, 0x1d0a9e738           ; <+5264>
+    0x1d0a9e690 <+5096>: str    x21, [sp, #0x18]
+    0x1d0a9e694 <+5100>: str    x27, [sp, #0x28]
+    0x1d0a9e698 <+5104>: mov    x0, x26
+    0x1d0a9e69c <+5108>: bl     0x1d1541400               ; objc_msgSend$recursiveDescription
+    0x1d0a9e6a0 <+5112>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e6a4 <+5116>: str    x0, [sp, #0x10]
+    0x1d0a9e6a8 <+5120>: mov    x0, x26
+    0x1d0a9e6ac <+5124>: bl     0x1d1572a80               ; objc_msgSend$superview
+    0x1d0a9e6b0 <+5128>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e6b4 <+5132>: mov    x28, x0
+    0x1d0a9e6b8 <+5136>: bl     0x1d1541400               ; objc_msgSend$recursiveDescription
+    0x1d0a9e6bc <+5140>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e6c0 <+5144>: mov    x25, x0
+    0x1d0a9e6c4 <+5148>: mov    x0, x26
+    0x1d0a9e6c8 <+5152>: bl     0x1d1572300               ; objc_msgSend$subviews
+    0x1d0a9e6cc <+5156>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e6d0 <+5160>: mov    x27, x0
+    0x1d0a9e6d4 <+5164>: adrp   x8, 2163
+    0x1d0a9e6d8 <+5168>: ldr    d0, [x8, #0xa40]
+    0x1d0a9e6dc <+5172>: str    s0, [sp, #0x90]
+    0x1d0a9e6e0 <+5176>: ldr    x21, [sp, #0x10]
+    0x1d0a9e6e4 <+5180>: stur   x21, [sp, #0x94]
+    0x1d0a9e6e8 <+5184>: mov    w8, #0x840                ; =2112 
+    0x1d0a9e6ec <+5188>: strh   w8, [sp, #0x9c]
+    0x1d0a9e6f0 <+5192>: stur   x25, [sp, #0x9e]
+    0x1d0a9e6f4 <+5196>: strh   w8, [sp, #0xa6]
+    0x1d0a9e6f8 <+5200>: str    x0, [sp, #0xa8]
+    0x1d0a9e6fc <+5204>: adrp   x0, -587
+    0x1d0a9e700 <+5208>: add    x0, x0, #0x0
+    0x1d0a9e704 <+5212>: adrp   x3, 2343
+    0x1d0a9e708 <+5216>: add    x3, x3, #0xbb3            ; "Setting content view for groupCollectionViewCell:%@ ; superview:%@ ; subviews:%@"
+    0x1d0a9e70c <+5220>: add    x4, sp, #0x90
+    0x1d0a9e710 <+5224>: mov    x1, x23
+    0x1d0a9e714 <+5228>: mov    w2, #0x1                  ; =1 
+    0x1d0a9e718 <+5232>: mov    w5, #0x20                 ; =32 
+    0x1d0a9e71c <+5236>: bl     0x1d158b810               ; symbol stub for: _os_log_impl
+    0x1d0a9e720 <+5240>: bl     0x1d158be40               ; symbol stub for: objc_release_x27
+    0x1d0a9e724 <+5244>: bl     0x1d158be28               ; symbol stub for: objc_release_x25
+    0x1d0a9e728 <+5248>: bl     0x1d158be4c               ; symbol stub for: objc_release_x28
+    0x1d0a9e72c <+5252>: bl     0x1d158bdf8               ; symbol stub for: objc_release_x21
+    0x1d0a9e730 <+5256>: ldp    x28, x27, [sp, #0x20]
+    0x1d0a9e734 <+5260>: ldr    x21, [sp, #0x18]
+    0x1d0a9e738 <+5264>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e73c <+5268>: bl     0x1d158be40               ; symbol stub for: objc_release_x27
+    0x1d0a9e740 <+5272>: bl     0x1d158ac34               ; symbol stub for: IMOSLoggingEnabled
+    0x1d0a9e744 <+5276>: cbz    w0, 0x1d0a9e7b4           ; <+5388>
+    0x1d0a9e748 <+5280>: adrp   x0, 2274
+    0x1d0a9e74c <+5284>: add    x0, x0, #0xa16            ; "CKTranscriptCollectionViewController"
+    0x1d0a9e750 <+5288>: bl     0x1d158b258               ; symbol stub for: OSLogHandleForIMFoundationCategory
+    0x1d0a9e754 <+5292>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e758 <+5296>: mov    x23, x0
+    0x1d0a9e75c <+5300>: mov    w1, #0x1                  ; =1 
+    0x1d0a9e760 <+5304>: bl     0x1d158c068               ; symbol stub for: os_log_type_enabled
+    0x1d0a9e764 <+5308>: cbz    w0, 0x1d0a9e7b0           ; <+5384>
+    0x1d0a9e768 <+5312>: mov    x0, x26
+    0x1d0a9e76c <+5316>: bl     0x1d1572300               ; objc_msgSend$subviews
+    0x1d0a9e770 <+5320>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e774 <+5324>: mov    x25, x0
+    0x1d0a9e778 <+5328>: adrp   x8, 2163
+    0x1d0a9e77c <+5332>: ldr    d0, [x8, #0xa00]
+    0x1d0a9e780 <+5336>: str    s0, [sp, #0x90]
+    0x1d0a9e784 <+5340>: stur   x0, [sp, #0x94]
+    0x1d0a9e788 <+5344>: adrp   x0, -587
+    0x1d0a9e78c <+5348>: add    x0, x0, #0x0
+    0x1d0a9e790 <+5352>: adrp   x3, 2343
+    0x1d0a9e794 <+5356>: add    x3, x3, #0xc24            ; "Returning cell subview = %@"
+    0x1d0a9e798 <+5360>: add    x4, sp, #0x90
+    0x1d0a9e79c <+5364>: mov    x1, x23
+    0x1d0a9e7a0 <+5368>: mov    w2, #0x1                  ; =1 
+    0x1d0a9e7a4 <+5372>: mov    w5, #0xc                  ; =12 
+    0x1d0a9e7a8 <+5376>: bl     0x1d158b810               ; symbol stub for: _os_log_impl
+    0x1d0a9e7ac <+5380>: bl     0x1d158be28               ; symbol stub for: objc_release_x25
+    0x1d0a9e7b0 <+5384>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e7b4 <+5388>: bl     0x1d158be34               ; symbol stub for: objc_release_x26
+    0x1d0a9e7b8 <+5392>: bl     0x1d158bdf8               ; symbol stub for: objc_release_x21
+    0x1d0a9e7bc <+5396>: adrp   x8, 424535
+    0x1d0a9e7c0 <+5400>: add    x25, x8, #0xedb
+    0x1d0a9e7c4 <+5404>: mov    x0, x19
+    0x1d0a9e7c8 <+5408>: mov    x1, x25
+    0x1d0a9e7cc <+5412>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9e7d0 <+5416>: tbz    w0, #0x0, 0x1d0a9ea74     ; <+6092>
+    0x1d0a9e7d4 <+5420>: mov    x0, x19
+    0x1d0a9e7d8 <+5424>: bl     0x1d14f5120               ; objc_msgSend$balloonView
+    0x1d0a9e7dc <+5428>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e7e0 <+5432>: mov    x26, x0
+    0x1d0a9e7e4 <+5436>: adrp   x8, 424674
+    0x1d0a9e7e8 <+5440>: add    x1, x8, #0x1a9
+    0x1d0a9e7ec <+5444>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9e7f0 <+5448>: tbz    w0, #0x0, 0x1d0a9e814     ; <+5484>
+    0x1d0a9e7f4 <+5452>: mov    x0, x22
+    0x1d0a9e7f8 <+5456>: bl     0x1d1517320               ; objc_msgSend$gradientReferenceView
+    0x1d0a9e7fc <+5460>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e800 <+5464>: mov    x23, x0
+    0x1d0a9e804 <+5468>: mov    x0, x26
+    0x1d0a9e808 <+5472>: mov    x2, x23
+    0x1d0a9e80c <+5476>: bl     0x1d1555980               ; objc_msgSend$setGradientReferenceView:
+    0x1d0a9e810 <+5480>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e814 <+5484>: mov    x0, x22
+    0x1d0a9e818 <+5488>: bl     0x1d156cae0               ; objc_msgSend$shouldUseOpaqueMask
+    0x1d0a9e81c <+5492>: mov    x2, x0
+    0x1d0a9e820 <+5496>: mov    x0, x26
+    0x1d0a9e824 <+5500>: bl     0x1d154f1e0               ; objc_msgSend$setCanUseOpaqueMask:
+    0x1d0a9e828 <+5504>: bl     0x1d0978890               ; CKIsRunningInMessagesNotificationExtension
+    0x1d0a9e82c <+5508>: cbnz   w0, 0x1d0a9e86c           ; <+5572>
+    0x1d0a9e830 <+5512>: bl     0x1d097887c               ; CKIsRunningInMessagesNotificationViewService
+    0x1d0a9e834 <+5516>: cbnz   w0, 0x1d0a9e86c           ; <+5572>
+    0x1d0a9e838 <+5520>: mov    x0, x26
+    0x1d0a9e83c <+5524>: bl     0x1d152de40               ; objc_msgSend$longPressGestureRecognizer
+    0x1d0a9e840 <+5528>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e844 <+5532>: mov    x23, x0
+    0x1d0a9e848 <+5536>: mov    x0, x24
+    0x1d0a9e84c <+5540>: bl     0x1d15377e0               ; objc_msgSend$panGestureRecognizer
+    0x1d0a9e850 <+5544>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e854 <+5548>: mov    x27, x0
+    0x1d0a9e858 <+5552>: mov    x0, x23
+    0x1d0a9e85c <+5556>: mov    x2, x27
+    0x1d0a9e860 <+5560>: bl     0x1d1545360               ; objc_msgSend$requireGestureRecognizerToFail:
+    0x1d0a9e864 <+5564>: bl     0x1d158be40               ; symbol stub for: objc_release_x27
+    0x1d0a9e868 <+5568>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e86c <+5572>: adrp   x8, 340013
+    0x1d0a9e870 <+5576>: ldr    x0, [x8, #0x880]
+    0x1d0a9e874 <+5580>: bl     0x1d1569de0               ; objc_msgSend$sharedInstance
+    0x1d0a9e878 <+5584>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e87c <+5588>: mov    x23, x0
+    0x1d0a9e880 <+5592>: bl     0x1d14f2ec0               ; objc_msgSend$audioController
+    0x1d0a9e884 <+5596>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e888 <+5600>: mov    x27, x0
+    0x1d0a9e88c <+5604>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e890 <+5608>: mov    x0, x26
+    0x1d0a9e894 <+5612>: bl     0x1d1523f60               ; objc_msgSend$isAudioMessage
+    0x1d0a9e898 <+5616>: cbz    w0, 0x1d0a9e970           ; <+5832>
+    0x1d0a9e89c <+5620>: str    x25, [sp, #0x18]
+    0x1d0a9e8a0 <+5624>: str    x24, [sp, #0x28]
+    0x1d0a9e8a4 <+5628>: bl     0x1d158bf3c               ; symbol stub for: objc_retain_x26
+    0x1d0a9e8a8 <+5632>: mov    x23, x0
+    0x1d0a9e8ac <+5636>: mov    x0, x20
+    0x1d0a9e8b0 <+5640>: bl     0x1d152f7a0               ; objc_msgSend$mediaObject
+    0x1d0a9e8b4 <+5644>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e8b8 <+5648>: mov    x24, x0
+    0x1d0a9e8bc <+5652>: bl     0x1d157a880               ; objc_msgSend$transferGUID
+    0x1d0a9e8c0 <+5656>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e8c4 <+5660>: mov    x28, x0
+    0x1d0a9e8c8 <+5664>: bl     0x1d158be1c               ; symbol stub for: objc_release_x24
+    0x1d0a9e8cc <+5668>: mov    x0, x27
+    0x1d0a9e8d0 <+5672>: bl     0x1d1508540               ; objc_msgSend$currentMediaObject
+    0x1d0a9e8d4 <+5676>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e8d8 <+5680>: mov    x24, x0
+    0x1d0a9e8dc <+5684>: bl     0x1d157a880               ; objc_msgSend$transferGUID
+    0x1d0a9e8e0 <+5688>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e8e4 <+5692>: mov    x21, x0
+    0x1d0a9e8e8 <+5696>: mov    x2, x28
+    0x1d0a9e8ec <+5700>: bl     0x1d15253e0               ; objc_msgSend$isEqualToString:
+    0x1d0a9e8f0 <+5704>: mov    x25, x27
+    0x1d0a9e8f4 <+5708>: mov    x27, x0
+    0x1d0a9e8f8 <+5712>: bl     0x1d158bdf8               ; symbol stub for: objc_release_x21
+    0x1d0a9e8fc <+5716>: bl     0x1d158be1c               ; symbol stub for: objc_release_x24
+    0x1d0a9e900 <+5720>: cbz    w27, 0x1d0a9e924          ; <+5756>
+    0x1d0a9e904 <+5724>: mov    x0, x25
+    0x1d0a9e908 <+5728>: bl     0x1d1508580               ; objc_msgSend$currentMediaObjectTime
+    0x1d0a9e90c <+5732>: mov    x0, x23
+    0x1d0a9e910 <+5736>: bl     0x1d15661c0               ; objc_msgSend$setTime:
+    0x1d0a9e914 <+5740>: mov    x0, x25
+    0x1d0a9e918 <+5744>: bl     0x1d1526f60               ; objc_msgSend$isPlaying
+    0x1d0a9e91c <+5748>: mov    x2, x0
+    0x1d0a9e920 <+5752>: b      0x1d0a9e954               ; <+5804>
+    0x1d0a9e924 <+5756>: adrp   x8, 384981
+    0x1d0a9e928 <+5760>: ldrsw  x8, [x8, #0x978]
+    0x1d0a9e92c <+5764>: ldr    x0, [x22, x8]
+    0x1d0a9e930 <+5768>: mov    x2, x28
+    0x1d0a9e934 <+5772>: bl     0x1d1535e40               ; objc_msgSend$objectForKeyedSubscript:
+    0x1d0a9e938 <+5776>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e93c <+5780>: mov    x21, x0
+    0x1d0a9e940 <+5784>: bl     0x1d150dfe0               ; objc_msgSend$doubleValue
+    0x1d0a9e944 <+5788>: mov    x0, x23
+    0x1d0a9e948 <+5792>: bl     0x1d15661c0               ; objc_msgSend$setTime:
+    0x1d0a9e94c <+5796>: bl     0x1d158bdf8               ; symbol stub for: objc_release_x21
+    0x1d0a9e950 <+5800>: mov    w2, #0x0                  ; =0 
+    0x1d0a9e954 <+5804>: mov    x27, x25
+    0x1d0a9e958 <+5808>: mov    x0, x23
+    0x1d0a9e95c <+5812>: bl     0x1d155e780               ; objc_msgSend$setPlaying:
+    0x1d0a9e960 <+5816>: bl     0x1d158be4c               ; symbol stub for: objc_release_x28
+    0x1d0a9e964 <+5820>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9e968 <+5824>: ldp    x28, x24, [sp, #0x20]
+    0x1d0a9e96c <+5828>: ldr    x25, [sp, #0x18]
+    0x1d0a9e970 <+5832>: mov    x0, x26
+    0x1d0a9e974 <+5836>: mov    x2, x22
+    0x1d0a9e978 <+5840>: bl     0x1d1552460               ; objc_msgSend$setDelegate:
+    0x1d0a9e97c <+5844>: mov    x0, x26
+    0x1d0a9e980 <+5848>: bl     0x1d153ca60               ; objc_msgSend$prepareForDisplayIfNeeded
+    0x1d0a9e984 <+5852>: mov    x0, x24
+    0x1d0a9e988 <+5856>: bl     0x1d14f6d20               ; objc_msgSend$bounds
+    0x1d0a9e98c <+5860>: mov    x0, x24
+    0x1d0a9e990 <+5864>: mov    x2, x26
+    0x1d0a9e994 <+5868>: bl     0x1d1506f20               ; objc_msgSend$convertRect:toView:
+    0x1d0a9e998 <+5872>: mov    x0, x26
+    0x1d0a9e99c <+5876>: bl     0x1d1507dc0               ; objc_msgSend$cullSubviewsWithVisibleBounds:
+    0x1d0a9e9a0 <+5880>: adrp   x8, 340013
+    0x1d0a9e9a4 <+5884>: ldr    x0, [x8, #0x140]
+    0x1d0a9e9a8 <+5888>: bl     0x1d1569de0               ; objc_msgSend$sharedInstance
+    0x1d0a9e9ac <+5892>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e9b0 <+5896>: mov    x21, x0
+    0x1d0a9e9b4 <+5900>: bl     0x1d15274e0               ; objc_msgSend$isPrinting
+    0x1d0a9e9b8 <+5904>: mov    x23, x0
+    0x1d0a9e9bc <+5908>: bl     0x1d158bdf8               ; symbol stub for: objc_release_x21
+    0x1d0a9e9c0 <+5912>: tbnz   w23, #0x0, 0x1d0a9ea00    ; <+5976>
+    0x1d0a9e9c4 <+5916>: mov    x0, x22
+    0x1d0a9e9c8 <+5920>: bl     0x1d150a680               ; objc_msgSend$delegate
+    0x1d0a9e9cc <+5924>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9e9d0 <+5928>: mov    x21, x0
+    0x1d0a9e9d4 <+5932>: mov    x2, x22
+    0x1d0a9e9d8 <+5936>: mov    x3, x20
+    0x1d0a9e9dc <+5940>: bl     0x1d1578fa0               ; objc_msgSend$transcriptCollectionViewController:targetAlphaForChatItem:
+    0x1d0a9e9e0 <+5944>: mov.16b v8, v0
+    0x1d0a9e9e4 <+5948>: bl     0x1d158bdf8               ; symbol stub for: objc_release_x21
+    0x1d0a9e9e8 <+5952>: fmov   d0, #-1.00000000
+    0x1d0a9e9ec <+5956>: fcmp   d8, d0
+    0x1d0a9e9f0 <+5960>: b.eq   0x1d0a9ea00               ; <+5976>
+    0x1d0a9e9f4 <+5964>: mov    x0, x26
+    0x1d0a9e9f8 <+5968>: mov.16b v0, v8
+    0x1d0a9e9fc <+5972>: bl     0x1d154c440               ; objc_msgSend$setAlpha:
+    0x1d0a9ea00 <+5976>: mov    x0, x22
+    0x1d0a9ea04 <+5980>: bl     0x1d14de860               ; objc_msgSend$_isResizing
+    0x1d0a9ea08 <+5984>: mov    x21, x0
+    0x1d0a9ea0c <+5988>: mov    x0, x26
+    0x1d0a9ea10 <+5992>: bl     0x1d150e340               ; objc_msgSend$dragInteraction
+    0x1d0a9ea14 <+5996>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9ea18 <+6000>: mov    x23, x0
+    0x1d0a9ea1c <+6004>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9ea20 <+6008>: tbnz   w21, #0x0, 0x1d0a9ea6c    ; <+6084>
+    0x1d0a9ea24 <+6012>: cbnz   x23, 0x1d0a9ea6c          ; <+6084>
+    0x1d0a9ea28 <+6016>: adrp   x8, 331770
+    0x1d0a9ea2c <+6020>: ldr    x0, [x8, #0xdd8]
+    0x1d0a9ea30 <+6024>: bl     0x1d158bc54               ; symbol stub for: objc_alloc
+    0x1d0a9ea34 <+6028>: mov    x21, x0
+    0x1d0a9ea38 <+6032>: mov    x0, x22
+    0x1d0a9ea3c <+6036>: bl     0x1d150e360               ; objc_msgSend$dragInteractionDelegate
+    0x1d0a9ea40 <+6040>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9ea44 <+6044>: mov    x23, x0
+    0x1d0a9ea48 <+6048>: mov    x0, x21
+    0x1d0a9ea4c <+6052>: mov    x2, x23
+    0x1d0a9ea50 <+6056>: bl     0x1d151e060               ; objc_msgSend$initWithDelegate:
+    0x1d0a9ea54 <+6060>: mov    x21, x0
+    0x1d0a9ea58 <+6064>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9ea5c <+6068>: mov    x0, x26
+    0x1d0a9ea60 <+6072>: mov    x2, x21
+    0x1d0a9ea64 <+6076>: bl     0x1d1553180               ; objc_msgSend$setDragInteraction:
+    0x1d0a9ea68 <+6080>: bl     0x1d158bdf8               ; symbol stub for: objc_release_x21
+    0x1d0a9ea6c <+6084>: bl     0x1d158be40               ; symbol stub for: objc_release_x27
+    0x1d0a9ea70 <+6088>: bl     0x1d158be34               ; symbol stub for: objc_release_x26
+    0x1d0a9ea74 <+6092>: adrp   x8, 424544
+    0x1d0a9ea78 <+6096>: add    x1, x8, #0x836
+    0x1d0a9ea7c <+6100>: mov    x0, x19
+    0x1d0a9ea80 <+6104>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9ea84 <+6108>: tbz    w0, #0x0, 0x1d0a9ea90     ; <+6120>
+    0x1d0a9ea88 <+6112>: mov    x0, x19
+    0x1d0a9ea8c <+6116>: bl     0x1d156fe00               ; objc_msgSend$startAnimatingActivityIndicator
+    0x1d0a9ea90 <+6120>: adrp   x8, 340013
+    0x1d0a9ea94 <+6124>: ldr    x0, [x8, #0x608]
+    0x1d0a9ea98 <+6128>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9ea9c <+6132>: mov    x1, x0
+    0x1d0a9eaa0 <+6136>: mov    x0, x19
+    0x1d0a9eaa4 <+6140>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9eaa8 <+6144>: tbz    w0, #0x0, 0x1d0a9eac0     ; <+6168>
+    0x1d0a9eaac <+6148>: mov    x0, x22
+    0x1d0a9eab0 <+6152>: bl     0x1d1504800               ; objc_msgSend$contentAnimationPauseReasons
+    0x1d0a9eab4 <+6156>: mov    x2, x0
+    0x1d0a9eab8 <+6160>: mov    x0, x19
+    0x1d0a9eabc <+6164>: bl     0x1d154c8a0               ; objc_msgSend$setAnimationPauseReasons:
+    0x1d0a9eac0 <+6168>: mov    x0, x22
+    0x1d0a9eac4 <+6172>: bl     0x1d1519d00               ; objc_msgSend$hiddenItems
+    0x1d0a9eac8 <+6176>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9eacc <+6180>: mov    x21, x0
+    0x1d0a9ead0 <+6184>: mov    x0, x28
+    0x1d0a9ead4 <+6188>: bl     0x1d1529580               ; objc_msgSend$item
+    0x1d0a9ead8 <+6192>: mov    x2, x0
+    0x1d0a9eadc <+6196>: mov    x0, x21
+    0x1d0a9eae0 <+6200>: bl     0x1d1504640               ; objc_msgSend$containsIndex:
+    0x1d0a9eae4 <+6204>: mov    x23, x0
+    0x1d0a9eae8 <+6208>: bl     0x1d158bdf8               ; symbol stub for: objc_release_x21
+    0x1d0a9eaec <+6212>: cmp    w23, #0x0
+    0x1d0a9eaf0 <+6216>: fmov   d0, #1.00000000
+    0x1d0a9eaf4 <+6220>: movi.2d v1, #0000000000000000
+    0x1d0a9eaf8 <+6224>: fcsel  d8, d1, d0, ne
+    0x1d0a9eafc <+6228>: mov    x0, x19
+    0x1d0a9eb00 <+6232>: bl     0x1d1504d20               ; objc_msgSend$contentView
+    0x1d0a9eb04 <+6236>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9eb08 <+6240>: mov    x21, x0
+    0x1d0a9eb0c <+6244>: mov.16b v0, v8
+    0x1d0a9eb10 <+6248>: bl     0x1d154c440               ; objc_msgSend$setAlpha:
+    0x1d0a9eb14 <+6252>: bl     0x1d158bdf8               ; symbol stub for: objc_release_x21
+    0x1d0a9eb18 <+6256>: mov    x0, x22
+    0x1d0a9eb1c <+6260>: mov    x2, x19
+    0x1d0a9eb20 <+6264>: mov    x3, x28
+    0x1d0a9eb24 <+6268>: bl     0x1d14dd4c0               ; objc_msgSend$_hideBalloonViewIfNecessaryForCell:indexPath:
+    0x1d0a9eb28 <+6272>: adrp   x8, 340013
+    0x1d0a9eb2c <+6276>: ldr    x0, [x8, #0x658]
+    0x1d0a9eb30 <+6280>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9eb34 <+6284>: mov    x1, x0
+    0x1d0a9eb38 <+6288>: mov    x0, x20
+    0x1d0a9eb3c <+6292>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9eb40 <+6296>: tbz    w0, #0x0, 0x1d0a9eb9c     ; <+6388>
+    0x1d0a9eb44 <+6300>: mov    x0, x22
+    0x1d0a9eb48 <+6304>: bl     0x1d157ac20               ; objc_msgSend$transitioningFromComposing
+    0x1d0a9eb4c <+6308>: cbz    w0, 0x1d0a9eb9c           ; <+6388>
+    0x1d0a9eb50 <+6312>: mov    x0, x20
+    0x1d0a9eb54 <+6316>: bl     0x1d14d30a0               ; objc_msgSend$IMChatItem
+    0x1d0a9eb58 <+6320>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9eb5c <+6324>: mov    x21, x0
+    0x1d0a9eb60 <+6328>: bl     0x1d1517f40               ; objc_msgSend$guid
+    0x1d0a9eb64 <+6332>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9eb68 <+6336>: mov    x23, x0
+    0x1d0a9eb6c <+6340>: bl     0x1d158bdf8               ; symbol stub for: objc_release_x21
+    0x1d0a9eb70 <+6344>: mov    x0, x22
+    0x1d0a9eb74 <+6348>: bl     0x1d153b400               ; objc_msgSend$pluginSnapshots
+    0x1d0a9eb78 <+6352>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9eb7c <+6356>: mov    x21, x0
+    0x1d0a9eb80 <+6360>: mov    x2, x23
+    0x1d0a9eb84 <+6364>: bl     0x1d1535e40               ; objc_msgSend$objectForKeyedSubscript:
+    0x1d0a9eb88 <+6368>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9eb8c <+6372>: mov    x22, x0
+    0x1d0a9eb90 <+6376>: bl     0x1d158bdf8               ; symbol stub for: objc_release_x21
+    0x1d0a9eb94 <+6380>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9eb98 <+6384>: b      0x1d0a9eba0               ; <+6392>
+    0x1d0a9eb9c <+6388>: mov    x22, #0x0                 ; =0 
+    0x1d0a9eba0 <+6392>: mov    x0, x19
+    0x1d0a9eba4 <+6396>: mov    x1, x25
+    0x1d0a9eba8 <+6400>: bl     0x1d158bd98               ; symbol stub for: objc_opt_respondsToSelector
+    0x1d0a9ebac <+6404>: tbz    w0, #0x0, 0x1d0a9ebec     ; <+6468>
+    0x1d0a9ebb0 <+6408>: mov    x0, x19
+    0x1d0a9ebb4 <+6412>: bl     0x1d14f5120               ; objc_msgSend$balloonView
+    0x1d0a9ebb8 <+6416>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0a9ebbc <+6420>: mov    x23, x0
+    0x1d0a9ebc0 <+6424>: adrp   x8, 340013
+    0x1d0a9ebc4 <+6428>: ldr    x0, [x8, #0x648]
+    0x1d0a9ebc8 <+6432>: bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0a9ebcc <+6436>: mov    x1, x0
+    0x1d0a9ebd0 <+6440>: mov    x0, x23
+    0x1d0a9ebd4 <+6444>: bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0a9ebd8 <+6448>: tbz    w0, #0x0, 0x1d0a9ebe8     ; <+6464>
+    0x1d0a9ebdc <+6452>: mov    x0, x23
+    0x1d0a9ebe0 <+6456>: mov    x2, x22
+    0x1d0a9ebe4 <+6460>: bl     0x1d155e9e0               ; objc_msgSend$setPluginSnapshotView:
+    0x1d0a9ebe8 <+6464>: bl     0x1d158be10               ; symbol stub for: objc_release_x23
+    0x1d0a9ebec <+6468>: bl     0x1d158be04               ; symbol stub for: objc_release_x22
+    0x1d0a9ebf0 <+6472>: bl     0x1d158be1c               ; symbol stub for: objc_release_x24
+    0x1d0a9ebf4 <+6476>: ldr    x8, [sp, #0x30]
+    0x1d0a9ebf8 <+6480>: bl     0x1d158be64               ; symbol stub for: objc_release_x8
+    0x1d0a9ebfc <+6484>: bl     0x1d158be4c               ; symbol stub for: objc_release_x28
+    0x1d0a9ec00 <+6488>: bl     0x1d158bdec               ; symbol stub for: objc_release_x20
+    0x1d0a9ec04 <+6492>: bl     0x1d158bdd4               ; symbol stub for: objc_release_x19
+    0x1d0a9ec08 <+6496>: ldp    x29, x30, [sp, #0x150]
+    0x1d0a9ec0c <+6500>: ldp    x20, x19, [sp, #0x140]
+    0x1d0a9ec10 <+6504>: ldp    x22, x21, [sp, #0x130]
+    0x1d0a9ec14 <+6508>: ldp    x24, x23, [sp, #0x120]
+    0x1d0a9ec18 <+6512>: ldp    x26, x25, [sp, #0x110]
+    0x1d0a9ec1c <+6516>: ldp    x28, x27, [sp, #0x100]
+    0x1d0a9ec20 <+6520>: ldp    d9, d8, [sp, #0xf0]
+    0x1d0a9ec24 <+6524>: ldp    d11, d10, [sp, #0xe0]
+    0x1d0a9ec28 <+6528>: ldp    d13, d12, [sp, #0xd0]
+    0x1d0a9ec2c <+6532>: add    sp, sp, #0x160
+    0x1d0a9ec30 <+6536>: ret    
+    0x1d0a9ec34 <+6540>: mov    x23, x0
+    0x1d0a9ec38 <+6544>: cmp    w1, #0x1
+    0x1d0a9ec3c <+6548>: b.ne   0x1d0a9ed44               ; <+6812>
+    0x1d0a9ec40 <+6552>: mov    x0, x23
+    0x1d0a9ec44 <+6556>: bl     0x1d128b354               ; -[CKTranscriptCollectionViewController configureCell:forCKChatItem:atIndexPath:animated:animationDuration:animationCurve:].cold.1
+    0x1d0a9ec48 <+6560>: ldr    x28, [sp, #0x20]
+    0x1d0a9ec4c <+6564>: b      0x1d0a9e554               ; <+4780>
+    0x1d0a9ec50 <+6568>: b      0x1d0a9ec90               ; <+6632>
+    0x1d0a9ec54 <+6572>: mov    x23, x0
+    0x1d0a9ec58 <+6576>: cmp    w1, #0x1
+    0x1d0a9ec5c <+6580>: b.ne   0x1d0a9ed44               ; <+6812>
+    0x1d0a9ec60 <+6584>: mov    x0, x23
+    0x1d0a9ec64 <+6588>: bl     0x1d128b354               ; -[CKTranscriptCollectionViewController configureCell:forCKChatItem:atIndexPath:animated:animationDuration:animationCurve:].cold.1
+    0x1d0a9ec68 <+6592>: ldr    x28, [sp, #0x20]
+    0x1d0a9ec6c <+6596>: b      0x1d0a9e740               ; <+5272>
+    0x1d0a9ec70 <+6600>: mov    x23, x0
+    0x1d0a9ec74 <+6604>: cmp    w1, #0x1
+    0x1d0a9ec78 <+6608>: b.ne   0x1d0a9ed44               ; <+6812>
+    0x1d0a9ec7c <+6612>: mov    x0, x23
+    0x1d0a9ec80 <+6616>: bl     0x1d128b354               ; -[CKTranscriptCollectionViewController configureCell:forCKChatItem:atIndexPath:animated:animationDuration:animationCurve:].cold.1
+    0x1d0a9ec84 <+6620>: ldr    x28, [sp, #0x20]
+    0x1d0a9ec88 <+6624>: b      0x1d0a9e434               ; <+4492>
+    0x1d0a9ec8c <+6628>: b      0x1d0a9ecd4               ; <+6700>
+    0x1d0a9ec90 <+6632>: mov    x23, x0
+    0x1d0a9ec94 <+6636>: cmp    w1, #0x1
+    0x1d0a9ec98 <+6640>: b.ne   0x1d0a9ed44               ; <+6812>
+    0x1d0a9ec9c <+6644>: mov    x0, x23
+    0x1d0a9eca0 <+6648>: bl     0x1d158bca8               ; symbol stub for: objc_begin_catch
+    0x1d0a9eca4 <+6652>: mov    x29, x29
+    0x1d0a9eca8 <+6656>: bl     0x1d158bea0               ; symbol stub for: objc_retainAutoreleasedReturnValue
+    0x1d0a9ecac <+6660>: bl     0x1d158bdb0               ; symbol stub for: objc_release
+    0x1d0a9ecb0 <+6664>: bl     0x1d158bce4               ; symbol stub for: objc_end_catch
+    0x1d0a9ecb4 <+6668>: ldr    x28, [sp, #0x20]
+    0x1d0a9ecb8 <+6672>: b      0x1d0a9d544               ; <+668>
+    0x1d0a9ecbc <+6676>: str    x21, [sp, #0x18]
+    0x1d0a9ecc0 <+6680>: str    x27, [sp, #0x28]
+    0x1d0a9ecc4 <+6684>: b      0x1d0a9ed00               ; <+6744>
+    0x1d0a9ecc8 <+6688>: mov    x23, x0
+    0x1d0a9eccc <+6692>: add    x0, x24, #0x28
+    0x1d0a9ecd0 <+6696>: b      0x1d0a9ed38               ; <+6800>
+    0x1d0a9ecd4 <+6700>: mov    x23, x0
+    0x1d0a9ecd8 <+6704>: cmp    w1, #0x1
+    0x1d0a9ecdc <+6708>: b.ne   0x1d0a9ed44               ; <+6812>
+    0x1d0a9ece0 <+6712>: mov    x0, x23
+    0x1d0a9ece4 <+6716>: bl     0x1d158bca8               ; symbol stub for: objc_begin_catch
+    0x1d0a9ece8 <+6720>: mov    x29, x29
+    0x1d0a9ecec <+6724>: bl     0x1d158bea0               ; symbol stub for: objc_retainAutoreleasedReturnValue
+    0x1d0a9ecf0 <+6728>: bl     0x1d158bdb0               ; symbol stub for: objc_release
+    0x1d0a9ecf4 <+6732>: bl     0x1d158bce4               ; symbol stub for: objc_end_catch
+    0x1d0a9ecf8 <+6736>: ldr    x28, [sp, #0x20]
+    0x1d0a9ecfc <+6740>: b      0x1d0a9e7b4               ; <+5388>
+    0x1d0a9ed00 <+6744>: mov    x23, x0
+    0x1d0a9ed04 <+6748>: cmp    w1, #0x1
+    0x1d0a9ed08 <+6752>: b.ne   0x1d0a9ed44               ; <+6812>
+    0x1d0a9ed0c <+6756>: mov    x0, x23
+    0x1d0a9ed10 <+6760>: bl     0x1d158bca8               ; symbol stub for: objc_begin_catch
+    0x1d0a9ed14 <+6764>: mov    x29, x29
+    0x1d0a9ed18 <+6768>: bl     0x1d158bea0               ; symbol stub for: objc_retainAutoreleasedReturnValue
+    0x1d0a9ed1c <+6772>: bl     0x1d158bdb0               ; symbol stub for: objc_release
+    0x1d0a9ed20 <+6776>: bl     0x1d158bce4               ; symbol stub for: objc_end_catch
+    0x1d0a9ed24 <+6780>: ldp    x28, x27, [sp, #0x20]
+    0x1d0a9ed28 <+6784>: ldr    x21, [sp, #0x18]
+    0x1d0a9ed2c <+6788>: b      0x1d0a9e73c               ; <+5268>
+    0x1d0a9ed30 <+6792>: mov    x23, x0
+    0x1d0a9ed34 <+6796>: add    x0, x24, #0x20
+    0x1d0a9ed38 <+6800>: bl     0x1d158bcd8               ; symbol stub for: objc_destroyWeak
+    0x1d0a9ed3c <+6804>: add    x0, sp, #0x90
+    0x1d0a9ed40 <+6808>: bl     0x1d158bcd8               ; symbol stub for: objc_destroyWeak
+    0x1d0a9ed44 <+6812>: mov    x0, x23
+    0x1d0a9ed48 <+6816>: bl     0x1d158b744               ; symbol stub for: _Unwind_Resume
+(lldb) detach
+Process 77671 detached
+(lldb) quit

@@ -19,6 +19,7 @@ public struct _Glass: UIView.Material {
   public init(_ variant: UIKit._Glass._GlassVariant, smoothness: CGFloat)
   public func tint(_ color: UIColor) -> UIKit._Glass
   public func flexible(_ enabled: Bool) -> UIKit._Glass
+  public func id(_ identifier: Int) -> UIKit._Glass
   public func resolved(using traits: UITraitCollection, size: CGSize) -> (any UIView.Material)?
   public func _isEqualToMaterial<Other: UIView.Material>(_ other: Other) -> Bool
 }

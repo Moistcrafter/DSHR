@@ -1,0 +1,53 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: local.sloplang.MessagesReconstruction
+Application UI orientation: Portrait
+Application, pid: 33389, label: 'Messages Reconstruction'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{159.3, 227.7}, {226.7, 76.0}}, label: 'Preview', hitPoint: {272.7, 265.7}
+     Other, {{185.3, 232.0}, {200.7, 67.1}}, identifier: 'Sticker', label: 'Your iMessage, Hello from the ChatKit reconstruction., 5:05 PM', hitPoint: {285.7, 265.6}
+      TextView, {{194.3, 232.0}, {182.7, 60.3}}, identifier: 'CKBalloonTextView', value: Hello from the Cha..., hitPoint: {285.7, 262.2}
+       Other, {{194.3, 232.0}, {182.7, 60.3}}, hitPoint: {285.7, 262.2}
+        Other, {{194.3, 232.0}, {182.7, 60.3}}, hitPoint: {285.7, 262.2}
+         Other, {{188.3, 241.0}, {226.0, 42.0}}, hitPoint: {295.2, 262.0}
+    Other, {{136.0, 319.7}, {250.0, 188.0}}, hitPoint: {261.0, 413.7}
+     Other, {{136.0, 319.7}, {250.0, 188.0}}, hitPoint: {261.0, 413.7}
+      Other, {{136.0, 319.7}, {250.0, 188.0}}, hitPoint: {261.0, 413.7}
+       Other, {{136.0, 319.7}, {250.0, 188.0}}, hitPoint: {261.0, 413.7}
+       CollectionView, {{136.0, 319.7}, {250.0, 874.0}}, hitPoint: {261.0, 596.8}
+        Cell, {{136.0, 329.7}, {250.0, 42.0}}, hitPoint: {261.0, 350.7}
+         Button, {{136.0, 329.7}, {250.0, 42.0}}, label: 'Copy', hitPoint: {261.0, 350.7}
+          Image, {{165.7, 339.0}, {21.0, 23.7}}, identifier: 'doc.on.doc', label: 'copy', hitPoint: {176.2, 350.8}
+        Cell, {{136.0, 371.7}, {250.0, 42.0}}, hitPoint: {261.0, 392.7}
+         Button, {{136.0, 371.7}, {250.0, 42.0}}, label: 'Translate', hitPoint: {261.0, 392.7}
+          Image, {{161.0, 382.0}, {30.3, 21.7}}, identifier: 'translate', label: 'Translate', hitPoint: {176.2, 392.8}
+        Cell, {{136.0, 413.7}, {250.0, 42.0}}, hitPoint: {261.0, 434.7}
+         Button, {{136.0, 413.7}, {250.0, 42.0}}, label: 'Select', hitPoint: {261.0, 434.7}
+          Image, {{167.3, 423.0}, {17.7, 24.3}}, identifier: 'selection.pin.in.out', label: 'Trim', hitPoint: {176.2, 435.2}
+        Cell, {{136.0, 455.7}, {250.0, 42.0}}, hitPoint: {261.0, 476.7}
+         Button, {{136.0, 455.7}, {250.0, 42.0}}, label: 'More…', hitPoint: {261.0, 476.7}
+          Image, {{166.3, 467.0}, {19.7, 19.7}}, identifier: 'ellipsis.circle', label: 'More', hitPoint: {176.2, 476.8}
+        Other, {{353.0, 349.7}, {30.0, 128.0}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {368.0, 413.7}
+         Other, {{380.0, 352.7}, {3.0, 122.0}}, hitPoint: {381.5, 413.7}
+        Other, {{136.0, 444.7}, {204.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {238.0, 459.7}
+         Other, {{139.0, 471.7}, {198.0, 3.0}}, hitPoint: {238.0, 473.2}
+        Other, {{353.0, 349.7}, {30.0, 128.0}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {368.0, 413.7}
+         Other, {{380.0, 352.7}, {3.0, 122.0}}, hitPoint: {381.5, 413.7}
+        Other, {{136.0, 444.7}, {204.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {238.0, 459.7}
+         Other, {{139.0, 471.7}, {198.0, 3.0}}, hitPoint: {238.0, 473.2}
+      Other, {{136.0, 319.7}, {250.0, 188.0}}, hitPoint: {261.0, 413.7}
+       Other, {{136.0, 319.7}, {250.0, 188.0}}, hitPoint: {261.0, 413.7}
+        Other, {{136.0, 319.7}, {250.0, 188.0}}, hitPoint: {261.0, 413.7}
+         Other, {{136.0, 319.7}, {250.0, 188.0}}, hitPoint: {261.0, 413.7}
+          Other, {{136.0, 319.7}, {250.0, 188.0}}, hitPoint: {261.0, 413.7}
+           Other, {{136.0, 319.7}, {250.0, 44.0}}, hitPoint: {261.0, 341.7}
+         Other, {{136.0, 319.7}, {250.0, 188.0}}, hitPoint: {261.0, 413.7}
+          Other, {{136.0, 319.7}, {250.0, 44.0}}, hitPoint: {261.0, 341.7}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}

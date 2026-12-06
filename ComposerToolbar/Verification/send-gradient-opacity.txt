@@ -1,0 +1,15 @@
+iOS 27.3 simulator, matched two-send LLDB samplers. Begin times are relative to each sampler.
+Native:
+animation UIView position.y CASpringAnimation dur=0.879791 speed=1 offset=0.761287 (null) 513.2270718180339 -> 351.5604051513672 {{-91, 489.66666666666669}, {318, 47.120810302734355}}
+FADE ChatKit.CKBalloonGradientLayer dur=0.4 speed=2 offset=0.706287 from=0.6 to=1 timing=easeIn fill=both
+animation UIView position.y CASpringAnimation dur=0.879791 speed=1 offset=1.833622 (null) 513.2270718180339 -> 417.2270718180339 {{-91, 489.66666666666669}, {318, 47.120810302734355}}
+FADE ChatKit.CKBalloonGradientLayer dur=0.4 speed=2 offset=1.77862 from=0.6 to=1 timing=easeIn fill=both
+
+Standalone:
+FADE duration=0.4 speed=2 start=0.639613 from=0.6 to=1 timing=easeIn fill=both presentation=0.604619
+FADE duration=0.4 speed=2 start=0.639613 from=0.6 to=1 timing=easeIn fill=both presentation=0.639003
+FADE duration=0.4 speed=2 start=0.639613 from=0.6 to=1 timing=easeIn fill=both presentation=0.752908
+FADE duration=0.4 speed=2 start=1.73239 from=0.6 to=1 timing=easeIn fill=both presentation=0.600252
+FADE duration=0.4 speed=2 start=1.73239 from=0.6 to=1 timing=easeIn fill=both presentation=0.612969
+FADE duration=0.4 speed=2 start=1.73239 from=0.6 to=1 timing=easeIn fill=both presentation=0.652049
+FADE duration=0.4 speed=2 start=1.73239 from=0.6 to=1 timing=easeIn fill=both presentation=0.745302

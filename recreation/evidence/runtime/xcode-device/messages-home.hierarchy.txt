@@ -1,0 +1,18 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: local.sloplang.TraceProbe
+Application UI orientation: Portrait
+Application, pid: 35977, label: 'TraceProbe'
+ Window, {{0.0, 0.0}, {134.0, 291.3}}, hitPoint: {67.0, 145.7}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {67.0, 145.7}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'PopoverDismissRegion', label: 'dismiss popup', hitPoint: {67.0, 145.7}
+ Window, {{0.0, 0.0}, {134.0, 291.3}}, hitPoint: {67.0, 145.7}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {67.0, 145.7}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {67.0, 145.7}
+ Window, {{0.0, 0.0}, {134.0, 291.3}}, hitPoint: {67.0, 145.7}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {67.0, 145.7}
+   Other, {{0.0, 874.0}, {402.0, 270.0}}
+    Other, {{0.0, 874.0}, {402.0, 44.0}}, identifier: 'SystemInputAssistantView'
+     Other, {{0.0, 874.0}, {402.0, 44.0}}
+      Other, {{0.0, 874.0}, {402.0, 10.0}}, identifier: 'CenterPageView'
+       Other, {{0.0, 274.0}, {402.0, 1210.0}}, hitPoint: {67.0, 282.7}

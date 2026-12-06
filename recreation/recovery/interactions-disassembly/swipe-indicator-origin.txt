@@ -1,0 +1,48 @@
+
+-[CKBalloonSwipeController initialIndicatorX]:
+0x1d0d7229c:  e9 23 bc 6d   stp	d9, d8, [sp, #-0x40]!
+0x1d0d722a0:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1d0d722a4:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d0d722a8:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d0d722ac:  fd c3 00 91   add	fp, sp, #0x30
+0x1d0d722b0:  f3 03 00 aa   mov	x19, x0
+0x1d0d722b4:  5b 1f 1e 94   bl	_objc_msgSend$cell
+0x1d0d722b8:  7f 66 20 94   bl	0x1d158bcb4
+0x1d0d722bc:  f4 03 00 aa   mov	x20, x0
+0x1d0d722c0:  88 12 1f 94   bl	_objc_msgSend$orientation
+0x1d0d722c4:  f5 03 00 aa   mov	x21, x0
+0x1d0d722c8:  c9 66 20 94   bl	0x1d158bdec
+0x1d0d722cc:  f5 00 00 34   cbz	w21, loc_1d0d722e8 ; ⤵ 0x1c
+0x1d0d722d0:  e0 03 13 aa   mov	x0, x19
+0x1d0d722d4:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0d722d8:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0d722dc:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0x1d0d722e0:  e9 23 c4 6c   ldp	d9, d8, [sp], #0x40
+0x1d0d722e4:  17 bd 1e 14   b	_objc_msgSend$initialBalloonX
+0x1d0d722e8:  ; loc_1d0d722e8
+0x1d0d722e8:  e0 03 13 aa   mov	x0, x19
+0x1d0d722ec:  4d 1f 1e 94   bl	_objc_msgSend$cell
+0x1d0d722f0:  71 66 20 94   bl	0x1d158bcb4
+0x1d0d722f4:  f4 03 00 aa   mov	x20, x0
+0x1d0d722f8:  32 ff 1d 94   bl	_objc_msgSend$associatedItemOffset
+0x1d0d722fc:  08 1c a0 4e   mov	v8.16b, v0.16b
+0x1d0d72300:  bb 66 20 94   bl	0x1d158bdec
+0x1d0d72304:  e0 03 13 aa   mov	x0, x19
+0x1d0d72308:  0e bd 1e 94   bl	_objc_msgSend$initialBalloonX
+0x1d0d7230c:  09 1c a0 4e   mov	v9.16b, v0.16b
+0x1d0d72310:  c8 6a 29 b0   adrp	x8, 0x223acb000
+0x1d0d72314:  00 8d 43 f9   ldr	x0, [x8, #0x718] ; __got._OBJC_CLASS_$_CKUIBehavior
+0x1d0d72318:  2a de 1f 94   bl	_objc_msgSend$sharedBehaviors
+0x1d0d7231c:  66 66 20 94   bl	0x1d158bcb4
+0x1d0d72320:  f3 03 00 aa   mov	x19, x0
+0x1d0d72324:  b7 09 1e 94   bl	_objc_msgSend$balloonMaskTailWidth
+0x1d0d72328:  20 29 60 1e   fadd	d0, d9, d0
+0x1d0d7232c:  08 38 68 1e   fsub	d8, d0, d8
+0x1d0d72330:  a9 66 20 94   bl	0x1d158bdd4
+0x1d0d72334:  00 1d a8 4e   mov	v0.16b, v8.16b
+0x1d0d72338:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d0d7233c:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d0d72340:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0x1d0d72344:  e9 23 c4 6c   ldp	d9, d8, [sp], #0x40
+0x1d0d72348:  c0 03 5f d6   ret
+

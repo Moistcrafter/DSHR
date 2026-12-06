@@ -1,0 +1,16 @@
+
+-[CKMessageStatusChatItem statusType]:
+0x1d093b574:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1d093b578:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d093b57c:  fd 43 00 91   add	fp, sp, #0x10
+0x1d093b580:  c8 5e 2e 94   bl	_objc_msgSend$IMChatItem
+0x1d093b584:  cc 41 31 94   bl	0x1d158bcb4
+0x1d093b588:  f3 03 00 aa   mov	x19, x0
+0x1d093b58c:  5d dc 2f 94   bl	_objc_msgSend$messageStatusType
+0x1d093b590:  f4 03 00 aa   mov	x20, x0
+0x1d093b594:  10 42 31 94   bl	0x1d158bdd4
+0x1d093b598:  e0 03 14 aa   mov	x0, x20
+0x1d093b59c:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d093b5a0:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d093b5a4:  c0 03 5f d6   ret
+

@@ -1,0 +1,41 @@
+ChatKit reference facts - iOS 27.3 simulator runtime (iPhone 16 Pro)
+=====================================================================
+Runtime root:
+/private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.7ZN019/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime
+SystemVersion: iPhone OS 27.3, ProductBuildVersion 24C5049d, SystemImageID 4A88C15A-143E-4F9E-8F22-C9CF534019E4
+dyld_sim cache directory: Contents/Resources/RuntimeRoot/System/Library/Caches/com.apple.dyld/
+  dyld_sim_shared_cache_arm64        2034450432 bytes
+  dyld_sim_shared_cache_arm64.01     1680228352 bytes
+  dyld_sim_shared_cache_arm64.atlas  607901 bytes
+  dyld_sim_shared_cache_arm64.map     445882 bytes
+usernoted "dyld_sim": Contents/Resources/RuntimeRoot/usr/lib/dyld_sim is the standalone dyld (703328 bytes), NOT the shared cache.
+Cache: platform iOsSimulator, OS 27.3, 1775 images, cache UUID A874D6E0-171C-34A2-888D-655843BBC398
+Subcache .01 UUID: 40D35108-D10E-3E0B-98DB-23EF3E1BB747
+ChatKit image: /System/Library/PrivateFrameworks/ChatKit.framework/ChatKit
+  cache version 1491.300.74.0.0; image UUID F4BFA1AB-308F-3D70-AC3A-C4F18871DDBA
+  framework dir has NO ChatKit binary (only companionsagain "companionmessagesd" (109504 bytes), Assets.car, l10n, sounds, Metadata.appintents)
+  NO dSYM anywhere in the runtime.
+Bundle Info.plist: CFBundleIdentifier com.apple.chatkit, CFBundleVersion 1491.300.74,
+  CFBundleShortVersionString 5.0, DTPlatformName iphonesimulator, DTPlatformVersion 27.3,
+  DTSDKBuild 24C5048a, DTSDKName iphonesimulator27.3.internal, DTXcode 2700, DTXcodeBuild 27A225b,
+  MinimumOSVersion 27.3, CFBundleExecutable ChatKit, CFBundleSupportedPlatforms iPhoneSimulator
+Extracted images (both retain cache-space pointers; class-dump must run on the DSC):
+  A) ipsw dyld extract carve: 24751288 bytes SHA-256 2940282f9293d552a6830143984a39350c4c3d68614778dc9192a3eea6d2bac6
+  B) Xcode dsc_extractor split: 24387584 bytes SHA-256 626a493e64f16b77239ee9049f4636dfa0c66ce1029beee4ff5bf3d7bf7afbc7
+Mach-O (image B, identical load commands except segment sizing):
+  arm64 dylib; LC_BUILD_VERSION platform=iOsSimulator minOS=27.3 sdk=27.3 tool=ld(27200);
+  LC_SOURCE_VERSION 1491.300.74.0.0; 224 load commands
+  LC_SYMTAB: 108926 symbols (102864 local, 2684 external, 3378 undefined); 11508 indirect syms
+  cache contains NO local symbols (private symbol table only)
+ObjC inventory (ChatKit): 1520 classes, 130 categories, 520 protocols
+CK*/IM* focused inventory: 1090 CK classes + 2 IM classes in-image, plus 130 categories;
+  29249 instance + 1631 class methods with raw type encodings; 5265 ivars; 8599 properties
+Assets.car: 66951720 bytes; assetutil records 13836 = 13683 images/other + 153 Color records
+  named colors: 79 unique names x up to 4 appearances (light/default, UIAppearanceDark,
+  UIAppearanceHighContrastAny, UIAppearanceHighContrastDark)
+Linked libraries: 174 load entries; includes IMFoundation 800.0.0, IMCore 800.0.0,
+  IMSharedUtilities 1.0.0, IMSharedUI 1.0.0, Photos 920.12.210, PhotosUI 920.12.210,
+  PhotosUIPrivate/PhotosUICore 920.12.210, Contacts/ContactsUI, QuickLook/QuickLookThumbnailing,
+  WebKit 626.1.17, SafariServices, AVFoundation, AudioToolbox, EventKitUI, MediaPlayer,
+  StatusKit? (not in load list; StatusKit classes are resolved dynamically in the probe)
+No entitlements analysis, no Swift metadata dump, no runtime view hierarchy (app launch was prohibited).

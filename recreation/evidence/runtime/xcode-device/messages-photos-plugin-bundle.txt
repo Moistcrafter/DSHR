@@ -1,0 +1,42 @@
+(lldb) process attach --pid 36462
+Process 36462 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000100bc0b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x100bc0b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x100bc0b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x100bc0b64 <+4>: svc    #0x80
+    0x100bc0b68 <+8>: ret    
+Target 0: (MobileSMS) stopped.
+Executable binary set to "/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.PwwoAF/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/Applications/MobileSMS.app/MobileSMS".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) expr -l objc++ -- id $m = ((id (*)(id, SEL))objc_msgSend)((id)NSClassFromString(@"IMBalloonPluginManager"), @selector(sharedInstance))
+(lldb) expr -l objc++ -- id $plugins = ((id (*)(id, SEL))objc_msgSend)($m, @selector(allPlugins))
+(lldb) expr -l objc++ -- id $ids = ((id (*)(id, SEL, id))objc_msgSend)($plugins, @selector(valueForKey:), @"identifier")
+(lldb) expr -l objc++ -- unsigned long $idx = ((unsigned long (*)(id, SEL, id))objc_msgSend)($ids, @selector(indexOfObject:), @"com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.mobileslideshow.PhotosMessagesApp")
+(lldb) p $idx
+(unsigned long) 22
+(lldb) expr -l objc++ -- id $p = ((id (*)(id, SEL, unsigned long))objc_msgSend)($plugins, @selector(objectAtIndex:), $idx)
+(lldb) po $p
+IMBalloonAppExtension<0x1057fa3a0> : com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.mobileslideshow.PhotosMessagesApp
+
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($p, @selector(extensionIdentifier))
+com.apple.messages.MSMessageExtensionBalloonPlugin:0000000000:com.apple.mobileslideshow.PhotosMessagesApp
+
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($p, @selector(bundle))
+nil
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($p, @selector(appBundle))
+nil
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($p, @selector(pluginBundle))
+NSBundle </var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.PwwoAF/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/Messages/iMessageBalloons/MSMessageExtensionBalloonPlugin.bundle> (loaded)
+
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($p, @selector(extension))
+<EXConcreteExtension: 0x1022a7c60> {id = com.apple.mobileslideshow.PhotosMessagesApp}
+
+(lldb) po ((id (*)(id, SEL))objc_msgSend)($p, @selector(proxy))
+<LSPlugInKitProxy: 0x105887500> pluginID=com.apple.mobileslideshow.PhotosMessagesApp UUID=8E61E3E2-F5F3-453D-8219-0D8E0193F336 version=1.0
+
+(lldb) process detach
+Process 36462 detached

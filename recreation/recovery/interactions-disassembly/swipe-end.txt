@@ -1,0 +1,165 @@
+
+-[CKTranscriptCollectionViewController transcriptBalloonCell:didEndBalloonSwipeWithDelta:swipeVelocity:]:
+0x1d0a9b990:  ff c3 05 d1   sub	sp, sp, #0x170
+0x1d0a9b994:  eb 2b 0f 6d   stp	d11, d10, [sp, #0xf0]
+0x1d0a9b998:  e9 23 10 6d   stp	d9, d8, [sp, #0x100]
+0x1d0a9b99c:  fc 6f 11 a9   stp	x28, x27, [sp, #0x110]
+0x1d0a9b9a0:  fa 67 12 a9   stp	x26, x25, [sp, #0x120]
+0x1d0a9b9a4:  f8 5f 13 a9   stp	x24, x23, [sp, #0x130]
+0x1d0a9b9a8:  f6 57 14 a9   stp	x22, x21, [sp, #0x140]
+0x1d0a9b9ac:  f4 4f 15 a9   stp	x20, x19, [sp, #0x150]
+0x1d0a9b9b0:  fd 7b 16 a9   stp	fp, lr, [sp, #0x160]
+0x1d0a9b9b4:  fd 83 05 91   add	fp, sp, #0x160
+0x1d0a9b9b8:  48 1c a2 4e   mov	v8.16b, v2.16b
+0x1d0a9b9bc:  29 1c a1 4e   mov	v9.16b, v1.16b
+0x1d0a9b9c0:  0a 1c a0 4e   mov	v10.16b, v0.16b
+0x1d0a9b9c4:  f6 03 00 aa   mov	x22, x0
+0x1d0a9b9c8:  68 81 28 f0   adrp	x8, 0x221aca000
+0x1d0a9b9cc:  08 75 46 f9   ldr	x8, [x8, #0xce8]
+0x1d0a9b9d0:  08 01 40 f9   ldr	x8, [x8]
+0x1d0a9b9d4:  a8 03 18 f8   stur	x8, [fp, #-0x80]
+0x1d0a9b9d8:  44 c1 2b 94   bl	0x1d158bee8
+0x1d0a9b9dc:  f3 03 00 aa   mov	x19, x0
+0x1d0a9b9e0:  e0 03 16 aa   mov	x0, x22
+0x1d0a9b9e4:  e2 03 13 aa   mov	x2, x19
+0x1d0a9b9e8:  26 7f 29 94   bl	_objc_msgSend$chatItemForCell:
+0x1d0a9b9ec:  b2 c0 2b 94   bl	0x1d158bcb4
+0x1d0a9b9f0:  f4 03 00 aa   mov	x20, x0
+0x1d0a9b9f4:  ab dd 28 94   bl	_objc_msgSend$IMChatItem
+0x1d0a9b9f8:  af c0 2b 94   bl	0x1d158bcb4
+0x1d0a9b9fc:  f7 03 00 aa   mov	x23, x0
+0x1d0a9ba00:  50 f1 29 94   bl	_objc_msgSend$guid
+0x1d0a9ba04:  ac c0 2b 94   bl	0x1d158bcb4
+0x1d0a9ba08:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d0a9ba0c:  01 c1 2b 94   bl	0x1d158be10
+0x1d0a9ba10:  e8 74 28 90   adrp	x8, 0x221937000
+0x1d0a9ba14:  00 b9 46 f9   ldr	x0, [x8, #0xd70]
+0x1d0a9ba18:  9a 57 29 94   bl	_objc_msgSend$array
+0x1d0a9ba1c:  a6 c0 2b 94   bl	0x1d158bcb4
+0x1d0a9ba20:  f7 03 00 aa   mov	x23, x0
+0x1d0a9ba24:  00 e4 00 6f   movi	v0.2d, #0
+0x1d0a9ba28:  e0 83 00 ad   stp	q0, q0, [sp, #0x10]
+0x1d0a9ba2c:  e0 83 01 ad   stp	q0, q0, [sp, #0x30]
+0x1d0a9ba30:  e0 03 14 aa   mov	x0, x20
+0x1d0a9ba34:  db 94 2b 94   bl	_objc_msgSend$visibleAssociatedMessageChatItems
+0x1d0a9ba38:  9f c0 2b 94   bl	0x1d158bcb4
+0x1d0a9ba3c:  f8 03 00 aa   mov	x24, x0
+0x1d0a9ba40:  e2 43 00 91   add	x2, sp, #0x10
+0x1d0a9ba44:  e3 83 01 91   add	x3, sp, #0x60
+0x1d0a9ba48:  04 02 80 52   mov	w4, #0x10
+0x1d0a9ba4c:  1d ae 29 94   bl	_objc_msgSend$countByEnumeratingWithState:objects:count:
+0x1d0a9ba50:  40 04 00 b4   cbz	x0, loc_1d0a9bad8 ; ⤵ 0x88
+0x1d0a9ba54:  f9 03 00 aa   mov	x25, x0
+0x1d0a9ba58:  e8 13 40 f9   ldr	x8, [sp, #0x20]
+0x1d0a9ba5c:  1c 01 40 f9   ldr	x28, [x8]
+0x1d0a9ba60:  ; loc_1d0a9ba60
+0x1d0a9ba60:  15 00 80 d2   mov	x21, #0
+0x1d0a9ba64:  ; loc_1d0a9ba64
+0x1d0a9ba64:  e8 13 40 f9   ldr	x8, [sp, #0x20]
+0x1d0a9ba68:  08 01 40 f9   ldr	x8, [x8]
+0x1d0a9ba6c:  1f 01 1c eb   cmp	x8, x28
+0x1d0a9ba70:  60 00 00 54   b.eq	loc_1d0a9ba7c ; ⤵ 0xc
+0x1d0a9ba74:  e0 03 18 aa   mov	x0, x24
+0x1d0a9ba78:  9e c0 2b 94   bl	0x1d158bcf0
+0x1d0a9ba7c:  ; loc_1d0a9ba7c
+0x1d0a9ba7c:  e8 0f 40 f9   ldr	x8, [sp, #0x18]
+0x1d0a9ba80:  00 79 75 f8   ldr	x0, [x8, x21, lsl #0x3]
+0x1d0a9ba84:  87 dd 28 94   bl	_objc_msgSend$IMChatItem
+0x1d0a9ba88:  8b c0 2b 94   bl	0x1d158bcb4
+0x1d0a9ba8c:  fa 03 00 aa   mov	x26, x0
+0x1d0a9ba90:  2c f1 29 94   bl	_objc_msgSend$guid
+0x1d0a9ba94:  88 c0 2b 94   bl	0x1d158bcb4
+0x1d0a9ba98:  fb 03 00 aa   mov	x27, x0
+0x1d0a9ba9c:  e0 03 17 aa   mov	x0, x23
+0x1d0a9baa0:  e2 03 1b aa   mov	x2, x27
+0x1d0a9baa4:  bf 49 29 94   bl	_objc_msgSend$addObject:
+0x1d0a9baa8:  e6 c0 2b 94   bl	0x1d158be40
+0x1d0a9baac:  e2 c0 2b 94   bl	0x1d158be34
+0x1d0a9bab0:  b5 06 00 91   add	x21, x21, #0x1
+0x1d0a9bab4:  3f 03 15 eb   cmp	x25, x21
+0x1d0a9bab8:  61 fd ff 54   b.ne	loc_1d0a9ba64 ; ⤴ -0x54
+0x1d0a9babc:  e2 43 00 91   add	x2, sp, #0x10
+0x1d0a9bac0:  e3 83 01 91   add	x3, sp, #0x60
+0x1d0a9bac4:  e0 03 18 aa   mov	x0, x24
+0x1d0a9bac8:  04 02 80 52   mov	w4, #0x10
+0x1d0a9bacc:  fd ad 29 94   bl	_objc_msgSend$countByEnumeratingWithState:objects:count:
+0x1d0a9bad0:  f9 03 00 aa   mov	x25, x0
+0x1d0a9bad4:  60 fc ff b5   cbnz	x0, loc_1d0a9ba60 ; ⤴ -0x74
+0x1d0a9bad8:  ; loc_1d0a9bad8
+0x1d0a9bad8:  d1 c0 2b 94   bl	0x1d158be1c
+0x1d0a9badc:  e0 03 13 aa   mov	x0, x19
+0x1d0a9bae0:  90 65 29 94   bl	_objc_msgSend$balloonView
+0x1d0a9bae4:  74 c0 2b 94   bl	0x1d158bcb4
+0x1d0a9bae8:  f8 03 00 aa   mov	x24, x0
+0x1d0a9baec:  68 81 29 f0   adrp	x8, 0x223aca000
+0x1d0a9baf0:  00 b5 45 f9   ldr	x0, [x8, #0xb68] ; __got._OBJC_CLASS_$_CKInlineReplyTransitionProperties
+0x1d0a9baf4:  5e c0 2b 94   bl	0x1d158bc6c
+0x1d0a9baf8:  f9 03 00 aa   mov	x25, x0
+0x1d0a9bafc:  40 1d aa 4e   mov	v0.16b, v10.16b
+0x1d0a9bb00:  40 ee 2a 94   bl	_objc_msgSend$setInitialBalloonOffsetX:
+0x1d0a9bb04:  f5 07 40 f9   ldr	x21, [sp, #0x8]
+0x1d0a9bb08:  f5 2f 00 f9   str	x21, [sp, #0x58]
+0x1d0a9bb0c:  e8 74 28 90   adrp	x8, 0x221937000
+0x1d0a9bb10:  00 75 46 f9   ldr	x0, [x8, #0xce8]
+0x1d0a9bb14:  e2 63 01 91   add	x2, sp, #0x58
+0x1d0a9bb18:  23 00 80 52   mov	w3, #0x1
+0x1d0a9bb1c:  b1 57 29 94   bl	_objc_msgSend$arrayWithObjects:count:
+0x1d0a9bb20:  65 c0 2b 94   bl	0x1d158bcb4
+0x1d0a9bb24:  fa 03 00 aa   mov	x26, x0
+0x1d0a9bb28:  e0 03 19 aa   mov	x0, x25
+0x1d0a9bb2c:  e2 03 1a aa   mov	x2, x26
+0x1d0a9bb30:  8c cf 2a 94   bl	_objc_msgSend$setChatItemGUIDs:
+0x1d0a9bb34:  c0 c0 2b 94   bl	0x1d158be34
+0x1d0a9bb38:  e0 03 17 aa   mov	x0, x23
+0x1d0a9bb3c:  59 ad 29 94   bl	_objc_msgSend$copy
+0x1d0a9bb40:  fa 03 00 aa   mov	x26, x0
+0x1d0a9bb44:  e0 03 19 aa   mov	x0, x25
+0x1d0a9bb48:  e2 03 1a aa   mov	x2, x26
+0x1d0a9bb4c:  fd c4 2a 94   bl	_objc_msgSend$setAssociatedChatItemGUIDs:
+0x1d0a9bb50:  b9 c0 2b 94   bl	0x1d158be34
+0x1d0a9bb54:  e0 03 19 aa   mov	x0, x25
+0x1d0a9bb58:  20 1d a9 4e   mov	v0.16b, v9.16b
+0x1d0a9bb5c:  01 1d a8 4e   mov	v1.16b, v8.16b
+0x1d0a9bb60:  58 26 2b 94   bl	_objc_msgSend$setSwipeVelocity:
+0x1d0a9bb64:  e0 03 16 aa   mov	x0, x22
+0x1d0a9bb68:  c6 ba 29 94   bl	_objc_msgSend$delegate
+0x1d0a9bb6c:  52 c0 2b 94   bl	0x1d158bcb4
+0x1d0a9bb70:  fa 03 00 aa   mov	x26, x0
+0x1d0a9bb74:  e0 03 16 aa   mov	x0, x22
+0x1d0a9bb78:  e2 03 18 aa   mov	x2, x24
+0x1d0a9bb7c:  41 01 2a 94   bl	_objc_msgSend$indexPathForBalloonView:
+0x1d0a9bb80:  4d c0 2b 94   bl	0x1d158bcb4
+0x1d0a9bb84:  fb 03 00 aa   mov	x27, x0
+0x1d0a9bb88:  e0 03 1a aa   mov	x0, x26
+0x1d0a9bb8c:  e2 03 16 aa   mov	x2, x22
+0x1d0a9bb90:  e3 03 18 aa   mov	x3, x24
+0x1d0a9bb94:  e4 03 1b aa   mov	x4, x27
+0x1d0a9bb98:  e5 03 19 aa   mov	x5, x25
+0x1d0a9bb9c:  91 73 2b 94   bl	_objc_msgSend$transcriptCollectionViewController:balloonView:showInlineReplyForItemWithIndexPath:withReplyTransitionProperties:
+0x1d0a9bba0:  a8 c0 2b 94   bl	0x1d158be40
+0x1d0a9bba4:  a4 c0 2b 94   bl	0x1d158be34
+0x1d0a9bba8:  a0 c0 2b 94   bl	0x1d158be28
+0x1d0a9bbac:  9c c0 2b 94   bl	0x1d158be1c
+0x1d0a9bbb0:  98 c0 2b 94   bl	0x1d158be10
+0x1d0a9bbb4:  91 c0 2b 94   bl	0x1d158bdf8
+0x1d0a9bbb8:  8d c0 2b 94   bl	0x1d158bdec
+0x1d0a9bbbc:  86 c0 2b 94   bl	0x1d158bdd4
+0x1d0a9bbc0:  a8 03 58 f8   ldur	x8, [fp, #-0x80]
+0x1d0a9bbc4:  69 81 28 f0   adrp	x9, 0x221aca000
+0x1d0a9bbc8:  29 75 46 f9   ldr	x9, [x9, #0xce8]
+0x1d0a9bbcc:  29 01 40 f9   ldr	x9, [x9]
+0x1d0a9bbd0:  3f 01 08 eb   cmp	x9, x8
+0x1d0a9bbd4:  61 01 00 54   b.ne	loc_1d0a9bc00 ; ⤵ 0x2c
+0x1d0a9bbd8:  fd 7b 56 a9   ldp	fp, lr, [sp, #0x160]
+0x1d0a9bbdc:  f4 4f 55 a9   ldp	x20, x19, [sp, #0x150]
+0x1d0a9bbe0:  f6 57 54 a9   ldp	x22, x21, [sp, #0x140]
+0x1d0a9bbe4:  f8 5f 53 a9   ldp	x24, x23, [sp, #0x130]
+0x1d0a9bbe8:  fa 67 52 a9   ldp	x26, x25, [sp, #0x120]
+0x1d0a9bbec:  fc 6f 51 a9   ldp	x28, x27, [sp, #0x110]
+0x1d0a9bbf0:  e9 23 50 6d   ldp	d9, d8, [sp, #0x100]
+0x1d0a9bbf4:  eb 2b 4f 6d   ldp	d11, d10, [sp, #0xf0]
+0x1d0a9bbf8:  ff c3 05 91   add	sp, sp, #0x170
+0x1d0a9bbfc:  c0 03 5f d6   ret
+0x1d0a9bc00:  ; loc_1d0a9bc00
+0x1d0a9bc00:  e9 be 2b 94   bl	0x1d158b7a4
+

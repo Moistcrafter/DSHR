@@ -1,0 +1,435 @@
+
+-[CKTranscriptCollectionViewController setConversation:]
+0x1d0ac2624:  e1 03 02 aa   mov	x1, x2
+0x1d0ac2628:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac262c:  08 e5 88 b9   ldrsw	x8, [x8, #0x8e4] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._conversation
+0x1d0ac2630:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac2634:  69 26 2b 14   b	j__objc_storeStrong
+
+-[CKTranscriptCollectionViewController setCollectionView:]
+0x1d0ac2638:  e1 03 02 aa   mov	x1, x2
+0x1d0ac263c:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2640:  08 e1 88 b9   ldrsw	x8, [x8, #0x8e0] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._collectionView
+0x1d0ac2644:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac2648:  64 26 2b 14   b	j__objc_storeStrong
+
+-[CKTranscriptCollectionViewController isInline]
+0x1d0ac264c:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2650:  08 95 89 b9   ldrsw	x8, [x8, #0x994] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._isInline
+0x1d0ac2654:  00 68 68 38   ldrb	w0, [x0, x8]
+0x1d0ac2658:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController transcriptBackgroundColor]
+0x1d0ac265c:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2660:  08 01 89 b9   ldrsw	x8, [x8, #0x900] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._transcriptBackgroundColor
+0x1d0ac2664:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac2668:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController isDockingEnabled]
+0x1d0ac266c:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2670:  08 61 89 b9   ldrsw	x8, [x8, #0x960] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._dockingEnabled
+0x1d0ac2674:  00 68 68 38   ldrb	w0, [x0, x8]
+0x1d0ac2678:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController marginInsets]
+0x1d0ac267c:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2680:  08 99 89 b9   ldrsw	x8, [x8, #0x998] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._marginInsets
+0x1d0ac2684:  08 00 08 8b   add	x8, x0, x8
+0x1d0ac2688:  00 05 40 6d   ldp	d0, d1, [x8]
+0x1d0ac268c:  02 0d 41 6d   ldp	d2, d3, [x8, #0x10]
+0x1d0ac2690:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setMarginInsets:]
+0x1d0ac2694:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2698:  08 99 89 b9   ldrsw	x8, [x8, #0x998] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._marginInsets
+0x1d0ac269c:  08 00 08 8b   add	x8, x0, x8
+0x1d0ac26a0:  00 05 00 6d   stp	d0, d1, [x8]
+0x1d0ac26a4:  02 0d 01 6d   stp	d2, d3, [x8, #0x10]
+0x1d0ac26a8:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController balloonMaxWidth]
+0x1d0ac26ac:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac26b0:  08 9d 89 b9   ldrsw	x8, [x8, #0x99c] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._balloonMaxWidth
+0x1d0ac26b4:  00 68 68 fc   ldr	d0, [x0, x8]
+0x1d0ac26b8:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setBalloonMaxWidth:]
+0x1d0ac26bc:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac26c0:  08 9d 89 b9   ldrsw	x8, [x8, #0x99c] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._balloonMaxWidth
+0x1d0ac26c4:  00 68 28 fc   str	d0, [x0, x8]
+0x1d0ac26c8:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController delegate]
+0x1d0ac26cc:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0x1d0ac26d0:  fd 03 00 91   mov	fp, sp
+0x1d0ac26d4:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac26d8:  08 5d 89 b9   ldrsw	x8, [x8, #0x95c] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._delegate
+0x1d0ac26dc:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac26e0:  99 25 2b 94   bl	j__objc_loadWeakRetained
+0x1d0ac26e4:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0x1d0ac26e8:  6d 25 2b 14   b	j__objc_autoreleaseReturnValue
+
+-[CKTranscriptCollectionViewController setDelegate:]
+0x1d0ac26ec:  e1 03 02 aa   mov	x1, x2
+0x1d0ac26f0:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac26f4:  08 5d 89 b9   ldrsw	x8, [x8, #0x95c] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._delegate
+0x1d0ac26f8:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac26fc:  3a 26 2b 14   b	j__objc_storeWeak
+
+-[CKTranscriptCollectionViewController gradientReferenceView]
+0x1d0ac2700:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2704:  08 a1 89 b9   ldrsw	x8, [x8, #0x9a0] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._gradientReferenceView
+0x1d0ac2708:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac270c:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setGradientReferenceView:]
+0x1d0ac2710:  e1 03 02 aa   mov	x1, x2
+0x1d0ac2714:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2718:  08 a1 89 b9   ldrsw	x8, [x8, #0x9a0] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._gradientReferenceView
+0x1d0ac271c:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac2720:  2e 26 2b 14   b	j__objc_storeStrong
+
+-[CKTranscriptCollectionViewController updateAnimationGroup]
+0x1d0ac2724:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2728:  08 a5 89 b9   ldrsw	x8, [x8, #0x9a4] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._updateAnimationGroup
+0x1d0ac272c:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac2730:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setUpdateAnimationGroup:]
+0x1d0ac2734:  e1 03 02 aa   mov	x1, x2
+0x1d0ac2738:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac273c:  08 a5 89 b9   ldrsw	x8, [x8, #0x9a4] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._updateAnimationGroup
+0x1d0ac2740:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac2744:  25 26 2b 14   b	j__objc_storeStrong
+
+-[CKTranscriptCollectionViewController hiddenItems]
+0x1d0ac2748:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac274c:  08 31 89 b9   ldrsw	x8, [x8, #0x930] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._hiddenItems
+0x1d0ac2750:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac2754:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController hiddenAssociatedItems]
+0x1d0ac2758:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac275c:  08 35 89 b9   ldrsw	x8, [x8, #0x934] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._hiddenAssociatedItems
+0x1d0ac2760:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac2764:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController hiddenAssociatedItemsForMessageEditing]
+0x1d0ac2768:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac276c:  08 39 89 b9   ldrsw	x8, [x8, #0x938] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._hiddenAssociatedItemsForMessageEditing
+0x1d0ac2770:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac2774:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController hiddenBalloonViews]
+0x1d0ac2778:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac277c:  08 3d 89 b9   ldrsw	x8, [x8, #0x93c] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._hiddenBalloonViews
+0x1d0ac2780:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac2784:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController poppedBalloonGUIDHiddenUntilNextChatItemUpdate]
+0x1d0ac2788:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac278c:  08 7d 89 b9   ldrsw	x8, [x8, #0x97c] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._poppedBalloonGUIDHiddenUntilNextChatItemUpdate
+0x1d0ac2790:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac2794:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController shouldLoadDefaultConversationViewingMessageCountOnAppear]
+0x1d0ac2798:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac279c:  08 a9 89 b9   ldrsw	x8, [x8, #0x9a8] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._shouldLoadDefaultConversationViewingMessageCountOnAppear
+0x1d0ac27a0:  00 68 68 38   ldrb	w0, [x0, x8]
+0x1d0ac27a4:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setShouldLoadDefaultConversationViewingMessageCountOnAppear:]
+0x1d0ac27a8:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac27ac:  08 a9 89 b9   ldrsw	x8, [x8, #0x9a8] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._shouldLoadDefaultConversationViewingMessageCountOnAppear
+0x1d0ac27b0:  02 68 28 38   strb	w2, [x0, x8]
+0x1d0ac27b4:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController impactEffectManager]
+0x1d0ac27b8:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac27bc:  08 e9 88 b9   ldrsw	x8, [x8, #0x8e8] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._impactEffectManager
+0x1d0ac27c0:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac27c4:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setImpactEffectManager:]
+0x1d0ac27c8:  e1 03 02 aa   mov	x1, x2
+0x1d0ac27cc:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac27d0:  08 e9 88 b9   ldrsw	x8, [x8, #0x8e8] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._impactEffectManager
+0x1d0ac27d4:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac27d8:  00 26 2b 14   b	j__objc_storeStrong
+
+-[CKTranscriptCollectionViewController setFullscreenEffectManager:]
+0x1d0ac27dc:  e1 03 02 aa   mov	x1, x2
+0x1d0ac27e0:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac27e4:  08 69 89 b9   ldrsw	x8, [x8, #0x968] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._fullscreenEffectManager
+0x1d0ac27e8:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac27ec:  fb 25 2b 14   b	j__objc_storeStrong
+
+-[CKTranscriptCollectionViewController setTranslationFeedbackHelper:]
+0x1d0ac27f0:  e1 03 02 aa   mov	x1, x2
+0x1d0ac27f4:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac27f8:  08 89 89 b9   ldrsw	x8, [x8, #0x988] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._translationFeedbackHelper
+0x1d0ac27fc:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac2800:  f6 25 2b 14   b	j__objc_storeStrong
+
+-[CKTranscriptCollectionViewController transitionedFromComposing]
+0x1d0ac2804:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2808:  08 4d 89 b9   ldrsw	x8, [x8, #0x94c] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._transitionedFromComposing
+0x1d0ac280c:  00 68 68 38   ldrb	w0, [x0, x8]
+0x1d0ac2810:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController transitioningFromComposing]
+0x1d0ac2814:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2818:  08 55 89 b9   ldrsw	x8, [x8, #0x954] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._transitioningFromComposing
+0x1d0ac281c:  00 68 68 38   ldrb	w0, [x0, x8]
+0x1d0ac2820:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController isTranscriptUpdateAnimated]
+0x1d0ac2824:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2828:  08 ad 89 b9   ldrsw	x8, [x8, #0x9ac] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._transcriptUpdateAnimated
+0x1d0ac282c:  00 68 68 38   ldrb	w0, [x0, x8]
+0x1d0ac2830:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setTranscriptUpdateAnimated:]
+0x1d0ac2834:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2838:  08 ad 89 b9   ldrsw	x8, [x8, #0x9ac] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._transcriptUpdateAnimated
+0x1d0ac283c:  02 68 28 38   strb	w2, [x0, x8]
+0x1d0ac2840:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController allowsPluginPlayback]
+0x1d0ac2844:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2848:  08 1d 89 b9   ldrsw	x8, [x8, #0x91c] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._allowsPluginPlayback
+0x1d0ac284c:  00 68 68 38   ldrb	w0, [x0, x8]
+0x1d0ac2850:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setAllowsPluginPlayback:]
+0x1d0ac2854:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2858:  08 1d 89 b9   ldrsw	x8, [x8, #0x91c] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._allowsPluginPlayback
+0x1d0ac285c:  02 68 28 38   strb	w2, [x0, x8]
+0x1d0ac2860:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController pluginPlaybackDelay]
+0x1d0ac2864:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2868:  08 21 89 b9   ldrsw	x8, [x8, #0x920] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._pluginPlaybackDelay
+0x1d0ac286c:  00 68 68 fc   ldr	d0, [x0, x8]
+0x1d0ac2870:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setPluginPlaybackDelay:]
+0x1d0ac2874:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2878:  08 21 89 b9   ldrsw	x8, [x8, #0x920] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._pluginPlaybackDelay
+0x1d0ac287c:  00 68 28 fc   str	d0, [x0, x8]
+0x1d0ac2880:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController __CurrentTestName]
+0x1d0ac2884:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2888:  08 b1 89 b9   ldrsw	x8, [x8, #0x9b0] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController.___CurrentTestName
+0x1d0ac288c:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac2890:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController __setCurrentTestName:]
+0x1d0ac2894:  e1 03 02 aa   mov	x1, x2
+0x1d0ac2898:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac289c:  08 b1 89 b9   ldrsw	x8, [x8, #0x9b0] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController.___CurrentTestName
+0x1d0ac28a0:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac28a4:  cd 25 2b 14   b	j__objc_storeStrong
+
+-[CKTranscriptCollectionViewController contentAnimationPauseReasons]
+0x1d0ac28a8:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac28ac:  08 81 89 b9   ldrsw	x8, [x8, #0x980] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._contentAnimationPauseReasons
+0x1d0ac28b0:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac28b4:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setContentAnimationPauseReasons:]
+0x1d0ac28b8:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac28bc:  08 81 89 b9   ldrsw	x8, [x8, #0x980] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._contentAnimationPauseReasons
+0x1d0ac28c0:  02 68 28 f8   str	x2, [x0, x8]
+0x1d0ac28c4:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController dragInteractionDelegate]
+0x1d0ac28c8:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0x1d0ac28cc:  fd 03 00 91   mov	fp, sp
+0x1d0ac28d0:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac28d4:  08 b5 89 b9   ldrsw	x8, [x8, #0x9b4] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._dragInteractionDelegate
+0x1d0ac28d8:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac28dc:  1a 25 2b 94   bl	j__objc_loadWeakRetained
+0x1d0ac28e0:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0x1d0ac28e4:  ee 24 2b 14   b	j__objc_autoreleaseReturnValue
+
+-[CKTranscriptCollectionViewController setDragInteractionDelegate:]
+0x1d0ac28e8:  e1 03 02 aa   mov	x1, x2
+0x1d0ac28ec:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac28f0:  08 b5 89 b9   ldrsw	x8, [x8, #0x9b4] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._dragInteractionDelegate
+0x1d0ac28f4:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac28f8:  bb 25 2b 14   b	j__objc_storeWeak
+
+-[CKTranscriptCollectionViewController dragManagerCurrentDraggedStickerID]
+0x1d0ac28fc:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2900:  08 0d 89 b9   ldrsw	x8, [x8, #0x90c] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._dragManagerCurrentDraggedStickerID
+0x1d0ac2904:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac2908:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setDragManagerCurrentDraggedStickerID:]
+0x1d0ac290c:  e1 03 02 aa   mov	x1, x2
+0x1d0ac2910:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2914:  08 0d 89 b9   ldrsw	x8, [x8, #0x90c] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._dragManagerCurrentDraggedStickerID
+0x1d0ac2918:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac291c:  af 25 2b 14   b	j__objc_storeStrong
+
+-[CKTranscriptCollectionViewController loggingTapGestureRecognizer]
+0x1d0ac2920:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2924:  08 b9 89 b9   ldrsw	x8, [x8, #0x9b8] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._loggingTapGestureRecognizer
+0x1d0ac2928:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac292c:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setLoggingTapGestureRecognizer:]
+0x1d0ac2930:  e1 03 02 aa   mov	x1, x2
+0x1d0ac2934:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2938:  08 b9 89 b9   ldrsw	x8, [x8, #0x9b8] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._loggingTapGestureRecognizer
+0x1d0ac293c:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac2940:  a6 25 2b 14   b	j__objc_storeStrong
+
+-[CKTranscriptCollectionViewController chatItemMetricsProvider]
+0x1d0ac2944:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2948:  08 59 89 b9   ldrsw	x8, [x8, #0x958] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._chatItemMetricsProvider
+0x1d0ac294c:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac2950:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setChatItemMetricsProvider:]
+0x1d0ac2954:  e1 03 02 aa   mov	x1, x2
+0x1d0ac2958:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac295c:  08 59 89 b9   ldrsw	x8, [x8, #0x958] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._chatItemMetricsProvider
+0x1d0ac2960:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac2964:  9d 25 2b 14   b	j__objc_storeStrong
+
+-[CKTranscriptCollectionViewController transcriptBackgroundScrollingObserver]
+0x1d0ac2968:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac296c:  08 11 89 b9   ldrsw	x8, [x8, #0x910] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._transcriptBackgroundScrollingObserver
+0x1d0ac2970:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac2974:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setTranscriptBackgroundScrollingObserver:]
+0x1d0ac2978:  e1 03 02 aa   mov	x1, x2
+0x1d0ac297c:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2980:  08 11 89 b9   ldrsw	x8, [x8, #0x910] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._transcriptBackgroundScrollingObserver
+0x1d0ac2984:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac2988:  94 25 2b 14   b	j__objc_storeStrong
+
+-[CKTranscriptCollectionViewController textEffectsState]
+0x1d0ac298c:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2990:  08 05 89 b9   ldrsw	x8, [x8, #0x904] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._textEffectsState
+0x1d0ac2994:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac2998:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setTextEffectsState:]
+0x1d0ac299c:  e1 03 02 aa   mov	x1, x2
+0x1d0ac29a0:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac29a4:  08 05 89 b9   ldrsw	x8, [x8, #0x904] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._textEffectsState
+0x1d0ac29a8:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac29ac:  8b 25 2b 14   b	j__objc_storeStrong
+
+-[CKTranscriptCollectionViewController transcriptTextEffectCoordinator]
+0x1d0ac29b0:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac29b4:  08 f1 88 b9   ldrsw	x8, [x8, #0x8f0] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._transcriptTextEffectCoordinator
+0x1d0ac29b8:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac29bc:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setTranscriptTextEffectCoordinator:]
+0x1d0ac29c0:  e1 03 02 aa   mov	x1, x2
+0x1d0ac29c4:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac29c8:  08 f1 88 b9   ldrsw	x8, [x8, #0x8f0] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._transcriptTextEffectCoordinator
+0x1d0ac29cc:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac29d0:  82 25 2b 14   b	j__objc_storeStrong
+
+-[CKTranscriptCollectionViewController collectionViewSize]
+0x1d0ac29d4:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac29d8:  08 09 89 b9   ldrsw	x8, [x8, #0x908] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._collectionViewSize
+0x1d0ac29dc:  08 00 08 8b   add	x8, x0, x8
+0x1d0ac29e0:  00 05 40 6d   ldp	d0, d1, [x8]
+0x1d0ac29e4:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setCollectionViewSize:]
+0x1d0ac29e8:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac29ec:  08 09 89 b9   ldrsw	x8, [x8, #0x908] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._collectionViewSize
+0x1d0ac29f0:  08 00 08 8b   add	x8, x0, x8
+0x1d0ac29f4:  00 05 00 6d   stp	d0, d1, [x8]
+0x1d0ac29f8:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController notifications]
+0x1d0ac29fc:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2a00:  08 15 89 b9   ldrsw	x8, [x8, #0x914] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._notifications
+0x1d0ac2a04:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac2a08:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setNotifications:]
+0x1d0ac2a0c:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2a10:  03 15 89 b9   ldrsw	x3, [x8, #0x914] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._notifications
+0x1d0ac2a14:  6e 25 2b 14   b	j__objc_setProperty_nonatomic_copy
+
+-[CKTranscriptCollectionViewController setTranscriptIdentifier:]
+0x1d0ac2a18:  e1 03 02 aa   mov	x1, x2
+0x1d0ac2a1c:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2a20:  08 d9 88 b9   ldrsw	x8, [x8, #0x8d8] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._transcriptIdentifier
+0x1d0ac2a24:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac2a28:  6c 25 2b 14   b	j__objc_storeStrong
+
+-[CKTranscriptCollectionViewController compositor]
+0x1d0ac2a2c:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2a30:  08 ed 88 b9   ldrsw	x8, [x8, #0x8ec] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._compositor
+0x1d0ac2a34:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d0ac2a38:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setCompositor:]
+0x1d0ac2a3c:  e1 03 02 aa   mov	x1, x2
+0x1d0ac2a40:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2a44:  08 ed 88 b9   ldrsw	x8, [x8, #0x8ec] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._compositor
+0x1d0ac2a48:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac2a4c:  63 25 2b 14   b	j__objc_storeStrong
+
+-[CKTranscriptCollectionViewController audioControllerWasPlayingBeforeScrub]
+0x1d0ac2a50:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2a54:  08 bd 89 b9   ldrsw	x8, [x8, #0x9bc] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._audioControllerWasPlayingBeforeScrub
+0x1d0ac2a58:  00 68 68 38   ldrb	w0, [x0, x8]
+0x1d0ac2a5c:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setAudioControllerWasPlayingBeforeScrub:]
+0x1d0ac2a60:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2a64:  08 bd 89 b9   ldrsw	x8, [x8, #0x9bc] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._audioControllerWasPlayingBeforeScrub
+0x1d0ac2a68:  02 68 28 38   strb	w2, [x0, x8]
+0x1d0ac2a6c:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setPluginSnapshots:]
+0x1d0ac2a70:  e1 03 02 aa   mov	x1, x2
+0x1d0ac2a74:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2a78:  08 51 89 b9   ldrsw	x8, [x8, #0x950] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._pluginSnapshots
+0x1d0ac2a7c:  00 00 08 8b   add	x0, x0, x8
+0x1d0ac2a80:  56 25 2b 14   b	j__objc_storeStrong
+
+-[CKTranscriptCollectionViewController transcriptPagingEnablementChangedDuringScroll]
+0x1d0ac2a84:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2a88:  08 65 89 b9   ldrsw	x8, [x8, #0x964] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._transcriptPagingEnablementChangedDuringScroll
+0x1d0ac2a8c:  00 68 68 38   ldrb	w0, [x0, x8]
+0x1d0ac2a90:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setTranscriptPagingEnablementChangedDuringScroll:]
+0x1d0ac2a94:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2a98:  08 65 89 b9   ldrsw	x8, [x8, #0x964] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._transcriptPagingEnablementChangedDuringScroll
+0x1d0ac2a9c:  02 68 28 38   strb	w2, [x0, x8]
+0x1d0ac2aa0:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController isInSectionProvider]
+0x1d0ac2aa4:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2aa8:  08 c1 89 b9   ldrsw	x8, [x8, #0x9c0] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._isInSectionProvider
+0x1d0ac2aac:  00 68 68 38   ldrb	w0, [x0, x8]
+0x1d0ac2ab0:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController setIsInSectionProvider:]
+0x1d0ac2ab4:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2ab8:  08 c1 89 b9   ldrsw	x8, [x8, #0x9c0] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._isInSectionProvider
+0x1d0ac2abc:  02 68 28 38   strb	w2, [x0, x8]
+0x1d0ac2ac0:  c0 03 5f d6   ret
+
+-[CKTranscriptCollectionViewController didDropChatItemUpdateDuringLayout]
+0x1d0ac2ac4:  88 fd 2e b0   adrp	x8, 0x22ea73000
+0x1d0ac2ac8:  08 c5 89 b9   ldrsw	x8, [x8, #0x9c4] ; _OBJC_IVAR_$_CKTranscriptCollectionViewController._didDropChatItemUpdateDuringLayout
+0x1d0ac2acc:  00 68 68 38   ldrb	w0, [x0, x8]
+0x1d0ac2ad0:  c0 03 5f d6   ret
+

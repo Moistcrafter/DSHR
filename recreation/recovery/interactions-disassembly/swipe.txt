@@ -1,0 +1,27 @@
+
+-[CKTranscriptBalloonCell swipeToReplyGestureHandler:]:
+0x1d08e1c3c:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1d08e1c40:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d08e1c44:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d08e1c48:  fd 83 00 91   add	fp, sp, #0x20
+0x1d08e1c4c:  f3 03 00 aa   mov	x19, x0
+0x1d08e1c50:  a6 a8 32 94   bl	0x1d158bee8
+0x1d08e1c54:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d08e1c58:  e0 03 13 aa   mov	x0, x19
+0x1d08e1c5c:  61 b3 30 94   bl	_objc_msgSend$drawerPercentRevealed
+0x1d08e1c60:  08 20 60 1e   fcmp	d0, #0.00000000
+0x1d08e1c64:  0c 01 00 54   b.gt	loc_1d08e1c84 ; ⤵ 0x20
+0x1d08e1c68:  e0 03 13 aa   mov	x0, x19
+0x1d08e1c6c:  8d 4c 30 94   bl	_objc_msgSend$balloonSwipeController
+0x1d08e1c70:  11 a8 32 94   bl	0x1d158bcb4
+0x1d08e1c74:  f3 03 00 aa   mov	x19, x0
+0x1d08e1c78:  e2 07 40 f9   ldr	x2, [sp, #0x8]
+0x1d08e1c7c:  d1 46 32 94   bl	_objc_msgSend$swipeToReplyGestureHandler:
+0x1d08e1c80:  55 a8 32 94   bl	0x1d158bdd4
+0x1d08e1c84:  ; loc_1d08e1c84
+0x1d08e1c84:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d08e1c88:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d08e1c8c:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d08e1c90:  ff c3 00 91   add	sp, sp, #0x30
+0x1d08e1c94:  47 a8 32 14   b	0x1d158bdb0
+

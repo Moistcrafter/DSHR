@@ -1,0 +1,32 @@
+# Reference recovery commands (iOS 27.3 simulator runtime, iPhone 16 Pro sim)
+RT="/private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.7ZN019/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime"
+DSC="$RT/Contents/Resources/RuntimeRoot/System/Library/Caches/com.apple.dyld/dyld_sim_shared_cache_arm64"
+IMG=/System/Library/PrivateFrameworks/ChatKit.framework/ChatKit
+
+# 1) Cache inventory + ChatKit image identity (ipsw 3.1.748)
+ipsw dyld info "$DSC"
+ipsw dyld info --dylibs --json "$DSC" | jq -r '.dylibs[] | select(.name|test("ChatKit";"i")) | [.name,.version,.uuid] | @tsv'
+
+# 2) Raw image carve (unslid pointers; NOT usable by standalone class-dump)
+ipsw dyld extract "$DSC" "$IMG" -o /tmp/chatkit-recovery2
+shasum -a 256 /tmp/chatkit-recovery2/ChatKit
+
+# 3) Standalone image via Apple dsc_extractor (also keeps cache-space pointers)
+ipsw dyld split "$DSC" -x /Applications/Xcode-27.3.0-Beta.2.app -o /tmp/ck-split
+shasum -a 256 /tmp/ck-split/System/Library/PrivateFrameworks/ChatKit.framework/ChatKit
+
+# 4) ObjC class dump directly from the cache with a locally patched ipsw
+#    (master ipsw panics on simulator caches: nil cache.SlideInfo deref).
+#    Patch: guard SlideInfo==nil in pkg/dyld/{image,objc,disass}.go -> return addr unchanged.
+/tmp/ipsw-patched class-dump "$DSC" "$IMG" > raw/chatkit-all-objc.txt
+/tmp/ipsw-patched class-dump "$DSC" "$IMG" --cat '.*' -V --re > raw/ChatKit-categories.verbose.txt
+
+# 5) Raw encodings + IMP addresses (custom Go helper built in the ipsw module)
+/tmp/ckdump "$DSC" "$IMG" CK,IM > raw/ChatKit-CK-IM.meta.txt
+
+# 6) Annotated disassembly (needs a2s cache; built once)
+/tmp/ipsw-patched dyld disass "$DSC" --vaddr 0x1d08eebfc --count 450   --cache "$TMPDIR/A874D6E0-171C-34A2-888D-655843BBC398.a2s" > raw/disasm-CKChatController-initWithConversation.txt
+
+# 7) Assets.car named colors
+cp "$RT/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/ChatKit.framework/Assets.car" /tmp/ck-assets.car
+xcrun assetutil --info /tmp/ck-assets.car > /tmp/ck-assets.json

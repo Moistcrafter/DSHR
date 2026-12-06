@@ -1,0 +1,25 @@
+Matched iOS 27.3 simulator swipe dismissal from a keyboard-open start.
+
+native frame 0
+Other, {{0.0, 489.0}, {402.0, 57.0}}, identifier: 'MessageEntryView', hitPoint: {201.0, 517.5}
+TextField, {{79.0, 489.7}, {262.7, 40.3}}, identifier: 'messageBodyField', label: 'Message', placeholderValue: 'iMessage', Keyboard Focused, hitPoint: {210.3, 509.8}
+Keyboard, {{0.0, 590.0}, {402.0, 226.0}}, hitPoint: {201.0, 703.0}
+
+native frame 1
+Other, {{0.0, 489.0}, {402.0, 57.0}}, identifier: 'MessageEntryView', hitPoint: {201.0, 517.5}
+Button, {{153.0, 547.2}, {96.0, 23.0}}, identifier: 'SheetGrabber', label: 'Sheet Grabber', value: Half screen, hitPoint: {201.0, 558.7}
+
+native frame 2
+Other, {{0.0, 805.0}, {402.0, 69.0}}, identifier: 'MessageEntryView', hitPoint: {201.0, 839.5}
+
+standalone frame 0
+Other, {{0.0, 489.0}, {402.0, 57.0}}, identifier: 'MessageEntryView', hitPoint: {201.0, 517.5}
+TextField, {{79.0, 489.7}, {262.7, 40.3}}, identifier: 'messageBodyField', label: 'Message', placeholderValue: 'iMessage', Keyboard Focused, hitPoint: {210.3, 509.8}
+Keyboard, {{0.0, 590.0}, {402.0, 226.0}}, hitPoint: {201.0, 703.0}
+
+standalone frame 1
+Other, {{0.0, 489.0}, {402.0, 57.0}}, identifier: 'MessageEntryView', hitPoint: {201.0, 517.5}
+Button, {{153.0, 547.2}, {96.0, 23.0}}, identifier: 'SheetGrabber', label: 'Sheet Grabber', value: Half screen, hitPoint: {201.0, 558.7}
+
+standalone frame 2
+Other, {{0.0, 805.0}, {402.0, 69.0}}, identifier: 'MessageEntryView', hitPoint: {201.0, 839.5}

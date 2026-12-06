@@ -166,6 +166,13 @@ final class CKSendMenuViewController: UIViewController, UICollectionViewDelegate
 }
 
 final class CKSendMenuPopoverContainerViewController: UIViewController {
+    var didDisappear: (() -> Void)?
+
+    override func viewDidDisappear(_ animated: Bool) {
+        super.viewDidDisappear(animated)
+        if isBeingDismissed || presentingViewController == nil { didDisappear?() }
+    }
+
     func updateChildViewController(_ child: UIViewController) {
         addChild(child)
         child.view.frame = view.bounds
@@ -181,6 +188,7 @@ final class CKSendMenuPresentation: NSObject, UIPopoverPresentationControllerDel
     private weak var presentingViewController: UIViewController?
     private weak var anchorView: UIView?
     private weak var container: CKSendMenuPopoverContainerViewController?
+    private var keyboardSnapshot: UIView?
     var didSelectExtension: ((String) -> Void)?
 
     init(presentingViewController: UIViewController, anchorView: UIView) {
@@ -188,8 +196,18 @@ final class CKSendMenuPresentation: NSObject, UIPopoverPresentationControllerDel
         self.anchorView = anchorView
     }
 
-    func beginPresentation(withCompletion completion: @escaping () -> Void) {
-        guard state == .idle, let presenter = presentingViewController, let anchor = anchorView else {
+    func beginPresentation(keyboardVisible: Bool, withCompletion completion: @escaping () -> Void) {
+        if state == .presented && container?.presentingViewController == nil {
+            state = .idle
+        }
+        guard state == .idle, let root = presentingViewController, let anchor = anchorView,
+              let window = anchor.window else {
+            completion()
+            return
+        }
+        let presenter = root.presentedViewController ?? root
+        guard !presenter.isBeingPresented, !presenter.isBeingDismissed,
+              presenter.presentedViewController == nil else {
             completion()
             return
         }
@@ -200,6 +218,7 @@ final class CKSendMenuPresentation: NSObject, UIPopoverPresentationControllerDel
             self.dismiss(animated: true) { self.didSelectExtension?(identifier) }
         }
         let container = CKSendMenuPopoverContainerViewController()
+        container.didDisappear = { [weak self] in self?.finishPresentation() }
         self.container = container
         container.modalPresentationStyle = .popover
         container.updateChildViewController(controller)
@@ -212,6 +231,7 @@ final class CKSendMenuPresentation: NSObject, UIPopoverPresentationControllerDel
         if !UserDefaults.standard.bool(forKey: "ChatKitSendMenuPopoverZoomTransitionDisabled") {
             container.preferredTransition = .zoom(options: nil, sourceViewProvider: { [weak anchor] _ in anchor })
         }
+        if keyboardVisible { keyboardSnapshot = CKAddSendMenuKeyboardSnapshot(window) }
         presenter.present(container, animated: true) {
             self.state = .presented
             completion()
@@ -225,7 +245,7 @@ final class CKSendMenuPresentation: NSObject, UIPopoverPresentationControllerDel
         }
         state = .dismissing
         container.dismiss(animated: animated) {
-            self.state = .idle
+            self.finishPresentation()
             completion()
         }
     }
@@ -235,6 +255,14 @@ final class CKSendMenuPresentation: NSObject, UIPopoverPresentationControllerDel
     }
 
     func presentationControllerDidDismiss(_ presentationController: UIPresentationController) {
+        finishPresentation()
+    }
+
+    private func finishPresentation() {
+        if let keyboardSnapshot {
+            CKRemoveSendMenuKeyboardSnapshot(keyboardSnapshot)
+            self.keyboardSnapshot = nil
+        }
         state = .idle
     }
 }

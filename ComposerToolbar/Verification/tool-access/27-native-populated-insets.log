@@ -1,0 +1,22 @@
+(lldb) process attach --pid 32030
+Process 32030 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000100298b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x100298b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x100298b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x100298b64 <+4>: svc    #0x80
+    0x100298b68 <+8>: ret    
+Target 0: (MobileSMS) stopped.
+Executable binary set to "/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.Qzgy2c/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/Applications/MobileSMS.app/MobileSMS".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/sloplang-composer/native-settled-insets.lldb'
+Executing commands in '/tmp/sloplang-composer/native-settled-insets.lldb'.
+(lldb) expression -l objc++ -O -- @import UIKit; @import QuartzCore; ({ UIApplication *pbApp=[UIApplication sharedApplication]; UIView *pbCV=nil,*pbEntry=nil,*pbKB=nil; NSMutableArray *pbStack=[NSMutableArray arrayWithObject:pbApp.keyWindow]; while(pbStack.count){ UIView *pbV=pbStack.lastObject; [pbStack removeLastObject]; NSString *pbC=NSStringFromClass(pbV.class); if([pbC containsString:@"CKTranscriptCollectionView"]) pbCV=pbV; if([pbC isEqualToString:@"CKMessageEntryView"]) pbEntry=pbV; if(!pbKB && [pbC containsString:@"Keyboard"] && pbV.bounds.size.height>150) pbKB=pbV; for(UIView *pbS in pbV.subviews) [pbStack addObject:pbS]; } NSMutableString *pbOut=[NSMutableString new]; if(pbCV){ UICollectionView *pbCV2=(UICollectionView*)pbCV; [pbOut appendFormat:@"inset=%@ adj=%@ off=%@ bounds=%@ items=%ld", NSStringFromUIEdgeInsets(pbCV2.contentInset), NSStringFromUIEdgeInsets(pbCV2.adjustedContentInset), NSStringFromCGPoint(pbCV2.contentOffset), NSStringFromCGRect(pbCV2.bounds), (long)[pbCV2 numberOfItemsInSection:0]]; for(NSIndexPath *pbIP in [pbCV2 indexPathsForVisibleItems]){ UICollectionViewCell *pbCell=[pbCV2 cellForItemAtIndexPath:pbIP]; if(pbCell){ [pbOut appendFormat:@" item=%ld cell=%@", (long)pbIP.item, NSStringFromCGRect([pbCell convertRect:pbCell.bounds toView:nil])]; } } } [pbOut appendFormat:@" entry=%@ kb=%@", pbEntry?NSStringFromCGRect([pbEntry convertRect:pbEntry.bounds toView:nil]):@"nil", pbKB?NSStringFromCGRect([pbKB convertRect:pbKB.bounds toView:nil]):@"nil"]; (id)pbOut; })
+inset={157.33333333333334, 0, 385, 0} adj={157.33333333333334, 0, 385, 0} off={0, -157.33333333333334} bounds={{0, -157.33333333333334}, {402, 874}} items=4 item=0 cell={{0, 170.66666666666669}, {402, 26.333333333333343}} item=1 cell={{0, 211.66666666666669}, {402, 13.333333333333343}} item=2 cell={{0, 232}, {402, 40.333333333333314}} item=3 cell={{0, 278.33333333333337}, {402, 13.333333333333314}} entry={{0, 489}, {402, 57}} kb=nil
+
+(lldb) detach
+Process 32030 detached
+(lldb) quit

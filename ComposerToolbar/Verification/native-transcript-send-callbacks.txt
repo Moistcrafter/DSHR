@@ -1,0 +1,56 @@
+Native arm64 iOS 27.3 ChatKit 1491.300.74. LLDB drove the native Send control in TraceProbe.
+Normal reference (no throw override):
+SEND CALLBACK -[CKTranscriptCollectionView setContentOffset:animationProperties:] 0x1d0cf7144 caller -[CKTranscriptCollectionView scrollToBottomHidingMessageAtIndexPath:computedInsets:animationProperties:]
+SEND CALLBACK -[CKChatController shouldUseThrowAnimationForComposition:] 0x1d08f9c6c caller -[CKChatController sendComposition:animations:]
+SEND CALLBACK -[CKTranscriptCollectionViewController enforceTranscriptScrollIntentWithAnimationProperties:] 0x1d0a897ac caller __111-[CKTranscriptCollectionViewController scrollToCurrentTimeAnimated:withDuration:animationCurve:withCompletion:]_block_invoke.1111
+
+Throw reference (TraceProbe override of shouldUseThrowAnimationForComposition: only):
+NATIVE THRW -[CKChatController beginThrowAnimationForComposition:] 0x1d08f9618
+NATIVE THRW -[CKThrowAnimationManager animateMessages:] 0x1d0d0013c
+SEND CALLBACK -[CKThrowAnimationManager _sendMessageAndCalculateDesiredTranscriptOffset] 0x1d0d00624 caller -[CKThrowAnimationManager _prepareToAnimateMessages:]
+SEND CALLBACK -[CKThrowAnimationManager __setupThrowFramesUsingSendAnimationContainerView:] 0x1d0d009a8 caller -[CKThrowAnimationManager _setupThrowFrames]
+SEND CALLBACK -[CKThrowAnimationManager scrollViewOffsetForBottomAligningChatItemAtIndex:] 0x1d0d01d80 caller -[CKThrowAnimationManager __setupThrowFramesUsingSendAnimationContainerView:]
+SEND CALLBACK -[CKThrowAnimationManager _transcriptWillShiftDueToThrowAnimation] 0x1d0d01b5c caller -[CKThrowAnimationManager __setupThrowFramesUsingSendAnimationContainerView:]
+SEND CALLBACK -[CKThrowAnimationManager scrollViewOffsetForBottomAligningChatItemAtIndex:] 0x1d0d01d80 caller -[CKThrowAnimationManager _transcriptWillShiftDueToThrowAnimation]
+SEND CALLBACK -[CKThrowAnimationManager scrollViewOffsetForBottomAligningChatItemAtIndex:] 0x1d0d01d80 caller __77-[CKThrowAnimationManager __setupThrowFramesUsingSendAnimationContainerView:]_block_invoke
+SEND CALLBACK -[CKThrowAnimationManager _hideAddedChatItems] 0x1d0d01954 caller -[CKThrowAnimationManager _prepareToAnimateMessages:]
+NATIVE THRW -[CKChatControllerDummyAnimator beginAnimationWithSendAnimationContext:] 0x1d0cc5108
+NATIVE THRW -[CKChatControllerDummyAnimator __beginThrowAnimationWithThrowBalloonViewAttributesCollection:framesOfAddedChatItems:entryViewSize:] 0x1d0cc5320
+SEND CALLBACK -[CKTranscriptCollectionView endHoldingContentOffsetUpdatesForReason:] 0x1d0cf69d8 caller -[CKChatController(SendAnimation) sendAnimationManagerDidStopAnimation:context:]
+
+Native systemDefaultScrollAnimation.caBasicAnimation:
+<CABasicAnimation:0x115959ae0; timingFunction = easeInEaseOut; duration = 0.3>
+
+Standalone previous build, before the fix. Elapsed seconds, presentation Y, model Y:
+0.5916 1895.3333 1895.3333
+0.6930 1895.3333 2028.6667
+0.6933 1895.3333 2028.6667
+0.7513 2028.6667 2028.6667
+0.9104 2028.6667 2028.6667
+1.1613 2028.6667 2028.6667
+1.5016 2028.6667 2028.6667
+1.6913 2028.6667 2028.6667
+1.7534 2076.6667 2076.6667
+1.7610 2076.6667 2076.6667
+1.7914 2076.6667 2076.6667
+1.8413 2076.6667 2076.6667
+2.0017 2076.6667 2076.6667
+2.2417 2076.6667 2076.6667
+2.7014 2076.6667 2076.6667
+
+Standalone final build, seeded transcript with two sends through the composer Send control:
+0.5909 1895.3333 1895.3333
+0.6594 1895.3343 2028.6667
+0.6908 1898.3424 2028.6667
+0.7512 1921.7148 2028.6667
+0.9107 2021.6973 2028.6667
+1.1617 2028.6667 2028.6667
+1.5012 2028.6667 2028.6667
+1.6908 2028.6667 2028.6667
+1.7304 2028.6778 2076.6667
+1.7612 2029.8954 2076.6667
+1.7910 2033.1138 2076.6667
+1.8409 2043.0215 2076.6667
+2.0013 2075.9660 2076.6667
+2.2409 2076.6667 2076.6667
+2.7013 2076.6667 2076.6667

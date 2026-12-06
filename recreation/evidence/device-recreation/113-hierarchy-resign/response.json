@@ -1,0 +1,15 @@
+{
+ "content": [
+  {
+   "text": "{\"applicationState\":\"NotRun\",\"hierarchyPath\":\"\\/var\\/folders\\/dt\\/c3h4wt5149lfss_cb4zhz45w0000gn\\/T\\/ActionArtifacts\\/default\\/DeviceInteractionSynthesize\\/Hierarchy Resign-10_18_00_826-hierarchy.txt\",\"logsPath\":\"\\/var\\/folders\\/dt\\/c3h4wt5149lfss_cb4zhz45w0000gn\\/T\\/ActionArtifacts\\/default\\/DeviceInteractionSynthesize\\/Hierarchy Resign-10_18_00_826-logs.txt\",\"screenshotPath\":\"\\/var\\/folders\\/dt\\/c3h4wt5149lfss_cb4zhz45w0000gn\\/T\\/ActionArtifacts\\/default\\/DeviceInteractionSynthesize\\/Hierarchy Resign-10_18_00_826-screenshot.png\",\"thumbnailScreenshotPath\":\"\\/var\\/folders\\/dt\\/c3h4wt5149lfss_cb4zhz45w0000gn\\/T\\/ActionArtifacts\\/default\\/DeviceInteractionSynthesize\\/Hierarchy Resign-10_18_00_826-thumbnailScreenshot.png\"}",
+   "type": "text"
+  }
+ ],
+ "structuredContent": {
+  "applicationState": "NotRun",
+  "hierarchyPath": "/var/folders/dt/c3h4wt5149lfss_cb4zhz45w0000gn/T/ActionArtifacts/default/DeviceInteractionSynthesize/Hierarchy Resign-10_18_00_826-hierarchy.txt",
+  "logsPath": "/var/folders/dt/c3h4wt5149lfss_cb4zhz45w0000gn/T/ActionArtifacts/default/DeviceInteractionSynthesize/Hierarchy Resign-10_18_00_826-logs.txt",
+  "screenshotPath": "/var/folders/dt/c3h4wt5149lfss_cb4zhz45w0000gn/T/ActionArtifacts/default/DeviceInteractionSynthesize/Hierarchy Resign-10_18_00_826-screenshot.png",
+  "thumbnailScreenshotPath": "/var/folders/dt/c3h4wt5149lfss_cb4zhz45w0000gn/T/ActionArtifacts/default/DeviceInteractionSynthesize/Hierarchy Resign-10_18_00_826-thumbnailScreenshot.png"
+ }
+}

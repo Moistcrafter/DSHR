@@ -1,0 +1,34 @@
+
+sub_1d0e2d410:
+0x1d0e2d410:  f6 57 bd a9   stp	x22, x21, [sp, #-0x30]!
+0x1d0e2d414:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0e2d418:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0e2d41c:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0e2d420:  f3 03 00 aa   mov	x19, x0
+0x1d0e2d424:  b1 7a 1d 94   bl	0x1d158bee8
+0x1d0e2d428:  f5 03 00 aa   mov	x21, x0
+0x1d0e2d42c:  ac 7a 1d 94   bl	0x1d158bedc
+0x1d0e2d430:  f4 03 00 aa   mov	x20, x0
+0x1d0e2d434:  e0 03 15 aa   mov	x0, x21
+0x1d0e2d438:  6d fe ff 97   bl	0x1d0e2cdec
+0x1d0e2d43c:  f3 03 00 aa   mov	x19, x0
+0x1d0e2d440:  6e 7a 1d 94   bl	0x1d158bdf8
+0x1d0e2d444:  6a 7a 1d 94   bl	0x1d158bdec
+0x1d0e2d448:  61 e4 2e d0   adrp	x1, 0x22eabb000
+0x1d0e2d44c:  21 c0 38 91   add	x1, x1, #0xe30 ; data_22eabbe30 (__DATA.__data)
+0x1d0e2d450:  62 63 28 90   adrp	x2, 0x221a99000
+0x1d0e2d454:  42 e0 03 91   add	x2, x2, #0xf8
+0x1d0e2d458:  00 00 80 d2   mov	x0, #0
+0x1d0e2d45c:  5a 82 fd 97   bl	0x1d0d8ddc4
+0x1d0e2d460:  e1 03 00 aa   mov	x1, x0
+0x1d0e2d464:  e0 03 13 aa   mov	x0, x19
+0x1d0e2d468:  9c 6c 1d 94   bl	0x1d15886d8
+0x1d0e2d46c:  f4 03 00 aa   mov	x20, x0
+0x1d0e2d470:  e0 03 13 aa   mov	x0, x19
+0x1d0e2d474:  6f 7b 1d 94   bl	0x1d158c230
+0x1d0e2d478:  e0 03 14 aa   mov	x0, x20
+0x1d0e2d47c:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0e2d480:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0e2d484:  f6 57 c3 a8   ldp	x22, x21, [sp], #0x30
+0x1d0e2d488:  05 7a 1d 14   b	0x1d158bc9c
+

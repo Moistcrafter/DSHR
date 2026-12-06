@@ -1,0 +1,221 @@
+
+-[CKChatController(MediaInput) _showPhotoPickerWithSourceType:]
+0x1d0bd72bc:  c0 03 5f d6   ret
+
+-[CKChatController(MediaInput) video:didFinishSavingWithError:contextInfo:]
+0x1d0bd72c0:  c0 03 5f d6   ret
+
+-[CKChatController(MediaInput) showMediaPicker:animated:]
+0x1d0bd72c4:  ff c3 02 d1   sub	sp, sp, #0xb0
+0x1d0bd72c8:  e9 23 06 6d   stp	d9, d8, [sp, #0x60]
+0x1d0bd72cc:  f8 5f 07 a9   stp	x24, x23, [sp, #0x70]
+0x1d0bd72d0:  f6 57 08 a9   stp	x22, x21, [sp, #0x80]
+0x1d0bd72d4:  f4 4f 09 a9   stp	x20, x19, [sp, #0x90]
+0x1d0bd72d8:  fd 7b 0a a9   stp	fp, lr, [sp, #0xa0]
+0x1d0bd72dc:  fd 83 02 91   add	fp, sp, #0xa0
+0x1d0bd72e0:  f4 03 00 aa   mov	x20, x0
+0x1d0bd72e4:  01 d3 26 94   bl	j__objc_retain_x2
+0x1d0bd72e8:  f3 03 00 aa   mov	x19, x0
+0x1d0bd72ec:  e0 03 14 aa   mov	x0, x20
+0x1d0bd72f0:  e2 03 13 aa   mov	x2, x19
+0x1d0bd72f4:  13 ff 25 94   bl	_objc_msgSend$setImagePickerController:
+0x1d0bd72f8:  e0 03 14 aa   mov	x0, x20
+0x1d0bd72fc:  61 9c 26 94   bl	_objc_msgSend$updateRaiseGesture
+0x1d0bd7300:  e0 03 14 aa   mov	x0, x20
+0x1d0bd7304:  57 e7 24 94   bl	_objc_msgSend$entryView
+0x1d0bd7308:  6b d2 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bd730c:  f6 03 00 aa   mov	x22, x0
+0x1d0bd7310:  84 b6 24 94   bl	_objc_msgSend$contentView
+0x1d0bd7314:  68 d2 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bd7318:  f7 03 00 aa   mov	x23, x0
+0x1d0bd731c:  89 31 25 94   bl	_objc_msgSend$isActive
+0x1d0bd7320:  f5 03 00 aa   mov	x21, x0
+0x1d0bd7324:  bb d2 26 94   bl	j__objc_release_x23
+0x1d0bd7328:  b7 d2 26 94   bl	j__objc_release_x22
+0x1d0bd732c:  e0 03 13 aa   mov	x0, x19
+0x1d0bd7330:  24 60 26 94   bl	_objc_msgSend$sourceType
+0x1d0bd7334:  f6 03 00 aa   mov	x22, x0
+0x1d0bd7338:  6a 85 f6 97   bl	_CKIsRunningInMessagesViewService
+0x1d0bd733c:  a0 02 00 34   cbz	w0, loc_1d0bd7390 ; ⤵ 0x54
+0x1d0bd7340:  42 70 29 f0   adrp	x2, 0x2239e2000
+0x1d0bd7344:  42 c0 06 91   add	x2, x2, #0x1b0 ; _ptr.__NSCFConstantString
+0x1d0bd7348:  e0 03 14 aa   mov	x0, x20
+0x1d0bd734c:  ed 79 24 94   bl	_objc_msgSend$beginHoldingAutorotationForKey:
+0x1d0bd7350:  ; loc_1d0bd7350
+0x1d0bd7350:  68 77 29 b0   adrp	x8, 0x223ac4000
+0x1d0bd7354:  08 11 47 f9   ldr	x8, [x8, #0xe20] ; _ptr.CKChatController
+0x1d0bd7358:  f4 23 00 a9   stp	x20, x8, [sp]
+0x1d0bd735c:  a8 ab 33 f0   adrp	x8, 0x23814e000
+0x1d0bd7360:  01 d9 07 91   add	x1, x8, #0x1f6 ; becomeFirstResponder
+0x1d0bd7364:  e0 03 00 91   mov	x0, sp
+0x1d0bd7368:  80 d2 26 94   bl	j__objc_msgSendSuper2
+0x1d0bd736c:  e0 03 14 aa   mov	x0, x20
+0x1d0bd7370:  e2 03 13 aa   mov	x2, x19
+0x1d0bd7374:  23 00 80 52   mov	w3, #0x1
+0x1d0bd7378:  04 00 80 d2   mov	x4, #0
+0x1d0bd737c:  f9 98 25 94   bl	_objc_msgSend$presentViewController:animated:completion:
+0x1d0bd7380:  e2 03 15 2a   mov	w2, w21
+0x1d0bd7384:  e0 03 14 aa   mov	x0, x20
+0x1d0bd7388:  6e 39 26 94   bl	_objc_msgSend$setTargetFirstResponder:
+0x1d0bd738c:  3e 00 00 14   b	loc_1d0bd7484 ; ⤵ 0xf8
+0x1d0bd7390:  ; loc_1d0bd7390
+0x1d0bd7390:  df 06 00 f1   cmp	x22, #0x1
+0x1d0bd7394:  e1 01 00 54   b.ne	loc_1d0bd73d0 ; ⤵ 0x3c
+0x1d0bd7398:  a8 77 29 90   adrp	x8, 0x223acb000
+0x1d0bd739c:  00 8d 43 f9   ldr	x0, [x8, #0x718] ; _ptr.CKUIBehavior
+0x1d0bd73a0:  08 4a 26 94   bl	_objc_msgSend$sharedBehaviors
+0x1d0bd73a4:  44 d2 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bd73a8:  f6 03 00 aa   mov	x22, x0
+0x1d0bd73ac:  3d 87 24 94   bl	_objc_msgSend$canPresentOverKeyboard
+0x1d0bd73b0:  f7 03 00 aa   mov	x23, x0
+0x1d0bd73b4:  94 d2 26 94   bl	j__objc_release_x22
+0x1d0bd73b8:  42 70 29 f0   adrp	x2, 0x2239e2000
+0x1d0bd73bc:  42 c0 06 91   add	x2, x2, #0x1b0 ; _ptr.__NSCFConstantString
+0x1d0bd73c0:  e0 03 14 aa   mov	x0, x20
+0x1d0bd73c4:  cf 79 24 94   bl	_objc_msgSend$beginHoldingAutorotationForKey:
+0x1d0bd73c8:  57 fc ff 34   cbz	w23, loc_1d0bd7350 ; ⤴ -0x78
+0x1d0bd73cc:  05 00 00 14   b	loc_1d0bd73e0 ; ⤵ 0x14
+0x1d0bd73d0:  ; loc_1d0bd73d0
+0x1d0bd73d0:  42 70 29 f0   adrp	x2, 0x2239e2000
+0x1d0bd73d4:  42 c0 06 91   add	x2, x2, #0x1b0 ; _ptr.__NSCFConstantString
+0x1d0bd73d8:  e0 03 14 aa   mov	x0, x20
+0x1d0bd73dc:  c9 79 24 94   bl	_objc_msgSend$beginHoldingAutorotationForKey:
+0x1d0bd73e0:  ; loc_1d0bd73e0
+0x1d0bd73e0:  96 77 28 f0   adrp	x22, 0x221aca000
+0x1d0bd73e4:  d6 0a 46 f9   ldr	x22, [x22, #0xc10] ; _ptr.__NSStackBlock__
+0x1d0bd73e8:  f6 1f 00 f9   str	x22, [sp, #0x38]
+0x1d0bd73ec:  c8 39 00 d0   adrp	x8, 0x1d1311000
+0x1d0bd73f0:  08 f5 44 fd   ldr	d8, [x8, #0x9e8]
+0x1d0bd73f4:  e8 23 00 fd   str	d8, [sp, #0x40]
+0x1d0bd73f8:  08 00 00 90   adrp	x8, 0x1d0bd7000
+0x1d0bd73fc:  08 91 12 91   add	x8, x8, #0x4a4 ; ___57-[CKChatController(MediaInput) showMediaPicker:animated:]_block_invoke
+0x1d0bd7400:  e9 6c 29 d0   adrp	x9, 0x223975000
+0x1d0bd7404:  29 c1 1b 91   add	x9, x9, #0x6f0 ; data_2239756f0 (ChatKit/__DATA_CONST.__const)
+0x1d0bd7408:  e8 a7 04 a9   stp	x8, x9, [sp, #0x48]
+0x1d0bd740c:  f4 2f 00 f9   str	x20, [sp, #0x58]
+0x1d0bd7410:  e0 e3 00 91   add	x0, sp, #0x38
+0x1d0bd7414:  a6 d2 26 94   bl	j__objc_retainBlock
+0x1d0bd7418:  f5 03 00 aa   mov	x21, x0
+0x1d0bd741c:  08 00 00 90   adrp	x8, 0x1d0bd7000
+0x1d0bd7420:  08 11 14 91   add	x8, x8, #0x504 ; ___57-[CKChatController(MediaInput) showMediaPicker:animated:]_block_invoke_2
+0x1d0bd7424:  f6 0b 00 f9   str	x22, [sp, #0x10]
+0x1d0bd7428:  e8 0f 00 fd   str	d8, [sp, #0x18]
+0x1d0bd742c:  e9 6c 29 d0   adrp	x9, 0x223975000
+0x1d0bd7430:  29 61 1c 91   add	x9, x9, #0x718 ; data_223975718 (ChatKit/__DATA_CONST.__const)
+0x1d0bd7434:  e8 27 02 a9   stp	x8, x9, [sp, #0x20]
+0x1d0bd7438:  f4 1b 00 f9   str	x20, [sp, #0x30]
+0x1d0bd743c:  e0 43 00 91   add	x0, sp, #0x10
+0x1d0bd7440:  9b d2 26 94   bl	j__objc_retainBlock
+0x1d0bd7444:  f6 03 00 aa   mov	x22, x0
+0x1d0bd7448:  88 77 29 f0   adrp	x8, 0x223aca000
+0x1d0bd744c:  00 d9 40 f9   ldr	x0, [x8, #0x1b0] ; _ptr.CKAdaptivePresentationController
+0x1d0bd7450:  64 4a 26 94   bl	_objc_msgSend$sharedInstance
+0x1d0bd7454:  18 d2 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bd7458:  f7 03 00 aa   mov	x23, x0
+0x1d0bd745c:  e2 03 13 aa   mov	x2, x19
+0x1d0bd7460:  e3 03 14 aa   mov	x3, x20
+0x1d0bd7464:  e4 03 15 aa   mov	x4, x21
+0x1d0bd7468:  e5 03 16 aa   mov	x5, x22
+0x1d0bd746c:  26 00 80 52   mov	w6, #0x1
+0x1d0bd7470:  07 00 80 d2   mov	x7, #0
+0x1d0bd7474:  c3 98 25 94   bl	_objc_msgSend$presentViewController:fromViewController:presentationHandler:dismissalHandler:animated:completion:
+0x1d0bd7478:  66 d2 26 94   bl	j__objc_release_x23
+0x1d0bd747c:  62 d2 26 94   bl	j__objc_release_x22
+0x1d0bd7480:  5e d2 26 94   bl	j__objc_release_x21
+0x1d0bd7484:  ; loc_1d0bd7484
+0x1d0bd7484:  54 d2 26 94   bl	j__objc_release_x19
+0x1d0bd7488:  fd 7b 4a a9   ldp	fp, lr, [sp, #0xa0]
+0x1d0bd748c:  f4 4f 49 a9   ldp	x20, x19, [sp, #0x90]
+0x1d0bd7490:  f6 57 48 a9   ldp	x22, x21, [sp, #0x80]
+0x1d0bd7494:  f8 5f 47 a9   ldp	x24, x23, [sp, #0x70]
+0x1d0bd7498:  e9 23 46 6d   ldp	d9, d8, [sp, #0x60]
+0x1d0bd749c:  ff c3 02 91   add	sp, sp, #0xb0
+0x1d0bd74a0:  c0 03 5f d6   ret
+
+___57-[CKChatController(MediaInput) showMediaPicker:animated:]_block_invoke
+0x1d0bd74a4:  f6 57 bd a9   stp	x22, x21, [sp, #-0x30]!
+0x1d0bd74a8:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0bd74ac:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0bd74b0:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0bd74b4:  f3 03 02 aa   mov	x19, x2
+0x1d0bd74b8:  f4 03 01 aa   mov	x20, x1
+0x1d0bd74bc:  f5 03 00 aa   mov	x21, x0
+0x1d0bd74c0:  00 10 40 f9   ldr	x0, [x0, #0x20]
+0x1d0bd74c4:  57 a4 26 94   bl	_objc_msgSend$view
+0x1d0bd74c8:  fb d1 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bd74cc:  f6 03 00 aa   mov	x22, x0
+0x1d0bd74d0:  34 f7 24 94   bl	_objc_msgSend$frame
+0x1d0bd74d4:  80 06 00 6d   stp	d0, d1, [x20]
+0x1d0bd74d8:  82 0e 01 6d   stp	d2, d3, [x20, #0x10]
+0x1d0bd74dc:  4a d2 26 94   bl	j__objc_release_x22
+0x1d0bd74e0:  a0 12 40 f9   ldr	x0, [x21, #0x20]
+0x1d0bd74e4:  4f a4 26 94   bl	_objc_msgSend$view
+0x1d0bd74e8:  f3 d1 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bd74ec:  e3 d1 26 94   bl	j__objc_autorelease
+0x1d0bd74f0:  60 02 00 f9   str	x0, [x19]
+0x1d0bd74f4:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0bd74f8:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0bd74fc:  f6 57 c3 a8   ldp	x22, x21, [sp], #0x30
+0x1d0bd7500:  c0 03 5f d6   ret
+
+___57-[CKChatController(MediaInput) showMediaPicker:animated:]_block_invoke_2
+0x1d0bd7504:  f6 57 bd a9   stp	x22, x21, [sp, #-0x30]!
+0x1d0bd7508:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d0bd750c:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d0bd7510:  fd 83 00 91   add	fp, sp, #0x20
+0x1d0bd7514:  f3 03 00 aa   mov	x19, x0
+0x1d0bd7518:  00 10 40 f9   ldr	x0, [x0, #0x20]
+0x1d0bd751c:  02 00 80 52   mov	w2, #0
+0x1d0bd7520:  58 0a 25 94   bl	_objc_msgSend$hideMediaPickerAnimated:
+0x1d0bd7524:  60 12 40 f9   ldr	x0, [x19, #0x20]
+0x1d0bd7528:  ce e6 24 94   bl	_objc_msgSend$entryView
+0x1d0bd752c:  e2 d1 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bd7530:  f4 03 00 aa   mov	x20, x0
+0x1d0bd7534:  fb b5 24 94   bl	_objc_msgSend$contentView
+0x1d0bd7538:  df d1 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bd753c:  f5 03 00 aa   mov	x21, x0
+0x1d0bd7540:  00 31 25 94   bl	_objc_msgSend$isActive
+0x1d0bd7544:  f6 03 00 aa   mov	x22, x0
+0x1d0bd7548:  2c d2 26 94   bl	j__objc_release_x21
+0x1d0bd754c:  28 d2 26 94   bl	j__objc_release_x20
+0x1d0bd7550:  b6 00 00 36   tbz	w22, #0, loc_1d0bd7564 ; ⤵ 0x14
+0x1d0bd7554:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0bd7558:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0bd755c:  f6 57 c3 a8   ldp	x22, x21, [sp], #0x30
+0x1d0bd7560:  c0 03 5f d6   ret
+0x1d0bd7564:  ; loc_1d0bd7564
+0x1d0bd7564:  60 12 40 f9   ldr	x0, [x19, #0x20]
+0x1d0bd7568:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1d0bd756c:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x1d0bd7570:  f6 57 c3 a8   ldp	x22, x21, [sp], #0x30
+0x1d0bd7574:  a3 78 24 14   b	_objc_msgSend$becomeFirstResponder
+
+-[CKChatController(MediaInput) hideMediaPickerAnimated:]
+0x1d0bd7578:  03 00 80 d2   mov	x3, #0
+0x1d0bd757c:  49 0a 25 14   b	_objc_msgSend$hideMediaPickerAnimated:completion:
+
+-[CKChatController(MediaInput) hideMediaPickerAnimated:completion:]
+0x1d0bd7580:  ff 43 02 d1   sub	sp, sp, #0x90
+0x1d0bd7584:  fc 6f 03 a9   stp	x28, x27, [sp, #0x30]
+0x1d0bd7588:  fa 67 04 a9   stp	x26, x25, [sp, #0x40]
+0x1d0bd758c:  f8 5f 05 a9   stp	x24, x23, [sp, #0x50]
+0x1d0bd7590:  f6 57 06 a9   stp	x22, x21, [sp, #0x60]
+0x1d0bd7594:  f4 4f 07 a9   stp	x20, x19, [sp, #0x70]
+0x1d0bd7598:  fd 7b 08 a9   stp	fp, lr, [sp, #0x80]
+0x1d0bd759c:  fd 03 02 91   add	fp, sp, #0x80
+0x1d0bd75a0:  f6 03 02 aa   mov	x22, x2
+0x1d0bd75a4:  f4 03 00 aa   mov	x20, x0
+0x1d0bd75a8:  6e d2 26 94   bl	j__objc_retain_x3
+0x1d0bd75ac:  f3 03 00 aa   mov	x19, x0
+0x1d0bd75b0:  e0 03 14 aa   mov	x0, x20
+0x1d0bd75b4:  7b 10 25 94   bl	_objc_msgSend$imagePickerController
+0x1d0bd75b8:  bf d1 26 94   bl	j__objc_claimAutoreleasedReturnValue
+0x1d0bd75bc:  f5 03 00 aa   mov	x21, x0
+0x1d0bd75c0:  20 08 00 b4   cbz	x0, loc_1d0bd76c4 ; ⤵ 0x104
+0x1d0bd75c4:  e0 03 15 aa   mov	x0, x21
+0x1d0bd75c8:  7e 5f 26 94   bl	_objc_msgSend$sourceType
+0x1d0bd75cc:  a8 6d 29 d0   adrp	x8, 0x22398d000
+0x1d0bd75d0:  08 21 16 91   add	x8, x8, #0x588 ; _CKScrollViewHoldingScrollGeometryReasonTypeCameraOverlay
+0x1d0bd75d4:  a9 6d 29 d0   adrp	x9, 0x22398d000
+0x1d0bd75d8:  29 41 16 91   add	x9, x9, #0x590 ; _CKScrollViewHoldingScrollGeometryReasonTypePhotoLibraryOverlay
+

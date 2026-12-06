@@ -1,0 +1,237 @@
+^DCommand line invocation:
+    /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/usr/bin/xcodebuild test -project ComposerToolbar/ComposerToolbar.xcodeproj -scheme ComposerToolbar -destination id=64A86C9F-43BB-4879-97AD-AE2208A7DC11 -derivedDataPath /tmp/sloplang-composer/CapabilityBuild -parallel-testing-enabled NO "-only-testing:ComposerToolbarUITests/ComposerToolbarTests/testControlledSendParity" -resultBundlePath /tmp/sloplang-composer/ControlledPair.xcresult
+
+Writing result bundle at path:
+	/tmp/sloplang-composer/ControlledPair.xcresult
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'ComposerToolbarUITests' in project 'ComposerToolbar'
+        ➜ Explicit dependency on target 'ComposerToolbar' in project 'ComposerToolbar'
+    Target 'ComposerToolbar' in project 'ComposerToolbar' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ClangStatCache /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk /tmp/sloplang-composer/CapabilityBuild/SDKStatCaches.noindex/iphonesimulator27.3-24C5049b-9839732bbbaeb55941afa31d70fd75bac2890442e4ccbce83ad7584db6c770c5.sdkstatcache
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/ComposerToolbar.xcodeproj
+    /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk -o /tmp/sloplang-composer/CapabilityBuild/SDKStatCaches.noindex/iphonesimulator27.3-24C5049b-9839732bbbaeb55941afa31d70fd75bac2890442e4ccbce83ad7584db6c770c5.sdkstatcache
+
+SwiftDriver ComposerToolbarUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'ComposerToolbarUITests' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    builtin-SwiftDriver -- /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name ComposerToolbarUITests -Onone @/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk -target arm64-apple-ios27.3-simulator -g -module-cache-path /tmp/sloplang-composer/CapabilityBuild/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/sloplang-composer/CapabilityBuild/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -F /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/Developer/Library/Frameworks -parse-as-library -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/sloplang-composer/CapabilityBuild/SDKStatCaches.noindex/iphonesimulator27.3-24C5049b-9839732bbbaeb55941afa31d70fd75bac2890442e4ccbce83ad7584db6c770c5.sdkstatcache -output-file-map /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/sloplang-composer/CapabilityBuild/ModuleCache.noindex -sdk-module-cache-path /tmp/sloplang-composer/CapabilityBuild/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/sloplang-composer/CapabilityBuild/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/ComposerToolbarUITests-generated-files.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/ComposerToolbarUITests-own-target-headers.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/ComposerToolbarUITests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/ComposerToolbarUITests-project-headers.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/DerivedSources-normal/arm64 -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/DerivedSources/arm64 -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests-Swift.h -working-directory /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar -experimental-emit-module-separately -disable-cmo
+
+SwiftCompile normal arm64 Compiling\ ComposerToolbarTests.swift /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/UITests/ComposerToolbarTests.swift (in target 'ComposerToolbarUITests' from project 'ComposerToolbar')
+
+SwiftCompile normal arm64 /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/UITests/ComposerToolbarTests.swift (in target 'ComposerToolbarUITests' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    builtin-SwiftPerFileCompile ComposerToolbarTests.swift
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ ComposerToolbarUITests (in target 'ComposerToolbarUITests' from project 'ComposerToolbar')
+
+SwiftCompile normal arm64 (in target 'ComposerToolbarUITests' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for ComposerToolbarUITests (in target 'ComposerToolbarUITests' from project 'ComposerToolbar')
+
+SwiftDriver\ Compilation\ Requirements ComposerToolbarUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'ComposerToolbarUITests' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name ComposerToolbarUITests -Onone @/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk -target arm64-apple-ios27.3-simulator -g -module-cache-path /tmp/sloplang-composer/CapabilityBuild/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/sloplang-composer/CapabilityBuild/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -F /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/Developer/Library/Frameworks -parse-as-library -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/sloplang-composer/CapabilityBuild/SDKStatCaches.noindex/iphonesimulator27.3-24C5049b-9839732bbbaeb55941afa31d70fd75bac2890442e4ccbce83ad7584db6c770c5.sdkstatcache -output-file-map /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/sloplang-composer/CapabilityBuild/ModuleCache.noindex -sdk-module-cache-path /tmp/sloplang-composer/CapabilityBuild/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/sloplang-composer/CapabilityBuild/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/ComposerToolbarUITests-generated-files.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/ComposerToolbarUITests-own-target-headers.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/ComposerToolbarUITests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/ComposerToolbarUITests-project-headers.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/DerivedSources-normal/arm64 -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/DerivedSources/arm64 -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests-Swift.h -working-directory /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar -experimental-emit-module-separately -disable-cmo
+
+Copy /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbarUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests.swiftsourceinfo (in target 'ComposerToolbarUITests' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests.swiftsourceinfo /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbarUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+Copy /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbarUITests.swiftmodule/arm64-apple-ios-simulator.abi.json /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests.abi.json (in target 'ComposerToolbarUITests' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests.abi.json /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbarUITests.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+SwiftDriverJobDiscovery normal arm64 Compiling ComposerToolbarTests.swift (in target 'ComposerToolbarUITests' from project 'ComposerToolbar')
+
+SwiftDriver\ Compilation ComposerToolbarUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'ComposerToolbarUITests' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    builtin-Swift-Compilation -- /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name ComposerToolbarUITests -Onone @/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk -target arm64-apple-ios27.3-simulator -g -module-cache-path /tmp/sloplang-composer/CapabilityBuild/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/sloplang-composer/CapabilityBuild/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -F /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/Developer/Library/Frameworks -parse-as-library -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/sloplang-composer/CapabilityBuild/SDKStatCaches.noindex/iphonesimulator27.3-24C5049b-9839732bbbaeb55941afa31d70fd75bac2890442e4ccbce83ad7584db6c770c5.sdkstatcache -output-file-map /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/sloplang-composer/CapabilityBuild/ModuleCache.noindex -sdk-module-cache-path /tmp/sloplang-composer/CapabilityBuild/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/sloplang-composer/CapabilityBuild/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/ComposerToolbarUITests-generated-files.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/ComposerToolbarUITests-own-target-headers.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/ComposerToolbarUITests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/ComposerToolbarUITests-project-headers.hmap -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/DerivedSources-normal/arm64 -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/DerivedSources/arm64 -Xcc -I/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests-Swift.h -working-directory /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar -experimental-emit-module-separately -disable-cmo
+
+Ld /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbarUITests-Runner.app/PlugIns/ComposerToolbarUITests.xctest/ComposerToolbarUITests normal (in target 'ComposerToolbarUITests' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios27.3-simulator -bundle -isysroot /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -L/Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/Developer/Library/Frameworks -filelist /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests.LinkFileList -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests.swiftmodule -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -o /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbarUITests-Runner.app/PlugIns/ComposerToolbarUITests.xctest/ComposerToolbarUITests
+
+CopySwiftLibs /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbarUITests-Runner.app/PlugIns/ComposerToolbarUITests.xctest (in target 'ComposerToolbarUITests' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbarUITests-Runner.app/PlugIns/ComposerToolbarUITests.xctest/ComposerToolbarUITests --scan-folder /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbarUITests-Runner.app/PlugIns/ComposerToolbarUITests.xctest/Frameworks --scan-folder /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbarUITests-Runner.app/PlugIns/ComposerToolbarUITests.xctest/PlugIns --scan-folder /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbarUITests-Runner.app/PlugIns/ComposerToolbarUITests.xctest/SystemExtensions --scan-folder /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbarUITests-Runner.app/PlugIns/ComposerToolbarUITests.xctest/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.3.5035.9.Bs2IAe/Metal.xctoolchain --toolchain /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbarUITests-Runner.app/PlugIns/ComposerToolbarUITests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'ComposerToolbarUITests' from project 'ComposerToolbar')
+    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar
+    /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.3.5035.9.Bs2IAe/Metal.xctoolchain --module-name ComposerToolbarUITests --sdk-root /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk --xcode-version 27C5035i --platform-family iOS --deployment-target 27.3 --bundle-identifier local.recovery.ComposerToolbarUITests --output /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbarUITests-Runner.app/PlugIns/ComposerToolbarUITests.xctest --target-triple arm64-apple-ios27.3-simulator --binary-file /tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/ComposerToolbarUITests-Runner.app/PlugIns/ComposerToolbarUITests.xctest/ComposerToolbarUITests --dependency-file /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests_dependency_info.dat --stringsdata-file /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests.SwiftFileList --metadata-file-list /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/ComposerToolbarUITests.DependencyMetadataFileList --static-metadata-file-list /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/ComposerToolbarUITests.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ComposerToolbar.build/Debug-iphonesimulator/ComposerToolbarUITests.build/Objects-normal/arm64/ComposerToolbarUITests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-06 08:29:40.817 appintentsmetadataprocessor[57147:785561] Starting App Intents metadata extraction
+2026-12-06 08:29:40.824 appintentsmetadataprocessor[57147:785561] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+PruneExplicitPrecompiledModules /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/sloplang-composer/CapabilityBuild/SDKExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+Testing started
+2026-12-06 08:29:43.043767-0700 ComposerToolbarUITests-Runner[57148:785733] [Default] Running tests...
+2026-12-06 08:29:43.185930-0700 ComposerToolbarUITests-Runner[57148:785733] [loading] Error loading /System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib (100):  dlopen(/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib, 0x0106): tried: '/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/IOHIDLib' (no such file), '/Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/IOHIDLib' (no such file), '/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/IOHIDLib' (no such file), '/Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/IOHIDLib' (no such file), '/private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.Qzgy2c/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (no such file), '/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (fat file, but missing compatible architecture (have 'x86_64,arm64e,arm64e.x1', need 'arm64, arm64'))
+2026-12-06 08:29:43.186249-0700 ComposerToolbarUITests-Runner[57148:785733] [plugin] Cannot find function pointer IOHIDLibFactory for factory <CFUUID 0x1032aafc0> 13AA9C44-6F1B-11D4-907C-0005028F18D5 in CFBundle/CFPlugIn 0x1030d5c00 </System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin> (bundle, not loaded)
+2026-12-06 08:29:43.186349-0700 ComposerToolbarUITests-Runner[57148:785733] [default] failed to create instance for plugin for <CFUUID 0x1032aaf00> 7DDEECA8-A7B4-11DA-8A0E-0014519758EF
+2026-12-06 08:29:43.186432-0700 ComposerToolbarUITests-Runner[57148:785733] [default] IOCreatePlugInInterfaceForService:0xe00002be for serviceID:0x100000de1
+2026-12-06 08:29:43.283199-0700 ComposerToolbarUITests-Runner[57148:785733] [loading] Error loading /System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib (100):  dlopen(/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib, 0x0106): tried: '/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/IOHIDLib' (no such file), '/Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/IOHIDLib' (no such file), '/tmp/sloplang-composer/CapabilityBuild/Build/Products/Debug-iphonesimulator/IOHIDLib' (no such file), '/Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/IOHIDLib' (no such file), '/private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.Qzgy2c/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (no such file), '/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (fat file, but missing compatible architecture (have 'x86_64,arm64e,arm64e.x1', need 'arm64, arm64'))
+2026-12-06 08:29:43.283492-0700 ComposerToolbarUITests-Runner[57148:785733] [plugin] Cannot find function pointer IOHIDLibFactory for factory <CFUUID 0x1032aafc0> 13AA9C44-6F1B-11D4-907C-0005028F18D5 in CFBundle/CFPlugIn 0x1030d5c00 </System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin> (bundle, not loaded)
+2026-12-06 08:29:43.283631-0700 ComposerToolbarUITests-Runner[57148:785733] [default] failed to create instance for plugin for <CFUUID 0x1032aaf00> 7DDEECA8-A7B4-11DA-8A0E-0014519758EF
+2026-12-06 08:29:43.283696-0700 ComposerToolbarUITests-Runner[57148:785733] [default] IOCreatePlugInInterfaceForService:0xe00002be for serviceID:0x100000de1
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-06 08:29:46.152.
+Test Suite 'ComposerToolbarUITests.xctest' started at 2026-12-06 08:29:46.152.
+Test Suite 'ComposerToolbarTests' started at 2026-12-06 08:29:46.152.
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testControlledSendParity]' started.
+    t =     0.00s Start Test at 2026-12-06 08:29:46.154
+    t =     0.04s Set Up
+    t =     0.05s Terminate local.recovery.ComposerToolbar:0
+    t =     0.05s Open local.recovery.ComposerToolbar
+    t =     0.05s     Launch local.recovery.ComposerToolbar
+2026-12-06 08:29:46.431 xcodebuild[57134:785376] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-06 08:29:46.431 xcodebuild[57134:785376] [MT] IDELaunchParametersSnapshot: no debugger version
+objc[57148]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.Qzgy2c/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x102e1c310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.Qzgy2c/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x102e50398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     2.84s         Setting up automation session
+    t =     4.85s         Wait for local.recovery.ComposerToolbar to idle
+    t =     6.89s Waiting 5.0s for "messageBodyField" Any to exist
+    t =     7.96s     Checking `Expect predicate `existsNoRetry == 1` for object "messageBodyField" Any`
+    t =     7.97s         Checking existence of `"messageBodyField" Any`
+    t =     8.06s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =     8.14s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =     8.16s Added attachment named 'controlled-initial-accessibility'
+    t =     8.16s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =     8.26s Added attachment named 'controlled-initial-screenshot'
+    t =     8.26s Tap "messageBodyField" Any
+    t =     8.26s     Wait for local.recovery.ComposerToolbar to idle
+    t =     8.26s     Find the "messageBodyField" Any
+    t =     8.27s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =     8.29s     Synthesize event
+    t =     8.62s     Wait for local.recovery.ComposerToolbar to idle
+    t =     9.60s Waiting 5.0s for Keyboard (First Match) to exist
+    t =    10.67s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+    t =    10.67s         Checking existence of `Keyboard (First Match)`
+    t =    11.69s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    11.88s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    11.91s Added attachment named 'controlled-keyboard-open-accessibility'
+    t =    11.92s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    12.02s Added attachment named 'controlled-keyboard-open-screenshot'
+    t =    12.02s Type 'tapback probe' into "messageBodyField" TextField
+    t =    12.02s     Wait for local.recovery.ComposerToolbar to idle
+    t =    12.03s     Find the "messageBodyField" TextField
+    t =    12.05s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =    12.08s     Synthesize event
+    t =    12.51s     Wait for local.recovery.ComposerToolbar to idle
+    t =    12.51s Waiting 5.0s for "sendButton" Button to exist
+    t =    13.58s     Checking `Expect predicate `existsNoRetry == 1` for object "sendButton" Button`
+    t =    13.58s         Checking existence of `"sendButton" Button`
+    t =    13.60s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    13.74s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    13.77s Added attachment named 'controlled-typed-accessibility'
+    t =    13.77s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    13.86s Added attachment named 'controlled-typed-screenshot'
+    t =    13.86s Tap "sendButton" Button
+    t =    13.87s     Wait for local.recovery.ComposerToolbar to idle
+    t =    13.87s     Find the "sendButton" Button
+    t =    13.89s     Check for interrupting elements affecting "sendButton" Button
+    t =    13.91s     Synthesize event
+    t =    14.20s     Wait for local.recovery.ComposerToolbar to idle
+    t =    14.92s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    15.06s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    15.10s Added attachment named 'controlled-sent-flight-accessibility'
+    t =    15.10s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    15.19s Added attachment named 'controlled-sent-flight-screenshot'
+    t =    15.55s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    15.70s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    15.73s Added attachment named 'controlled-sent-mid-accessibility'
+    t =    15.73s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    15.83s Added attachment named 'controlled-sent-mid-screenshot'
+    t =    16.83s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    16.97s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    17.00s Added attachment named 'controlled-sent-settled-accessibility'
+    t =    17.01s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    17.10s Added attachment named 'controlled-sent-settled-screenshot'
+    t =    17.10s Get number of matches for: Elements matching predicate 'label CONTAINS "tapback probe"'
+    t =    17.12s Find the "transcriptMessage" Cell
+    t =    17.15s Find the "transcriptMessage" Cell
+    t =    17.17s Find the "messageBodyField" TextField
+    t =    17.19s Find the "messageBodyField" TextField
+    t =    17.22s Find the Keyboard (First Match)
+    t =    17.23s Tap "messageBodyField" TextField
+    t =    17.23s     Wait for local.recovery.ComposerToolbar to idle
+    t =    17.23s     Find the "messageBodyField" TextField
+    t =    17.25s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =    17.28s     Synthesize event
+    t =    17.56s     Wait for local.recovery.ComposerToolbar to idle
+    t =    18.30s Type 'tapback probe' into "messageBodyField" TextField
+    t =    18.30s     Wait for local.recovery.ComposerToolbar to idle
+    t =    18.30s     Find the "messageBodyField" TextField
+    t =    18.34s     Check for interrupting elements affecting "messageBodyField" TextField
+    t =    18.37s     Synthesize event
+    t =    18.79s     Wait for local.recovery.ComposerToolbar to idle
+    t =    18.85s Waiting 5.0s for "sendButton" Button to exist
+    t =    19.92s     Checking `Expect predicate `existsNoRetry == 1` for object "sendButton" Button`
+    t =    19.92s         Checking existence of `"sendButton" Button`
+    t =    19.96s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    20.09s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    20.12s Added attachment named 'controlled-second-typed-accessibility'
+    t =    20.12s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    20.22s Added attachment named 'controlled-second-typed-screenshot'
+    t =    20.22s Tap "sendButton" Button
+    t =    20.22s     Wait for local.recovery.ComposerToolbar to idle
+    t =    20.22s     Find the "sendButton" Button
+    t =    20.25s     Check for interrupting elements affecting "sendButton" Button
+    t =    20.27s     Synthesize event
+    t =    20.56s     Wait for local.recovery.ComposerToolbar to idle
+    t =    21.27s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    21.42s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    21.46s Added attachment named 'controlled-second-flight-accessibility'
+    t =    21.46s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    21.55s Added attachment named 'controlled-second-flight-screenshot'
+    t =    21.91s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    22.07s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    22.10s Added attachment named 'controlled-second-mid-accessibility'
+    t =    22.10s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    22.20s Added attachment named 'controlled-second-mid-screenshot'
+    t =    23.21s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    23.37s Requesting snapshot of accessibility hierarchy for app with pid 57156
+    t =    23.40s Added attachment named 'controlled-second-settled-accessibility'
+    t =    23.40s Find the Target Application 'local.recovery.ComposerToolbar'
+    t =    23.50s Added attachment named 'controlled-second-settled-screenshot'
+    t =    23.50s Get number of matches for: Elements matching predicate 'label CONTAINS "tapback probe"'
+    t =    23.53s Find the "transcriptMessage" Cell
+    t =    23.55s Find the "messageBodyField" TextField
+    t =    23.58s Tear Down
+Test Case '-[ComposerToolbarUITests.ComposerToolbarTests testControlledSendParity]' passed (23.864 seconds).
+Test Suite 'ComposerToolbarTests' passed at 2026-12-06 08:30:10.019.
+	 Executed 1 test, with 0 failures (0 unexpected) in 23.864 (23.867) seconds
+Test Suite 'ComposerToolbarUITests.xctest' passed at 2026-12-06 08:30:10.022.
+	 Executed 1 test, with 0 failures (0 unexpected) in 23.864 (23.870) seconds
+Test Suite 'Selected tests' passed at 2026-12-06 08:30:10.022.
+	 Executed 1 test, with 0 failures (0 unexpected) in 23.864 (23.871) seconds
+2026-12-06 08:30:10.327 xcodebuild[57134:785376] [MT] IDETestOperationsObserverDebug: 29.488 elapsed -- Testing started completed.
+2026-12-06 08:30:10.327 xcodebuild[57134:785376] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-06 08:30:10.327 xcodebuild[57134:785376] [MT] IDETestOperationsObserverDebug: 29.488 sec, +29.488 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/sloplang-composer/ControlledPair.xcresult
+
+** TEST SUCCEEDED **
+

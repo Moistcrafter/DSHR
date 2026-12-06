@@ -1,0 +1,2 @@
+=== sha256 ===
+2940282f9293d552a6830143984a39350c4c3d68614778dc9192a3eea6d2bac6  /tmp/chatkit-recovery2/ChatKit

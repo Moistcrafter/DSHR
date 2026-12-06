@@ -1,0 +1,165 @@
+
+-[CKChatController(ClickyOrbConformance) _editAndRetractionMenuForChatItem:]:
+0x1d088ca4c:  ff 83 02 d1   sub	sp, sp, #0xa0
+0x1d088ca50:  fc 6f 04 a9   stp	x28, x27, [sp, #0x40]
+0x1d088ca54:  fa 67 05 a9   stp	x26, x25, [sp, #0x50]
+0x1d088ca58:  f8 5f 06 a9   stp	x24, x23, [sp, #0x60]
+0x1d088ca5c:  f6 57 07 a9   stp	x22, x21, [sp, #0x70]
+0x1d088ca60:  f4 4f 08 a9   stp	x20, x19, [sp, #0x80]
+0x1d088ca64:  fd 7b 09 a9   stp	fp, lr, [sp, #0x90]
+0x1d088ca68:  fd 43 02 91   add	fp, sp, #0x90
+0x1d088ca6c:  f6 03 00 aa   mov	x22, x0
+0x1d088ca70:  1e fd 33 94   bl	0x1d158bee8
+0x1d088ca74:  f3 03 00 aa   mov	x19, x0
+0x1d088ca78:  e0 03 16 aa   mov	x0, x22
+0x1d088ca7c:  49 6b 32 94   bl	_objc_msgSend$isReadOnly
+0x1d088ca80:  f7 03 00 aa   mov	x23, x0
+0x1d088ca84:  e0 03 16 aa   mov	x0, x22
+0x1d088ca88:  46 e2 31 94   bl	_objc_msgSend$conversation
+0x1d088ca8c:  8a fc 33 94   bl	0x1d158bcb4
+0x1d088ca90:  f4 03 00 aa   mov	x20, x0
+0x1d088ca94:  48 85 28 f0   adrp	x8, 0x221937000
+0x1d088ca98:  00 b9 46 f9   ldr	x0, [x8, #0xd70]
+0x1d088ca9c:  bc fc 33 94   bl	0x1d158bd8c
+0x1d088caa0:  f5 03 00 aa   mov	x21, x0
+0x1d088caa4:  e0 03 16 aa   mov	x0, x22
+0x1d088caa8:  7e b7 31 94   bl	_objc_msgSend$chat
+0x1d088caac:  82 fc 33 94   bl	0x1d158bcb4
+0x1d088cab0:  f8 03 00 aa   mov	x24, x0
+0x1d088cab4:  22 00 80 52   mov	w2, #0x1
+0x1d088cab8:  ba 98 33 94   bl	_objc_msgSend$supportsCapabilities:
+0x1d088cabc:  f9 03 00 aa   mov	x25, x0
+0x1d088cac0:  d7 fc 33 94   bl	0x1d158be1c
+0x1d088cac4:  59 00 00 37   tbnz	w25, #0, loc_1d088cacc ; ⤵ 0x8
+0x1d088cac8:  d7 08 00 34   cbz	w23, loc_1d088cbe0 ; ⤵ 0x118
+0x1d088cacc:  ; loc_1d088cacc
+0x1d088cacc:  e0 03 13 aa   mov	x0, x19
+0x1d088cad0:  a4 b0 31 94   bl	_objc_msgSend$canEditMessageText
+0x1d088cad4:  60 08 00 34   cbz	w0, loc_1d088cbe0 ; ⤵ 0x10c
+0x1d088cad8:  e0 03 14 aa   mov	x0, x20
+0x1d088cadc:  a9 99 33 94   bl	_objc_msgSend$supportsMessageEditing
+0x1d088cae0:  e8 02 20 2a   orn	w8, w23, w0
+0x1d088cae4:  e8 07 00 37   tbnz	w8, #0, loc_1d088cbe0 ; ⤵ 0xfc
+0x1d088cae8:  e0 e3 00 91   add	x0, sp, #0x38
+0x1d088caec:  e1 03 16 aa   mov	x1, x22
+0x1d088caf0:  92 fc 33 94   bl	0x1d158bd38
+0x1d088caf4:  68 90 28 90   adrp	x8, 0x221a98000
+0x1d088caf8:  19 31 45 f9   ldr	x25, [x8, #0xa60]
+0x1d088cafc:  7e 82 03 94   bl	_CKFrameworkBundle
+0x1d088cb00:  6d fc 33 94   bl	0x1d158bcb4
+0x1d088cb04:  f8 03 00 aa   mov	x24, x0
+0x1d088cb08:  e2 89 29 d0   adrp	x2, 0x2239ca000
+0x1d088cb0c:  42 c0 3d 91   add	x2, x2, #0xf70 ; "EDIT_ORB_MENU"
+0x1d088cb10:  e3 89 29 b0   adrp	x3, 0x2239c9000
+0x1d088cb14:  63 c0 14 91   add	x3, x3, #0x530 ; ""
+0x1d088cb18:  e4 89 29 b0   adrp	x4, 0x2239c9000
+0x1d088cb1c:  84 40 22 91   add	x4, x4, #0x890 ; "ChatKit"
+0x1d088cb20:  60 82 32 94   bl	_objc_msgSend$localizedStringForKey:value:table:
+0x1d088cb24:  64 fc 33 94   bl	0x1d158bcb4
+0x1d088cb28:  fa 03 00 aa   mov	x26, x0
+0x1d088cb2c:  68 90 28 90   adrp	x8, 0x221a98000
+0x1d088cb30:  00 89 47 f9   ldr	x0, [x8, #0xf10]
+0x1d088cb34:  e2 89 29 d0   adrp	x2, 0x2239ca000
+0x1d088cb38:  42 40 3e 91   add	x2, x2, #0xf90 ; "pencil"
+0x1d088cb3c:  a9 9d 33 94   bl	_objc_msgSend$systemImageNamed:
+0x1d088cb40:  5d fc 33 94   bl	0x1d158bcb4
+0x1d088cb44:  fb 03 00 aa   mov	x27, x0
+0x1d088cb48:  e8 91 28 d0   adrp	x8, 0x221aca000
+0x1d088cb4c:  08 09 46 f9   ldr	x8, [x8, #0xc10]
+0x1d088cb50:  e8 07 00 f9   str	x8, [sp, #0x8]
+0x1d088cb54:  28 54 00 b0   adrp	x8, 0x1d1311000
+0x1d088cb58:  00 f5 44 fd   ldr	d0, [x8, #0x9e8]
+0x1d088cb5c:  e0 0b 00 fd   str	d0, [sp, #0x10]
+0x1d088cb60:  08 00 00 90   adrp	x8, 0x1d088c000
+0x1d088cb64:  08 e1 32 91   add	x8, x8, #0xcb8 ; ___76-[CKChatController(ClickyOrbConformance) _editAndRetractionMenuForChatItem:]_block_invoke
+0x1d088cb68:  49 87 29 b0   adrp	x9, 0x223975000
+0x1d088cb6c:  29 41 03 91   add	x9, x9, #0xd0 ; data_2239750d0 (__DATA_CONST.__const)
+0x1d088cb70:  e8 a7 01 a9   stp	x8, x9, [sp, #0x18]
+0x1d088cb74:  fc 23 00 91   add	x28, sp, #0x8
+0x1d088cb78:  80 a3 00 91   add	x0, x28, #0x28
+0x1d088cb7c:  e1 e3 00 91   add	x1, sp, #0x38
+0x1d088cb80:  53 fc 33 94   bl	0x1d158bccc
+0x1d088cb84:  d6 fc 33 94   bl	0x1d158bedc
+0x1d088cb88:  e0 17 00 f9   str	x0, [sp, #0x28]
+0x1d088cb8c:  e5 23 00 91   add	x5, sp, #0x8
+0x1d088cb90:  e0 03 19 aa   mov	x0, x25
+0x1d088cb94:  e2 03 1a aa   mov	x2, x26
+0x1d088cb98:  e3 03 1b aa   mov	x3, x27
+0x1d088cb9c:  04 00 80 d2   mov	x4, #0
+0x1d088cba0:  58 7f 31 94   bl	_objc_msgSend$actionWithTitle:image:identifier:handler:
+0x1d088cba4:  44 fc 33 94   bl	0x1d158bcb4
+0x1d088cba8:  f9 03 00 aa   mov	x25, x0
+0x1d088cbac:  a5 fc 33 94   bl	0x1d158be40
+0x1d088cbb0:  a1 fc 33 94   bl	0x1d158be34
+0x1d088cbb4:  9a fc 33 94   bl	0x1d158be1c
+0x1d088cbb8:  e0 03 15 aa   mov	x0, x21
+0x1d088cbbc:  e2 03 19 aa   mov	x2, x25
+0x1d088cbc0:  78 85 31 94   bl	_objc_msgSend$addObject:
+0x1d088cbc4:  99 fc 33 94   bl	0x1d158be28
+0x1d088cbc8:  e8 17 40 f9   ldr	x8, [sp, #0x28]
+0x1d088cbcc:  a6 fc 33 94   bl	0x1d158be64
+0x1d088cbd0:  80 a3 00 91   add	x0, x28, #0x28
+0x1d088cbd4:  41 fc 33 94   bl	0x1d158bcd8
+0x1d088cbd8:  e0 e3 00 91   add	x0, sp, #0x38
+0x1d088cbdc:  3f fc 33 94   bl	0x1d158bcd8
+0x1d088cbe0:  ; loc_1d088cbe0
+0x1d088cbe0:  e0 03 13 aa   mov	x0, x19
+0x1d088cbe4:  af b1 31 94   bl	_objc_msgSend$canRetract
+0x1d088cbe8:  c0 01 00 34   cbz	w0, loc_1d088cc20 ; ⤵ 0x38
+0x1d088cbec:  e0 03 14 aa   mov	x0, x20
+0x1d088cbf0:  64 99 33 94   bl	_objc_msgSend$supportsMessageEditing
+0x1d088cbf4:  e8 02 20 2a   orn	w8, w23, w0
+0x1d088cbf8:  48 01 00 37   tbnz	w8, #0, loc_1d088cc20 ; ⤵ 0x28
+0x1d088cbfc:  e0 03 16 aa   mov	x0, x22
+0x1d088cc00:  e2 03 13 aa   mov	x2, x19
+0x1d088cc04:  6f 5c 31 94   bl	_objc_msgSend$_retractionActionForChatItem:
+0x1d088cc08:  2b fc 33 94   bl	0x1d158bcb4
+0x1d088cc0c:  f6 03 00 aa   mov	x22, x0
+0x1d088cc10:  e0 03 15 aa   mov	x0, x21
+0x1d088cc14:  e2 03 16 aa   mov	x2, x22
+0x1d088cc18:  62 85 31 94   bl	_objc_msgSend$addObject:
+0x1d088cc1c:  7a fc 33 94   bl	0x1d158be04
+0x1d088cc20:  ; loc_1d088cc20
+0x1d088cc20:  e0 03 15 aa   mov	x0, x21
+0x1d088cc24:  9f e9 31 94   bl	_objc_msgSend$count
+0x1d088cc28:  a0 01 00 b4   cbz	x0, loc_1d088cc5c ; ⤵ 0x34
+0x1d088cc2c:  68 90 28 b0   adrp	x8, 0x221a99000
+0x1d088cc30:  00 71 40 f9   ldr	x0, [x8, #0xe0]
+0x1d088cc34:  e2 89 29 b0   adrp	x2, 0x2239c9000
+0x1d088cc38:  42 c0 14 91   add	x2, x2, #0x530 ; ""
+0x1d088cc3c:  03 00 80 d2   mov	x3, #0
+0x1d088cc40:  04 00 80 d2   mov	x4, #0
+0x1d088cc44:  25 00 80 52   mov	w5, #0x1
+0x1d088cc48:  e6 03 15 aa   mov	x6, x21
+0x1d088cc4c:  e5 8d 32 94   bl	_objc_msgSend$menuWithTitle:image:identifier:options:children:
+0x1d088cc50:  19 fc 33 94   bl	0x1d158bcb4
+0x1d088cc54:  f6 03 00 aa   mov	x22, x0
+0x1d088cc58:  02 00 00 14   b	loc_1d088cc60 ; ⤵ 0x8
+0x1d088cc5c:  ; loc_1d088cc5c
+0x1d088cc5c:  16 00 80 d2   mov	x22, #0
+0x1d088cc60:  ; loc_1d088cc60
+0x1d088cc60:  66 fc 33 94   bl	0x1d158bdf8
+0x1d088cc64:  62 fc 33 94   bl	0x1d158bdec
+0x1d088cc68:  5b fc 33 94   bl	0x1d158bdd4
+0x1d088cc6c:  e0 03 16 aa   mov	x0, x22
+0x1d088cc70:  fd 7b 49 a9   ldp	fp, lr, [sp, #0x90]
+0x1d088cc74:  f4 4f 48 a9   ldp	x20, x19, [sp, #0x80]
+0x1d088cc78:  f6 57 47 a9   ldp	x22, x21, [sp, #0x70]
+0x1d088cc7c:  f8 5f 46 a9   ldp	x24, x23, [sp, #0x60]
+0x1d088cc80:  fa 67 45 a9   ldp	x26, x25, [sp, #0x50]
+0x1d088cc84:  fc 6f 44 a9   ldp	x28, x27, [sp, #0x40]
+0x1d088cc88:  ff 83 02 91   add	sp, sp, #0xa0
+0x1d088cc8c:  04 fc 33 14   b	0x1d158bc9c
+0x1d088cc90:  01 00 00 14   b	loc_1d088cc94 ; ⤵ 0x4
+0x1d088cc94:  ; loc_1d088cc94
+0x1d088cc94:  f3 03 00 aa   mov	x19, x0
+0x1d088cc98:  80 a3 00 91   add	x0, x28, #0x28
+0x1d088cc9c:  0f fc 33 94   bl	0x1d158bcd8
+0x1d088cca0:  02 00 00 14   b	loc_1d088cca8 ; ⤵ 0x8
+0x1d088cca4:  f3 03 00 aa   mov	x19, x0
+0x1d088cca8:  ; loc_1d088cca8
+0x1d088cca8:  e0 e3 00 91   add	x0, sp, #0x38
+0x1d088ccac:  0b fc 33 94   bl	0x1d158bcd8
+0x1d088ccb0:  e0 03 13 aa   mov	x0, x19
+0x1d088ccb4:  a4 fa 33 94   bl	0x1d158b744
+

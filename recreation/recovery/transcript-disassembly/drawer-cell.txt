@@ -1,0 +1,12 @@
+
+-[CKTranscriptCell setDrawerPercentRevealed:]:
+0x1d0d6d9cc:  48 e8 2e b0   adrp	x8, 0x22ea76000
+0x1d0d6d9d0:  08 1d 87 b9   ldrsw	x8, [x8, #0x71c] ; _OBJC_IVAR_$_CKTranscriptCell._drawerPercentRevealed
+0x1d0d6d9d4:  01 68 68 fc   ldr	d1, [x0, x8]
+0x1d0d6d9d8:  20 20 60 1e   fcmp	d1, d0
+0x1d0d6d9dc:  60 00 00 54   b.eq	loc_1d0d6d9e8 ; ⤵ 0xc
+0x1d0d6d9e0:  00 68 28 fc   str	d0, [x0, x8]
+0x1d0d6d9e4:  57 ba 1f 14   b	_objc_msgSend$setNeedsLayout
+0x1d0d6d9e8:  ; loc_1d0d6d9e8
+0x1d0d6d9e8:  c0 03 5f d6   ret
+

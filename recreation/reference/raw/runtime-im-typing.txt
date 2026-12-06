@@ -1,0 +1,971 @@
+(lldb) process attach --pid 40045
+Process 40045 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x00000001047e4b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x1047e4b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x1047e4b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x1047e4b64 <+4>: svc    #0x80
+    0x1047e4b68 <+8>: ret    
+Target 0: (MessagesRecreation) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/5FF89378-87F5-4D27-BADD-9CC9B236891B/MessagesRecreation.app/MessagesRecreation".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/im.lldb'
+Executing commands in '/tmp/im.lldb'.
+(lldb) po (id)[(id)NSClassFromString(@"IMMessageItem") performSelector:(SEL)NSSelectorFromString(@"_shortMethodDescription")]
+<IMMessageItem: 0x22f548198>:
+in IMMessageItem:
+	Class Methods:
+		+ (BOOL) isLoginAddress:(id)arg1; (0x1f2a0d378)
+		+ (id) bestAccountForAddress:(id)arg1; (0x1f2a0d228)
+		+ (Class) contextClass; (0x1f2a8979c)
+		+ (id) displayNameForAddress:(id)arg1; (0x1f2a0d3c8)
+		+ (id) handleForAddress:(id)arg1; (0x1f2a0d2f4)
+		+ (BOOL) supportsSecureCoding; (0x1df276c68)
+		+ (id) translationMessagePartClasses; (0x1df26abfc)
+		+ (id) _messageItemWithIndexesDeleted:(id)arg1 subRangesToDeleteMapping:(id)arg2 deleteSubject:(BOOL)arg3 deleteTransferCallback:(^block)arg4 createItemCallback:(^block)arg5 fromMessageItem:(id)arg6; (0x1df280e0c)
+		+ (id) editedMessageItemWithOriginalMessageItem:(id)arg1 editedPartIndex:(long)arg2 newPartText:(id)arg3 newPartTranslation:(id)arg4; (0x1df27baf0)
+		+ (id) editedMessageItemWithOriginalMessageItem:(id)arg1 retractedPartIndex:(long)arg2 shouldRetractSubject:(BOOL)arg3; (0x1df27b808)
+		+ (id) editedMessageItemWithOriginalMessageItem:(id)arg1 retractedPartIndexes:(id)arg2 shouldRetractSubject:(BOOL)arg3; (0x1df27b888)
+		+ (BOOL) messageContainsSurfDD:(id)arg1; (0x1df276c70)
+		+ (unsigned long) messagePartIndexForAttachmentMessagePartWithTransferGUID:(id)arg1 inBody:(id)arg2; (0x1df275398)
+		+ (id) newMessageItemFrom:(id)arg1 withText:(id)arg2 deleteSubject:(BOOL)arg3 withFileTransferGUIDs:(id)arg4; (0x1df281614)
+	Properties:
+		@property (readonly, copy, nonatomic) NSArray* messageParts;
+		@property (nonatomic, readonly) BOOL isAvailabilityReplySupported;
+		@property (nonatomic, readonly) BOOL hasLegacyUrgentTriggerMatchInText;
+		@property (nonatomic, readonly) BOOL messageContainsOneTimeCode;
+		@property (nonatomic, readonly) NSString* oneTimeCode;
+		@property (nonatomic, readonly) NSMutableDictionary* mutableTelemetryMetrics;
+		@property (nonatomic, readonly) BOOL hasMessageHistoryForSpamReport;
+		@property (nonatomic, readonly) NSArray* messageHistoryForSpamReport;
+		@property (nonatomic) unsigned char sendAlternateLayoutAsTextState;  (@synthesize sendAlternateLayoutAsTextState = _sendAlternateLayoutAsTextState;)
+		@property (nonatomic) BOOL backwardsCompatibleVersion;  (@synthesize backwardsCompatibleVersion = _backwardsCompatibleVersion;)
+		@property (nonatomic) BOOL isCorrupt;
+		@property (nonatomic) BOOL isSpam;
+		@property (readonly, nonatomic) BOOL isCMM;
+		@property (readonly, nonatomic) BOOL isFindMyPlugin;
+		@property (readonly, nonatomic) BOOL isUPIMessage;
+		@property (readonly, nonatomic) BOOL isUPIMessageAndShouldBeTemporarilyHidden;
+		@property (readonly, nonatomic) double durationRemainingForUPIHiding;
+		@property (nonatomic) BOOL isSOS;
+		@property (nonatomic) BOOL isCritical;
+		@property (nonatomic) BOOL isTapToRetry;
+		@property (readonly, nonatomic) BOOL sendAlternateLayoutAsText;
+		@property (nonatomic) BOOL needsRepeatForRelayReplication;
+		@property (nonatomic) BOOL needsRelay;
+		@property (copy, nonatomic) NSArray* replicatedFallbackGUIDs;
+		@property (nonatomic, getter=isSatelliteMessageRetry) BOOL satelliteMessageRetry;
+		@property (retain, nonatomic) NSString* expectedServiceForCrossServiceReplacement;
+		@property (nonatomic) unsigned long expectedOffGridCapableDeliveries;
+		@property (retain, nonatomic) NSString* rcsAdvisedAction;
+		@property (retain, nonatomic) IMSpamModelMetadata* spamModelMetadata;
+		@property (retain, nonatomic) NSString* spamModelVersion;
+		@property (nonatomic) BOOL containsWarnState;
+		@property (retain, nonatomic) NSNumber* messageContentType;
+		@property (nonatomic) BOOL intelligentlyClassifiedAsTimeSensitive;
+		@property (nonatomic) BOOL evaluatedByTimeSensitiveModel;
+		@property (nonatomic) BOOL encrypted;
+		@property (retain, nonatomic) NSSet* dispositionNotificationTypes;
+		@property (nonatomic) BOOL skipIndexing;  (@synthesize skipIndexing = _skipIndexing;)
+		@property (nonatomic) long retryCount;  (@synthesize retryCount = _retryCount;)
+		@property (readonly, copy, nonatomic) NSDictionary* messageSummaryInfoForSending;
+		@property (retain, nonatomic) NSDictionary* telemetryMetrics;  (@synthesize telemetryMetrics = _telemetryMetrics;)
+		@property (copy, nonatomic) NSString* telemetryMetricsReasonCode;  (@synthesize telemetryMetricsReasonCode = _telemetryMetricsReasonCode;)
+		@property (retain, nonatomic) NSString* subject;  (@synthesize subject = _subject;)
+		@property (retain, nonatomic) NSAttributedString* body;  (@synthesize body = _body;)
+		@property (retain, nonatomic) NSData* bodyData;  (@synthesize bodyData = _bodyData;)
+		@property (retain, nonatomic) NSData* payloadData;  (@synthesize payloadData = _payloadData;)
+		@property (retain, nonatomic) NSString* expressiveSendStyleID;  (@synthesize expressiveSendStyleID = _expressiveSendStyleID;)
+		@property (retain, nonatomic) NSDate* timeExpressiveSendPlayed;  (@synthesize timeExpressiveSendPlayed = _timeExpressiveSendPlayed;)
+		@property (retain, nonatomic) NSDate* timeRead;  (@synthesize timeRead = _timeRead;)
+		@property (retain, nonatomic) NSDate* timeDelivered;  (@synthesize timeDelivered = _timeDelivered;)
+		@property (retain, nonatomic) NSDate* timePlayed;  (@synthesize timePlayed = _timePlayed;)
+		@property (retain, nonatomic) NSDate* dateEdited;  (@synthesize dateEdited = _dateEdited;)
+		@property (retain, nonatomic) NSDate* dateRecovered;  (@synthesize dateRecovered = _dateRecovered;)
+		@property (retain, nonatomic) NSDate* datePreviewSent;  (@synthesize datePreviewSent = _datePreviewSent;)
+		@property (retain, nonatomic) NSDate* datePreviewDelivered;  (@synthesize datePreviewDelivered = _datePreviewDelivered;)
+		@property (retain, nonatomic) NSDate* dateUpdated;  (@synthesize dateUpdated = _dateUpdated;)
+		@property (nonatomic) unsigned long scheduleType;  (@synthesize scheduleType = _scheduleType;)
+		@property (nonatomic) unsigned long scheduleState;  (@synthesize scheduleState = _scheduleState;)
+		@property (retain, nonatomic) NSDate* scheduledMessageLastModifiedTime;
+		@property (retain, nonatomic) NSArray* scheduledMessageOriginalTransferGUIDs;
+		@property (nonatomic) unsigned long partCount;  (@synthesize partCount = _partCount;)
+		@property (nonatomic) unsigned long flags;  (@synthesize flags = _flags;)
+		@property (nonatomic) long expireState;  (@synthesize expireState = _expireState;)
+		@property (nonatomic) unsigned int errorCode;  (@synthesize errorCode = _error;)
+		@property (nonatomic) long replaceID;  (@synthesize replaceID = _replaceID;)
+		@property (nonatomic) BOOL hasDataDetectorResults;
+		@property (readonly, nonatomic) BOOL isDelivered;
+		@property (readonly, nonatomic) BOOL isSent;
+		@property (readonly, nonatomic) BOOL isRead;
+		@property (readonly, nonatomic) BOOL isPlayed;
+		@property (readonly, nonatomic) BOOL isFinished;
+		@property (readonly, nonatomic) BOOL isUnfinished;
+		@property (readonly, nonatomic) BOOL isEmpty;
+		@property (readonly, nonatomic) BOOL isAlert;
+		@property (readonly, nonatomic) BOOL wasDataDetected;
+		@property (readonly, nonatomic) BOOL wasDowngraded;
+		@property (readonly, nonatomic) BOOL wasDeliveredQuietly;
+		@property (nonatomic) BOOL isFailedHQTransfer;
+		@property (nonatomic) BOOL isHQTransfer;
+		@property (readonly, nonatomic) BOOL didNotifyRecipient;
+		@property (readonly, nonatomic) BOOL isAutoReply;
+		@property (readonly, nonatomic) BOOL isSystemMessage;
+		@property (nonatomic) BOOL isPrepared;
+		@property (readonly, nonatomic) BOOL isTypingMessage;
+		@property (readonly, nonatomic) BOOL isGroupTypingMessage;
+		@property (readonly, nonatomic) BOOL isLocatingMessage;
+		@property (readonly, nonatomic) BOOL isEmote;
+		@property (readonly, nonatomic) BOOL isAudioMessage;
+		@property (readonly, nonatomic) BOOL isExpirable;
+		@property (readonly, nonatomic) BOOL isFromExternalSource;
+		@property (nonatomic) BOOL hasUnseenMention;
+		@property (readonly, nonatomic) BOOL isFileAttachment;
+		@property (nonatomic) BOOL isPendingSatelliteSend;
+		@property (nonatomic) BOOL sentOrReceivedOffGrid;
+		@property (readonly, nonatomic) BOOL isDeviceActionMessage;
+		@property (nonatomic) BOOL isTimeSensitive;
+		@property (readonly, nonatomic) BOOL isRCSEncryptionTest;
+		@property (nonatomic) BOOL isRCSSendWithoutEncryption;  (@synthesize isRCSSendWithoutEncryption = _isRCSSendWithoutEncryption;)
+		@property (nonatomic) BOOL isFirstUnencryptedSend;  (@synthesize isFirstUnencryptedSend = _isFirstUnencryptedSend;)
+		@property (nonatomic) BOOL wasDowngradedManually;
+		@property (nonatomic) BOOL isKeyTransparencyVerifiedMessage;
+		@property (nonatomic) unsigned long retryReason;  (@synthesize retryReason = _retryReason;)
+		@property (readonly, nonatomic) BOOL isSuggestedActionResponse;
+		@property (nonatomic) BOOL isPreviewSent;
+		@property (nonatomic) BOOL isPreviewDelivered;
+		@property (nonatomic) BOOL skipExpressiveSendStyle;  (@synthesize skipExpressiveSendStyle = _skipExpressiveSendStyle;)
+		@property (readonly, nonatomic) BOOL isReadyToSend;  (@synthesize isReadyToSend = _isReadyToSend;)
+		@property (copy, nonatomic) NSNumber* textCompressionCodecID;  (@synthesize textCompressionCodecID = _textCompressionCodecID;)
+		@property (copy, nonatomic) NSNumber* bytesSavedWithTextCompression;  (@synthesize bytesSavedWithTextCompression = _bytesSavedWithTextCompression;)
+		@property (nonatomic) BOOL shouldSendPartIndexesInMessageBody;  (@synthesize shouldSendPartIndexesInMessageBody = _shouldSendPartIndexesInMessageBody;)
+		@property (retain, nonatomic) NSIndexSet* editedPartIndexes;
+		@property (readonly, nonatomic) BOOL hasEditedParts;
+		@property (retain, nonatomic) NSIndexSet* retractedPartIndexes;
+		@property (readonly, nonatomic) BOOL hasRetractedParts;
+		@property (readonly, nonatomic) BOOL isFullyRetracted;
+		@property (retain, nonatomic) NSIndexSet* failedEditPartIndexes;
+		@property (retain, nonatomic) NSIndexSet* failedRetractPartIndexes;
+		@property (retain, nonatomic) IMMessageAssistantActionSuggestions* assistantActionSuggestions;
+		@property (readonly, nonatomic) NSArray* messagePartGUIDs;
+		@property (retain, nonatomic) NSDictionary* originalTextRangesByPartIndex;
+		@property (readonly, nonatomic) NSArray* editUnsupportedByHandleIDs;
+		@property (nonatomic) unsigned long editEligibility;  (@synthesize editEligibility = _editEligibility;)
+		@property (nonatomic) BOOL isBeingRetried;  (@synthesize isBeingRetried = _isBeingRetried;)
+		@property (retain, nonatomic) NSString* retryToParticipant;  (@synthesize retryToParticipant = _retryToParticipant;)
+		@property (retain, nonatomic) NSString* notificationIDSTokenURI;  (@synthesize notificationIDSTokenURI = _notificationIDSTokenURI;)
+		@property (readonly, copy, nonatomic) NSAttributedString* breadcrumbText;
+		@property (retain, nonatomic) NSString* plainBody;  (@synthesize plainBody = _plainBody;)
+		@property (retain, nonatomic) NSData* typingIndicatorIcon;  (@synthesize typingIndicatorIcon = _typingIndicatorIcon;)
+		@property (retain, nonatomic) NSData* contactsAvatarRecipeData;  (@synthesize contactsAvatarRecipeData = _contactsAvatarRecipeData;)
+		@property (nonatomic, getter=isUpdatingDataSourcePayload) BOOL updatingDataSourcePayload;  (@synthesize updatingDataSourcePayload = _updatingDataSourcePayload;)
+		@property (retain, nonatomic) NSDictionary* messageSummaryInfo;  (@synthesize messageSummaryInfo = _messageSummaryInfo;)
+		@property (retain, nonatomic) NSDictionary* bizIntent;  (@synthesize bizIntent = _bizIntent;)
+		@property (retain, nonatomic) NSString* locale;  (@synthesize locale = _locale;)
+		@property (copy, nonatomic) NSString* biaReferenceID;  (@synthesize biaReferenceID = _biaReferenceID;)
+		@property (nonatomic) BOOL useStandalone;  (@synthesize useStandalone = _useStandalone;)
+		@property (nonatomic) BOOL NicknameRequested;  (@synthesize NicknameRequested = _NicknameRequested;)
+		@property (nonatomic) BOOL shouldSendMeCard;  (@synthesize shouldSendMeCard = _shouldSendMeCard;)
+		@property (nonatomic) BOOL shouldNotifyOnSend;  (@synthesize shouldNotifyOnSend = _shouldNotifyOnSend;)
+		@property (nonatomic) BOOL sentViaRemoteIntent;  (@synthesize sentViaRemoteIntent = _sentViaRemoteIntent;)
+		@property (copy, nonatomic) NSString* suggestedAuthorName;  (@synthesize suggestedAuthorName = _suggestedAuthorName;)
+		@property (copy, nonatomic) NSString* suggestedAuthorAvatarPath;  (@synthesize suggestedAuthorAvatarPath = _suggestedAuthorAvatarPath;)
+		@property (copy, nonatomic) NSString* threadIdentifier;  (@synthesize threadIdentifier = _threadIdentifier;)
+		@property (retain, nonatomic) IMMessageItem* threadOriginator;  (@synthesize threadOriginator = _threadOriginator;)
+		@property (copy, nonatomic) NSDictionary* replyCountsByPart;  (@synthesize replyCountsByPart = _replyCountsByPart;)
+		@property (copy, nonatomic) NSArray* syndicationRanges;  (@synthesize syndicationRanges = _syndicationRanges;)
+		@property (copy, nonatomic) NSArray* syncedSyndicationRanges;  (@synthesize syncedSyndicationRanges = _syncedSyndicationRanges;)
+		@property (nonatomic) BOOL wasDetectedAsSWYSpam;  (@synthesize wasDetectedAsSWYSpam = _wasDetectedAsSWYSpam;)
+		@property (copy, nonatomic) NSString* swyAppName;
+		@property (copy, nonatomic) NSString* swyBundleID;
+		@property (readonly, nonatomic) BOOL containsRichLink;
+		@property (readonly, copy, nonatomic) NSArray* richLinkURLs;
+		@property (nonatomic) long selectedRichCardIndex;  (@synthesize selectedRichCardIndex = _selectedRichCardIndex;)
+		@property (copy, nonatomic) TUConversationActivity* groupActivity;  (@synthesize groupActivity = _groupActivity;)
+		@property (copy, nonatomic) NSString* fallbackHash;  (@synthesize fallbackHash = _fallbackHash;)
+		@property (copy, nonatomic) NSString* originalUnformattedID;
+		@property (nonatomic) BOOL wasInterworked;
+		@property (retain, nonatomic) NSString* originalServiceName;
+		@property (retain, nonatomic) NSString* originalGUID;
+		@property (nonatomic) long filterAction;  (@synthesize filterAction = _filterAction;)
+		@property (nonatomic) long filterSubAction;  (@synthesize filterSubAction = _filterSubAction;)
+		@property (readonly, nonatomic) BOOL wasDetonated;
+		@property (readonly, nonatomic) BOOL isFromMe;
+		@property (readonly) unsigned long hash;
+		@property (readonly) Class superclass;
+		@property (readonly, copy) NSString* description;
+		@property (readonly, copy) NSString* debugDescription;
+	Instance Methods:
+		- (id) message; (0x1f2a897a8)
+		- (id) _copy; (0x1f2a89934)
+		- (id) _copyWithFlags:(unsigned long)arg1; (0x1f2a8995c)
+		- (void) _setInivtation:(BOOL)arg1; (0x1f2a898c4)
+		- (BOOL) _canShowDowngradeBreadcrumb; (0x1f2ad62b8)
+		- (BOOL) _hasMessageChatItem; (0x1f2ad62d0)
+		- (BOOL) _isInvitation; (0x1f2a89900)
+		- (id) _newChatItems; (0x1f2ad6328)
+		- (id) _newChatItemsWithChatContext:(id)arg1; (0x1f2ad6330)
+		- (id) _originalService; (0x1f2ad623c)
+		- (id) _service; (0x1f2ad6a88)
+		- (id) descriptionForPurpose:(long)arg1 isGroupMessage:(BOOL)arg2 attachmentDataSource:(^block)arg3; (0x1f2a0d050)
+		- (id) descriptionForPurpose:(long)arg1 isGroupMessage:(BOOL)arg2 senderDisplayName:(id)arg3 attachmentDataSource:(^block)arg4; (0x1f2a0d16c)
+		- (BOOL) isExtensibleMessageWithPluginPayload:(id*)arg1; (0x1f2ad6ba8)
+		- (BOOL) isExtensibleMessageWithPluginPayload:(id*)arg1 chatContext:(id)arg2; (0x1f2ad6bb0)
+		- (id) copyWithZone:(struct _NSZone*)arg1; (0x1df2747c0)
+		- (id) description; (0x1df280014)
+		- (BOOL) isEqual:(id)arg1; (0x1df27f24c)
+		- (BOOL) isEmpty; (0x1df2794d4)
+		- (void) .cxx_destruct; (0x1df2824b8)
+		- (void) encodeWithCoder:(id)arg1; (0x1df276dd0)
+		- (id) initWithCoder:(id)arg1; (0x1df27631c)
+		- (id) initWithDictionary:(id)arg1; (0x1df277ed4)
+		- (id) locale; (0x1df281f20)
+		- (void) setLocale:(id)arg1; (0x1df281f30)
+		- (unsigned long) flags; (0x1df281d48)
+		- (BOOL) isFinished; (0x1df2794b8)
+		- (BOOL) isRead; (0x1df2794e8)
+		- (id) sender; (0x1df27945c)
+		- (void) setFlags:(unsigned long)arg1; (0x1df27ea94)
+		- (id) subject; (0x1df281d08)
+		- (id) body; (0x1df27ef34)
+		- (BOOL) isPrepared; (0x1df2795d0)
+		- (void) setBody:(id)arg1; (0x1df27ef60)
+		- (void) setSubject:(id)arg1; (0x1df27f154)
+		- (void) setThreadIdentifier:(id)arg1; (0x1df281f70)
+		- (id) threadIdentifier; (0x1df281f60)
+		- (BOOL) isFromMe; (0x1df279548)
+		- (unsigned int) errorCode; (0x1df281d18)
+		- (void) setErrorCode:(unsigned int)arg1; (0x1df281d28)
+		- (BOOL) isReply; (0x1df280cb4)
+		- (long) retryCount; (0x1df281d8c)
+		- (void) setRetryCount:(long)arg1; (0x1df281d9c)
+		- (id) bodyData; (0x1df27efcc)
+		- (BOOL) isTimeSensitive; (0x1df279f8c)
+		- (BOOL) isCritical; (0x1df2796a4)
+		- (void) setIsTimeSensitive:(BOOL)arg1; (0x1df279fa4)
+		- (id) fileTransferGUIDs; (0x1df281d38)
+		- (id) datePreviewSent; (0x1df282058)
+		- (long) filterSubAction; (0x1df282418)
+		- (BOOL) isTypingMessage; (0x1df281b1c)
+		- (void) setPayloadData:(id)arg1; (0x1df27f1b0)
+		- (void) setRetryReason:(unsigned long)arg1; (0x1df282174)
+		- (id) assistantActionSuggestions; (0x1df27c48c)
+		- (id) biaReferenceID; (0x1df281f44)
+		- (id) bizIntent; (0x1df281efc)
+		- (id) breadcrumbText; (0x1df27fd04)
+		- (BOOL) canRetryFailedRetraction; (0x1df27dda4)
+		- (id) dateEdited; (0x1df281fd8)
+		- (id) datePreviewDelivered; (0x1df28207c)
+		- (id) dateUpdated; (0x1df2820a0)
+		- (BOOL) encrypted; (0x1df27a964)
+		- (long) expireState; (0x1df281e18)
+		- (id) expressiveSendStyleID; (0x1df281e6c)
+		- (long) filterAction; (0x1df2823f8)
+		- (id) groupActivity; (0x1df282020)
+		- (BOOL) hasDataDetectorResults; (0x1df27df1c)
+		- (id) historyForMessagePart:(long)arg1; (0x1df27c67c)
+		- (id) initWithSenderInfo:(id)arg1 time:(id)arg2 timeRead:(id)arg3 timeDelivered:(id)arg4 timePlayed:(id)arg5 subject:(id)arg6 body:(id)arg7 bodyData:(id)arg8 attributes:(id)arg9 fileTransferGUIDs:(id)arg10 flags:(unsigned long)arg11 guid:(id)arg12 messageID:(long)arg13 account:(id)arg14 accountID:(id)arg15 service:(id)arg16 handle:(id)arg17 roomName:(id)arg18 unformattedID:(id)arg19 countryCode:(id)arg20 expireState:(long)arg21 balloonBundleID:(id)arg22 payloadData:(id)arg23 expressiveSendStyleID:(id)arg24 timeExpressiveSendPlayed:(id)arg25 bizIntent:(id)arg26 locale:(id)arg27 biaReferenceID:(id)arg28 errorType:(unsigned int)arg29 threadIdentifier:(id)arg30 syndicationRanges:(id)arg31 syncedSyndicationRanges:(id)arg32 partCount:(unsigned long)arg33 dateEdited:(id)arg34 dateRecovered:(id)arg35 scheduleType:(unsigned long)arg36 scheduleState:(unsigned long)arg37 cloudKitChatID:(id)arg38 datePreviewSent:(id)arg39 datePreviewDelivered:(id)arg40 dateUpdated:(id)arg41 retryCount:(long)arg42; (0x1df278f00)
+		- (BOOL) isAudioMessage; (0x1df279500)
+		- (BOOL) isCorrupt; (0x1df279674)
+		- (BOOL) isDelivered; (0x1df27955c)
+		- (BOOL) isFromExternalSource; (0x1df27965c)
+		- (BOOL) isLocatingMessage; (0x1df279600)
+		- (BOOL) isPendingSatelliteSend; (0x1df279e74)
+		- (BOOL) isPlayed; (0x1df279530)
+		- (BOOL) isSOS; (0x1df27968c)
+		- (BOOL) isSent; (0x1df27962c)
+		- (BOOL) isSpam; (0x1df279974)
+		- (unsigned long) messagePartIndexForAttachmentMessagePartWithTransferGUID:(id)arg1; (0x1df275338)
+		- (id) messagePartMatchingPartIndex:(long)arg1; (0x1df2d33ac)
+		- (id) messageParts; (0x1df2d32ec)
+		- (id) messageSummaryInfo; (0x1df281ed8)
+		- (id) originalServiceName; (0x1df27e46c)
+		- (id) originalUnformattedID; (0x1df27e350)
+		- (unsigned long) partCount; (0x1df282104)
+		- (id) payloadData; (0x1df281e38)
+		- (id) plainBody; (0x1df27eff8)
+		- (id) replyCountsByPart; (0x1df28239c)
+		- (id) retractedPartIndexes; (0x1df27be54)
+		- (id) richLinkURLs; (0x1df27e018)
+		- (unsigned long) scheduleState; (0x1df2820e4)
+		- (unsigned long) scheduleType; (0x1df2820c4)
+		- (long) selectedRichCardIndex; (0x1df2823d8)
+		- (void) setBizIntent:(id)arg1; (0x1df281f0c)
+		- (void) setEncrypted:(BOOL)arg1; (0x1df27aad0)
+		- (void) setExpressiveSendStyleID:(id)arg1; (0x1df281e7c)
+		- (void) setFileTransferGUIDs:(id)arg1; (0x1df27ea14)
+		- (void) setFilterAction:(long)arg1; (0x1df282408)
+		- (void) setGroupActivity:(id)arg1; (0x1df282030)
+		- (void) setIsCritical:(BOOL)arg1; (0x1df279e4c)
+		- (void) setIsRCSSendWithoutEncryption:(BOOL)arg1; (0x1df282134)
+		- (void) setIsTapToRetry:(BOOL)arg1; (0x1df279924)
+		- (void) setOriginalServiceName:(id)arg1; (0x1df27e4ac)
+		- (void) setReplyCountsByPart:(id)arg1; (0x1df2823ac)
+		- (void) setScheduleState:(unsigned long)arg1; (0x1df2820f4)
+		- (void) setShouldNotifyOnSend:(BOOL)arg1; (0x1df282334)
+		- (void) setThreadOriginator:(id)arg1; (0x1df281f8c)
+		- (void) setUseStandalone:(BOOL)arg1; (0x1df2822d4)
+		- (id) swyAppName; (0x1df27e148)
+		- (id) swyBundleID; (0x1df27e238)
+		- (id) syncedSyndicationRanges; (0x1df281fbc)
+		- (id) syndicationRanges; (0x1df281fa0)
+		- (id) threadOriginator; (0x1df281f7c)
+		- (id) timeDelivered; (0x1df281dd0)
+		- (id) timeExpressiveSendPlayed; (0x1df281e90)
+		- (id) translationsForMessagePart:(long)arg1; (0x1df26ace4)
+		- (id) typingIndicatorIcon; (0x1df281eb4)
+		- (BOOL) unsentIsFromMeItem; (0x1df28074c)
+		- (BOOL) useStandalone; (0x1df2822c4)
+		- (BOOL) wasDeliveredQuietly; (0x1df279574)
+		- (BOOL) wasDetectedAsSWYSpam; (0x1df2823b8)
+		- (BOOL) wasDetonated; (0x1df27a258)
+		- (BOOL) wasDowngraded; (0x1df279644)
+		- (BOOL) wasInterworked; (0x1df27e5b0)
+		- (id) originalGUID; (0x1df279d64)
+		- (void) setOriginalGUID:(id)arg1; (0x1df279da4)
+		- (void) setDateUpdated:(id)arg1; (0x1df2820b0)
+		- (void) incrementRetryCount; (0x1df274d94)
+		- (unsigned long) editEligibility; (0x1df2821fc)
+		- (BOOL) isSystemMessage; (0x1df2795b8)
+		- (void) setExpireState:(long)arg1; (0x1df281e28)
+		- (void) setSwyBundleID:(id)arg1; (0x1df27e278)
+		- (BOOL) updateTemporaryFileTransferGUIDsWithPermanentFileTransferGUIDs:(id)arg1; (0x1df275ed8)
+		- (BOOL) NicknameRequested; (0x1df2822e4)
+		- (BOOL) isAlert; (0x1df2794a0)
+		- (BOOL) isEmote; (0x1df279618)
+		- (BOOL) wasDataDetected; (0x1df27dfa0)
+		- (id) UPIMessagingAppName; (0x1df27b354)
+		- (void) _clearBodyData; (0x1df27eeac)
+		- (id) _copyPreservingDeliveryFlags; (0x1df274f3c)
+		- (void) _generateBodyDataIfNeeded; (0x1df27ec0c)
+		- (void) _generateBodyTextIfNeeded; (0x1df27ec24)
+		- (id) _localizedBackwardsCompatibleExpressiveSendText; (0x1df280918)
+		- (double) _messageEditHistoryLimit; (0x1df27daf4)
+		- (double) _messageEditTimeout; (0x1df27d9bc)
+		- (double) _messageRetractionTimeout; (0x1df27dc6c)
+		- (id) _partRangeByIndexFromPlistSerializable:(id)arg1; (0x1df27cef4)
+		- (id) _partRangeByIndexToPlistSerializable:(id)arg1; (0x1df27cd3c)
+		- (void) _recalculatePartCount; (0x1df27eec0)
+		- (void) _regenerateBodyData; (0x1df27ed44)
+		- (void) _regenerateBodyText; (0x1df27ec5c)
+		- (BOOL) _retractAllowedForBundleIdentifier:(id)arg1; (0x1df27d204)
+		- (double) _timeoutIntervalForEditType:(unsigned long)arg1; (0x1df27d99c)
+		- (BOOL) _unrestrictedModificationsAllowedForBundleIdentifier:(id)arg1; (0x1df27f218)
+		- (BOOL) _updateFileTransfersArrayReplacingTemporaryFileTransferGUIDs:(id)arg1; (0x1df2754f0)
+		- (void) _updateFlags:(unsigned long)arg1; (0x1df27ea84)
+		- (BOOL) _updateMessageBodyReplacingTemporaryFileTransferGUIDsWithUpdatedGUIDs:(id)arg1; (0x1df275670)
+		- (BOOL) _updateMessageEditHistoryReplacingTemporaryFileTransferGUIDsWithUpdatedGUIDs:(id)arg1; (0x1df275890)
+		- (void) addEditedPartIndex:(long)arg1; (0x1df27bde4)
+		- (void) addFailedEditPartIndex:(long)arg1; (0x1df27c134)
+		- (void) addFailedRetractPartIndex:(long)arg1; (0x1df27c37c)
+		- (void) addRetractedPartIndex:(long)arg1; (0x1df27bf8c)
+		- (void) addTelemetryMetricForKey:(long)arg1; (0x1df47c6c0)
+		- (void) addTelemetryMetricsFromDictionary:(id)arg1; (0x1df47ca48)
+		- (void) addTranslation:(id)arg1 forMessagePart:(long)arg2; (0x1df26ae2c)
+		- (void) adjustIsEmptyFlag; (0x1df27eaac)
+		- (id) assistantActionSuggestionsForMessagePart:(long)arg1; (0x1df27c63c)
+		- (id) attachmentGUIDAtIndex:(unsigned long)arg1; (0x1df2760f8)
+		- (BOOL) backwardsCompatibleVersion; (0x1df2822a4)
+		- (id) bytesSavedWithTextCompression; (0x1df2821d0)
+		- (id) combinedTranslationsAttributedStringWithSourceLanguage:(id*)arg1 translationLanguage:(id*)arg2; (0x1df26b430)
+		- (id) contactsAvatarRecipeData; (0x1df281e48)
+		- (BOOL) containsRichLink; (0x1df27dfb8)
+		- (BOOL) containsWarnState; (0x1df27b004)
+		- (id) copyAsReplied; (0x1df274ddc)
+		- (id) copyByStrippingReplyThreadingForBackwardsCompatibility; (0x1df275108)
+		- (id) copyDictionaryRepresentation; (0x1df277edc)
+		- (id) copyForBackwardsCompatibility; (0x1df274f94)
+		- (id) copyWithFlags:(unsigned long)arg1; (0x1df274dac)
+		- (id) criticalMessagingAppName; (0x1df27b250)
+		- (id) dateRecovered; (0x1df281ffc)
+		- (BOOL) didNotifyRecipient; (0x1df27958c)
+		- (id) dispositionNotificationTypes; (0x1df27ab88)
+		- (double) durationRemainingForUPIHiding; (0x1df2808bc)
+		- (id) editUnsupportedByHandleIDs; (0x1df27d0b0)
+		- (id) editedPartIndexes; (0x1df27bcac)
+		- (unsigned long) eligibilityForEditType:(unsigned long)arg1 messagePartIndex:(long)arg2; (0x1df27d2b0)
+		- (void) enumerateAttachmentGUIDsWithBlock:(^block)arg1; (0x1df275f44)
+		- (void) eraseMessageContent; (0x1df27f0d4)
+		- (BOOL) evaluatedByTimeSensitiveModel; (0x1df279c58)
+		- (unsigned long) expectedOffGridCapableDeliveries; (0x1df27a66c)
+		- (id) expectedServiceForCrossServiceReplacement; (0x1df27a794)
+		- (id) failedEditPartIndexes; (0x1df27bffc)
+		- (id) failedRetractPartIndexes; (0x1df27c244)
+		- (id) fallbackHash; (0x1df28203c)
+		- (id) filterKey; (0x1df2a458c)
+		- (id) findTransferGUIDMatchingSpotlightDonatedSpeculativeTransferGUID:(id)arg1; (0x1df275158)
+		- (id) formatWithReasonCode:(long)arg1 subReasonCode:(long)arg2 pathID:(long)arg3; (0x1df47caa8)
+		- (unsigned long) getCMMAssetOffset; (0x1df27e9c0)
+		- (unsigned long) getCMMState; (0x1df27e7fc)
+		- (BOOL) hasEditedParts; (0x1df27d114)
+		- (BOOL) hasLegacyUrgentTriggerMatchInText; (0x1df34ecc4)
+		- (BOOL) hasMessageHistoryForSpamReport; (0x1df47cd0c)
+		- (BOOL) hasRetractedParts; (0x1df27d144)
+		- (BOOL) hasUnseenMention; (0x1df27dedc)
+		- (id) initWithDictionary:(id)arg1 hint:(id)arg2; (0x1df27750c)
+		- (id) initWithSender:(id)arg1 time:(id)arg2 body:(id)arg3 attributes:(id)arg4 fileTransferGUIDs:(id)arg5 flags:(unsigned long)arg6 error:(id)arg7 guid:(id)arg8 threadIdentifier:(id)arg9; (0x1df278b34)
+		- (id) initWithSender:(id)arg1 time:(id)arg2 body:(id)arg3 attributes:(id)arg4 fileTransferGUIDs:(id)arg5 flags:(unsigned long)arg6 error:(id)arg7 guid:(id)arg8 type:(long)arg9 threadIdentifier:(id)arg10; (0x1df278b60)
+		- (id) initWithSender:(id)arg1 time:(id)arg2 guid:(id)arg3 type:(long)arg4; (0x1df278ce0)
+		- (id) initWithSenderInfo:(id)arg1 time:(id)arg2 guid:(id)arg3 messageID:(long)arg4 account:(id)arg5 accountID:(id)arg6 service:(id)arg7 handle:(id)arg8 roomName:(id)arg9 unformattedID:(id)arg10 countryCode:(id)arg11; (0x1df278e74)
+		- (id) initWithSenderInfo:(id)arg1 time:(id)arg2 timeRead:(id)arg3 timeDelivered:(id)arg4 timePlayed:(id)arg5 subject:(id)arg6 body:(id)arg7 bodyData:(id)arg8 attributes:(id)arg9 fileTransferGUIDs:(id)arg10 flags:(unsigned long)arg11 guid:(id)arg12 messageID:(long)arg13 account:(id)arg14 accountID:(id)arg15 service:(id)arg16 handle:(id)arg17 roomName:(id)arg18 unformattedID:(id)arg19 countryCode:(id)arg20 expireState:(long)arg21 balloonBundleID:(id)arg22 payloadData:(id)arg23 expressiveSendStyleID:(id)arg24 timeExpressiveSendPlayed:(id)arg25 bizIntent:(id)arg26 locale:(id)arg27 biaReferenceID:(id)arg28 errorType:(unsigned int)arg29 type:(long)arg30 threadIdentifier:(id)arg31 syndicationRanges:(id)arg32 syncedSyndicationRanges:(id)arg33 partCount:(unsigned long)arg34 dateEdited:(id)arg35 dateRecovered:(id)arg36 scheduleType:(unsigned long)arg37 scheduleState:(unsigned long)arg38 cloudKitChatID:(id)arg39 datePreviewSent:(id)arg40 datePreviewDelivered:(id)arg41 dateUpdated:(id)arg42 retryCount:(long)arg43; (0x1df278f94)
+		- (BOOL) intelligentlyClassifiedAsTimeSensitive; (0x1df279b4c)
+		- (BOOL) isAutoReply; (0x1df2795a4)
+		- (BOOL) isAvailabilityReplySupported; (0x1df34e370)
+		- (BOOL) isBeingRetried; (0x1df28221c)
+		- (BOOL) isCMM; (0x1df2797a4)
+		- (BOOL) isCancelTypingMessage; (0x1df281b30)
+		- (BOOL) isDeviceActionMessage; (0x1df280d10)
+		- (BOOL) isExpirable; (0x1df279518)
+		- (BOOL) isFailedHQTransfer; (0x1df280d64)
+		- (BOOL) isFileAttachment; (0x1df27985c)
+		- (BOOL) isFindMyPlugin; (0x1df2797c0)
+		- (BOOL) isFirstMessageCandidate; (0x1df280744)
+		- (BOOL) isFirstUnencryptedSend; (0x1df282144)
+		- (BOOL) isFullyRetracted; (0x1df27d17c)
+		- (BOOL) isGroupTypingMessage; (0x1df2795e8)
+		- (BOOL) isHQTransfer; (0x1df280db8)
+		- (BOOL) isIncomingTypingOrCancelTypingMessage; (0x1df281b58)
+		- (BOOL) isKeyTransparencyVerifiedMessage; (0x1df27a270)
+		- (BOOL) isPreviewDelivered; (0x1df27a0a0)
+		- (BOOL) isPreviewSent; (0x1df279fcc)
+		- (BOOL) isRCSEncryptionTest; (0x1df27b7a4)
+		- (BOOL) isRCSSendWithoutEncryption; (0x1df282124)
+		- (BOOL) isReadyToSend; (0x1df2821a4)
+		- (BOOL) isSatelliteMessageRetry; (0x1df27a570)
+		- (BOOL) isSuggestedActionResponse; (0x1df2796d4)
+		- (BOOL) isTapToRetry; (0x1df2796bc)
+		- (BOOL) isTypingOrCancelTypingMessage; (0x1df281b44)
+		- (BOOL) isUPIMessage; (0x1df2807e8)
+		- (BOOL) isUPIMessageAndShouldBeTemporarilyHidden; (0x1df28085c)
+		- (BOOL) isUnfinished; (0x1df2794cc)
+		- (BOOL) isUpdatingDataSourcePayload; (0x1df282284)
+		- (BOOL) messageContainsOneTimeCode; (0x1df3862b0)
+		- (id) messageContentType; (0x1df27adc0)
+		- (id) messageHistoryForSpamReport; (0x1df47d038)
+		- (id) messagePartGUIDs; (0x1df27cae4)
+		- (id) messageSummaryInfoExcludingDeviceSpecificInfo; (0x1df27c5b8)
+		- (id) messageSummaryInfoForSending; (0x1df27b638)
+		- (id) messageSummaryInfoForSendingIncludingTranslations:(BOOL)arg1; (0x1df27b640)
+		- (id) mutableTelemetryMetrics; (0x1df47af98)
+		- (BOOL) needsRelay; (0x1df279eb4)
+		- (BOOL) needsRepeatForRelayReplication; (0x1df27a474)
+		- (id) notificationIDSTokenURI; (0x1df282260)
+		- (id) oneTimeCode; (0x1df38632c)
+		- (id) originalTextRangesByPartIndex; (0x1df27cc08)
+		- (unsigned long) powerLogMessageType; (0x1df32fbe0)
+		- (struct _NSRange) rangeOfSingleMessagePart; (0x1df281b6c)
+		- (id) rcsAdvisedAction; (0x1df27a87c)
+		- (void) removeTranslationsForMessagePart:(long)arg1; (0x1df26b17c)
+		- (long) replaceID; (0x1df281d6c)
+		- (id) replicatedFallbackGUIDs; (0x1df27a174)
+		- (unsigned long) replyCountForPartIndex:(long)arg1; (0x1df27a340)
+		- (unsigned long) retryReason; (0x1df282164)
+		- (id) retryToParticipant; (0x1df28223c)
+		- (id) scheduledMessageLastModifiedTime; (0x1df27b458)
+		- (id) scheduledMessageOriginalTransferGUIDs; (0x1df27b548)
+		- (BOOL) sendAlternateLayoutAsText; (0x1df279ef4)
+		- (unsigned char) sendAlternateLayoutAsTextState; (0x1df282438)
+		- (BOOL) sentOrReceivedOffGrid; (0x1df279f4c)
+		- (BOOL) sentViaRemoteIntent; (0x1df282344)
+		- (void) setAssistantActionSuggestions:(id)arg1; (0x1df27c4fc)
+		- (void) setBackwardsCompatibleVersion:(BOOL)arg1; (0x1df2822b4)
+		- (void) setBiaReferenceID:(id)arg1; (0x1df281f54)
+		- (void) setBodyData:(id)arg1; (0x1df281d58)
+		- (void) setBytesSavedWithTextCompression:(id)arg1; (0x1df2821e0)
+		- (void) setCMMAssetOffset:(unsigned long)arg1; (0x1df27e908)
+		- (void) setCMMState:(unsigned long)arg1; (0x1df27e850)
+		- (void) setCMMStateToRegisteredAndAssetOffsetTo:(unsigned long)arg1; (0x1df27e718)
+		- (void) setContactsAvatarRecipeData:(id)arg1; (0x1df281e58)
+		- (void) setContainsWarnState:(BOOL)arg1; (0x1df27b198)
+		- (void) setCriticalMessagingAppName:(id)arg1; (0x1df27b290)
+		- (void) setDateEdited:(id)arg1; (0x1df281fe8)
+		- (void) setDatePreviewDelivered:(id)arg1; (0x1df28208c)
+		- (void) setDatePreviewSent:(id)arg1; (0x1df282068)
+		- (void) setDateRecovered:(id)arg1; (0x1df28200c)
+		- (void) setDispositionNotificationTypes:(id)arg1; (0x1df27abf0)
+		- (void) setEditEligibility:(unsigned long)arg1; (0x1df28220c)
+		- (void) setEditedPartIndexes:(id)arg1; (0x1df27bd18)
+		- (void) setEvaluatedByTimeSensitiveModel:(BOOL)arg1; (0x1df279cac)
+		- (void) setExpectedOffGridCapableDeliveries:(unsigned long)arg1; (0x1df27a6c0)
+		- (void) setExpectedServiceForCrossServiceReplacement:(id)arg1; (0x1df27a7d4)
+		- (void) setFailedEditPartIndexes:(id)arg1; (0x1df27c068)
+		- (void) setFailedRetractPartIndexes:(id)arg1; (0x1df27c2b0)
+		- (void) setFallbackHash:(id)arg1; (0x1df28204c)
+		- (void) setFilterSubAction:(long)arg1; (0x1df282428)
+		- (void) setHasDataDetectorResults:(BOOL)arg1; (0x1df27df34)
+		- (void) setHasUnseenMention:(BOOL)arg1; (0x1df27def4)
+		- (void) setHistory:(id)arg1 forMessagePart:(long)arg2; (0x1df27c860)
+		- (void) setIntelligentlyClassifiedAsTimeSensitive:(BOOL)arg1; (0x1df279ba0)
+		- (void) setIsBeingRetried:(BOOL)arg1; (0x1df28222c)
+		- (void) setIsCorrupt:(BOOL)arg1; (0x1df27994c)
+		- (void) setIsFailedHQTransfer:(BOOL)arg1; (0x1df279a94)
+		- (void) setIsFirstUnencryptedSend:(BOOL)arg1; (0x1df282154)
+		- (void) setIsHQTransfer:(BOOL)arg1; (0x1df2799dc)
+		- (void) setIsKeyTransparencyVerifiedMessage:(BOOL)arg1; (0x1df27a288)
+		- (void) setIsPendingSatelliteSend:(BOOL)arg1; (0x1df279e8c)
+		- (void) setIsPrepared:(BOOL)arg1; (0x1df27977c)
+		- (void) setIsPreviewDelivered:(BOOL)arg1; (0x1df27a104)
+		- (void) setIsPreviewSent:(BOOL)arg1; (0x1df27a030)
+		- (void) setIsSOS:(BOOL)arg1; (0x1df2799b4)
+		- (void) setIsSpam:(BOOL)arg1; (0x1df27998c)
+		- (void) setMessageContentType:(id)arg1; (0x1df27ae00)
+		- (void) setMessageSummaryInfo:(id)arg1; (0x1df281ee8)
+		- (void) setNeedsRelay:(BOOL)arg1; (0x1df279ecc)
+		- (void) setNeedsRepeatForRelayReplication:(BOOL)arg1; (0x1df27a4c8)
+		- (void) setNicknameRequested:(BOOL)arg1; (0x1df2822f4)
+		- (void) setNotificationIDSTokenURI:(id)arg1; (0x1df282270)
+		- (void) setOriginalTextRangesByPartIndex:(id)arg1; (0x1df27cc80)
+		- (void) setOriginalUnformattedID:(id)arg1; (0x1df27e390)
+		- (void) setPartCount:(unsigned long)arg1; (0x1df282114)
+		- (void) setPlainBody:(id)arg1; (0x1df27f078)
+		- (void) setRcsAdvisedAction:(id)arg1; (0x1df27a8bc)
+		- (void) setReplaceID:(long)arg1; (0x1df281d7c)
+		- (void) setReplicatedFallbackGUIDs:(id)arg1; (0x1df27a1b4)
+		- (void) setRetractedPartIndexes:(id)arg1; (0x1df27bec0)
+		- (void) setRetryToParticipant:(id)arg1; (0x1df28224c)
+		- (void) setSatelliteMessageRetry:(BOOL)arg1; (0x1df27a5c4)
+		- (void) setScheduleType:(unsigned long)arg1; (0x1df2820d4)
+		- (void) setScheduledMessageLastModifiedTime:(id)arg1; (0x1df27b498)
+		- (void) setScheduledMessageOriginalTransferGUIDs:(id)arg1; (0x1df27b588)
+		- (void) setSelectedRichCardIndex:(long)arg1; (0x1df2823e8)
+		- (void) setSendAlternateLayoutAsTextState:(unsigned char)arg1; (0x1df282448)
+		- (void) setSentOrReceivedOffGrid:(BOOL)arg1; (0x1df279f64)
+		- (void) setSentViaRemoteIntent:(BOOL)arg1; (0x1df282354)
+		- (void) setShouldSendMeCard:(BOOL)arg1; (0x1df282314)
+		- (void) setShouldSendPartIndexesInMessageBody:(BOOL)arg1; (0x1df2821ec)
+		- (void) setSkipExpressiveSendStyle:(BOOL)arg1; (0x1df282194)
+		- (void) setSkipIndexing:(BOOL)arg1; (0x1df282468)
+		- (void) setSpamModelMetadata:(id)arg1; (0x1df27b058)
+		- (void) setSpamModelVersion:(id)arg1; (0x1df27aee8)
+		- (void) setSuggestedAuthorAvatarPath:(id)arg1; (0x1df282390)
+		- (void) setSuggestedAuthorName:(id)arg1; (0x1df282374)
+		- (void) setSwyAppName:(id)arg1; (0x1df27e188)
+		- (void) setSyncedSyndicationRanges:(id)arg1; (0x1df281fcc)
+		- (void) setSyndicationRanges:(id)arg1; (0x1df281fb0)
+		- (void) setTelemetryMetrics:(id)arg1; (0x1df282488)
+		- (void) setTelemetryMetricsReasonCode:(id)arg1; (0x1df2824ac)
+		- (void) setTelemetryMetricsReasonCode:(long)arg1 subReasonCode:(long)arg2 pathID:(long)arg3; (0x1df47cb30)
+		- (void) setTextCompressionCodecID:(id)arg1; (0x1df2821c4)
+		- (void) setTimeDelivered:(id)arg1; (0x1df281de0)
+		- (void) setTimeExpressiveSendPlayed:(id)arg1; (0x1df281ea0)
+		- (void) setTimePlayed:(id)arg1; (0x1df281e04)
+		- (void) setTimeRead:(id)arg1; (0x1df281dbc)
+		- (void) setTypingIndicatorIcon:(id)arg1; (0x1df281ec4)
+		- (void) setUPIMessagingAppName:(id)arg1; (0x1df27b394)
+		- (void) setUpdatingDataSourcePayload:(BOOL)arg1; (0x1df282294)
+		- (void) setWasDataDetected:(BOOL)arg1; (0x1df27e328)
+		- (void) setWasDetectedAsSWYSpam:(BOOL)arg1; (0x1df2823c8)
+		- (void) setWasDowngradedManually:(BOOL)arg1; (0x1df27ad08)
+		- (void) setWasInterworked:(BOOL)arg1; (0x1df27e624)
+		- (BOOL) shouldNotifyOnSend; (0x1df282324)
+		- (BOOL) shouldSendMeCard; (0x1df282304)
+		- (BOOL) shouldSendPartIndexesInMessageBody; (0x1df27a2b0)
+		- (BOOL) skipExpressiveSendStyle; (0x1df282184)
+		- (BOOL) skipIndexing; (0x1df282458)
+		- (id) spamModelMetadata; (0x1df27af90)
+		- (id) spamModelVersion; (0x1df27aea8)
+		- (id) suggestedAuthorAvatarPath; (0x1df282380)
+		- (id) suggestedAuthorName; (0x1df282364)
+		- (id) telemetryMetrics; (0x1df282478)
+		- (id) telemetryMetricsReasonCode; (0x1df28249c)
+		- (id) textCompressionCodecID; (0x1df2821b4)
+		- (id) timePlayed; (0x1df281df4)
+		- (id) timeRead; (0x1df281dac)
+		- (void) updateSpamModelMetadataWith:(id)arg1 wasJunk:(BOOL)arg2 isJunk:(BOOL)arg3; (0x1df27b128)
+		- (BOOL) wasDowngradedManually; (0x1df27acac)
+(IMItem ...)
+
+(lldb) po (id)[(id)NSClassFromString(@"IMTypingChatItem") performSelector:(SEL)NSSelectorFromString(@"_shortMethodDescription")]
+<IMTypingChatItem: 0x23049cd18>:
+in IMTypingChatItem:
+	Instance Methods:
+		- (Class) __ck_chatItemClass; (0x1d09ef930)
+		- (id) _initWithItem:(id)arg1; (0x1f2a28bac)
+(IMMessageChatItem ...)
+
+(lldb) po (id)[(id)NSClassFromString(@"IMMessage") performSelector:(SEL)NSSelectorFromString(@"_shortMethodDescription")]
+<IMMessage: 0x23049e618>:
+in IMMessage:
+	Class Methods:
+		+ (id) breadcrumbMessageWithText:(id)arg1 associatedMessageGUID:(id)arg2 balloonBundleID:(id)arg3 fileTransferGUIDs:(id)arg4 payloadData:(id)arg5 threadIdentifier:(id)arg6; (0x1f2a92d48)
+		+ (id) customAcknowledgementMessageWithPayloadData:(id)arg1 associatedMessageGUID:(id)arg2 balloonBundleID:(id)arg3 messageSummaryInfo:(id)arg4 threadIdentifier:(id)arg5; (0x1f2a92e94)
+		+ (id) _vCardDataWithCLLocation:(id)arg1; (0x1f2a92afc)
+		+ (id) defaultInvitationMessageFromSender:(id)arg1 flags:(unsigned long)arg2; (0x1f2a8b5b0)
+		+ (id) fromMeIMHandle:(id)arg1 withText:(id)arg2 fileTransferGUIDs:(id)arg3 flags:(unsigned long)arg4; (0x1f2a8bb98)
+		+ (id) instantMessageWithAssociatedMessageContent:(id)arg1 associatedMessageGUID:(id)arg2 associatedMessageType:(long)arg3 associatedMessageRange:(struct _NSRange)arg4 associatedMessageEmoji:(id)arg5 messageSummaryInfo:(id)arg6 threadIdentifier:(id)arg7; (0x1f2a92c04)
+		+ (id) instantMessageWithText:(id)arg1 flags:(unsigned long)arg2 threadIdentifier:(id)arg3; (0x1f2a8b678)
+		+ (id) instantMessageWithText:(id)arg1 messageSubject:(id)arg2 fileTransferGUIDs:(id)arg3 flags:(unsigned long)arg4 balloonBundleID:(id)arg5 payloadData:(id)arg6 expressiveSendStyleID:(id)arg7; (0x1f2a8ba44)
+		+ (id) instantMessageWithText:(id)arg1 messageSubject:(id)arg2 fileTransferGUIDs:(id)arg3 flags:(unsigned long)arg4 threadIdentifier:(id)arg5; (0x1f2a8b918)
+		+ (id) instantMessageWithText:(id)arg1 messageSubject:(id)arg2 flags:(unsigned long)arg3 expressiveSendStyleID:(id)arg4; (0x1f2a8b694)
+		+ (id) instantMessageWithText:(id)arg1 messageSubject:(id)arg2 flags:(unsigned long)arg3 expressiveSendStyleID:(id)arg4 threadIdentifier:(id)arg5; (0x1f2a8b69c)
+		+ (id) instantMessageWithText:(id)arg1 messageSubject:(id)arg2 flags:(unsigned long)arg3 threadIdentifier:(id)arg4; (0x1f2a8b688)
+		+ (id) instantMessageWithText:(id)arg1 messageSubject:(id)arg2 flags:(unsigned long)arg3 threadIdentifier:(id)arg4 associatedMessageGUID:(id)arg5 scheduledDate:(id)arg6; (0x1f2a8b7c0)
+		+ (id) locatingMessageWithGuid:(id)arg1 error:(id)arg2; (0x1f2a92b14)
+		+ (id) messageFromIMMessageItem:(id)arg1 sender:(id)arg2 subject:(id)arg3 accountController:(id)arg4 itemCreator:(id)arg5; (0x1f2a8f000)
+		+ (id) messageFromIMMessageItemDictionary:(id)arg1 body:(id)arg2 sender:(id)arg3 subject:(id)arg4; (0x1f2a8f628)
+		+ (id) messageWithLocation:(id)arg1 flags:(unsigned long)arg2 error:(id)arg3 guid:(id)arg4; (0x1f2a92b04)
+		+ (id) textMessageWithLocation:(id)arg1 flags:(unsigned long)arg2 error:(id)arg3 guid:(id)arg4; (0x1f2a92b0c)
+	Properties:
+		@property (readonly, nonatomic) BOOL isRichLinkMessage;
+		@property (readonly, copy, nonatomic) NSString* associatedMessageGUID;
+		@property (readonly, nonatomic) BOOL isAssociatedMessage;
+		@property (readonly, nonatomic) long associatedMessageType;
+		@property (readonly, copy, nonatomic) NSString* associatedMessageEmoji;
+		@property (readonly, copy, nonatomic) NSDictionary* messageSummaryInfo;
+		@property (readonly, copy, nonatomic) IMTapback* tapback;
+		@property (retain, nonatomic, setter=_updateSender:) IMHandle* sender;  (@synthesize sender = _sender;)
+		@property (retain, nonatomic, setter=_updateError:) NSError* error;  (@synthesize error = _error;)
+		@property (nonatomic, setter=_updateFlags:) unsigned long flags;  (@synthesize flags = _flags;)
+		@property (retain, nonatomic, setter=_updateTime:) NSDate* time;  (@synthesize time = _time;)
+		@property (retain, nonatomic, setter=_updateTimeRead:) NSDate* timeRead;  (@synthesize timeRead = _timeRead;)
+		@property (retain, nonatomic, setter=_updateTimeDelivered:) NSDate* timeDelivered;  (@synthesize timeDelivered = _timeDelivered;)
+		@property (retain, nonatomic, setter=_updateTimePlayed:) NSDate* timePlayed;  (@synthesize timePlayed = _timePlayed;)
+		@property (nonatomic, setter=_updateMessageID:) long messageID;  (@synthesize messageID = _messageID;)
+		@property (retain, nonatomic, setter=_updateGUID:) NSString* guid;  (@synthesize guid = _guid;)
+		@property (copy, nonatomic, setter=_associatedMessageGUID:) NSString* associatedMessageGUID;  (@synthesize associatedMessageGUID = _associatedMessageGUID;)
+		@property (nonatomic, setter=_associatedMessageType:) long associatedMessageType;  (@synthesize associatedMessageType = _associatedMessageType;)
+		@property (nonatomic, setter=_associatedMessageRange:) struct _NSRange associatedMessageRange;  (@synthesize associatedMessageRange = _associatedMessageRange;)
+		@property (copy, nonatomic, setter=_associatedMessageEmoji:) NSString* associatedMessageEmoji;  (@synthesize associatedMessageEmoji = _associatedMessageEmoji;)
+		@property (copy, nonatomic, setter=_messageSummaryInfo:) NSDictionary* messageSummaryInfo;  (@synthesize messageSummaryInfo = _messageSummaryInfo;)
+		@property (retain, nonatomic, setter=_updateBizIntent:) NSDictionary* bizIntent;  (@synthesize bizIntent = _bizIntent;)
+		@property (retain, nonatomic, setter=_updateLocale:) NSString* locale;  (@synthesize locale = _locale;)
+		@property (retain, nonatomic, setter=_updateText:) NSAttributedString* text;  (@synthesize text = _text;)
+		@property (retain, nonatomic) NSString* plainBody;  (@synthesize plainBody = _plainBody;)
+		@property (copy, nonatomic, setter=_syndicationRanges:) NSArray* syndicationRanges;  (@synthesize syndicationRanges = _syndicationRanges;)
+		@property (copy, nonatomic, setter=_syncedSyndicationRanges:) NSArray* syncedSyndicationRanges;  (@synthesize syncedSyndicationRanges = _syncedSyndicationRanges;)
+		@property (retain, nonatomic, setter=_updatedDateEdited:) NSDate* dateEdited;  (@synthesize dateEdited = _dateEdited;)
+		@property (retain, nonatomic, setter=_updatedDateRecovered:) NSDate* dateRecovered;  (@synthesize dateRecovered = _dateRecovered;)
+		@property (nonatomic) BOOL isInvitationMessage;  (@synthesize isInvitationMessage = _isInvitationMessage;)
+		@property (readonly, nonatomic) BOOL isUPITokenMessage;
+		@property (readonly, nonatomic) BOOL isUPITokenMessageAndShouldTemporarilyHide;
+		@property (readonly, nonatomic) IMMessageItem* _imMessageItem;
+		@property (retain, nonatomic) TUConversationActivity* groupActivity;  (@synthesize groupActivity = _groupActivity;)
+		@property (copy, nonatomic, setter=_updateFileTransferGUIDs:) NSArray* fileTransferGUIDs;  (@synthesize fileTransferGUIDs = _fileTransferGUIDs;)
+		@property (nonatomic) unsigned long sortID;  (@synthesize sortID = _sortID;)
+		@property (nonatomic) long retryCount;
+		@property (retain, nonatomic) NSDictionary* telemetryMetrics;  (@synthesize telemetryMetrics = _telemetryMetrics;)
+		@property (copy, nonatomic) NSString* telemetryMetricsReasonCode;  (@synthesize telemetryMetricsReasonCode = _telemetryMetricsReasonCode;)
+		@property (copy, nonatomic) NSString* originalServiceName;
+		@property (copy, nonatomic) NSString* stagingHostApplicationBundleIdentifier;  (@synthesize stagingHostApplicationBundleIdentifier = _stagingHostApplicationBundleIdentifier;)
+		@property (readonly, nonatomic) IMHandle* subject;  (@synthesize subject = _subject;)
+		@property (readonly, nonatomic) NSAttributedString* messageSubject;  (@synthesize messageSubject = _messageSubject;)
+		@property (readonly, nonatomic) NSString* senderName;
+		@property (readonly, nonatomic) NSString* summaryString;
+		@property (retain, nonatomic) NSString* balloonBundleID;  (@synthesize balloonBundleID = _balloonBundleID;)
+		@property (retain, nonatomic) NSData* payloadData;  (@synthesize payloadData = _payloadData;)
+		@property (retain, nonatomic) NSString* associatedBalloonBundleID;  (@synthesize associatedBalloonBundleID = _associatedBalloonBundleID;)
+		@property (retain, nonatomic) NSString* sourceApplicationID;  (@synthesize sourceApplicationID = _sourceApplicationID;)
+		@property (retain, nonatomic) NSString* expressiveSendStyleID;  (@synthesize expressiveSendStyleID = _expressiveSendStyleID;)
+		@property (retain, nonatomic) NSDate* timeExpressiveSendPlayed;  (@synthesize timeExpressiveSendPlayed = _timeExpressiveSendPlayed;)
+		@property (readonly, nonatomic) BOOL hasInlineAttachments;
+		@property (readonly, nonatomic) NSArray* inlineAttachmentAttributesArray;
+		@property (readonly, nonatomic) BOOL isSent;
+		@property (readonly, nonatomic) BOOL isFinished;
+		@property (readonly, nonatomic) BOOL isTypingMessage;
+		@property (readonly, nonatomic) BOOL isCancelTypingMessage;
+		@property (readonly, nonatomic) BOOL isGroupTypingMessage;
+		@property (readonly, nonatomic) BOOL isLocatingMessage;
+		@property (readonly, nonatomic) BOOL isEmote;
+		@property (readonly, nonatomic) BOOL isFromMe;
+		@property (readonly, nonatomic, getter=isSenderUnknown) BOOL senderUnknown;
+		@property (readonly, nonatomic, getter=isSenderContactAndNotMe) BOOL senderContactAndNotMe;
+		@property (readonly, nonatomic) BOOL isEmpty;
+		@property (readonly, nonatomic) BOOL isDelayed;
+		@property (readonly, nonatomic) BOOL isAutoReply;
+		@property (readonly, nonatomic) BOOL isDelivered;
+		@property (readonly, nonatomic) BOOL isRead;
+		@property (readonly, nonatomic) BOOL isAudioMessage;
+		@property (readonly, nonatomic) BOOL isPlayed;
+		@property (readonly, nonatomic) BOOL isAddressedToMe;  (@synthesize isAddressedToMe = _isAddressedToMe;)
+		@property (readonly, nonatomic) BOOL isAlert;
+		@property (readonly, nonatomic) BOOL isSystemMessage;
+		@property (readonly, nonatomic) BOOL hasDataDetectorResults;
+		@property (nonatomic) BOOL hasMention;  (@synthesize hasMention = _hasMention;)
+		@property (readonly, nonatomic) BOOL wasDowngraded;
+		@property (nonatomic) BOOL wasDowngradedManually;
+		@property (readonly, nonatomic) BOOL isTapToRetry;
+		@property (nonatomic) unsigned long retryReason;  (@synthesize retryReason = _retryReason;)
+		@property (nonatomic, getter=isPendingSatelliteSend) BOOL pendingSatelliteSend;
+		@property (readonly, nonatomic) BOOL needsRelay;
+		@property (readonly, nonatomic) BOOL sentOrReceivedOffGrid;
+		@property (nonatomic, getter=isTimeSensitive) BOOL timeSensitive;  (@synthesize timeSensitive = _timeSensitive;)
+		@property (readonly, nonatomic) BOOL wasDataDetected;
+		@property (readonly, nonatomic) BOOL wasDeliveredQuietly;
+		@property (readonly, nonatomic) BOOL didNotifyRecipient;
+		@property (retain, nonatomic) NSData* customTypingIndicatorIcon;  (@synthesize customTypingIndicatorIcon = _customTypingIndicatorIcon;)
+		@property (retain, nonatomic) NSString* notificationIDSTokenURI;  (@synthesize notificationIDSTokenURI = _notificationIDSTokenURI;)
+		@property (readonly, nonatomic) BOOL isSOS;
+		@property (nonatomic) BOOL isHQTransfer;  (@synthesize isHQTransfer = _isHQTransfer;)
+		@property (readonly, nonatomic) BOOL isCritical;
+		@property (nonatomic) BOOL useStandalone;  (@synthesize useStandalone = _useStandalone;)
+		@property (nonatomic) BOOL shouldNotifyOnSend;  (@synthesize shouldNotifyOnSend = _shouldNotifyOnSend;)
+		@property (nonatomic) BOOL sentViaRemoteIntent;  (@synthesize sentViaRemoteIntent = _sentViaRemoteIntent;)
+		@property (copy, nonatomic) NSString* threadIdentifier;  (@synthesize threadIdentifier = _threadIdentifier;)
+		@property (retain, nonatomic) IMMessage* threadOriginator;  (@synthesize threadOriginator = _threadOriginator;)
+		@property (retain, nonatomic) NSDictionary* replyCountsByPart;  (@synthesize replyCountsByPart = _replyCountsByPart;)
+		@property (readonly, nonatomic) BOOL isDeviceActionMessage;
+		@property (retain, nonatomic) NSIndexSet* editedPartIndexes;
+		@property (retain, nonatomic) NSIndexSet* retractedPartIndexes;
+		@property (readonly, nonatomic) BOOL hasRetractedParts;
+		@property (readonly, nonatomic) BOOL hasEditedParts;
+		@property (nonatomic) unsigned long scheduleType;  (@synthesize scheduleType = _scheduleType;)
+		@property (nonatomic) unsigned long scheduleState;  (@synthesize scheduleState = _scheduleState;)
+		@property (retain, nonatomic) NSDate* datePreviewSent;  (@synthesize datePreviewSent = _datePreviewSent;)
+		@property (retain, nonatomic) NSDate* datePreviewDelivered;  (@synthesize datePreviewDelivered = _datePreviewDelivered;)
+		@property (retain, nonatomic) NSDate* dateUpdated;  (@synthesize dateUpdated = _dateUpdated;)
+		@property (nonatomic) long filterAction;  (@synthesize filterAction = _filterAction;)
+		@property (nonatomic) long filterSubAction;  (@synthesize filterSubAction = _filterSubAction;)
+		@property (readonly, nonatomic) BOOL wasDetonated;
+		@property (readonly, nonatomic) NSString* biaReferenceID;  (@synthesize biaReferenceID = _biaReferenceID;)
+		@property (nonatomic) BOOL isKeyTransparencyVerifiedMessage;
+		@property (readonly, nonatomic) BOOL isSuggestedActionResponse;
+		@property (readonly, nonatomic) BOOL isRCSEncryptionTest;
+		@property (nonatomic) BOOL isRCSSendWithoutEncryption;  (@synthesize isRCSSendWithoutEncryption = _isRCSSendWithoutEncryption;)
+		@property (nonatomic) BOOL isFirstUnencryptedSend;  (@synthesize isFirstUnencryptedSend = _isFirstUnencryptedSend;)
+		@property (readonly, copy, nonatomic) NSArray* messageParts;
+		@property (readonly) unsigned long hash;
+		@property (readonly) Class superclass;
+		@property (readonly, copy) NSString* description;
+		@property (readonly, copy) NSString* debugDescription;
+	Instance Methods:
+		- (BOOL) __ck_isEqualToMessageUsingGUID:(id)arg1; (0x1d0b98ee4)
+		- (id) __ck_sosMessage; (0x1d0b993b0)
+		- (BOOL) __ck_isiMessage; (0x1d0b98f70)
+		- (id) __ck_attachmentPreviewTextForAttachmentAtIndex:(long)arg1; (0x1d0b98fec)
+		- (id) __ck_context; (0x1d0b9909c)
+		- (id) __ck_criticalMessage; (0x1d0b993dc)
+		- (id) __ck_downgradedMessage; (0x1d0b992fc)
+		- (BOOL) __ck_isAcknowledgmentMessage; (0x1d0b99408)
+		- (BOOL) __ck_isRemovedAcknowledgmentMessage; (0x1d0b99428)
+		- (BOOL) __ck_isSMS; (0x1d0b98fa4)
+		- (id) __ck_mediaObjects; (0x1d0b99190)
+		- (id) __ck_previewTextWithChat:(id)arg1; (0x1d0b98fd8)
+		- (id) __ck_previewTextWithChat:(id)arg1 ignorePluginContent:(BOOL)arg2; (0x1d0b98fe0)
+		- (id) __ck_richCardsPreviewText; (0x1d0b994a8)
+		- (id) __ck_service; (0x1d0b98f10)
+		- (id) __ck_suggestedReplyPreviewText; (0x1d0b99448)
+		- (id) __ck_undowngradedMessage; (0x1d0b99384)
+		- (id) copyWithZone:(struct _NSZone*)arg1; (0x1f2a8bca0)
+		- (id) description; (0x1f2a91ce8)
+		- (BOOL) isEqual:(id)arg1; (0x1f2a916fc)
+		- (BOOL) isEmpty; (0x1f2a8d698)
+		- (void) .cxx_destruct; (0x1f2a92688)
+		- (long) compare:(id)arg1; (0x1f2a8e450)
+		- (id) error; (0x1f2a92324)
+		- (id) locale; (0x1f2a923fc)
+		- (unsigned long) flags; (0x1f2a92314)
+		- (BOOL) isFinished; (0x1f2a8d338)
+		- (BOOL) isRead; (0x1f2a8d764)
+		- (id) sender; (0x1f2a922b0)
+		- (id) text; (0x1f2a922dc)
+		- (id) time; (0x1f2a922c8)
+		- (id) subject; (0x1f2a922b8)
+		- (BOOL) isDelayed; (0x1f2a8d740)
+		- (id) senderName; (0x1f2a8d190)
+		- (void) setThreadIdentifier:(id)arg1; (0x1f2a92418)
+		- (id) threadIdentifier; (0x1f2a92410)
+		- (BOOL) isFromMe; (0x1f2a8d4c8)
+		- (BOOL) isReply; (0x1f2a8e334)
+		- (id) guid; (0x1f2a922f0)
+		- (long) messageID; (0x1f2a92304)
+		- (long) retryCount; (0x1f2a8dc20)
+		- (void) setRetryCount:(long)arg1; (0x1f2a8dc28)
+		- (id) summaryString; (0x1f2a8d198)
+		- (BOOL) isTimeSensitive; (0x1f2a8ddcc)
+		- (BOOL) isCritical; (0x1f2a8d82c)
+		- (void) setIsTimeSensitive:(BOOL)arg1; (0x1f2a8ddd8)
+		- (id) descriptionForPurpose:(long)arg1 inChat:(id)arg2 senderDisplayName:(id)arg3; (0x1f2a0ce50)
+		- (id) fileTransferGUIDs; (0x1f2a92348)
+		- (id) _copyWithFlags:(unsigned long)arg1; (0x1f2a8c274)
+		- (id) balloonBundleID; (0x1f2a9249c)
+		- (BOOL) isSenderUnknown; (0x1f2a8d530)
+		- (id) datePreviewSent; (0x1f2a925ac)
+		- (long) filterSubAction; (0x1f2a925f8)
+		- (BOOL) isTypingMessage; (0x1f2a8d344)
+		- (void) setPayloadData:(id)arg1; (0x1f2a924b8)
+		- (void) setRetryReason:(unsigned long)arg1; (0x1f2a92514)
+		- (id) tapback; (0x1f2a93024)
+		- (id) _account; (0x1f2a8e468)
+		- (id) _imMessageItem; (0x1f2a8e4dc)
+		- (void) _updateSender:(id)arg1; (0x1f2a8e4d0)
+		- (id) associatedBalloonBundleID; (0x1f2a924c4)
+		- (id) associatedMessageEmoji; (0x1f2a923c8)
+		- (id) associatedMessageGUID; (0x1f2a92394)
+		- (struct _NSRange) associatedMessageRange; (0x1f2a923b4)
+		- (long) associatedMessageType; (0x1f2a923a4)
+		- (id) biaReferenceID; (0x1f2a92608)
+		- (id) bizIntent; (0x1f2a923e8)
+		- (long) compare:(id)arg1 comparisonType:(long)arg2; (0x1f2a8e45c)
+		- (id) dateEdited; (0x1f2a92468)
+		- (id) datePreviewDelivered; (0x1f2a925c0)
+		- (id) dateUpdated; (0x1f2a925d4)
+		- (id) expressiveSendStyleID; (0x1f2a924d4)
+		- (long) filterAction; (0x1f2a925e8)
+		- (id) groupActivity; (0x1f2a92630)
+		- (BOOL) hasDataDetectorResults; (0x1f2a8d320)
+		- (BOOL) hasMention; (0x1f2a8d32c)
+		- (id) initWithSender:(id)arg1 time:(id)arg2 text:(id)arg3 fileTransferGUIDs:(id)arg4 flags:(unsigned long)arg5 error:(id)arg6 guid:(id)arg7 subject:(id)arg8 threadIdentifier:(id)arg9; (0x1f2a8cc10)
+		- (id) initWithSender:(id)arg1 time:(id)arg2 text:(id)arg3 messageSubject:(id)arg4 fileTransferGUIDs:(id)arg5 flags:(unsigned long)arg6 error:(id)arg7 guid:(id)arg8 subject:(id)arg9 associatedMessageGUID:(id)arg10 associatedMessageType:(long)arg11 associatedMessageRange:(struct _NSRange)arg12 messageSummaryInfo:(id)arg13 threadIdentifier:(id)arg14; (0x1f2a8cf00)
+		- (id) initWithSender:(id)arg1 time:(id)arg2 text:(id)arg3 messageSubject:(id)arg4 fileTransferGUIDs:(id)arg5 flags:(unsigned long)arg6 error:(id)arg7 guid:(id)arg8 subject:(id)arg9 balloonBundleID:(id)arg10 payloadData:(id)arg11 expressiveSendStyleID:(id)arg12 threadIdentifier:(id)arg13; (0x1f2a8ccf8)
+		- (id) initWithSender:(id)arg1 time:(id)arg2 text:(id)arg3 messageSubject:(id)arg4 fileTransferGUIDs:(id)arg5 flags:(unsigned long)arg6 error:(id)arg7 guid:(id)arg8 subject:(id)arg9 balloonBundleID:(id)arg10 payloadData:(id)arg11 expressiveSendStyleID:(id)arg12 threadIdentifier:(id)arg13 scheduleType:(unsigned long)arg14 scheduleState:(unsigned long)arg15; (0x1f2a8ce00)
+		- (id) initWithSender:(id)arg1 time:(id)arg2 text:(id)arg3 messageSubject:(id)arg4 fileTransferGUIDs:(id)arg5 flags:(unsigned long)arg6 error:(id)arg7 guid:(id)arg8 subject:(id)arg9 balloonBundleID:(id)arg10 payloadData:(id)arg11 expressiveSendStyleID:(id)arg12 threadIdentifier:(id)arg13 scheduleType:(unsigned long)arg14 scheduleState:(unsigned long)arg15 messageSummaryInfo:(id)arg16; (0x1f2a8cd7c)
+		- (BOOL) isAudioMessage; (0x1f2a8d770)
+		- (BOOL) isDelivered; (0x1f2a8d758)
+		- (BOOL) isLocatingMessage; (0x1f2a8d378)
+		- (BOOL) isPendingSatelliteSend; (0x1f2a8dd48)
+		- (BOOL) isPlayed; (0x1f2a8d77c)
+		- (BOOL) isRichLinkMessage; (0x1f2a92880)
+		- (BOOL) isSOS; (0x1f2a8d820)
+		- (BOOL) isSent; (0x1f2a8d384)
+		- (id) messagePartMatchingPartIndex:(long)arg1; (0x1f2a9167c)
+		- (id) messageParts; (0x1f2a91594)
+		- (id) messageSubject; (0x1f2a922c0)
+		- (id) messageSummaryInfo; (0x1f2a923d8)
+		- (id) messagesBySeparatingRichLinks; (0x1f2a90054)
+		- (id) originalServiceName; (0x1f2a8dc40)
+		- (id) payloadData; (0x1f2a924b0)
+		- (id) plainBody; (0x1f2a8d0c0)
+		- (id) replyCountsByPart; (0x1f2a92434)
+		- (id) retractedPartIndexes; (0x1f2a8df9c)
+		- (id) richLinkDataSourceWithChatContext:(id)arg1; (0x1f2a928d8)
+		- (unsigned long) scheduleState; (0x1f2a9259c)
+		- (unsigned long) scheduleType; (0x1f2a9258c)
+		- (void) setAssociatedBalloonBundleID:(id)arg1; (0x1f2a8e1ec)
+		- (void) setBalloonBundleID:(id)arg1; (0x1f2a924a4)
+		- (void) setEncrypted:(BOOL)arg1; (0x1f2a8db64)
+		- (void) setExpressiveSendStyleID:(id)arg1; (0x1f2a924dc)
+		- (void) setFilterAction:(long)arg1; (0x1f2a925f0)
+		- (void) setGroupActivity:(id)arg1; (0x1f2a92638)
+		- (void) setIsRCSSendWithoutEncryption:(BOOL)arg1; (0x1f2a92618)
+		- (void) setIsTapToRetry:(BOOL)arg1; (0x1f2a8da28)
+		- (void) setOriginalServiceName:(id)arg1; (0x1f2a8dc84)
+		- (void) setPendingSatelliteSend:(BOOL)arg1; (0x1f2a8dd54)
+		- (void) setReplyCountsByPart:(id)arg1; (0x1f2a9243c)
+		- (void) setScheduleState:(unsigned long)arg1; (0x1f2a925a4)
+		- (void) setShouldNotifyOnSend:(BOOL)arg1; (0x1f2a92574)
+		- (void) setSourceApplicationID:(id)arg1; (0x1f2a8e290)
+		- (void) setStagingHostApplicationBundleIdentifier:(id)arg1; (0x1f2a92680)
+		- (void) setThreadOriginator:(id)arg1; (0x1f2a92428)
+		- (void) setUseStandalone:(BOOL)arg1; (0x1f2a92564)
+		- (id) sourceApplicationID; (0x1f2a924cc)
+		- (id) stagingHostApplicationBundleIdentifier; (0x1f2a92678)
+		- (id) syncedSyndicationRanges; (0x1f2a92458)
+		- (id) syndicationRanges; (0x1f2a92448)
+		- (id) tapbackSummaryForConversationListUsingIsAdaptiveImageGlyphProvider:(^block)arg1 isCommSafetySensitiveProvider:(^block)arg2 adaptiveImageGlyphProvider:(^block)arg3 effectString:(id)arg4; (0x1f29bd7a8)
+		- (id) threadOriginator; (0x1f2a92420)
+		- (id) timeDelivered; (0x1f2a92358)
+		- (id) timeExpressiveSendPlayed; (0x1f2a924e8)
+		- (BOOL) useStandalone; (0x1f2a9255c)
+		- (BOOL) wasDeliveredQuietly; (0x1f2a8d7fc)
+		- (BOOL) wasDetonated; (0x1f2a8d814)
+		- (BOOL) wasDowngraded; (0x1f2a8d7e4)
+		- (void) setDateUpdated:(id)arg1; (0x1f2a925dc)
+		- (void) incrementRetryCount; (0x1f2a8dc30)
+		- (BOOL) isSystemMessage; (0x1f2a8d788)
+		- (BOOL) isAlert; (0x1f2a8d7d8)
+		- (BOOL) isEmote; (0x1f2a8d4bc)
+		- (BOOL) wasDataDetected; (0x1f2a8d7f0)
+		- (void) _updateFlags:(unsigned long)arg1; (0x1f2a9231c)
+		- (void) addEditedPartIndex:(long)arg1; (0x1f2a8df2c)
+		- (void) addRetractedPartIndex:(long)arg1; (0x1f2a8e0bc)
+		- (id) dateRecovered; (0x1f2a9247c)
+		- (BOOL) didNotifyRecipient; (0x1f2a8d808)
+		- (id) editedPartIndexes; (0x1f2a8ddf8)
+		- (BOOL) hasEditedParts; (0x1f2a8e12c)
+		- (BOOL) hasRetractedParts; (0x1f2a8e15c)
+		- (BOOL) isAutoReply; (0x1f2a8d74c)
+		- (BOOL) isCancelTypingMessage; (0x1f2a8d358)
+		- (BOOL) isDeviceActionMessage; (0x1f2a8e194)
+		- (BOOL) isFirstUnencryptedSend; (0x1f2a92620)
+		- (BOOL) isGroupTypingMessage; (0x1f2a8d36c)
+		- (BOOL) isHQTransfer; (0x1f2a9254c)
+		- (BOOL) isKeyTransparencyVerifiedMessage; (0x1f2a8d9f0)
+		- (BOOL) isRCSEncryptionTest; (0x1f2a8d998)
+		- (BOOL) isRCSSendWithoutEncryption; (0x1f2a92610)
+		- (BOOL) isSuggestedActionResponse; (0x1f2a8d8f0)
+		- (BOOL) isTapToRetry; (0x1f2a8da1c)
+		- (BOOL) needsRelay; (0x1f2a8dd74)
+		- (id) notificationIDSTokenURI; (0x1f2a92538)
+		- (unsigned long) retryReason; (0x1f2a9250c)
+		- (BOOL) sentOrReceivedOffGrid; (0x1f2a8dda0)
+		- (BOOL) sentViaRemoteIntent; (0x1f2a9257c)
+		- (void) setDatePreviewDelivered:(id)arg1; (0x1f2a925c8)
+		- (void) setDatePreviewSent:(id)arg1; (0x1f2a925b4)
+		- (void) setEditedPartIndexes:(id)arg1; (0x1f2a8de7c)
+		- (void) setFilterSubAction:(long)arg1; (0x1f2a92600)
+		- (void) setIsFirstUnencryptedSend:(BOOL)arg1; (0x1f2a92628)
+		- (void) setIsHQTransfer:(BOOL)arg1; (0x1f2a92554)
+		- (void) setIsKeyTransparencyVerifiedMessage:(BOOL)arg1; (0x1f2a8d9fc)
+		- (void) setNeedsRelay:(BOOL)arg1; (0x1f2a8dd80)
+		- (void) setNotificationIDSTokenURI:(id)arg1; (0x1f2a92540)
+		- (void) setPlainBody:(id)arg1; (0x1f2a92490)
+		- (void) setRetractedPartIndexes:(id)arg1; (0x1f2a8e00c)
+		- (void) setScheduleType:(unsigned long)arg1; (0x1f2a92594)
+		- (void) setSentOrReceivedOffGrid:(BOOL)arg1; (0x1f2a8ddac)
+		- (void) setSentViaRemoteIntent:(BOOL)arg1; (0x1f2a92584)
+		- (void) setSortID:(unsigned long)arg1; (0x1f2a9264c)
+		- (void) setTelemetryMetrics:(id)arg1; (0x1f2a9265c)
+		- (void) setTelemetryMetricsReasonCode:(id)arg1; (0x1f2a92670)
+		- (void) setTimeExpressiveSendPlayed:(id)arg1; (0x1f2a924f0)
+		- (void) setTimeSensitive:(BOOL)arg1; (0x1f2a9251c)
+		- (void) setWasDowngradedManually:(BOOL)arg1; (0x1f2a8daa8)
+		- (BOOL) shouldNotifyOnSend; (0x1f2a9256c)
+		- (unsigned long) sortID; (0x1f2a92644)
+		- (id) telemetryMetrics; (0x1f2a92654)
+		- (id) telemetryMetricsReasonCode; (0x1f2a92668)
+		- (id) timePlayed; (0x1f2a92380)
+		- (id) timeRead; (0x1f2a9236c)
+		- (BOOL) wasDowngradedManually; (0x1f2a8da48)
+		- (id) inlineAttachmentAttributesArray; (0x1f2a8d3f4)
+		- (BOOL) isAddressedToMe; (0x1f2a924fc)
+		- (void) _associatedMessageEmoji:(id)arg1; (0x1f2a923d0)
+		- (void) _associatedMessageGUID:(id)arg1; (0x1f2a9239c)
+		- (void) _associatedMessageRange:(struct _NSRange)arg1; (0x1f2a923c0)
+		- (void) _associatedMessageType:(long)arg1; (0x1f2a923ac)
+		- (id) _initWithSender:(id)arg1 time:(id)arg2 timeRead:(id)arg3 timeDelivered:(id)arg4 timePlayed:(id)arg5 plainText:(id)arg6 text:(id)arg7 messageSubject:(id)arg8 fileTransferGUIDs:(id)arg9 flags:(unsigned long)arg10 error:(id)arg11 guid:(id)arg12 messageID:(long)arg13 subject:(id)arg14 balloonBundleID:(id)arg15 payloadData:(id)arg16 expressiveSendStyleID:(id)arg17 timeExpressiveSendPlayed:(id)arg18 associatedMessageGUID:(id)arg19 associatedMessageType:(long)arg20 associatedMessageRange:(struct _NSRange)arg21 associatedMessageEmoji:(id)arg22 messageSummaryInfo:(id)arg23 threadIdentifier:(id)arg24 dateEdited:(id)arg25 dateRecovered:(id)arg26 scheduleType:(unsigned long)arg27 scheduleState:(unsigned long)arg28 datePreviewSent:(id)arg29 datePreviewDelivered:(id)arg30 dateUpdated:(id)arg31 retryCount:(long)arg32; (0x1f2a8c2a4)
+		- (void) _messageSummaryInfo:(id)arg1; (0x1f2a923e0)
+		- (void) _ovverrideGUIDForTest:(id)arg1; (0x1f2a922ac)
+		- (void) _syncedSyndicationRanges:(id)arg1; (0x1f2a92460)
+		- (void) _syndicationRanges:(id)arg1; (0x1f2a92450)
+		- (id) _transcriptPluginChatItemFromTypeErasedPartChatItems:(id)arg1; (0x1f2a92a20)
+		- (void) _updateBizIntent:(id)arg1; (0x1f2a923f0)
+		- (void) _updateError:(id)arg1; (0x1f2a9232c)
+		- (void) _updateFileTransferGUIDs:(id)arg1; (0x1f2a92350)
+		- (void) _updateGUID:(id)arg1; (0x1f2a922f8)
+		- (void) _updateLocale:(id)arg1; (0x1f2a92404)
+		- (void) _updateMessageID:(long)arg1; (0x1f2a9230c)
+		- (void) _updateText:(id)arg1; (0x1f2a922e4)
+		- (void) _updateTime:(id)arg1; (0x1f2a922d0)
+		- (void) _updateTimeDelivered:(id)arg1; (0x1f2a92360)
+		- (void) _updateTimePlayed:(id)arg1; (0x1f2a92388)
+		- (void) _updateTimeRead:(id)arg1; (0x1f2a92374)
+		- (void) _updatedDateEdited:(id)arg1; (0x1f2a92470)
+		- (void) _updatedDateRecovered:(id)arg1; (0x1f2a92484)
+		- (id) customTypingIndicatorIcon; (0x1f2a92524)
+		- (id) descriptionForPurpose:(long)arg1; (0x1f2a0caf8)
+		- (id) descriptionForPurpose:(long)arg1 inChat:(id)arg2; (0x1f2a0cc78)
+		- (BOOL) hasInlineAttachments; (0x1f2a8d390)
+		- (id) initWithSender:(id)arg1 fileTransfer:(id)arg2; (0x1f2a8cf80)
+		- (id) initWithSender:(id)arg1 time:(id)arg2 text:(id)arg3 fileTransferGUIDs:(id)arg4 flags:(unsigned long)arg5 error:(id)arg6 guid:(id)arg7 subject:(id)arg8; (0x1f2a8cbb4)
+		- (id) initWithSender:(id)arg1 time:(id)arg2 text:(id)arg3 messageSubject:(id)arg4 fileTransferGUIDs:(id)arg5 flags:(unsigned long)arg6 error:(id)arg7 guid:(id)arg8 subject:(id)arg9; (0x1f2a8cadc)
+		- (id) initWithSender:(id)arg1 time:(id)arg2 text:(id)arg3 messageSubject:(id)arg4 fileTransferGUIDs:(id)arg5 flags:(unsigned long)arg6 error:(id)arg7 guid:(id)arg8 subject:(id)arg9 associatedMessageGUID:(id)arg10 associatedMessageType:(long)arg11 associatedMessageRange:(struct _NSRange)arg12 associatedMessageInfo:(id)arg13; (0x1f2a93178)
+		- (id) initWithSender:(id)arg1 time:(id)arg2 text:(id)arg3 messageSubject:(id)arg4 fileTransferGUIDs:(id)arg5 flags:(unsigned long)arg6 error:(id)arg7 guid:(id)arg8 subject:(id)arg9 associatedMessageGUID:(id)arg10 associatedMessageType:(long)arg11 associatedMessageRange:(struct _NSRange)arg12 messageSummaryInfo:(id)arg13; (0x1f2a8ce88)
+		- (id) initWithSender:(id)arg1 time:(id)arg2 text:(id)arg3 messageSubject:(id)arg4 fileTransferGUIDs:(id)arg5 flags:(unsigned long)arg6 error:(id)arg7 guid:(id)arg8 subject:(id)arg9 balloonBundleID:(id)arg10 payloadData:(id)arg11 expressiveSendStyleID:(id)arg12; (0x1f2a8cc80)
+		- (id) initWithSender:(id)arg1 time:(id)arg2 text:(id)arg3 messageSubject:(id)arg4 fileTransferGUIDs:(id)arg5 flags:(unsigned long)arg6 error:(id)arg7 guid:(id)arg8 subject:(id)arg9 threadIdentifier:(id)arg10; (0x1f2a8cb44)
+		- (BOOL) isAssociatedMessage; (0x1f2a92ff4)
+		- (BOOL) isInvitationMessage; (0x1f2a92338)
+		- (BOOL) isSenderContactAndNotMe; (0x1f2a8d4d4)
+		- (BOOL) isUPITokenMessage; (0x1f2a8d838)
+		- (BOOL) isUPITokenMessageAndShouldTemporarilyHide; (0x1f2a8d890)
+		- (id) messagesSeparatedByByteLength:(long)arg1; (0x1f2a9122c)
+		- (void) setCustomTypingIndicatorIcon:(id)arg1; (0x1f2a9252c)
+		- (void) setHasMention:(BOOL)arg1; (0x1f2a92504)
+		- (void) setIsInvitationMessage:(BOOL)arg1; (0x1f2a92340)
+(NSObject ...)
+
+(lldb) detach
+Process 40045 detached
+(lldb) quit

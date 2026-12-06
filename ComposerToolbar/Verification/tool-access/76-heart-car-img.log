@@ -1,0 +1,42 @@
+(lldb) process attach --pid 48650
+Process 48650 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000104624b5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x104624b5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x104624b60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x104624b64 <+4>: svc    #0x80
+    0x104624b68 <+8>: ret    
+Target 0: (ComposerToolbar) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/1C66E921-D9C9-49C2-B79B-6F67C87516C7/ComposerToolbar.app/ComposerToolbar".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/sloplang-composer/heart-car-img.lldb'
+Executing commands in '/tmp/sloplang-composer/heart-car-img.lldb'.
+(lldb) expression -l objc++ -O -- @import UIKit; @import ObjectiveC; ({ NSError *pbE=nil; Class pbC=NSClassFromString(@"CUICatalog"); id pbA=((id(*)(id,SEL))objc_msgSend)(pbC, NSSelectorFromString(@"alloc")); NSString *pbPath=[NSSearchPathForDirectoriesInDomains(NSDocumentDirectory,NSUserDomainMask,YES)[0] stringByAppendingPathComponent:@"ChatKit.car"]; id pbCat=((id(*)(id,SEL,id,id*))objc_msgSend)(pbA, NSSelectorFromString(@"initWithURL:error:"), [NSURL fileURLWithPath:pbPath], &pbE); id pbI=((id(*)(id,SEL,id,double))objc_msgSend)(pbCat, NSSelectorFromString(@"imageWithName:scaleFactor:"), @"heart_108", 3.0); NSString *pbCls=pbI ? [NSString stringWithUTF8String:object_getClassName(pbI)] : @"nil"; (id)[NSString stringWithFormat:@"img=%@ cls=%@",pbI,pbCls]; })
+img=<CUINamedImage: 0x10f6158b0>
+Name: heart_108
+Scale: 3
+Opacity: 1.000000
+Size: width: 44.000000 height: 44.000000
+Blend Mode: 0
+Resizing Mode: 1
+Vector Based: 0
+TemplateRenderingMode: 2
+EdgeInset: 
+Edge insets top: 0.000000 left: 0.000000 bottom: 0.000000 right: 0.000000
+exifOrientation: 1,
+Cropped: 0
+Display Gamut: 1
+Layout Direction: 0
+isFlippable: 0
+Device Idiom: 0
+Device Subtype: 0
+Horizontal Size Class: 0
+Vertical Size Class: 0
+Image Identifier: 44779 cls=CUINamedImage
+
+(lldb) detach
+Process 48650 detached
+(lldb) quit

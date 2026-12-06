@@ -1,0 +1,54 @@
+
+-[CKTranscriptBalloonCell _swipeToReplySafeSwipeRect]:
+0x1d08e1b74:  ed 33 bb 6d   stp	d13, d12, [sp, #-0x50]!
+0x1d08e1b78:  eb 2b 01 6d   stp	d11, d10, [sp, #0x10]
+0x1d08e1b7c:  e9 23 02 6d   stp	d9, d8, [sp, #0x20]
+0x1d08e1b80:  f4 4f 03 a9   stp	x20, x19, [sp, #0x30]
+0x1d08e1b84:  fd 7b 04 a9   stp	fp, lr, [sp, #0x40]
+0x1d08e1b88:  fd 03 01 91   add	fp, sp, #0x40
+0x1d08e1b8c:  f3 03 00 aa   mov	x19, x0
+0x1d08e1b90:  88 0c 2f b0   adrp	x8, 0x22ea72000
+0x1d08e1b94:  08 a9 85 b9   ldrsw	x8, [x8, #0x5a8] ; _OBJC_IVAR_$_CKTranscriptBalloonCell._balloonView
+0x1d08e1b98:  00 68 68 f8   ldr	x0, [x0, x8]
+0x1d08e1b9c:  81 cd 30 94   bl	_objc_msgSend$frame
+0x1d08e1ba0:  0b 1c a0 4e   mov	v11.16b, v0.16b
+0x1d08e1ba4:  28 1c a1 4e   mov	v8.16b, v1.16b
+0x1d08e1ba8:  4a 1c a2 4e   mov	v10.16b, v2.16b
+0x1d08e1bac:  69 1c a3 4e   mov	v9.16b, v3.16b
+0x1d08e1bb0:  e0 03 13 aa   mov	x0, x19
+0x1d08e1bb4:  fb 13 30 94   bl	_objc_msgSend$_shouldReverseLayoutDirection
+0x1d08e1bb8:  f4 03 00 aa   mov	x20, x0
+0x1d08e1bbc:  e0 03 13 aa   mov	x0, x19
+0x1d08e1bc0:  48 54 31 94   bl	_objc_msgSend$orientation
+0x1d08e1bc4:  00 90 77 1e   fmov	d0, #-28.00000000
+0x1d08e1bc8:  60 29 60 1e   fadd	d0, d11, d0
+0x1d08e1bcc:  1f 00 00 71   cmp	w0, #0
+0x1d08e1bd0:  60 0d 60 1e   fcsel	d0, d11, d0, eq
+0x1d08e1bd4:  01 90 67 1e   fmov	d1, #28.00000000
+0x1d08e1bd8:  61 29 61 1e   fadd	d1, d11, d1
+0x1d08e1bdc:  21 0c 6b 1e   fcsel	d1, d1, d11, eq
+0x1d08e1be0:  9f 02 00 71   cmp	w20, #0
+0x1d08e1be4:  0b 1c 61 1e   fcsel	d11, d0, d1, ne
+0x1d08e1be8:  88 51 00 b0   adrp	x8, 0x1d1312000
+0x1d08e1bec:  00 91 40 fd   ldr	d0, [x8, #0x120]
+0x1d08e1bf0:  40 21 60 1e   fcmp	d10, d0
+0x1d08e1bf4:  05 01 00 54   b.pl	loc_1d08e1c14 ; ⤵ 0x20
+0x1d08e1bf8:  0c 38 6a 1e   fsub	d12, d0, d10
+0x1d08e1bfc:  e0 03 13 aa   mov	x0, x19
+0x1d08e1c00:  38 54 31 94   bl	_objc_msgSend$orientation
+0x1d08e1c04:  60 39 6c 1e   fsub	d0, d11, d12
+0x1d08e1c08:  1f 00 00 71   cmp	w0, #0
+0x1d08e1c0c:  6b 0d 60 1e   fcsel	d11, d11, d0, eq
+0x1d08e1c10:  4a 29 6c 1e   fadd	d10, d10, d12
+0x1d08e1c14:  ; loc_1d08e1c14
+0x1d08e1c14:  60 1d ab 4e   mov	v0.16b, v11.16b
+0x1d08e1c18:  01 1d a8 4e   mov	v1.16b, v8.16b
+0x1d08e1c1c:  42 1d aa 4e   mov	v2.16b, v10.16b
+0x1d08e1c20:  23 1d a9 4e   mov	v3.16b, v9.16b
+0x1d08e1c24:  fd 7b 44 a9   ldp	fp, lr, [sp, #0x40]
+0x1d08e1c28:  f4 4f 43 a9   ldp	x20, x19, [sp, #0x30]
+0x1d08e1c2c:  e9 23 42 6d   ldp	d9, d8, [sp, #0x20]
+0x1d08e1c30:  eb 2b 41 6d   ldp	d11, d10, [sp, #0x10]
+0x1d08e1c34:  ed 33 c5 6c   ldp	d13, d12, [sp], #0x50
+0x1d08e1c38:  c0 03 5f d6   ret
+

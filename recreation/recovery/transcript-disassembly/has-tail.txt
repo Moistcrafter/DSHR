@@ -1,0 +1,11 @@
+
+-[CKChatItem hasTail]:
+0x1d09e6f9c:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0x1d09e6fa0:  fd 03 00 91   mov	fp, sp
+0x1d09e6fa4:  a7 78 2c 94   bl	_objc_msgSend$contiguousType
+0x1d09e6fa8:  1f 00 00 71   cmp	w0, #0
+0x1d09e6fac:  04 18 43 7a   ccmp	w0, #0x3, #0x4, ne
+0x1d09e6fb0:  e0 17 9f 1a   cset	w0, eq
+0x1d09e6fb4:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0x1d09e6fb8:  c0 03 5f d6   ret
+

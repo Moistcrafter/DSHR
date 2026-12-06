@@ -1,0 +1,704 @@
+
+-[CKMessageStatusChatItem loadTranscriptText]:
+0x1d0939fc4:  ff 03 02 d1   sub	sp, sp, #0x80
+0x1d0939fc8:  fc 6f 02 a9   stp	x28, x27, [sp, #0x20]
+0x1d0939fcc:  fa 67 03 a9   stp	x26, x25, [sp, #0x30]
+0x1d0939fd0:  f8 5f 04 a9   stp	x24, x23, [sp, #0x40]
+0x1d0939fd4:  f6 57 05 a9   stp	x22, x21, [sp, #0x50]
+0x1d0939fd8:  f4 4f 06 a9   stp	x20, x19, [sp, #0x60]
+0x1d0939fdc:  fd 7b 07 a9   stp	fp, lr, [sp, #0x70]
+0x1d0939fe0:  fd c3 01 91   add	fp, sp, #0x70
+0x1d0939fe4:  f3 03 00 aa   mov	x19, x0
+0x1d0939fe8:  5e ff 30 94   bl	_objc_msgSend$transcriptOrientation
+0x1d0939fec:  f4 03 00 aa   mov	x20, x0
+0x1d0939ff0:  e0 03 13 aa   mov	x0, x19
+0x1d0939ff4:  7b da 30 94   bl	_objc_msgSend$statusType
+0x1d0939ff8:  17 00 80 d2   mov	x23, #0
+0x1d0939ffc:  08 00 80 52   mov	w8, #0
+0x1d093a000:  1f 44 00 f1   cmp	x0, #0x11
+0x1d093a004:  28 02 00 54   b.hi	loc_1d093a048 ; ⤵ 0x44
+0x1d093a008:  c9 4e 00 90   adrp	x9, 0x1d1312000
+0x1d093a00c:  29 81 09 91   add	x9, x9, #0x260
+0x1d093a010:  ca 00 00 10   adr	x10, 0x1d093a028
+0x1d093a014:  2b 79 60 78   ldrh	w11, [x9, x0, lsl #0x1]
+0x1d093a018:  4a 09 0b 8b   add	x10, x10, x11, lsl #0x2
+0x1d093a01c:  f5 03 17 aa   mov	x21, x23
+0x1d093a020:  f6 03 17 aa   mov	x22, x23
+0x1d093a024:  40 01 1f d6   br	x10
+0x1d093a028:  e0 03 13 aa   mov	x0, x19
+0x1d093a02c:  5d 61 2f 94   bl	_objc_msgSend$expireStatusType
+0x1d093a030:  40 27 00 b4   cbz	x0, loc_1d093a518 ; ⤵ 0x4e8
+0x1d093a034:  08 00 80 52   mov	w8, #0
+0x1d093a038:  17 00 80 d2   mov	x23, #0
+0x1d093a03c:  15 00 80 d2   mov	x21, #0
+0x1d093a040:  16 00 80 d2   mov	x22, #0
+0x1d093a044:  25 02 00 14   b	loc_1d093a8d8 ; ⤵ 0x894
+0x1d093a048:  ; loc_1d093a048
+0x1d093a048:  f5 03 17 aa   mov	x21, x23
+0x1d093a04c:  f6 03 17 aa   mov	x22, x23
+0x1d093a050:  1f a8 00 f1   cmp	x0, #0x2a
+0x1d093a054:  21 44 00 54   b.ne	loc_1d093a8d8 ; ⤵ 0x884
+0x1d093a058:  27 cd 00 94   bl	_CKFrameworkBundle
+0x1d093a05c:  16 47 31 94   bl	0x1d158bcb4
+0x1d093a060:  f5 03 00 aa   mov	x21, x0
+0x1d093a064:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a068:  42 40 1b 91   add	x2, x2, #0x6d0 ; "MESSAGE_STATUS_WAITING_TO_SEND"
+0x1d093a06c:  30 01 00 14   b	loc_1d093a52c ; ⤵ 0x4c0
+0x1d093a070:  21 cd 00 94   bl	_CKFrameworkBundle
+0x1d093a074:  10 47 31 94   bl	0x1d158bcb4
+0x1d093a078:  f5 03 00 aa   mov	x21, x0
+0x1d093a07c:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a080:  42 40 19 91   add	x2, x2, #0x650 ; "MESSAGE_STATUS_NOTDELIVERED"
+0x1d093a084:  63 84 29 f0   adrp	x3, 0x2239c9000
+0x1d093a088:  63 c0 14 91   add	x3, x3, #0x530 ; ""
+0x1d093a08c:  64 84 29 f0   adrp	x4, 0x2239c9000
+0x1d093a090:  84 40 22 91   add	x4, x4, #0x890 ; "ChatKit"
+0x1d093a094:  03 cd 2f 94   bl	_objc_msgSend$localizedStringForKey:value:table:
+0x1d093a098:  07 47 31 94   bl	0x1d158bcb4
+0x1d093a09c:  f6 03 00 aa   mov	x22, x0
+0x1d093a0a0:  56 47 31 94   bl	0x1d158bdf8
+0x1d093a0a4:  91 f3 00 94   bl	_CKShowInternalErrors
+0x1d093a0a8:  60 01 00 34   cbz	w0, loc_1d093a0d4 ; ⤵ 0x2c
+0x1d093a0ac:  e0 03 13 aa   mov	x0, x19
+0x1d093a0b0:  fc 63 2e 94   bl	_objc_msgSend$IMChatItem
+0x1d093a0b4:  00 47 31 94   bl	0x1d158bcb4
+0x1d093a0b8:  f5 03 00 aa   mov	x21, x0
+0x1d093a0bc:  29 5f 2f 94   bl	_objc_msgSend$errorText
+0x1d093a0c0:  fd 46 31 94   bl	0x1d158bcb4
+0x1d093a0c4:  f7 03 00 aa   mov	x23, x0
+0x1d093a0c8:  4f 47 31 94   bl	0x1d158be04
+0x1d093a0cc:  4b 47 31 94   bl	0x1d158bdf8
+0x1d093a0d0:  f6 03 17 aa   mov	x22, x23
+0x1d093a0d4:  ; loc_1d093a0d4
+0x1d093a0d4:  88 8c 29 b0   adrp	x8, 0x223acb000
+0x1d093a0d8:  00 8d 43 f9   ldr	x0, [x8, #0x718] ; __got._OBJC_CLASS_$_CKUIBehavior
+0x1d093a0dc:  b9 be 30 94   bl	_objc_msgSend$sharedBehaviors
+0x1d093a0e0:  f5 46 31 94   bl	0x1d158bcb4
+0x1d093a0e4:  f5 03 00 aa   mov	x21, x0
+0x1d093a0e8:  6e ef 30 94   bl	_objc_msgSend$theme
+0x1d093a0ec:  f2 46 31 94   bl	0x1d158bcb4
+0x1d093a0f0:  f8 03 00 aa   mov	x24, x0
+0x1d093a0f4:  0b da 30 94   bl	_objc_msgSend$statusFailureTextColor
+0x1d093a0f8:  ef 46 31 94   bl	0x1d158bcb4
+0x1d093a0fc:  f7 03 00 aa   mov	x23, x0
+0x1d093a100:  47 47 31 94   bl	0x1d158be1c
+0x1d093a104:  3d 47 31 94   bl	0x1d158bdf8
+0x1d093a108:  08 00 80 52   mov	w8, #0
+0x1d093a10c:  12 01 00 14   b	loc_1d093a554 ; ⤵ 0x448
+0x1d093a110:  e0 03 13 aa   mov	x0, x19
+0x1d093a114:  73 f1 30 94   bl	_objc_msgSend$time
+0x1d093a118:  e7 46 31 94   bl	0x1d158bcb4
+0x1d093a11c:  f7 03 00 aa   mov	x23, x0
+0x1d093a120:  e0 03 13 aa   mov	x0, x19
+0x1d093a124:  87 ed 2f 94   bl	_objc_msgSend$now
+0x1d093a128:  e3 46 31 94   bl	0x1d158bcb4
+0x1d093a12c:  f8 03 00 aa   mov	x24, x0
+0x1d093a130:  97 1e 00 b4   cbz	x23, loc_1d093a500 ; ⤵ 0x3d0
+0x1d093a134:  e8 7f 28 b0   adrp	x8, 0x221937000
+0x1d093a138:  00 85 46 f9   ldr	x0, [x8, #0xd08]
+0x1d093a13c:  c1 67 2e 94   bl	_objc_msgSend$__ck_currentCalendar
+0x1d093a140:  dd 46 31 94   bl	0x1d158bcb4
+0x1d093a144:  f6 03 00 aa   mov	x22, x0
+0x1d093a148:  e2 03 17 aa   mov	x2, x23
+0x1d093a14c:  e3 03 18 aa   mov	x3, x24
+0x1d093a150:  9c 6b 2e 94   bl	_objc_msgSend$__ck_unitOfDisambiguityFromDate:toDate:
+0x1d093a154:  f5 03 00 aa   mov	x21, x0
+0x1d093a158:  2b 47 31 94   bl	0x1d158be04
+0x1d093a15c:  bf 12 00 f1   cmp	x21, #0x4
+0x1d093a160:  a0 00 00 54   b.eq	loc_1d093a174 ; ⤵ 0x14
+0x1d093a164:  bf 42 00 f1   cmp	x21, #0x10
+0x1d093a168:  00 23 00 54   b.eq	loc_1d093a5c8 ; ⤵ 0x460
+0x1d093a16c:  bf 22 00 f1   cmp	x21, #0x8
+0x1d093a170:  81 25 00 54   b.ne	loc_1d093a620 ; ⤵ 0x4b0
+0x1d093a174:  ; loc_1d093a174
+0x1d093a174:  88 8c 29 90   adrp	x8, 0x223aca000
+0x1d093a178:  00 11 47 f9   ldr	x0, [x8, #0xe20] ; __got._OBJC_CLASS_$_CKMessageStatusChatItem
+0x1d093a17c:  21 ef 30 94   bl	_objc_msgSend$thePastDateFormatter
+0x1d093a180:  cd 46 31 94   bl	0x1d158bcb4
+0x1d093a184:  f9 03 00 aa   mov	x25, x0
+0x1d093a188:  e2 03 17 aa   mov	x2, x23
+0x1d093a18c:  c5 de 30 94   bl	_objc_msgSend$stringFromDate:
+0x1d093a190:  c9 46 31 94   bl	0x1d158bcb4
+0x1d093a194:  f5 03 00 aa   mov	x21, x0
+0x1d093a198:  c8 80 28 d0   adrp	x8, 0x221954000
+0x1d093a19c:  16 fd 45 f9   ldr	x22, [x8, #0xbf8]
+0x1d093a1a0:  d5 cc 00 94   bl	_CKFrameworkBundle
+0x1d093a1a4:  c4 46 31 94   bl	0x1d158bcb4
+0x1d093a1a8:  fa 03 00 aa   mov	x26, x0
+0x1d093a1ac:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a1b0:  42 c0 11 91   add	x2, x2, #0x470 ; "MESSAGE_STATUS_PLAYED_DATE"
+0x1d093a1b4:  6c 01 00 14   b	loc_1d093a764 ; ⤵ 0x5b0
+0x1d093a1b8:  cf cc 00 94   bl	_CKFrameworkBundle
+0x1d093a1bc:  be 46 31 94   bl	0x1d158bcb4
+0x1d093a1c0:  f5 03 00 aa   mov	x21, x0
+0x1d093a1c4:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a1c8:  42 c0 0e 91   add	x2, x2, #0x3b0 ; "MESSAGE_STATUS_NOTIFIED_RECIPIENT"
+0x1d093a1cc:  d8 00 00 14   b	loc_1d093a52c ; ⤵ 0x360
+0x1d093a1d0:  c9 cc 00 94   bl	_CKFrameworkBundle
+0x1d093a1d4:  b8 46 31 94   bl	0x1d158bcb4
+0x1d093a1d8:  f5 03 00 aa   mov	x21, x0
+0x1d093a1dc:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a1e0:  42 c0 0d 91   add	x2, x2, #0x370 ; "MESSAGE_STATUS_DELIVERED"
+0x1d093a1e4:  d2 00 00 14   b	loc_1d093a52c ; ⤵ 0x348
+0x1d093a1e8:  c3 cc 00 94   bl	_CKFrameworkBundle
+0x1d093a1ec:  b2 46 31 94   bl	0x1d158bcb4
+0x1d093a1f0:  f5 03 00 aa   mov	x21, x0
+0x1d093a1f4:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a1f8:  42 40 18 91   add	x2, x2, #0x610 ; "MESSAGE_STATUS_SENTASSMS"
+0x1d093a1fc:  cc 00 00 14   b	loc_1d093a52c ; ⤵ 0x330
+0x1d093a200:  bd cc 00 94   bl	_CKFrameworkBundle
+0x1d093a204:  ac 46 31 94   bl	0x1d158bcb4
+0x1d093a208:  f5 03 00 aa   mov	x21, x0
+0x1d093a20c:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a210:  42 c0 17 91   add	x2, x2, #0x5f0 ; "MESSAGE_STATUS_SENTASTEXTMESSAGE"
+0x1d093a214:  c6 00 00 14   b	loc_1d093a52c ; ⤵ 0x318
+0x1d093a218:  b7 cc 00 94   bl	_CKFrameworkBundle
+0x1d093a21c:  a6 46 31 94   bl	0x1d158bcb4
+0x1d093a220:  f5 03 00 aa   mov	x21, x0
+0x1d093a224:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a228:  42 c0 19 91   add	x2, x2, #0x670 ; "HAWKING_MESSAGE_STATUS_BLACKHOLED"
+0x1d093a22c:  63 84 29 f0   adrp	x3, 0x2239c9000
+0x1d093a230:  63 c0 14 91   add	x3, x3, #0x530 ; ""
+0x1d093a234:  64 84 29 f0   adrp	x4, 0x2239c9000
+0x1d093a238:  84 40 22 91   add	x4, x4, #0x890 ; "ChatKit"
+0x1d093a23c:  99 cc 2f 94   bl	_objc_msgSend$localizedStringForKey:value:table:
+0x1d093a240:  9d 46 31 94   bl	0x1d158bcb4
+0x1d093a244:  f6 03 00 aa   mov	x22, x0
+0x1d093a248:  ec 46 31 94   bl	0x1d158bdf8
+0x1d093a24c:  27 f3 00 94   bl	_CKShowInternalErrors
+0x1d093a250:  60 01 00 34   cbz	w0, loc_1d093a27c ; ⤵ 0x2c
+0x1d093a254:  e0 03 13 aa   mov	x0, x19
+0x1d093a258:  92 63 2e 94   bl	_objc_msgSend$IMChatItem
+0x1d093a25c:  96 46 31 94   bl	0x1d158bcb4
+0x1d093a260:  f5 03 00 aa   mov	x21, x0
+0x1d093a264:  bf 5e 2f 94   bl	_objc_msgSend$errorText
+0x1d093a268:  93 46 31 94   bl	0x1d158bcb4
+0x1d093a26c:  f7 03 00 aa   mov	x23, x0
+0x1d093a270:  e5 46 31 94   bl	0x1d158be04
+0x1d093a274:  e1 46 31 94   bl	0x1d158bdf8
+0x1d093a278:  f6 03 17 aa   mov	x22, x23
+0x1d093a27c:  ; loc_1d093a27c
+0x1d093a27c:  88 8c 29 b0   adrp	x8, 0x223acb000
+0x1d093a280:  00 8d 43 f9   ldr	x0, [x8, #0x718] ; __got._OBJC_CLASS_$_CKUIBehavior
+0x1d093a284:  4f be 30 94   bl	_objc_msgSend$sharedBehaviors
+0x1d093a288:  8b 46 31 94   bl	0x1d158bcb4
+0x1d093a28c:  f5 03 00 aa   mov	x21, x0
+0x1d093a290:  04 ef 30 94   bl	_objc_msgSend$theme
+0x1d093a294:  88 46 31 94   bl	0x1d158bcb4
+0x1d093a298:  f8 03 00 aa   mov	x24, x0
+0x1d093a29c:  c9 d9 30 94   bl	_objc_msgSend$statusTextColor
+0x1d093a2a0:  85 46 31 94   bl	0x1d158bcb4
+0x1d093a2a4:  f7 03 00 aa   mov	x23, x0
+0x1d093a2a8:  dd 46 31 94   bl	0x1d158be1c
+0x1d093a2ac:  d3 46 31 94   bl	0x1d158bdf8
+0x1d093a2b0:  15 00 80 d2   mov	x21, #0
+0x1d093a2b4:  28 00 80 52   mov	w8, #0x1
+0x1d093a2b8:  88 01 00 14   b	loc_1d093a8d8 ; ⤵ 0x620
+0x1d093a2bc:  8e cc 00 94   bl	_CKFrameworkBundle
+0x1d093a2c0:  7d 46 31 94   bl	0x1d158bcb4
+0x1d093a2c4:  f5 03 00 aa   mov	x21, x0
+0x1d093a2c8:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a2cc:  42 40 1a 91   add	x2, x2, #0x690 ; "MESSAGE_STATUS_RAISETOLISTEN"
+0x1d093a2d0:  97 00 00 14   b	loc_1d093a52c ; ⤵ 0x25c
+0x1d093a2d4:  88 cc 00 94   bl	_CKFrameworkBundle
+0x1d093a2d8:  77 46 31 94   bl	0x1d158bcb4
+0x1d093a2dc:  f5 03 00 aa   mov	x21, x0
+0x1d093a2e0:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a2e4:  42 40 0e 91   add	x2, x2, #0x390 ; "MESSAGE_STATUS_DELIVERED_QUIETLY"
+0x1d093a2e8:  91 00 00 14   b	loc_1d093a52c ; ⤵ 0x244
+0x1d093a2ec:  e0 03 13 aa   mov	x0, x19
+0x1d093a2f0:  fc f0 30 94   bl	_objc_msgSend$time
+0x1d093a2f4:  70 46 31 94   bl	0x1d158bcb4
+0x1d093a2f8:  f7 03 00 aa   mov	x23, x0
+0x1d093a2fc:  e0 03 13 aa   mov	x0, x19
+0x1d093a300:  10 ed 2f 94   bl	_objc_msgSend$now
+0x1d093a304:  6c 46 31 94   bl	0x1d158bcb4
+0x1d093a308:  f8 03 00 aa   mov	x24, x0
+0x1d093a30c:  97 12 00 b4   cbz	x23, loc_1d093a55c ; ⤵ 0x250
+0x1d093a310:  e8 7f 28 b0   adrp	x8, 0x221937000
+0x1d093a314:  00 85 46 f9   ldr	x0, [x8, #0xd08]
+0x1d093a318:  4a 67 2e 94   bl	_objc_msgSend$__ck_currentCalendar
+0x1d093a31c:  66 46 31 94   bl	0x1d158bcb4
+0x1d093a320:  f6 03 00 aa   mov	x22, x0
+0x1d093a324:  e2 03 17 aa   mov	x2, x23
+0x1d093a328:  e3 03 18 aa   mov	x3, x24
+0x1d093a32c:  25 6b 2e 94   bl	_objc_msgSend$__ck_unitOfDisambiguityFromDate:toDate:
+0x1d093a330:  f5 03 00 aa   mov	x21, x0
+0x1d093a334:  b4 46 31 94   bl	0x1d158be04
+0x1d093a338:  bf 12 00 f1   cmp	x21, #0x4
+0x1d093a33c:  a0 00 00 54   b.eq	loc_1d093a350 ; ⤵ 0x14
+0x1d093a340:  bf 42 00 f1   cmp	x21, #0x10
+0x1d093a344:  00 19 00 54   b.eq	loc_1d093a664 ; ⤵ 0x320
+0x1d093a348:  bf 22 00 f1   cmp	x21, #0x8
+0x1d093a34c:  c1 1e 00 54   b.ne	loc_1d093a724 ; ⤵ 0x3d8
+0x1d093a350:  ; loc_1d093a350
+0x1d093a350:  88 8c 29 90   adrp	x8, 0x223aca000
+0x1d093a354:  00 11 47 f9   ldr	x0, [x8, #0xe20] ; __got._OBJC_CLASS_$_CKMessageStatusChatItem
+0x1d093a358:  aa ee 30 94   bl	_objc_msgSend$thePastDateFormatter
+0x1d093a35c:  56 46 31 94   bl	0x1d158bcb4
+0x1d093a360:  f9 03 00 aa   mov	x25, x0
+0x1d093a364:  e2 03 17 aa   mov	x2, x23
+0x1d093a368:  4e de 30 94   bl	_objc_msgSend$stringFromDate:
+0x1d093a36c:  52 46 31 94   bl	0x1d158bcb4
+0x1d093a370:  f5 03 00 aa   mov	x21, x0
+0x1d093a374:  c8 80 28 d0   adrp	x8, 0x221954000
+0x1d093a378:  16 fd 45 f9   ldr	x22, [x8, #0xbf8]
+0x1d093a37c:  5e cc 00 94   bl	_CKFrameworkBundle
+0x1d093a380:  4d 46 31 94   bl	0x1d158bcb4
+0x1d093a384:  fa 03 00 aa   mov	x26, x0
+0x1d093a388:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a38c:  42 40 0f 91   add	x2, x2, #0x3d0 ; "MESSAGE_STATUS_READ_DATE"
+0x1d093a390:  f5 00 00 14   b	loc_1d093a764 ; ⤵ 0x3d4
+0x1d093a394:  e0 03 13 aa   mov	x0, x19
+0x1d093a398:  d2 f0 30 94   bl	_objc_msgSend$time
+0x1d093a39c:  46 46 31 94   bl	0x1d158bcb4
+0x1d093a3a0:  f7 03 00 aa   mov	x23, x0
+0x1d093a3a4:  a0 0f 00 b4   cbz	x0, loc_1d093a598 ; ⤵ 0x1f4
+0x1d093a3a8:  dc 46 31 94   bl	0x1d158bf18
+0x1d093a3ac:  f8 03 00 aa   mov	x24, x0
+0x1d093a3b0:  e0 03 13 aa   mov	x0, x19
+0x1d093a3b4:  e3 ec 2f 94   bl	_objc_msgSend$now
+0x1d093a3b8:  3f 46 31 94   bl	0x1d158bcb4
+0x1d093a3bc:  f9 03 00 aa   mov	x25, x0
+0x1d093a3c0:  e8 7f 28 b0   adrp	x8, 0x221937000
+0x1d093a3c4:  00 85 46 f9   ldr	x0, [x8, #0xd08]
+0x1d093a3c8:  1e 67 2e 94   bl	_objc_msgSend$__ck_currentCalendar
+0x1d093a3cc:  3a 46 31 94   bl	0x1d158bcb4
+0x1d093a3d0:  f6 03 00 aa   mov	x22, x0
+0x1d093a3d4:  e2 03 18 aa   mov	x2, x24
+0x1d093a3d8:  e3 03 19 aa   mov	x3, x25
+0x1d093a3dc:  f9 6a 2e 94   bl	_objc_msgSend$__ck_unitOfDisambiguityFromDate:toDate:
+0x1d093a3e0:  f5 03 00 aa   mov	x21, x0
+0x1d093a3e4:  88 46 31 94   bl	0x1d158be04
+0x1d093a3e8:  bf 12 00 f1   cmp	x21, #0x4
+0x1d093a3ec:  f9 0b 00 f9   str	x25, [sp, #0x10]
+0x1d093a3f0:  a0 00 00 54   b.eq	loc_1d093a404 ; ⤵ 0x14
+0x1d093a3f4:  bf 42 00 f1   cmp	x21, #0x10
+0x1d093a3f8:  60 16 00 54   b.eq	loc_1d093a6c4 ; ⤵ 0x2cc
+0x1d093a3fc:  bf 22 00 f1   cmp	x21, #0x8
+0x1d093a400:  a1 1f 00 54   b.ne	loc_1d093a7f4 ; ⤵ 0x3f4
+0x1d093a404:  ; loc_1d093a404
+0x1d093a404:  88 8c 29 90   adrp	x8, 0x223aca000
+0x1d093a408:  00 11 47 f9   ldr	x0, [x8, #0xe20] ; __got._OBJC_CLASS_$_CKMessageStatusChatItem
+0x1d093a40c:  7d ee 30 94   bl	_objc_msgSend$thePastDateFormatter
+0x1d093a410:  29 46 31 94   bl	0x1d158bcb4
+0x1d093a414:  fa 03 00 aa   mov	x26, x0
+0x1d093a418:  e2 03 18 aa   mov	x2, x24
+0x1d093a41c:  21 de 30 94   bl	_objc_msgSend$stringFromDate:
+0x1d093a420:  25 46 31 94   bl	0x1d158bcb4
+0x1d093a424:  f5 03 00 aa   mov	x21, x0
+0x1d093a428:  c8 80 28 d0   adrp	x8, 0x221954000
+0x1d093a42c:  16 fd 45 f9   ldr	x22, [x8, #0xbf8]
+0x1d093a430:  31 cc 00 94   bl	_CKFrameworkBundle
+0x1d093a434:  20 46 31 94   bl	0x1d158bcb4
+0x1d093a438:  fb 03 00 aa   mov	x27, x0
+0x1d093a43c:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a440:  42 40 14 91   add	x2, x2, #0x510 ; "MESSAGE_STATUS_SAVED_DATE"
+0x1d093a444:  63 84 29 f0   adrp	x3, 0x2239c9000
+0x1d093a448:  63 c0 14 91   add	x3, x3, #0x530 ; ""
+0x1d093a44c:  64 84 29 f0   adrp	x4, 0x2239c9000
+0x1d093a450:  84 40 22 91   add	x4, x4, #0x890 ; "ChatKit"
+0x1d093a454:  13 cc 2f 94   bl	_objc_msgSend$localizedStringForKey:value:table:
+0x1d093a458:  17 46 31 94   bl	0x1d158bcb4
+0x1d093a45c:  fc 03 00 aa   mov	x28, x0
+0x1d093a460:  f5 03 00 f9   str	x21, [sp]
+0x1d093a464:  e0 03 16 aa   mov	x0, x22
+0x1d093a468:  e2 03 1c aa   mov	x2, x28
+0x1d093a46c:  55 de 30 94   bl	_objc_msgSend$stringWithFormat:
+0x1d093a470:  11 46 31 94   bl	0x1d158bcb4
+0x1d093a474:  f9 03 00 aa   mov	x25, x0
+0x1d093a478:  75 46 31 94   bl	0x1d158be4c
+0x1d093a47c:  71 46 31 94   bl	0x1d158be40
+0x1d093a480:  e8 8a 28 d0   adrp	x8, 0x221a98000
+0x1d093a484:  00 59 45 f9   ldr	x0, [x8, #0xab0]
+0x1d093a488:  b6 bd 30 94   bl	_objc_msgSend$sharedApplication
+0x1d093a48c:  0a 46 31 94   bl	0x1d158bcb4
+0x1d093a490:  f6 03 00 aa   mov	x22, x0
+0x1d093a494:  6b 15 31 94   bl	_objc_msgSend$userInterfaceLayoutDirection
+0x1d093a498:  fb 03 00 aa   mov	x27, x0
+0x1d093a49c:  5a 46 31 94   bl	0x1d158be04
+0x1d093a4a0:  68 84 29 f0   adrp	x8, 0x2239c9000
+0x1d093a4a4:  08 c1 3a 91   add	x8, x8, #0xeb0 ; "\u200e"
+0x1d093a4a8:  69 84 29 f0   adrp	x9, 0x2239c9000
+0x1d093a4ac:  29 41 3a 91   add	x9, x9, #0xe90 ; "\u200f"
+0x1d093a4b0:  7f 07 00 f1   cmp	x27, #0x1
+0x1d093a4b4:  20 01 88 9a   csel	x0, x9, x8, eq
+0x1d093a4b8:  e2 03 19 aa   mov	x2, x25
+0x1d093a4bc:  89 dd 30 94   bl	_objc_msgSend$stringByAppendingString:
+0x1d093a4c0:  fd 45 31 94   bl	0x1d158bcb4
+0x1d093a4c4:  f6 03 00 aa   mov	x22, x0
+0x1d093a4c8:  58 46 31 94   bl	0x1d158be28
+0x1d093a4cc:  fc 00 00 14   b	loc_1d093a8bc ; ⤵ 0x3f0
+0x1d093a4d0:  09 cc 00 94   bl	_CKFrameworkBundle
+0x1d093a4d4:  f8 45 31 94   bl	0x1d158bcb4
+0x1d093a4d8:  f5 03 00 aa   mov	x21, x0
+0x1d093a4dc:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a4e0:  42 c0 18 91   add	x2, x2, #0x630 ; "MESSAGE_STATUS_SENTTOEMAIL"
+0x1d093a4e4:  12 00 00 14   b	loc_1d093a52c ; ⤵ 0x48
+0x1d093a4e8:  03 cc 00 94   bl	_CKFrameworkBundle
+0x1d093a4ec:  f2 45 31 94   bl	0x1d158bcb4
+0x1d093a4f0:  f5 03 00 aa   mov	x21, x0
+0x1d093a4f4:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a4f8:  42 c0 1a 91   add	x2, x2, #0x6b0 ; "MESSAGE_STATUS_RAISETOTALK"
+0x1d093a4fc:  0c 00 00 14   b	loc_1d093a52c ; ⤵ 0x30
+0x1d093a500:  ; loc_1d093a500
+0x1d093a500:  fd cb 00 94   bl	_CKFrameworkBundle
+0x1d093a504:  ec 45 31 94   bl	0x1d158bcb4
+0x1d093a508:  f5 03 00 aa   mov	x21, x0
+0x1d093a50c:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a510:  42 c0 13 91   add	x2, x2, #0x4f0 ; "MESSAGE_STATUS_PLAYED"
+0x1d093a514:  17 00 00 14   b	loc_1d093a570 ; ⤵ 0x5c
+0x1d093a518:  ; loc_1d093a518
+0x1d093a518:  f7 cb 00 94   bl	_CKFrameworkBundle
+0x1d093a51c:  e6 45 31 94   bl	0x1d158bcb4
+0x1d093a520:  f5 03 00 aa   mov	x21, x0
+0x1d093a524:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a528:  42 40 0d 91   add	x2, x2, #0x350 ; "MESSAGE_STATUS_NOSTATUS"
+0x1d093a52c:  ; loc_1d093a52c
+0x1d093a52c:  63 84 29 f0   adrp	x3, 0x2239c9000
+0x1d093a530:  63 c0 14 91   add	x3, x3, #0x530 ; ""
+0x1d093a534:  64 84 29 f0   adrp	x4, 0x2239c9000
+0x1d093a538:  84 40 22 91   add	x4, x4, #0x890 ; "ChatKit"
+0x1d093a53c:  d9 cb 2f 94   bl	_objc_msgSend$localizedStringForKey:value:table:
+0x1d093a540:  dd 45 31 94   bl	0x1d158bcb4
+0x1d093a544:  f6 03 00 aa   mov	x22, x0
+0x1d093a548:  2c 46 31 94   bl	0x1d158bdf8
+0x1d093a54c:  08 00 80 52   mov	w8, #0
+0x1d093a550:  17 00 80 d2   mov	x23, #0
+0x1d093a554:  ; loc_1d093a554
+0x1d093a554:  15 00 80 d2   mov	x21, #0
+0x1d093a558:  e0 00 00 14   b	loc_1d093a8d8 ; ⤵ 0x380
+0x1d093a55c:  ; loc_1d093a55c
+0x1d093a55c:  e6 cb 00 94   bl	_CKFrameworkBundle
+0x1d093a560:  d5 45 31 94   bl	0x1d158bcb4
+0x1d093a564:  f5 03 00 aa   mov	x21, x0
+0x1d093a568:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a56c:  42 40 11 91   add	x2, x2, #0x450 ; "MESSAGE_STATUS_READ"
+0x1d093a570:  ; loc_1d093a570
+0x1d093a570:  63 84 29 f0   adrp	x3, 0x2239c9000
+0x1d093a574:  63 c0 14 91   add	x3, x3, #0x530 ; ""
+0x1d093a578:  64 84 29 f0   adrp	x4, 0x2239c9000
+0x1d093a57c:  84 40 22 91   add	x4, x4, #0x890 ; "ChatKit"
+0x1d093a580:  c8 cb 2f 94   bl	_objc_msgSend$localizedStringForKey:value:table:
+0x1d093a584:  cc 45 31 94   bl	0x1d158bcb4
+0x1d093a588:  f6 03 00 aa   mov	x22, x0
+0x1d093a58c:  1b 46 31 94   bl	0x1d158bdf8
+0x1d093a590:  15 00 80 d2   mov	x21, #0
+0x1d093a594:  cd 00 00 14   b	loc_1d093a8c8 ; ⤵ 0x334
+0x1d093a598:  ; loc_1d093a598
+0x1d093a598:  e0 03 13 aa   mov	x0, x19
+0x1d093a59c:  41 33 2f 94   bl	_objc_msgSend$count
+0x1d093a5a0:  1f 04 00 f1   cmp	x0, #0x1
+0x1d093a5a4:  80 1c 00 54   b.eq	loc_1d093a934 ; ⤵ 0x390
+0x1d093a5a8:  e2 03 00 aa   mov	x2, x0
+0x1d093a5ac:  e0 1d 00 b5   cbnz	x0, loc_1d093a968 ; ⤵ 0x3bc
+0x1d093a5b0:  d1 cb 00 94   bl	_CKFrameworkBundle
+0x1d093a5b4:  c0 45 31 94   bl	0x1d158bcb4
+0x1d093a5b8:  f5 03 00 aa   mov	x21, x0
+0x1d093a5bc:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a5c0:  42 40 16 91   add	x2, x2, #0x590 ; "MESSAGE_STATUS_SAVED"
+0x1d093a5c4:  e1 00 00 14   b	loc_1d093a948 ; ⤵ 0x384
+0x1d093a5c8:  ; loc_1d093a5c8
+0x1d093a5c8:  88 8c 29 90   adrp	x8, 0x223aca000
+0x1d093a5cc:  00 11 47 f9   ldr	x0, [x8, #0xe20] ; __got._OBJC_CLASS_$_CKMessageStatusChatItem
+0x1d093a5d0:  9c ee 30 94   bl	_objc_msgSend$thisWeekRelativeDateFormatter
+0x1d093a5d4:  b8 45 31 94   bl	0x1d158bcb4
+0x1d093a5d8:  f9 03 00 aa   mov	x25, x0
+0x1d093a5dc:  ff 7b 00 39   strb	wzr, [sp, #0x1e]
+0x1d093a5e0:  e3 7b 00 91   add	x3, sp, #0x1e
+0x1d093a5e4:  e2 03 17 aa   mov	x2, x23
+0x1d093a5e8:  b6 dd 30 94   bl	_objc_msgSend$stringFromDate:isRelative:
+0x1d093a5ec:  b2 45 31 94   bl	0x1d158bcb4
+0x1d093a5f0:  f5 03 00 aa   mov	x21, x0
+0x1d093a5f4:  c8 80 28 d0   adrp	x8, 0x221954000
+0x1d093a5f8:  16 fd 45 f9   ldr	x22, [x8, #0xbf8]
+0x1d093a5fc:  fb 7b 40 39   ldrb	w27, [sp, #0x1e]
+0x1d093a600:  bd cb 00 94   bl	_CKFrameworkBundle
+0x1d093a604:  ac 45 31 94   bl	0x1d158bcb4
+0x1d093a608:  fa 03 00 aa   mov	x26, x0
+0x1d093a60c:  a8 84 29 b0   adrp	x8, 0x2239cf000
+0x1d093a610:  08 c1 12 91   add	x8, x8, #0x4b0 ; "MESSAGE_STATUS_PLAYED_DAY"
+0x1d093a614:  a9 84 29 b0   adrp	x9, 0x2239cf000
+0x1d093a618:  29 41 12 91   add	x9, x9, #0x490 ; "MESSAGE_STATUS_PLAYED_RELATIVE_DAY"
+0x1d093a61c:  27 00 00 14   b	loc_1d093a6b8 ; ⤵ 0x9c
+0x1d093a620:  ; loc_1d093a620
+0x1d093a620:  88 8c 29 90   adrp	x8, 0x223aca000
+0x1d093a624:  00 11 47 f9   ldr	x0, [x8, #0xe20] ; __got._OBJC_CLASS_$_CKMessageStatusChatItem
+0x1d093a628:  4e f3 30 94   bl	_objc_msgSend$todayDateFormatter
+0x1d093a62c:  a2 45 31 94   bl	0x1d158bcb4
+0x1d093a630:  f9 03 00 aa   mov	x25, x0
+0x1d093a634:  e2 03 17 aa   mov	x2, x23
+0x1d093a638:  9a dd 30 94   bl	_objc_msgSend$stringFromDate:
+0x1d093a63c:  9e 45 31 94   bl	0x1d158bcb4
+0x1d093a640:  f5 03 00 aa   mov	x21, x0
+0x1d093a644:  c8 80 28 d0   adrp	x8, 0x221954000
+0x1d093a648:  16 fd 45 f9   ldr	x22, [x8, #0xbf8]
+0x1d093a64c:  aa cb 00 94   bl	_CKFrameworkBundle
+0x1d093a650:  99 45 31 94   bl	0x1d158bcb4
+0x1d093a654:  fa 03 00 aa   mov	x26, x0
+0x1d093a658:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a65c:  42 40 13 91   add	x2, x2, #0x4d0 ; "MESSAGE_STATUS_PLAYED_TIME"
+0x1d093a660:  41 00 00 14   b	loc_1d093a764 ; ⤵ 0x104
+0x1d093a664:  ; loc_1d093a664
+0x1d093a664:  88 8c 29 90   adrp	x8, 0x223aca000
+0x1d093a668:  00 11 47 f9   ldr	x0, [x8, #0xe20] ; __got._OBJC_CLASS_$_CKMessageStatusChatItem
+0x1d093a66c:  75 ee 30 94   bl	_objc_msgSend$thisWeekRelativeDateFormatter
+0x1d093a670:  91 45 31 94   bl	0x1d158bcb4
+0x1d093a674:  f9 03 00 aa   mov	x25, x0
+0x1d093a678:  ff 7f 00 39   strb	wzr, [sp, #0x1f]
+0x1d093a67c:  e3 7f 00 91   add	x3, sp, #0x1f
+0x1d093a680:  e2 03 17 aa   mov	x2, x23
+0x1d093a684:  8f dd 30 94   bl	_objc_msgSend$stringFromDate:isRelative:
+0x1d093a688:  8b 45 31 94   bl	0x1d158bcb4
+0x1d093a68c:  f5 03 00 aa   mov	x21, x0
+0x1d093a690:  c8 80 28 d0   adrp	x8, 0x221954000
+0x1d093a694:  16 fd 45 f9   ldr	x22, [x8, #0xbf8]
+0x1d093a698:  fb 7f 40 39   ldrb	w27, [sp, #0x1f]
+0x1d093a69c:  96 cb 00 94   bl	_CKFrameworkBundle
+0x1d093a6a0:  85 45 31 94   bl	0x1d158bcb4
+0x1d093a6a4:  fa 03 00 aa   mov	x26, x0
+0x1d093a6a8:  a8 84 29 b0   adrp	x8, 0x2239cf000
+0x1d093a6ac:  08 41 10 91   add	x8, x8, #0x410 ; "MESSAGE_STATUS_READ_DAY"
+0x1d093a6b0:  a9 84 29 b0   adrp	x9, 0x2239cf000
+0x1d093a6b4:  29 c1 0f 91   add	x9, x9, #0x3f0 ; "MESSAGE_STATUS_READ_RELATIVE_DAY"
+0x1d093a6b8:  ; loc_1d093a6b8
+0x1d093a6b8:  7f 03 00 71   cmp	w27, #0
+0x1d093a6bc:  22 11 88 9a   csel	x2, x9, x8, ne
+0x1d093a6c0:  29 00 00 14   b	loc_1d093a764 ; ⤵ 0xa4
+0x1d093a6c4:  ; loc_1d093a6c4
+0x1d093a6c4:  88 8c 29 90   adrp	x8, 0x223aca000
+0x1d093a6c8:  00 11 47 f9   ldr	x0, [x8, #0xe20] ; __got._OBJC_CLASS_$_CKMessageStatusChatItem
+0x1d093a6cc:  5d ee 30 94   bl	_objc_msgSend$thisWeekRelativeDateFormatter
+0x1d093a6d0:  79 45 31 94   bl	0x1d158bcb4
+0x1d093a6d4:  fa 03 00 aa   mov	x26, x0
+0x1d093a6d8:  ff 77 00 39   strb	wzr, [sp, #0x1d]
+0x1d093a6dc:  e3 77 00 91   add	x3, sp, #0x1d
+0x1d093a6e0:  e2 03 18 aa   mov	x2, x24
+0x1d093a6e4:  77 dd 30 94   bl	_objc_msgSend$stringFromDate:isRelative:
+0x1d093a6e8:  73 45 31 94   bl	0x1d158bcb4
+0x1d093a6ec:  f5 03 00 aa   mov	x21, x0
+0x1d093a6f0:  c8 80 28 d0   adrp	x8, 0x221954000
+0x1d093a6f4:  16 fd 45 f9   ldr	x22, [x8, #0xbf8]
+0x1d093a6f8:  fb 77 40 39   ldrb	w27, [sp, #0x1d]
+0x1d093a6fc:  7e cb 00 94   bl	_CKFrameworkBundle
+0x1d093a700:  6d 45 31 94   bl	0x1d158bcb4
+0x1d093a704:  f9 03 00 aa   mov	x25, x0
+0x1d093a708:  a8 84 29 b0   adrp	x8, 0x2239cf000
+0x1d093a70c:  08 41 15 91   add	x8, x8, #0x550 ; "MESSAGE_STATUS_SAVED_DAY"
+0x1d093a710:  a9 84 29 b0   adrp	x9, 0x2239cf000
+0x1d093a714:  29 c1 14 91   add	x9, x9, #0x530 ; "MESSAGE_STATUS_SAVED_RELATIVE_DAY"
+0x1d093a718:  7f 03 00 71   cmp	w27, #0
+0x1d093a71c:  22 11 88 9a   csel	x2, x9, x8, ne
+0x1d093a720:  45 00 00 14   b	loc_1d093a834 ; ⤵ 0x114
+0x1d093a724:  ; loc_1d093a724
+0x1d093a724:  88 8c 29 90   adrp	x8, 0x223aca000
+0x1d093a728:  00 11 47 f9   ldr	x0, [x8, #0xe20] ; __got._OBJC_CLASS_$_CKMessageStatusChatItem
+0x1d093a72c:  0d f3 30 94   bl	_objc_msgSend$todayDateFormatter
+0x1d093a730:  61 45 31 94   bl	0x1d158bcb4
+0x1d093a734:  f9 03 00 aa   mov	x25, x0
+0x1d093a738:  e2 03 17 aa   mov	x2, x23
+0x1d093a73c:  59 dd 30 94   bl	_objc_msgSend$stringFromDate:
+0x1d093a740:  5d 45 31 94   bl	0x1d158bcb4
+0x1d093a744:  f5 03 00 aa   mov	x21, x0
+0x1d093a748:  c8 80 28 d0   adrp	x8, 0x221954000
+0x1d093a74c:  16 fd 45 f9   ldr	x22, [x8, #0xbf8]
+0x1d093a750:  69 cb 00 94   bl	_CKFrameworkBundle
+0x1d093a754:  58 45 31 94   bl	0x1d158bcb4
+0x1d093a758:  fa 03 00 aa   mov	x26, x0
+0x1d093a75c:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a760:  42 c0 10 91   add	x2, x2, #0x430 ; "MESSAGE_STATUS_READ_TIME"
+0x1d093a764:  ; loc_1d093a764
+0x1d093a764:  63 84 29 f0   adrp	x3, 0x2239c9000
+0x1d093a768:  63 c0 14 91   add	x3, x3, #0x530 ; ""
+0x1d093a76c:  64 84 29 f0   adrp	x4, 0x2239c9000
+0x1d093a770:  84 40 22 91   add	x4, x4, #0x890 ; "ChatKit"
+0x1d093a774:  4b cb 2f 94   bl	_objc_msgSend$localizedStringForKey:value:table:
+0x1d093a778:  4f 45 31 94   bl	0x1d158bcb4
+0x1d093a77c:  fb 03 00 aa   mov	x27, x0
+0x1d093a780:  f5 03 00 f9   str	x21, [sp]
+0x1d093a784:  e0 03 16 aa   mov	x0, x22
+0x1d093a788:  e2 03 1b aa   mov	x2, x27
+0x1d093a78c:  8d dd 30 94   bl	_objc_msgSend$stringWithFormat:
+0x1d093a790:  49 45 31 94   bl	0x1d158bcb4
+0x1d093a794:  fc 03 00 aa   mov	x28, x0
+0x1d093a798:  aa 45 31 94   bl	0x1d158be40
+0x1d093a79c:  a6 45 31 94   bl	0x1d158be34
+0x1d093a7a0:  e8 8a 28 d0   adrp	x8, 0x221a98000
+0x1d093a7a4:  00 59 45 f9   ldr	x0, [x8, #0xab0]
+0x1d093a7a8:  ee bc 30 94   bl	_objc_msgSend$sharedApplication
+0x1d093a7ac:  42 45 31 94   bl	0x1d158bcb4
+0x1d093a7b0:  f6 03 00 aa   mov	x22, x0
+0x1d093a7b4:  a3 14 31 94   bl	_objc_msgSend$userInterfaceLayoutDirection
+0x1d093a7b8:  fa 03 00 aa   mov	x26, x0
+0x1d093a7bc:  92 45 31 94   bl	0x1d158be04
+0x1d093a7c0:  68 84 29 f0   adrp	x8, 0x2239c9000
+0x1d093a7c4:  08 c1 3a 91   add	x8, x8, #0xeb0 ; "\u200e"
+0x1d093a7c8:  69 84 29 f0   adrp	x9, 0x2239c9000
+0x1d093a7cc:  29 41 3a 91   add	x9, x9, #0xe90 ; "\u200f"
+0x1d093a7d0:  5f 07 00 f1   cmp	x26, #0x1
+0x1d093a7d4:  20 01 88 9a   csel	x0, x9, x8, eq
+0x1d093a7d8:  e2 03 1c aa   mov	x2, x28
+0x1d093a7dc:  c1 dc 30 94   bl	_objc_msgSend$stringByAppendingString:
+0x1d093a7e0:  35 45 31 94   bl	0x1d158bcb4
+0x1d093a7e4:  f6 03 00 aa   mov	x22, x0
+0x1d093a7e8:  99 45 31 94   bl	0x1d158be4c
+0x1d093a7ec:  8f 45 31 94   bl	0x1d158be28
+0x1d093a7f0:  36 00 00 14   b	loc_1d093a8c8 ; ⤵ 0xd8
+0x1d093a7f4:  ; loc_1d093a7f4
+0x1d093a7f4:  88 8c 29 90   adrp	x8, 0x223aca000
+0x1d093a7f8:  00 11 47 f9   ldr	x0, [x8, #0xe20] ; __got._OBJC_CLASS_$_CKMessageStatusChatItem
+0x1d093a7fc:  d9 f2 30 94   bl	_objc_msgSend$todayDateFormatter
+0x1d093a800:  2d 45 31 94   bl	0x1d158bcb4
+0x1d093a804:  fa 03 00 aa   mov	x26, x0
+0x1d093a808:  e2 03 18 aa   mov	x2, x24
+0x1d093a80c:  25 dd 30 94   bl	_objc_msgSend$stringFromDate:
+0x1d093a810:  29 45 31 94   bl	0x1d158bcb4
+0x1d093a814:  f5 03 00 aa   mov	x21, x0
+0x1d093a818:  c8 80 28 d0   adrp	x8, 0x221954000
+0x1d093a81c:  16 fd 45 f9   ldr	x22, [x8, #0xbf8]
+0x1d093a820:  35 cb 00 94   bl	_CKFrameworkBundle
+0x1d093a824:  24 45 31 94   bl	0x1d158bcb4
+0x1d093a828:  f9 03 00 aa   mov	x25, x0
+0x1d093a82c:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a830:  42 c0 15 91   add	x2, x2, #0x570 ; "MESSAGE_STATUS_SAVED_TIME"
+0x1d093a834:  ; loc_1d093a834
+0x1d093a834:  63 84 29 f0   adrp	x3, 0x2239c9000
+0x1d093a838:  63 c0 14 91   add	x3, x3, #0x530 ; ""
+0x1d093a83c:  64 84 29 f0   adrp	x4, 0x2239c9000
+0x1d093a840:  84 40 22 91   add	x4, x4, #0x890 ; "ChatKit"
+0x1d093a844:  17 cb 2f 94   bl	_objc_msgSend$localizedStringForKey:value:table:
+0x1d093a848:  1b 45 31 94   bl	0x1d158bcb4
+0x1d093a84c:  fb 03 00 aa   mov	x27, x0
+0x1d093a850:  f5 03 00 f9   str	x21, [sp]
+0x1d093a854:  e0 03 16 aa   mov	x0, x22
+0x1d093a858:  e2 03 1b aa   mov	x2, x27
+0x1d093a85c:  59 dd 30 94   bl	_objc_msgSend$stringWithFormat:
+0x1d093a860:  15 45 31 94   bl	0x1d158bcb4
+0x1d093a864:  fc 03 00 aa   mov	x28, x0
+0x1d093a868:  76 45 31 94   bl	0x1d158be40
+0x1d093a86c:  6f 45 31 94   bl	0x1d158be28
+0x1d093a870:  e8 8a 28 d0   adrp	x8, 0x221a98000
+0x1d093a874:  00 59 45 f9   ldr	x0, [x8, #0xab0]
+0x1d093a878:  ba bc 30 94   bl	_objc_msgSend$sharedApplication
+0x1d093a87c:  0e 45 31 94   bl	0x1d158bcb4
+0x1d093a880:  f6 03 00 aa   mov	x22, x0
+0x1d093a884:  6f 14 31 94   bl	_objc_msgSend$userInterfaceLayoutDirection
+0x1d093a888:  f9 03 00 aa   mov	x25, x0
+0x1d093a88c:  5e 45 31 94   bl	0x1d158be04
+0x1d093a890:  68 84 29 f0   adrp	x8, 0x2239c9000
+0x1d093a894:  08 c1 3a 91   add	x8, x8, #0xeb0 ; "\u200e"
+0x1d093a898:  69 84 29 f0   adrp	x9, 0x2239c9000
+0x1d093a89c:  29 41 3a 91   add	x9, x9, #0xe90 ; "\u200f"
+0x1d093a8a0:  3f 07 00 f1   cmp	x25, #0x1
+0x1d093a8a4:  20 01 88 9a   csel	x0, x9, x8, eq
+0x1d093a8a8:  e2 03 1c aa   mov	x2, x28
+0x1d093a8ac:  8d dc 30 94   bl	_objc_msgSend$stringByAppendingString:
+0x1d093a8b0:  01 45 31 94   bl	0x1d158bcb4
+0x1d093a8b4:  f6 03 00 aa   mov	x22, x0
+0x1d093a8b8:  65 45 31 94   bl	0x1d158be4c
+0x1d093a8bc:  ; loc_1d093a8bc
+0x1d093a8bc:  5e 45 31 94   bl	0x1d158be34
+0x1d093a8c0:  e8 0b 40 f9   ldr	x8, [sp, #0x10]
+0x1d093a8c4:  68 45 31 94   bl	0x1d158be64
+0x1d093a8c8:  ; loc_1d093a8c8
+0x1d093a8c8:  55 45 31 94   bl	0x1d158be1c
+0x1d093a8cc:  ; loc_1d093a8cc
+0x1d093a8cc:  51 45 31 94   bl	0x1d158be10
+0x1d093a8d0:  08 00 80 52   mov	w8, #0
+0x1d093a8d4:  17 00 80 d2   mov	x23, #0
+0x1d093a8d8:  ; loc_1d093a8d8
+0x1d093a8d8:  e8 03 00 39   strb	w8, [sp]
+0x1d093a8dc:  e0 03 13 aa   mov	x0, x19
+0x1d093a8e0:  e2 03 16 aa   mov	x2, x22
+0x1d093a8e4:  e3 03 14 aa   mov	x3, x20
+0x1d093a8e8:  e4 03 15 aa   mov	x4, x21
+0x1d093a8ec:  05 00 80 d2   mov	x5, #0
+0x1d093a8f0:  06 00 80 d2   mov	x6, #0
+0x1d093a8f4:  e7 03 17 aa   mov	x7, x23
+0x1d093a8f8:  9a b6 2e 94   bl	_objc_msgSend$_styledStatusTextWithStatusText:orientation:dateSubText:buttonSubText:errorSubText:overrideTextColor:shouldReplaceWarningIcon:
+0x1d093a8fc:  ee 44 31 94   bl	0x1d158bcb4
+0x1d093a900:  f3 03 00 aa   mov	x19, x0
+0x1d093a904:  43 45 31 94   bl	0x1d158be10
+0x1d093a908:  3c 45 31 94   bl	0x1d158bdf8
+0x1d093a90c:  3e 45 31 94   bl	0x1d158be04
+0x1d093a910:  e0 03 13 aa   mov	x0, x19
+0x1d093a914:  fd 7b 47 a9   ldp	fp, lr, [sp, #0x70]
+0x1d093a918:  f4 4f 46 a9   ldp	x20, x19, [sp, #0x60]
+0x1d093a91c:  f6 57 45 a9   ldp	x22, x21, [sp, #0x50]
+0x1d093a920:  f8 5f 44 a9   ldp	x24, x23, [sp, #0x40]
+0x1d093a924:  fa 67 43 a9   ldp	x26, x25, [sp, #0x30]
+0x1d093a928:  fc 6f 42 a9   ldp	x28, x27, [sp, #0x20]
+0x1d093a92c:  ff 03 02 91   add	sp, sp, #0x80
+0x1d093a930:  db 44 31 14   b	0x1d158bc9c
+0x1d093a934:  ; loc_1d093a934
+0x1d093a934:  f0 ca 00 94   bl	_CKFrameworkBundle
+0x1d093a938:  df 44 31 94   bl	0x1d158bcb4
+0x1d093a93c:  f5 03 00 aa   mov	x21, x0
+0x1d093a940:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a944:  42 c0 16 91   add	x2, x2, #0x5b0 ; "MESSAGE_STATUS_SAVED_GROUP_ONE"
+0x1d093a948:  ; loc_1d093a948
+0x1d093a948:  63 84 29 f0   adrp	x3, 0x2239c9000
+0x1d093a94c:  63 c0 14 91   add	x3, x3, #0x530 ; ""
+0x1d093a950:  64 84 29 f0   adrp	x4, 0x2239c9000
+0x1d093a954:  84 40 22 91   add	x4, x4, #0x890 ; "ChatKit"
+0x1d093a958:  d2 ca 2f 94   bl	_objc_msgSend$localizedStringForKey:value:table:
+0x1d093a95c:  d6 44 31 94   bl	0x1d158bcb4
+0x1d093a960:  f6 03 00 aa   mov	x22, x0
+0x1d093a964:  34 00 00 14   b	loc_1d093aa34 ; ⤵ 0xd0
+0x1d093a968:  ; loc_1d093a968
+0x1d093a968:  c8 80 28 d0   adrp	x8, 0x221954000
+0x1d093a96c:  00 59 45 f9   ldr	x0, [x8, #0xab0]
+0x1d093a970:  cc ec 2f 94   bl	_objc_msgSend$numberWithUnsignedInteger:
+0x1d093a974:  d0 44 31 94   bl	0x1d158bcb4
+0x1d093a978:  f5 03 00 aa   mov	x21, x0
+0x1d093a97c:  c8 80 28 d0   adrp	x8, 0x221954000
+0x1d093a980:  16 fd 45 f9   ldr	x22, [x8, #0xbf8]
+0x1d093a984:  dc ca 00 94   bl	_CKFrameworkBundle
+0x1d093a988:  cb 44 31 94   bl	0x1d158bcb4
+0x1d093a98c:  f8 03 00 aa   mov	x24, x0
+0x1d093a990:  a2 84 29 b0   adrp	x2, 0x2239cf000
+0x1d093a994:  42 40 17 91   add	x2, x2, #0x5d0 ; "MESSAGE_STATUS_SAVED_GROUP_MULTIPLE"
+0x1d093a998:  63 84 29 f0   adrp	x3, 0x2239c9000
+0x1d093a99c:  63 c0 14 91   add	x3, x3, #0x530 ; ""
+0x1d093a9a0:  64 84 29 f0   adrp	x4, 0x2239c9000
+0x1d093a9a4:  84 40 22 91   add	x4, x4, #0x890 ; "ChatKit"
+0x1d093a9a8:  be ca 2f 94   bl	_objc_msgSend$localizedStringForKey:value:table:
+0x1d093a9ac:  c2 44 31 94   bl	0x1d158bcb4
+0x1d093a9b0:  f9 03 00 aa   mov	x25, x0
+0x1d093a9b4:  e0 03 15 aa   mov	x0, x21
+0x1d093a9b8:  d2 67 2e 94   bl	_objc_msgSend$__ck_localizedString
+0x1d093a9bc:  be 44 31 94   bl	0x1d158bcb4
+0x1d093a9c0:  fa 03 00 aa   mov	x26, x0
+0x1d093a9c4:  e0 03 00 f9   str	x0, [sp]
+0x1d093a9c8:  e0 03 16 aa   mov	x0, x22
+0x1d093a9cc:  e2 03 19 aa   mov	x2, x25
+0x1d093a9d0:  fc dc 30 94   bl	_objc_msgSend$stringWithFormat:
+0x1d093a9d4:  b8 44 31 94   bl	0x1d158bcb4
+0x1d093a9d8:  fb 03 00 aa   mov	x27, x0
+0x1d093a9dc:  16 45 31 94   bl	0x1d158be34
+0x1d093a9e0:  12 45 31 94   bl	0x1d158be28
+0x1d093a9e4:  0e 45 31 94   bl	0x1d158be1c
+0x1d093a9e8:  e8 8a 28 d0   adrp	x8, 0x221a98000
+0x1d093a9ec:  00 59 45 f9   ldr	x0, [x8, #0xab0]
+0x1d093a9f0:  5c bc 30 94   bl	_objc_msgSend$sharedApplication
+0x1d093a9f4:  b0 44 31 94   bl	0x1d158bcb4
+0x1d093a9f8:  f6 03 00 aa   mov	x22, x0
+0x1d093a9fc:  11 14 31 94   bl	_objc_msgSend$userInterfaceLayoutDirection
+0x1d093aa00:  f8 03 00 aa   mov	x24, x0
+0x1d093aa04:  00 45 31 94   bl	0x1d158be04
+0x1d093aa08:  68 84 29 f0   adrp	x8, 0x2239c9000
+0x1d093aa0c:  08 c1 3a 91   add	x8, x8, #0xeb0 ; "\u200e"
+0x1d093aa10:  69 84 29 f0   adrp	x9, 0x2239c9000
+0x1d093aa14:  29 41 3a 91   add	x9, x9, #0xe90 ; "\u200f"
+0x1d093aa18:  1f 07 00 f1   cmp	x24, #0x1
+0x1d093aa1c:  20 01 88 9a   csel	x0, x9, x8, eq
+0x1d093aa20:  e2 03 1b aa   mov	x2, x27
+0x1d093aa24:  2f dc 30 94   bl	_objc_msgSend$stringByAppendingString:
+0x1d093aa28:  a3 44 31 94   bl	0x1d158bcb4
+0x1d093aa2c:  f6 03 00 aa   mov	x22, x0
+0x1d093aa30:  04 45 31 94   bl	0x1d158be40
+0x1d093aa34:  ; loc_1d093aa34
+0x1d093aa34:  f1 44 31 94   bl	0x1d158bdf8
+0x1d093aa38:  15 00 80 d2   mov	x21, #0
+0x1d093aa3c:  a4 ff ff 17   b	loc_1d093a8cc ; ⤴ -0x170
+

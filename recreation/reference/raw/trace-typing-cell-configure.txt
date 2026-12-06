@@ -1,0 +1,129 @@
+(lldb) process attach --pid 72831
+Process 72831 stopped
+* thread #1, queue = 'com.apple.main-thread', stop reason = signal SIGSTOP
+       frame #0: 0x0000000104f5cb5c libsystem_kernel.dylib`mach_msg2_trap + 8
+libsystem_kernel.dylib`mach_msg2_trap:
+->  0x104f5cb5c <+8>: ret    
+
+libsystem_kernel.dylib`macx_swapon:
+    0x104f5cb60 <+0>: mov    x16, #-0x30               ; =-48 
+    0x104f5cb64 <+4>: svc    #0x80
+    0x104f5cb68 <+8>: ret    
+Target 0: (MessagesRecreation) stopped.
+Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/4A2ABCF2-B093-45C7-A03C-D4A1A6159902/MessagesRecreation.app/MessagesRecreation".
+Architecture set to: arm64-apple-ios-simulator.
+(lldb) command source -s 0 '/tmp/tracecell2.lldb'
+Executing commands in '/tmp/tracecell2.lldb'.
+(lldb) po (id)[(id)NSClassFromString(@"CKTranscriptTypingIndicatorCell") performSelector:(SEL)NSSelectorFromString(@"_shortMethodDescription")]
+<CKTranscriptTypingIndicatorCell: 0x22ea86b78>:
+in CKTranscriptTypingIndicatorCell:
+	Properties:
+		@property (retain, nonatomic) CKTypingView* typingView;  (@synthesize typingView = _typingView;)
+		@property (retain, nonatomic) CALayer<CKTypingIndicatorLayerProtocol>* indicatorLayer;
+	Instance Methods:
+		- (void) .cxx_destruct; (0x1d0ceb320)
+		- (void) setOrientation:(char)arg1; (0x1d0ceaaec)
+		- (void) prepareForReuse; (0x1d0ceaaa4)
+		- (BOOL) _disableRasterizeInAnimations; (0x1d0ceb2d8)
+		- (id) initWithFrame:(struct CGRect)arg1; (0x1d0cea880)
+		- (void) setTraitCollection:(id)arg1; (0x1d0ceb034)
+		- (void) traitCollectionDidChange:(id)arg1; (0x1d0ceb058)
+		- (void) resetTypingView; (0x1d0cea9d0)
+		- (void) performRemoval:(^block)arg1; (0x1d0ceae1c)
+		- (void) _applyTraitCollection:(id)arg1 toIndicatorLayer:(id)arg2; (0x1d0ceb10c)
+		- (void) _updateGroupOpacityOnCellLayer; (0x1d0ceaa44)
+		- (void) ckLayerDidBecomeVisible:(BOOL)arg1; (0x1d0ceae6c)
+		- (void) configureForChatItem:(id)arg1 context:(id)arg2 animated:(BOOL)arg3 animationDuration:(double)arg4 animationCurve:(long)arg5; (0x1d0b5f610)
+		- (id) indicatorLayer; (0x1d0ceb188)
+		- (void) layoutSubviewsForAlignmentContents; (0x1d0ceabd0)
+		- (void) performInsertion:(^block)arg1; (0x1d0cead7c)
+		- (void) setIndicatorLayer:(id)arg1; (0x1d0ceae78)
+		- (void) setTraitCollectionForIndicatorLayer:(id)arg1; (0x1d0ceb0b8)
+		- (void) setTypingView:(id)arg1; (0x1d0ceb30c)
+		- (void) startGrowAnimation; (0x1d0ceb1c0)
+		- (void) startPulseAnimation; (0x1d0ceb208)
+		- (void) startShrinkAnimation; (0x1d0ceb290)
+		- (void) stopPulseAnimation; (0x1d0ceb24c)
+		- (id) typingView; (0x1d0cea950)
+(CKTranscriptMessageCell ...)
+
+(lldb) disassemble -n "-[CKTranscriptTypingIndicatorCell configureForChatItem:context:animated:animationDuration:animationCurve:]"
+ChatKit`-[CKTranscriptTypingIndicatorCell(CKChatItem) configureForChatItem:context:animated:animationDuration:animationCurve:]:
+    0x1d0b5f610 <+0>:   sub    sp, sp, #0x60
+    0x1d0b5f614 <+4>:   stp    d9, d8, [sp, #0x10]
+    0x1d0b5f618 <+8>:   stp    x24, x23, [sp, #0x20]
+    0x1d0b5f61c <+12>:  stp    x22, x21, [sp, #0x30]
+    0x1d0b5f620 <+16>:  stp    x20, x19, [sp, #0x40]
+    0x1d0b5f624 <+20>:  stp    x29, x30, [sp, #0x50]
+    0x1d0b5f628 <+24>:  add    x29, sp, #0x50
+    0x1d0b5f62c <+28>:  mov    x22, x5
+    0x1d0b5f630 <+32>:  mov.16b v8, v0
+    0x1d0b5f634 <+36>:  mov    x23, x4
+    0x1d0b5f638 <+40>:  mov    x20, x3
+    0x1d0b5f63c <+44>:  mov    x21, x0
+    0x1d0b5f640 <+48>:  bl     0x1d158bee8               ; symbol stub for: objc_retain_x2
+    0x1d0b5f644 <+52>:  mov    x19, x0
+    0x1d0b5f648 <+56>:  bl     0x1d158bef4               ; symbol stub for: objc_retain_x20
+    0x1d0b5f64c <+60>:  mov    x20, x0
+    0x1d0b5f650 <+64>:  adrp   x8, 339820
+    0x1d0b5f654 <+68>:  ldr    x0, [x8, #0x6f0]
+    0x1d0b5f658 <+72>:  bl     0x1d158bd74               ; symbol stub for: objc_opt_class
+    0x1d0b5f65c <+76>:  mov    x1, x0
+    0x1d0b5f660 <+80>:  mov    x0, x19
+    0x1d0b5f664 <+84>:  bl     0x1d158bd80               ; symbol stub for: objc_opt_isKindOfClass
+    0x1d0b5f668 <+88>:  tbz    w0, #0x0, 0x1d0b5f6e4     ; <+212>
+    0x1d0b5f66c <+92>:  adrp   x8, 339813
+    0x1d0b5f670 <+96>:  ldr    x8, [x8, #0xbd0]
+    0x1d0b5f674 <+100>: stp    x21, x8, [sp]
+    0x1d0b5f678 <+104>: adrp   x8, 424403
+    0x1d0b5f67c <+108>: add    x1, x8, #0xab1
+    0x1d0b5f680 <+112>: mov    x0, sp
+    0x1d0b5f684 <+116>: mov    x2, x19
+    0x1d0b5f688 <+120>: mov    x3, x20
+    0x1d0b5f68c <+124>: mov    x4, x23
+    0x1d0b5f690 <+128>: mov.16b v0, v8
+    0x1d0b5f694 <+132>: mov    x5, x22
+    0x1d0b5f698 <+136>: bl     0x1d158bd68               ; symbol stub for: objc_msgSendSuper2
+    0x1d0b5f69c <+140>: mov    x0, x19
+    0x1d0b5f6a0 <+144>: bl     0x1d151c4a0               ; objc_msgSend$indicatorLayer
+    0x1d0b5f6a4 <+148>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0b5f6a8 <+152>: mov    x22, x0
+    0x1d0b5f6ac <+156>: mov    x0, x21
+    0x1d0b5f6b0 <+160>: mov    x2, x22
+    0x1d0b5f6b4 <+164>: bl     0x1d1557300               ; objc_msgSend$setIndicatorLayer:
+    0x1d0b5f6b8 <+168>: bl     0x1d158be04               ; symbol stub for: objc_release_x22
+    0x1d0b5f6bc <+172>: mov    x0, x19
+    0x1d0b5f6c0 <+176>: bl     0x1d157a480               ; objc_msgSend$transcriptTraitCollection
+    0x1d0b5f6c4 <+180>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0b5f6c8 <+184>: mov    x22, x0
+    0x1d0b5f6cc <+188>: mov    x0, x21
+    0x1d0b5f6d0 <+192>: mov    x2, x22
+    0x1d0b5f6d4 <+196>: bl     0x1d1566da0               ; objc_msgSend$setTraitCollection:
+    0x1d0b5f6d8 <+200>: mov    x0, x21
+    0x1d0b5f6dc <+204>: bl     0x1d1570340               ; objc_msgSend$startPulseAnimation
+    0x1d0b5f6e0 <+208>: b      0x1d0b5f704               ; <+244>
+    0x1d0b5f6e4 <+212>: adrp   x0, 2088
+    0x1d0b5f6e8 <+216>: add    x0, x0, #0xc08            ; "CKTranscriptUnavailabilityIndicatorCell_CKChatItem"
+    0x1d0b5f6ec <+220>: bl     0x1d158ab5c               ; symbol stub for: IMLogHandleForCategory
+    0x1d0b5f6f0 <+224>: bl     0x1d158bcb4               ; symbol stub for: objc_claimAutoreleasedReturnValue
+    0x1d0b5f6f4 <+228>: mov    x22, x0
+    0x1d0b5f6f8 <+232>: mov    w1, #0x10                 ; =16 
+    0x1d0b5f6fc <+236>: bl     0x1d158c068               ; symbol stub for: os_log_type_enabled
+    0x1d0b5f700 <+240>: cbnz   w0, 0x1d0b5f72c           ; <+284>
+    0x1d0b5f704 <+244>: bl     0x1d158be04               ; symbol stub for: objc_release_x22
+    0x1d0b5f708 <+248>: bl     0x1d158bdec               ; symbol stub for: objc_release_x20
+    0x1d0b5f70c <+252>: bl     0x1d158bdd4               ; symbol stub for: objc_release_x19
+    0x1d0b5f710 <+256>: ldp    x29, x30, [sp, #0x50]
+    0x1d0b5f714 <+260>: ldp    x20, x19, [sp, #0x40]
+    0x1d0b5f718 <+264>: ldp    x22, x21, [sp, #0x30]
+    0x1d0b5f71c <+268>: ldp    x24, x23, [sp, #0x20]
+    0x1d0b5f720 <+272>: ldp    d9, d8, [sp, #0x10]
+    0x1d0b5f724 <+276>: add    sp, sp, #0x60
+    0x1d0b5f728 <+280>: ret    
+    0x1d0b5f72c <+284>: mov    x0, x19
+    0x1d0b5f730 <+288>: mov    x1, x22
+    0x1d0b5f734 <+292>: bl     0x1d12945ec               ; -[CKTranscriptTypingIndicatorCell(CKChatItem) configureForChatItem:context:animated:animationDuration:animationCurve:].cold.1
+    0x1d0b5f738 <+296>: b      0x1d0b5f704               ; <+244>
+(lldb) detach
+Process 72831 detached
+(lldb) quit
