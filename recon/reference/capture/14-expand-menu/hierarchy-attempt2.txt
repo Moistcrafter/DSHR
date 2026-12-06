@@ -1,0 +1,127 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.apple.MobileSMS
+Application UI orientation: Portrait
+Application, pid: 2387, label: 'Messages'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{-402.0, -874.0}, {1206.0, 2622.0}}, hitPoint: {201.0, 437.0}
+    Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         NavigationBar, {{0.0, 62.0}, {402.0, 95.3}}, identifier: 'Messages', hitPoint: {201.0, 109.7}
+          Button, {{16.0, 62.0}, {44.0, 44.0}}, identifier: 'BackButton', label: 'Back', hitPoint: {38.0, 84.0}
+          Button, {{171.0, 62.0}, {60.0, 60.0}}, label: 'Contact photo', hitPoint: {201.0, 92.0}
+           Image, {{171.0, 62.0}, {60.0, 60.0}}, hitPoint: {201.0, 92.0}
+          Button, {{104.3, 117.0}, {193.3, 32.3}}, identifier: 'ConversationTitle', label: '+1 (555) 564-8583', value: Show Conversation ..., hitPoint: {201.0, 133.2}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+            Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+               Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                Other, {{0.0, 482.0}, {402.0, 57.0}}, identifier: 'MessageEntryView', hitPoint: {201.0, 510.5}
+                 Other, {{0.0, 482.0}, {402.0, 57.0}}, hitPoint: {201.0, 510.5}
+                  Button, {{16.0, 483.0}, {40.0, 40.0}}, label: 'add', hitPoint: {36.0, 503.0}
+                 Other, {{0.0, 482.0}, {402.0, 57.0}}, hitPoint: {201.0, 510.5}
+                  Other, {{0.0, 482.0}, {402.0, 57.0}}, hitPoint: {201.0, 510.5}
+                   Other, {{0.0, 482.0}, {402.0, 57.0}}, hitPoint: {201.0, 510.5}
+                    Other, {{0.0, 482.0}, {402.0, 57.0}}, hitPoint: {201.0, 510.5}
+                     Other, {{0.0, 482.0}, {402.0, 57.0}}, hitPoint: {201.0, 510.5}
+                    Other, {{0.0, 482.0}, {402.0, 57.0}}, hitPoint: {201.0, 510.5}
+                 Other, {{68.0, 482.7}, {318.0, 40.3}}, hitPoint: {227.0, 502.8}
+                  ScrollView, {{68.0, 482.7}, {318.0, 40.3}}, hitPoint: {227.0, 502.8}
+                   TextField, {{79.0, 482.7}, {262.7, 40.3}}, identifier: 'messageBodyField', label: 'Message', placeholderValue: 'iMessage', Keyboard Focused, hitPoint: {210.3, 502.8}
+                      Other, {{71.8, 469.2}, {16.5, 16.5}}, hitPoint: {80.0, 477.4}
+                      Other, {{71.8, 469.2}, {16.5, 16.5}}, hitPoint: {80.0, 477.4}
+                    Other, {{308.7, 482.7}, {30.0, 40.3}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {323.7, 502.8}
+                     Other, {{335.7, 484.0}, {3.0, 36.0}}, hitPoint: {337.2, 502.0}
+                    Other, {{79.0, 499.8}, {262.7, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {210.3, 509.9}
+                     Other, {{82.0, 517.0}, {232.7, 3.0}}, hitPoint: {198.3, 518.5}
+                   Other, {{68.0, 482.8}, {313.0, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {224.5, 492.9}
+                    Other, {{71.0, 500.0}, {283.0, 3.0}}, hitPoint: {212.5, 501.5}
+                   Other, {{348.0, 499.7}, {30.0, 6.3}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {363.0, 502.8}
+                    Other, {{375.0, 467.0}, {3.0, 36.0}}, hitPoint: {376.5, 485.0}
+                   Other, {{348.0, 499.7}, {30.0, 6.3}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {363.0, 502.8}
+                    Other, {{375.0, 467.0}, {3.0, 36.0}}, hitPoint: {376.5, 485.0}
+                   Other, {{68.0, 482.8}, {313.0, 20.2}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {224.5, 492.9}
+                    Other, {{71.0, 500.0}, {283.0, 3.0}}, hitPoint: {212.5, 501.5}
+               CollectionView, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'TranscriptCollectionView', label: 'Messages', hitPoint: {201.0, 437.0}
+                Other, {{0.0, -0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                 Other, {{0.0, 0.0}, {402.0, 197.3}}, hitPoint: {201.0, 98.7}
+                 Other, {{0.0, 442.0}, {402.0, 432.0}}, hitPoint: {201.0, 658.0}
+                Other, {{0.0, -0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                Cell, {{0.0, 170.7}, {402.0, 26.3}}, hitPoint: {201.0, 183.8}
+                 Other, {{0.0, 170.7}, {402.0, 26.3}}, hitPoint: {201.0, 183.8}
+                  StaticText, {{16.0, 170.7}, {370.0, 26.3}}, hitPoint: {201.0, 183.8}
+                   StaticText, {{16.0, 170.7}, {370.0, 26.3}}, label: 'iMessage  Encrypted', hitPoint: {201.0, 183.8}
+                Cell, {{0.0, 211.7}, {402.0, 13.3}}, hitPoint: {201.0, 218.3}
+                 Other, {{0.0, 211.7}, {402.0, 13.3}}, hitPoint: {201.0, 218.3}
+                  StaticText, {{16.0, 211.7}, {370.0, 13.3}}, hitPoint: {201.0, 218.3}
+                   StaticText, {{16.0, 211.7}, {370.0, 13.3}}, label: 'Today 3:14 PM', hitPoint: {201.0, 218.3}
+                Cell, {{0.0, 231.9}, {402.0, 43.4}}, hitPoint: {201.0, 253.6}
+                 Other, {{0.0, 231.9}, {402.0, 43.4}}, hitPoint: {201.0, 253.6}
+                  Other, {{176.3, 231.9}, {37.7, 43.7}}, identifier: 'Sticker', hitPoint: {195.2, 253.7}
+                   Other, {{176.5, 231.9}, {37.5, 43.4}}, hitPoint: {195.3, 253.6}
+                    Other, {{176.5, 231.9}, {35.0, 35.0}}, hitPoint: {194.0, 249.4}
+                    Other, {{176.5, 231.9}, {37.5, 43.4}}, hitPoint: {195.3, 253.6}
+                     Other, {{177.0, 232.4}, {34.0, 34.0}}, hitPoint: {194.0, 249.4}
+                     Other, {{200.0, 259.6}, {10.0, 10.0}}, hitPoint: {205.0, 264.6}
+                     Other, {{209.0, 270.3}, {5.0, 5.0}}, hitPoint: {211.5, 272.8}
+                    Other, {{177.0, 232.4}, {34.0, 34.0}}, hitPoint: {194.0, 249.4}
+                     Other, {{178.0, 233.4}, {32.0, 32.0}}, hitPoint: {194.0, 249.4}
+                      Image, {{178.0, 233.4}, {32.0, 32.0}}, identifier: 'heart_108', hitPoint: {194.0, 249.4}
+                    Other, {{199.5, 259.1}, {11.0, 11.0}}, hitPoint: {205.0, 264.6}
+                    Other, {{208.5, 269.8}, {6.0, 6.0}}, hitPoint: {211.5, 272.8}
+                Cell, {{0.0, 259.7}, {402.0, 40.3}}, label: '+1 (555) 564-8583, hello from reference, +1 (555) 564-8583 loved this, 3:14 PM', hitPoint: {201.0, 279.8}
+                 Other, {{16.0, 259.7}, {181.3, 47.1}}, identifier: 'Sticker', label: '+1 (555) 564-8583, hello from reference, +1 (555) 564-8583 loved this, 3:14 PM', hitPoint: {106.7, 283.2}
+                  TextView, {{25.0, 259.7}, {163.3, 40.3}}, identifier: 'CKBalloonTextView', value: hello from reference, hitPoint: {106.7, 279.8}
+                   Other, {{25.0, 259.7}, {163.3, 40.3}}, hitPoint: {106.7, 279.8}
+                    Other, {{25.0, 259.7}, {163.3, 40.3}}, hitPoint: {106.7, 279.8}
+                     Other, {{25.0, 259.7}, {163.3, 40.3}}, hitPoint: {106.7, 279.8}
+                     Other, {{19.0, 268.7}, {206.0, 22.0}}, hitPoint: {122.0, 279.7}
+                Cell, {{0.0, 316.0}, {402.0, 70.0}}, hitPoint: {201.0, 351.0}
+                 Other, {{0.0, 316.0}, {402.0, 70.0}}, hitPoint: {201.0, 351.0}
+                  StaticText, {{20.3, 316.0}, {360.8, 26.3}}, hitPoint: {200.8, 329.1}
+                   StaticText, {{20.3, 316.0}, {360.8, 26.3}}, label: 'If you did not expect this message from an unknown sender, it may be spam.', hitPoint: {200.8, 329.1}
+                  Button, {{155.3, 352.3}, {91.0, 23.3}}, label: 'Report Spam', hitPoint: {200.8, 363.9}
+                   StaticText, {{165.3, 357.3}, {71.0, 13.3}}, label: 'Report Spam', hitPoint: {200.8, 363.9}
+                Other, {{369.0, 157.3}, {30.0, 324.7}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {384.0, 319.7}
+                 Other, {{396.0, 240.3}, {3.0, 238.7}}, hitPoint: {397.5, 359.7}
+                Other, {{369.0, 157.3}, {30.0, 324.7}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {384.0, 319.7}
+                 Other, {{396.0, 240.3}, {3.0, 238.7}}, hitPoint: {397.5, 359.7}
+            Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{-402.0, -874.0}, {1206.0, 2622.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Other, {{0.0, 0.0}, {804.0, 1748.0}}, hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+            Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 874.0}, {402.0, 270.0}}
+    Other, {{0.0, 874.0}, {402.0, 44.0}}, identifier: 'SystemInputAssistantView'
+     Other, {{0.0, 874.0}, {402.0, 44.0}}
+      Other, {{0.0, 874.0}, {402.0, 10.0}}, identifier: 'CenterPageView'
+       Other, {{0.0, 274.0}, {402.0, 1210.0}}, hitPoint: {201.0, 574.0}

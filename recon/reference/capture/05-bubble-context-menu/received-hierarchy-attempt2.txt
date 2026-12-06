@@ -1,0 +1,160 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.apple.MobileSMS
+Application UI orientation: Portrait
+Application, pid: 2387, label: 'Messages'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{16.0, 273.8}, {207.0, 54.0}}, label: 'Preview', hitPoint: {119.5, 300.8}
+     Other, {{16.0, 259.7}, {181.3, 47.1}}, identifier: 'Sticker', label: '+1 (555) 564-8583, hello from reference, +1 (555) 564-8583 loved this, 3:14 PM', hitPoint: {106.7, 283.2}
+      TextView, {{25.0, 259.7}, {163.3, 40.3}}, identifier: 'CKBalloonTextView', value: hello from reference, hitPoint: {106.7, 279.8}
+       Other, {{25.0, 259.7}, {163.3, 40.3}}, hitPoint: {106.7, 279.8}
+        Other, {{25.0, 259.7}, {163.3, 40.3}}, hitPoint: {106.7, 279.8}
+         Other, {{25.0, 259.7}, {163.3, 40.3}}, hitPoint: {106.7, 279.8}
+         Other, {{19.0, 268.7}, {206.0, 22.0}}, hitPoint: {122.0, 279.7}
+    Other, {{16.0, 343.7}, {250.0, 188.0}}, hitPoint: {141.0, 437.7}
+     Other, {{16.0, 343.7}, {250.0, 188.0}}, hitPoint: {141.0, 437.7}
+      Other, {{16.0, 343.7}, {250.0, 188.0}}, hitPoint: {141.0, 437.7}
+       Other, {{16.0, 343.7}, {250.0, 188.0}}, hitPoint: {141.0, 437.7}
+       CollectionView, {{16.0, 343.7}, {250.0, 874.0}}, hitPoint: {141.0, 608.8}
+        Cell, {{16.0, 353.7}, {250.0, 42.0}}, hitPoint: {141.0, 374.7}
+         Button, {{16.0, 353.7}, {250.0, 42.0}}, label: 'Copy', hitPoint: {141.0, 374.7}
+          Image, {{45.7, 363.0}, {21.0, 23.7}}, identifier: 'doc.on.doc', label: 'copy', hitPoint: {56.2, 374.8}
+        Cell, {{16.0, 395.7}, {250.0, 42.0}}, hitPoint: {141.0, 416.7}
+         Button, {{16.0, 395.7}, {250.0, 42.0}}, label: 'Translate', hitPoint: {141.0, 416.7}
+          Image, {{41.0, 406.0}, {30.3, 21.7}}, identifier: 'translate', label: 'Translate', hitPoint: {56.2, 416.8}
+        Cell, {{16.0, 437.7}, {250.0, 42.0}}, hitPoint: {141.0, 458.7}
+         Button, {{16.0, 437.7}, {250.0, 42.0}}, label: 'Select', hitPoint: {141.0, 458.7}
+          Image, {{47.3, 447.0}, {17.7, 24.3}}, identifier: 'selection.pin.in.out', label: 'Trim', hitPoint: {56.2, 459.2}
+        Cell, {{16.0, 479.7}, {250.0, 42.0}}, hitPoint: {141.0, 500.7}
+         Button, {{16.0, 479.7}, {250.0, 42.0}}, label: 'More…', hitPoint: {141.0, 500.7}
+          Image, {{46.3, 491.0}, {19.7, 19.7}}, identifier: 'ellipsis.circle', label: 'More', hitPoint: {56.2, 500.8}
+        Other, {{233.0, 373.7}, {30.0, 128.0}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {248.0, 437.7}
+         Other, {{260.0, 376.7}, {3.0, 122.0}}, hitPoint: {261.5, 437.7}
+        Other, {{62.0, 468.7}, {204.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {164.0, 483.7}
+         Other, {{65.0, 495.7}, {198.0, 3.0}}, hitPoint: {164.0, 497.2}
+        Other, {{233.0, 373.7}, {30.0, 128.0}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {248.0, 437.7}
+         Other, {{260.0, 376.7}, {3.0, 122.0}}, hitPoint: {261.5, 437.7}
+        Other, {{62.0, 468.7}, {204.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {164.0, 483.7}
+         Other, {{65.0, 495.7}, {198.0, 3.0}}, hitPoint: {164.0, 497.2}
+      Other, {{16.0, 343.7}, {250.0, 188.0}}, hitPoint: {141.0, 437.7}
+       Other, {{16.0, 343.7}, {250.0, 188.0}}, hitPoint: {141.0, 437.7}
+        Other, {{16.0, 343.7}, {250.0, 188.0}}, hitPoint: {141.0, 437.7}
+         Other, {{16.0, 343.7}, {250.0, 188.0}}, hitPoint: {141.0, 437.7}
+          Other, {{16.0, 343.7}, {250.0, 188.0}}, hitPoint: {141.0, 437.7}
+           Other, {{16.0, 343.7}, {250.0, 44.0}}, hitPoint: {141.0, 365.7}
+         Other, {{16.0, 343.7}, {250.0, 188.0}}, hitPoint: {141.0, 437.7}
+          Other, {{16.0, 343.7}, {250.0, 44.0}}, hitPoint: {141.0, 365.7}
+   Other, {{16.0, 66.0}, {370.0, 132.0}}, hitPoint: {201.0, 132.0}
+    Other, {{16.0, 66.0}, {370.0, 132.0}}, hitPoint: {201.0, 132.0}
+     Other, {{16.0, 66.0}, {370.0, 132.0}}, hitPoint: {201.0, 132.0}
+      Other, {{16.0, 66.0}, {370.0, 132.0}}, hitPoint: {201.0, 132.0}
+       ScrollView, {{139.0, 66.0}, {124.0, 122.0}}, hitPoint: {201.0, 127.0}
+        Other, {{139.0, 66.0}, {124.0, 122.0}}, hitPoint: {201.0, 127.0}
+         Other, {{173.0, 72.0}, {56.0, 104.0}}, label: '+1 (555) 564-8583 reacted with Heart', hitPoint: {201.0, 124.0}
+          Other, {{178.7, 77.7}, {45.0, 45.0}}, hitPoint: {201.2, 100.2}
+           Image, {{178.7, 77.7}, {45.0, 45.0}}, identifier: 'heart_108', hitPoint: {201.2, 100.2}
+          Button, {{185.0, 144.0}, {32.0, 32.0}}, label: 'Contact photo', hitPoint: {201.0, 160.0}
+           Image, {{185.0, 144.0}, {32.0, 32.0}}, hitPoint: {201.0, 160.0}
+          StaticText, {{188.3, 175.5}, {25.5, 5.3}}, label: '+1 (555) 564-8583', hitPoint: {201.0, 178.1}
+   Other, {{16.0, 190.8}, {375.1, 127.8}}, hitPoint: {203.6, 254.7}
+    Other, {{16.0, 190.8}, {375.1, 127.8}}, hitPoint: {203.6, 254.7}
+     Other, {{16.0, 190.8}, {375.1, 127.8}}, hitPoint: {203.6, 254.7}
+     Other, {{16.0, 190.8}, {375.1, 127.8}}, hitPoint: {203.6, 254.7}
+     Other, {{16.0, 190.8}, {375.1, 127.8}}, identifier: 'TapbackPickerBalloonView', hitPoint: {203.6, 254.7}
+      Other, {{16.0, 190.8}, {375.1, 127.8}}, hitPoint: {203.6, 254.7}
+       Other, {{16.0, 190.8}, {375.1, 127.8}}, hitPoint: {203.6, 254.7}
+        Other, {{16.0, 190.8}, {375.1, 127.8}}, hitPoint: {203.6, 254.7}
+         Other, {{16.0, 190.8}, {375.0, 127.7}}, hitPoint: {203.5, 254.6}
+          Other, {{16.0, 190.8}, {375.0, 127.7}}, hitPoint: {203.5, 254.6}
+           Other, {{16.0, 190.8}, {375.0, 127.7}}, hitPoint: {203.5, 254.6}
+         Other, {{16.0, 190.8}, {375.0, 127.7}}, hitPoint: {203.5, 254.6}
+          Other, {{16.0, 190.8}, {375.0, 127.7}}, hitPoint: {203.5, 254.6}
+      Other, {{16.0, 204.6}, {375.1, 64.2}}, hitPoint: {203.6, 236.7}
+       Other, {{16.0, 204.6}, {375.1, 64.2}}, hitPoint: {203.6, 236.7}
+        CollectionView, {{16.0, 204.6}, {375.0, 64.3}}, identifier: 'TapbackPickerCollectionView', label: 'Tapback Picker', hitPoint: {203.5, 236.7}
+         Cell, {{23.7, 204.6}, {49.0, 64.3}}, identifier: 'heart', label: 'Heart', hitPoint: {48.2, 236.7}
+          Other, {{23.7, 204.6}, {49.0, 64.3}}, hitPoint: {48.2, 236.7}
+           Other, {{23.7, 204.6}, {49.0, 64.3}}, hitPoint: {48.2, 236.7}
+            Other, {{13.7, 194.6}, {69.0, 84.3}}, hitPoint: {48.2, 236.7}
+             Other, {{13.7, 194.6}, {69.0, 84.3}}, hitPoint: {48.2, 236.7}
+              Other, {{13.7, 194.6}, {69.0, 84.3}}, hitPoint: {48.2, 236.7}
+            Other, {{26.3, 214.6}, {44.0, 44.3}}, hitPoint: {48.3, 236.7}
+            Other, {{26.3, 214.6}, {44.0, 44.3}}, hitPoint: {48.3, 236.7}
+             Image, {{26.3, 214.6}, {44.0, 44.0}}, identifier: 'heart_086', hitPoint: {48.3, 236.6}
+         Cell, {{72.7, 204.6}, {49.0, 64.3}}, identifier: 'thumbsUp', label: 'Thumbs up', hitPoint: {97.2, 236.7}
+          Other, {{72.7, 204.6}, {49.0, 64.3}}, hitPoint: {97.2, 236.7}
+           Other, {{72.7, 204.6}, {49.0, 64.3}}, hitPoint: {97.2, 236.7}
+            Other, {{62.7, 194.6}, {69.0, 84.3}}, hitPoint: {97.2, 236.7}
+             Other, {{62.7, 194.6}, {69.0, 84.3}}, hitPoint: {97.2, 236.7}
+              Other, {{62.7, 194.6}, {69.0, 84.3}}, hitPoint: {97.2, 236.7}
+            Other, {{75.3, 214.6}, {44.0, 44.3}}, hitPoint: {97.3, 236.7}
+            Other, {{75.3, 214.6}, {44.0, 44.3}}, hitPoint: {97.3, 236.7}
+             Image, {{75.3, 214.6}, {44.0, 44.0}}, identifier: 'thumbsup_073', hitPoint: {97.3, 236.6}
+         Cell, {{121.7, 204.6}, {49.0, 64.3}}, identifier: 'thumbsDown', label: 'Thumbs down', hitPoint: {146.2, 236.7}
+          Other, {{121.7, 204.6}, {49.0, 64.3}}, hitPoint: {146.2, 236.7}
+           Other, {{121.7, 204.6}, {49.0, 64.3}}, hitPoint: {146.2, 236.7}
+            Other, {{111.7, 194.6}, {69.0, 84.3}}, hitPoint: {146.2, 236.7}
+             Other, {{111.7, 194.6}, {69.0, 84.3}}, hitPoint: {146.2, 236.7}
+              Other, {{111.7, 194.6}, {69.0, 84.3}}, hitPoint: {146.2, 236.7}
+            Other, {{124.3, 214.6}, {44.0, 44.3}}, hitPoint: {146.3, 236.7}
+            Other, {{124.3, 214.6}, {44.0, 44.3}}, hitPoint: {146.3, 236.7}
+             Image, {{124.3, 214.6}, {44.0, 44.0}}, identifier: 'thumbsdown_069', hitPoint: {146.3, 236.6}
+         Cell, {{170.7, 204.6}, {49.0, 64.3}}, identifier: 'ha', label: 'Ha ha!', hitPoint: {195.2, 236.7}
+          Other, {{170.7, 204.6}, {49.0, 64.3}}, hitPoint: {195.2, 236.7}
+           Other, {{170.7, 204.6}, {49.0, 64.3}}, hitPoint: {195.2, 236.7}
+            Other, {{160.7, 194.6}, {69.0, 84.3}}, hitPoint: {195.2, 236.7}
+             Other, {{160.7, 194.6}, {69.0, 84.3}}, hitPoint: {195.2, 236.7}
+              Other, {{160.7, 194.6}, {69.0, 84.3}}, hitPoint: {195.2, 236.7}
+            Other, {{173.3, 214.6}, {44.0, 44.3}}, hitPoint: {195.3, 236.7}
+            Other, {{173.3, 214.6}, {44.0, 44.3}}, hitPoint: {195.3, 236.7}
+             Image, {{173.3, 214.6}, {44.0, 44.0}}, identifier: 'haha-ENG_086', hitPoint: {195.3, 236.6}
+         Cell, {{219.7, 204.6}, {49.0, 64.3}}, identifier: 'exclamation', label: 'Exclamation mark', hitPoint: {244.2, 236.7}
+          Other, {{219.7, 204.6}, {49.0, 64.3}}, hitPoint: {244.2, 236.7}
+           Other, {{219.7, 204.6}, {49.0, 64.3}}, hitPoint: {244.2, 236.7}
+            Other, {{209.7, 194.6}, {69.0, 84.3}}, hitPoint: {244.2, 236.7}
+             Other, {{209.7, 194.6}, {69.0, 84.3}}, hitPoint: {244.2, 236.7}
+              Other, {{209.7, 194.6}, {69.0, 84.3}}, hitPoint: {244.2, 236.7}
+            Other, {{222.3, 214.6}, {44.0, 44.3}}, hitPoint: {244.3, 236.7}
+            Other, {{222.3, 214.6}, {44.0, 44.3}}, hitPoint: {244.3, 236.7}
+             Image, {{222.3, 214.6}, {44.0, 44.0}}, identifier: 'exclamation_086', hitPoint: {244.3, 236.6}
+         Cell, {{268.7, 204.6}, {49.0, 64.3}}, identifier: 'questionMark', label: 'Question mark', hitPoint: {293.2, 236.7}
+          Other, {{268.7, 204.6}, {49.0, 64.3}}, hitPoint: {293.2, 236.7}
+           Other, {{268.7, 204.6}, {49.0, 64.3}}, hitPoint: {293.2, 236.7}
+            Other, {{258.7, 194.6}, {69.0, 84.3}}, hitPoint: {293.2, 236.7}
+             Other, {{258.7, 194.6}, {69.0, 84.3}}, hitPoint: {293.2, 236.7}
+              Other, {{258.7, 194.6}, {69.0, 84.3}}, hitPoint: {293.2, 236.7}
+            Other, {{271.3, 214.6}, {44.0, 44.3}}, hitPoint: {293.3, 236.7}
+            Other, {{271.3, 214.6}, {44.0, 44.3}}, hitPoint: {293.3, 236.7}
+             Image, {{271.3, 214.6}, {44.0, 44.0}}, identifier: 'question_076', hitPoint: {293.3, 236.6}
+         Cell, {{317.7, 204.6}, {49.0, 64.3}}, identifier: '😂', label: '😂', hitPoint: {342.2, 236.7}
+          Other, {{317.7, 204.6}, {49.0, 64.3}}, hitPoint: {342.2, 236.7}
+           Other, {{317.7, 204.6}, {49.0, 64.3}}, hitPoint: {342.2, 236.7}
+            Other, {{307.7, 194.6}, {69.0, 84.3}}, hitPoint: {342.2, 236.7}
+             Other, {{307.7, 194.6}, {69.0, 84.3}}, hitPoint: {342.2, 236.7}
+              Other, {{307.7, 194.6}, {69.0, 84.3}}, hitPoint: {342.2, 236.7}
+            Other, {{320.3, 214.6}, {44.0, 44.3}}, hitPoint: {342.3, 236.7}
+            Other, {{326.7, 221.2}, {31.0, 31.0}}, hitPoint: {342.2, 236.7}
+             Image, {{329.3, 224.0}, {25.5, 25.5}}, label: '😂', hitPoint: {342.0, 236.7}
+         Cell, {{366.7, 204.6}, {49.0, 64.3}}, identifier: '❤️', label: '❤️', hitPoint: {384.3, 236.7}
+          Other, {{366.7, 204.6}, {49.0, 64.3}}, hitPoint: {384.3, 236.7}
+           Other, {{366.7, 204.6}, {49.0, 64.3}}, hitPoint: {384.3, 236.7}
+            Other, {{356.7, 194.6}, {69.0, 84.3}}, hitPoint: {379.3, 236.7}
+             Other, {{356.7, 194.6}, {69.0, 84.3}}, hitPoint: {379.3, 236.7}
+              Other, {{356.7, 194.6}, {69.0, 84.3}}, hitPoint: {379.3, 236.7}
+            Other, {{369.3, 214.6}, {44.0, 44.3}}, hitPoint: {385.7, 236.7}
+            Other, {{375.7, 221.2}, {31.0, 31.0}}, hitPoint: {388.8, 236.7}
+             Image, {{377.9, 223.9}, {26.9, 26.9}}, label: '❤️', hitPoint: {389.9, 237.4}
+      Button, {{229.0, 261.1}, {44.0, 44.0}}, label: 'Add custom emoji reaction', hitPoint: {251.0, 283.1}
+       Image, {{237.7, 270.1}, {26.7, 26.0}}, identifier: 'emoji.face.grinning', label: 'Grinning face', hitPoint: {251.0, 283.1}
+      Other, {{256.3, 294.7}, {15.8, 15.8}}, hitPoint: {264.2, 302.6}
+      Other, {{269.2, 310.6}, {7.9, 7.9}}, hitPoint: {273.2, 314.6}
+     Other, {{16.0, 190.8}, {375.1, 127.8}}, identifier: 'TapbackPickerBalloonView', hitPoint: {203.6, 254.7}
+     Other, {{16.0, 190.8}, {375.1, 127.8}}, hitPoint: {203.6, 254.7}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}

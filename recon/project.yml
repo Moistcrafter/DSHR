@@ -1,0 +1,59 @@
+name: MessagesReconstruction
+
+options:
+  deploymentTarget:
+    iOS: "27.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: false
+
+settings:
+  base:
+    IPHONEOS_DEPLOYMENT_TARGET: "27.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    SWIFT_VERSION: "5.0"
+    SWIFT_STRICT_CONCURRENCY: minimal
+    SWIFT_INSTALL_OBJC_HEADER: "YES"
+    SWIFT_OBJC_INTERFACE_HEADER_NAME: "MessagesReconstruction-Swift.h"
+    CLANG_ENABLE_OBJC_ARC: "YES"
+    CLANG_ENABLE_MODULES: "YES"
+    GENERATE_INFOPLIST_FILE: "NO"
+    INFOPLIST_FILE: "Sources/Info.plist"
+    PRODUCT_BUNDLE_IDENTIFIER: "local.sloplang.MessagesReconstruction"
+    PRODUCT_NAME: "MessagesReconstruction"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGNING_REQUIRED: "NO"
+    CODE_SIGNING_ALLOWED: "NO"
+    LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks"
+    OTHER_LDFLAGS: "$(inherited) -Wl,-undefined,dynamic_lookup"
+
+targets:
+  MessagesReconstruction:
+    type: application
+    platform: iOS
+    deploymentTarget: "27.0"
+    sources:
+      - path: Sources
+        excludes:
+          - Info.plist
+      - path: Resources
+        buildPhase: resources
+    dependencies:
+      - sdk: UIKit.framework
+      - sdk: Foundation.framework
+      - sdk: Contacts.framework
+      - sdk: Photos.framework
+      - sdk: PhotosUI.framework
+      - sdk: AVFoundation.framework
+      - sdk: UniformTypeIdentifiers.framework
+      - sdk: QuartzCore.framework
+schemes:
+  MessagesReconstruction:
+    build:
+      targets:
+        MessagesReconstruction: all
+    run:
+      config: Debug
+    archive:
+      config: Release
