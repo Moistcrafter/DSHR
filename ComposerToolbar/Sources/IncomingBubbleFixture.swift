@@ -18,26 +18,27 @@ private final class CKBalloonTextView: UITextView {}
 private final class CKBalloonShapeLayer: CAShapeLayer {}
 
 @objc(CKTextBalloonView)
-private final class CKTextBalloonView: UIView {
+final class CKTextBalloonView: UIView {
     private static let referenceWidth: CGFloat = 176.66666666666666
     private let textView = CKBalloonTextView(usingTextLayoutManager: true)
     private let shape = CKBalloonShapeLayer()
     private let outgoing: Bool
+    private let usesReferenceGradient: Bool
     private let gradient = CALayer()
     private let gradientTracking = CALayer()
     private let gradientContent = CALayer()
-    @objc private(set) var hasTail: Bool
+    // @objc private(set) var hasTail: Bool
     var messageText: String { textView.text }
     static let textOriginX: CGFloat = 9
 
-    private func makeOutline(width: CGFloat, height: CGFloat, tailProgress: CGFloat? = nil) -> CGPath {
+    private func makeOutline(width: CGFloat, height: CGFloat) -> CGPath {
         let rightEdgeDelta = width - Self.referenceWidth
         // shortcut: stretch the straight sides for multiline bubbles until taller outlines are verified.
         let bottomDelta = height - CKTranscriptBalloonCell.fixtureHeight
         let path = CGMutablePath()
         path.move(to: CGPoint(x: width, y: 20.1435546875))
         // Control points recorded in Verification/incoming-bubble-cgpath.txt.
-        var segments: [(CGFloat, CGFloat, CGFloat, CGFloat, CGFloat, CGFloat)] = [
+        let segments: [(CGFloat, CGFloat, CGFloat, CGFloat, CGFloat, CGFloat)] = [
             (176.66666666666666, 17.590565310754357, 176.1813576749868, 15.060846121307339, 175.23658251197992, 12.689105273503465),
             (173.18908496811665, 7.5491166807644232, 169.15666603385415, 3.4775816985500012, 163.94613274283853, 1.5089818826171875),
             (159.17386277115884, 0, 154.74060882486978, 0, 145.87391964029948, 0),
@@ -46,6 +47,7 @@ private final class CKTextBalloonView: UIView {
             (7.5100006328125062, 3.4054693554687496, 3.405469355468739, 7.5491166807644232, 1.4300841546867389, 12.689105273503465),
             (0.48530899167985808, 15.060846121307339, 0, 17.590565310754357, 0, 20.1435546875),
             (0, 20.1435546875, 0, 20.1435546875, 0, 20.1435546875),
+            /* Tail outline disabled.
             (0, 24.480645922373046, 1.4250557763671736, 28.702734984873047, 4.0568111962890612, 32.1533259028418),
             (5.1232109814453111, 33.551349431689452, 6.3544857617187631, 34.783573779130862, 7.7149814453125032, 35.831941859873048),
             (9.6537985839843827, 37.343715639169922, 10.492777636718756, 38.920955971201174, 10.492777636718756, 40.693588783701173),
@@ -54,35 +56,19 @@ private final class CKTextBalloonView: UIView {
             (12.49605415039062, 45.9983939106543, 15.50147250976562, 44.174395033701174, 18.134235107421887, 42.2275204731543),
             (20.493045361328114, 40.483088637216795, 21.121524267578138, 40.306832533701169, 22.228412597656245, 40.299782289560547),
             (22.228412597656245, 40.299782289560547, 145.87391964029948, 40.287109375, 145.87391964029948, 40.287109375),
+            */
+            (0, 22.696544064245643, 0.48530899167985808, 25.226263253692661, 1.4300841546867389, 27.598004101496535),
+            (2.0890909830729072, 29.312780380249023, 2.9850870768229072, 30.908639907836914, 4.0800577799479072, 32.347171783447266),
+            (5.1809488932291572, 33.793472290039062, 6.4829661051432197, 35.080738067626953, 7.9475199381510322, 36.169937133789062),
+            (9.3926493326822822, 37.244686126708984, 10.996012369791657, 38.126583099365234, 12.720530192057282, 38.778125762939453),
+            (14.623560587565095, 39.379859924316406, 16.472681681315095, 39.741641998291016, 18.570521036783845, 39.959156036376953),
+            (20.32726542154947, 40.141307830810547, 22.258433024088532, 40.222286224365234, 24.541712443033845, 40.258289337158203),
+            (26.369394938151032, 40.287109375, 28.422693888346345, 40.287109375, 30.792750040690095, 40.287109375),
+            (30.792750040690095, 40.287109375, 145.87391964029948, 40.287109375, 145.87391964029948, 40.287109375),
             (154.74060882486978, 40.287109375, 159.17386277115884, 40.287109375, 163.94613274283853, 38.778127492382815),
             (169.15666603385415, 36.881640019531247, 173.26119731119792, 32.737992694235579, 175.23658251197992, 27.598004101496535),
             (176.1813576749868, 25.226263253692661, 176.66666666666666, 22.696544064245643, 176.66666666666666, 20.1435546875)
         ]
-        let progress = tailProgress ?? (hasTail ? 1 : 0)
-        if progress < 1 {
-            // The tailless path has the same command count and replaces the lower-left section.
-            let tailless: [(CGFloat, CGFloat, CGFloat, CGFloat, CGFloat, CGFloat)] = [
-                (0, 22.696544064245643, 0.48530899167985808, 25.226263253692661, 1.4300841546867389, 27.598004101496535),
-                (2.0890909830729072, 29.312780380249023, 2.9850870768229072, 30.908639907836914, 4.0800577799479072, 32.347171783447266),
-                (5.1809488932291572, 33.793472290039062, 6.4829661051432197, 35.080738067626953, 7.9475199381510322, 36.169937133789062),
-                (9.3926493326822822, 37.244686126708984, 10.996012369791657, 38.126583099365234, 12.720530192057282, 38.778125762939453),
-                (14.623560587565095, 39.379859924316406, 16.472681681315095, 39.741641998291016, 18.570521036783845, 39.959156036376953),
-                (20.32726542154947, 40.141307830810547, 22.258433024088532, 40.222286224365234, 24.541712443033845, 40.258289337158203),
-                (26.369394938151032, 40.287109375, 28.422693888346345, 40.287109375, 30.792750040690095, 40.287109375),
-                (30.792750040690095, 40.287109375, 145.87391964029948, 40.287109375, 145.87391964029948, 40.287109375)
-            ]
-            func interpolate(_ start: CGFloat, _ end: CGFloat) -> CGFloat {
-                start + (end - start) * progress
-            }
-            for (index, start) in tailless.enumerated() {
-                let end = segments[index + 8]
-                segments[index + 8] = (
-                    interpolate(start.0, end.0), interpolate(start.1, end.1),
-                    interpolate(start.2, end.2), interpolate(start.3, end.3),
-                    interpolate(start.4, end.4), interpolate(start.5, end.5)
-                )
-            }
-        }
         for (index, (cx1, cy1, cx2, cy2, x, y)) in segments.enumerated() {
             // The long top and bottom segments each join a fixed left point to the moving right edge.
             let firstPointMoves = index < 4 || index >= 16
@@ -101,11 +87,11 @@ private final class CKTextBalloonView: UIView {
         return path.copy(using: &reflection)!
     }
 
-    init(frame: CGRect, outgoing: Bool, text: String, hasTail: Bool) {
+    init(frame: CGRect, outgoing: Bool, text: String, usesReferenceGradient: Bool = false) {
         self.outgoing = outgoing
-        self.hasTail = hasTail
+        self.usesReferenceGradient = usesReferenceGradient
         super.init(frame: frame)
-        if outgoing {
+        if usesReferenceGradient {
             gradientContent.contents = UIImage(named: "outgoing-gradient-backing")?.cgImage
             gradientContent.anchorPoint = .zero
             gradientTracking.addSublayer(gradientContent)
@@ -113,8 +99,6 @@ private final class CKTextBalloonView: UIView {
             gradient.mask = shape
             layer.addSublayer(gradient)
         } else {
-            shape.fillColor = UIColor(red: 0.15058823529411766, green: 0.15058823529411766,
-                                      blue: 0.16062745098039216, alpha: 1).cgColor
             layer.addSublayer(shape)
         }
 
@@ -131,18 +115,17 @@ private final class CKTextBalloonView: UIView {
     private func setMessageText(_ text: String) {
         textView.attributedText = NSAttributedString(string: text, attributes: [
             .font: UIFont.preferredFont(forTextStyle: UIFont.TextStyle(rawValue: "UICTFontTextStyleShortBody")),
-            .foregroundColor: UIColor.white
+            .foregroundColor: usesReferenceGradient ? UIColor.white : UIColor.label
         ])
     }
 
-    func reuse(text: String, hasTail: Bool) {
-        shape.removeAnimation(forKey: "tailTransition")
+    func reuse(text: String) {
         setMessageText(text)
-        setHasTail(hasTail, animated: false)
         isHidden = false
         setNeedsLayout()
     }
 
+    /* Tail transitions are disabled while the DSH transcript uses tailless bubbles.
     func setHasTail(_ hasTail: Bool, animated: Bool) {
         guard self.hasTail != hasTail else { return }
         let oldPath = shape.presentation()?.path ?? shape.path
@@ -203,6 +186,8 @@ private final class CKTextBalloonView: UIView {
         return true
     }
 
+    */
+
     func animateSendWidth(from initialWidth: CGFloat) {
         let finalWidth = bounds.width
         let resize = CABasicAnimation(keyPath: "bounds.size")
@@ -219,34 +204,10 @@ private final class CKTextBalloonView: UIView {
         fade.toValue = 1
         fade.duration = resize.duration
         fade.speed = resize.speed
-        fade.fillMode = .both
+        fade.fillMode = .backwards
         fade.timingFunction = CAMediaTimingFunction(name: .easeIn)
-        gradient.add(fade, forKey: "opacity")
+        shape.add(fade, forKey: "opacity")
 
-        // The local renderer redraws its vector mask as the throw balloon narrows.
-        gradient.add(resize, forKey: "bounds.size")
-        gradientContent.add(resize, forKey: "bounds.size")
-        let crop = resize.copy() as! CABasicAnimation
-        crop.keyPath = "contentsRect"
-        let finalCrop = gradientContent.contentsRect
-        let initialCropWidth = finalCrop.width * initialWidth / finalWidth
-        crop.fromValue = NSValue(cgRect: CGRect(x: -initialCropWidth, y: finalCrop.minY,
-                                               width: initialCropWidth, height: finalCrop.height))
-        crop.toValue = NSValue(cgRect: finalCrop)
-        gradientContent.add(crop, forKey: "sendContentsRect")
-        let trackingResize = resize.copy() as! CABasicAnimation
-        trackingResize.fromValue = NSValue(cgSize: CGSize(width: initialCropWidth,
-                                                          height: gradientTracking.bounds.height))
-        trackingResize.toValue = NSValue(cgSize: gradientTracking.bounds.size)
-        gradientTracking.add(trackingResize, forKey: "bounds.size")
-        let center = resize.copy() as! CABasicAnimation
-        center.keyPath = "position"
-        center.fromValue = NSValue(cgPoint: CGPoint(x: initialWidth / 2, y: gradient.position.y))
-        center.toValue = NSValue(cgPoint: gradient.position)
-        gradient.add(center, forKey: "position")
-        center.fromValue = NSValue(cgPoint: CGPoint(x: initialWidth / 2, y: gradientTracking.position.y))
-        center.toValue = NSValue(cgPoint: gradientTracking.position)
-        gradientTracking.add(center, forKey: "position")
         let shapeFrame = shape.frame
         CATransaction.begin()
         CATransaction.setDisableActions(true)
@@ -254,17 +215,17 @@ private final class CKTextBalloonView: UIView {
         shape.frame = shapeFrame
         CATransaction.commit()
         shape.add(resize, forKey: "bounds.size")
-        // Sampled from ChatKit's throw mask. Shrink ends at 200 ms and tail growth spans 120–320 ms.
-        let samples: [(time: Double, remainingWidth: CGFloat, tail: CGFloat)] = [
-            (0, 1, 0), (0.3, 0.39498853, 0), (0.3125, 0.34758680, 0.00071676),
-            (0.325, 0.30184981, 0.00294791), (0.3375, 0.25843219, 0.00675427),
-            (0.35, 0.21788017, 0.01224433), (0.3625, 0.18059694, 0.01951136),
-            (0.375, 0.14687729, 0.02866125), (0.3875, 0.11682961, 0.03980454),
-            (0.4, 0.09051025, 0.05306816), (0.4125, 0.06785852, 0.06856402),
-            (0.425, 0.04878034, 0.08641947), (0.4375, 0.03312398, 0.10675631),
-            (0.45, 0.02072124, 0.12969694), (0.4625, 0.01139003, 0.15535889),
-            (0.475, 0.00494653, 0.18383184), (0.4875, 0.00120867, 0.21518386),
-            (0.5, 0, 0.24943672), (0.8, 0, 1), (1, 0, 1)
+        // Width samples from ChatKit’s throw mask. Tail growth is disabled.
+        let samples: [(time: Double, remainingWidth: CGFloat)] = [
+            (0, 1), (0.3, 0.39498853), (0.3125, 0.34758680),
+            (0.325, 0.30184981), (0.3375, 0.25843219),
+            (0.35, 0.21788017), (0.3625, 0.18059694),
+            (0.375, 0.14687729), (0.3875, 0.11682961),
+            (0.4, 0.09051025), (0.4125, 0.06785852),
+            (0.425, 0.04878034), (0.4375, 0.03312398),
+            (0.45, 0.02072124), (0.4625, 0.01139003),
+            (0.475, 0.00494653), (0.4875, 0.00120867),
+            (0.5, 0), (0.8, 0), (1, 0)
         ]
         let curves: [(Float, Float, Float, Float)] = [
             (0.515282, 0, 0.757247, 0.537909),
@@ -291,7 +252,7 @@ private final class CKTextBalloonView: UIView {
         outline.keyTimes = samples.map { NSNumber(value: $0.time) }
         outline.values = samples.map { sample in
             makeOutline(width: finalWidth + (initialWidth - finalWidth) * sample.remainingWidth,
-                        height: bounds.height, tailProgress: hasTail ? sample.tail : 0)
+                        height: bounds.height)
         }
         outline.duration = resize.duration
         outline.beginTime = shape.convertTime(CACurrentMediaTime(), from: nil)
@@ -313,7 +274,7 @@ private final class CKTextBalloonView: UIView {
 
     override func didMoveToWindow() {
         super.didMoveToWindow()
-        guard outgoing else { return }
+        guard usesReferenceGradient else { return }
         gradientContent.removeAnimation(forKey: "matchmove")
         guard let reference = window?.rootViewController?.view,
               let matchClass = NSClassFromString("CAMatchMoveAnimation") as? NSObject.Type,
@@ -331,7 +292,7 @@ private final class CKTextBalloonView: UIView {
 
     override func layoutSubviews() {
         super.layoutSubviews()
-        if outgoing {
+        if usesReferenceGradient {
             gradient.frame = bounds
             let referenceWidth = max(1, window?.bounds.width ?? 402)
             let referenceHeight: CGFloat = 817
@@ -344,11 +305,17 @@ private final class CKTextBalloonView: UIView {
             gradientContent.setAffineTransform(CGAffineTransform(scaleX: 1 / referenceWidth, y: 1 / referenceHeight))
             gradientContent.contentsRect = CGRect(x: -width, y: -height, width: width, height: height)
         }
+        if !usesReferenceGradient {
+            let incomingGray = traitCollection.userInterfaceStyle == .dark
+                ? UIColor(red: 0.15058823529411766, green: 0.15058823529411766, blue: 0.16062745098039216, alpha: 1)
+                : UIColor.systemGray5
+            shape.fillColor = incomingGray.resolvedColor(with: traitCollection).cgColor
+        }
         shape.frame = bounds
         shape.path = makeOutline(width: bounds.width, height: bounds.height)
-        let tailHeight = CKTranscriptBalloonCell.fixtureHeight - (40 + 1.0 / 3)
+        let bottomInset = CKTranscriptBalloonCell.fixtureHeight - (40 + 1.0 / 3)
         textView.frame = CGRect(x: Self.textOriginX, y: 0,
-                                width: bounds.width - 2 * Self.textOriginX, height: bounds.height - tailHeight)
+                                width: bounds.width - 2 * Self.textOriginX, height: bounds.height - bottomInset)
     }
 
     required init?(coder: NSCoder) { fatalError("Programmatic view") }
@@ -414,12 +381,13 @@ final class CKTranscriptBalloonCell: UICollectionViewCell {
     private var outgoing = false
     private var isFixture = false
 
-    func configure(outgoing: Bool, text: String, isFixture: Bool, hasTail: Bool = true) {
-        if let balloon, self.outgoing == outgoing, flyingBalloon == nil {
-            balloon.reuse(text: text, hasTail: hasTail)
+    func configure(outgoing: Bool, text: String, isFixture: Bool) {
+        if let balloon, self.outgoing == outgoing, self.isFixture == isFixture, flyingBalloon == nil {
+            balloon.reuse(text: text)
         } else {
             balloon?.removeFromSuperview()
-            let balloon = CKTextBalloonView(frame: .zero, outgoing: outgoing, text: text, hasTail: hasTail)
+            let balloon = CKTextBalloonView(frame: .zero, outgoing: outgoing, text: text,
+                                            usesReferenceGradient: isFixture && outgoing)
             self.balloon = balloon
             contentView.addSubview(balloon)
         }
@@ -433,11 +401,6 @@ final class CKTranscriptBalloonCell: UICollectionViewCell {
         setNeedsLayout()
     }
 
-    func setHasTail(_ hasTail: Bool, animated: Bool) {
-        flyingBalloon?.setHasTail(hasTail, animated: animated)
-        balloon?.setHasTail(hasTail, animated: animated)
-    }
-
     func animateSend(from sourceInWindow: CGRect, behind entryView: CKMessageEntryView) {
         var started = false
         UIView.performWithoutAnimation {
@@ -448,39 +411,58 @@ final class CKTranscriptBalloonCell: UICollectionViewCell {
 
     private func beginSendFlight(from sourceInWindow: CGRect, behind entryView: CKMessageEntryView) -> Bool {
         layoutIfNeeded()
-        guard let balloon, !balloon.bounds.isEmpty,
-              let entryContainer = entryView.superview, let host = entryContainer.superview else { return false }
+        guard let balloon else { return false }
+        flyingBalloon = Self.beginSendFlight(from: sourceInWindow, to: balloon, text: balloon.messageText,
+                                            behind: entryView) { [weak balloon] in balloon?.isHidden = false }
+        guard flyingBalloon != nil else { return false }
+        balloon.isHidden = true
+        return true
+    }
+
+    @discardableResult
+    static func animateSend(from source: CGRect, to target: UIView, text: String,
+                            behind entryView: CKMessageEntryView, completion: @escaping () -> Void) -> Bool {
+        var started = false
+        UIView.performWithoutAnimation {
+            started = beginSendFlight(from: source, to: target, text: text,
+                                      behind: entryView, completion: completion) != nil
+        }
+        return started
+    }
+
+    private static func beginSendFlight(from sourceInWindow: CGRect, to target: UIView, text: String,
+                                        behind entryView: CKMessageEntryView,
+                                        completion: @escaping () -> Void) -> CKTextBalloonView? {
+        guard target.window != nil, !target.bounds.isEmpty,
+              let entryContainer = entryView.superview, let host = entryContainer.superview else { return nil }
         let animationContainer = SendFlightOverlay(frame: host.bounds)
         animationContainer.layer.speed = Float(1 / animationDragCoefficient())
         animationContainer.autoresizingMask = [.flexibleWidth, .flexibleHeight]
         animationContainer.isUserInteractionEnabled = false
         animationContainer.accessibilityElementsHidden = true
         host.insertSubview(animationContainer, belowSubview: entryContainer)
-        let destination = balloon.convert(balloon.bounds, to: animationContainer)
+        let destination = target.convert(target.bounds, to: animationContainer)
         // ChatKit moves the supplementary container while the child balloon morphs.
         let motionView = UIView(frame: destination)
         motionView.layer.anchorPoint = CGPoint(x: 1, y: 0.5)
         motionView.frame = destination
         animationContainer.addSubview(motionView)
-        let flight = CKTextBalloonView(frame: motionView.bounds, outgoing: true,
-                                       text: balloon.messageText, hasTail: balloon.hasTail)
-        flyingBalloon = flight
+        let flight = CKTextBalloonView(frame: motionView.bounds, outgoing: true, text: text)
         flight.isUserInteractionEnabled = false
         flight.accessibilityElementsHidden = true
         flight.layer.anchorPoint = CGPoint(x: 1, y: 0.5)
         flight.frame = motionView.bounds
         motionView.addSubview(flight)
         flight.layoutIfNeeded()
-        balloon.isHidden = true
 
         let layer = motionView.layer
         let source = animationContainer.convert(sourceInWindow, from: nil)
         let sourceX = source.maxX
         let sourceY = source.minY + destination.height * 0.5
         CATransaction.begin()
-        CATransaction.setCompletionBlock { [weak balloon, weak animationContainer] in
+        CATransaction.setCompletionBlock { [weak animationContainer] in
             UIView.performWithoutAnimation {
-                balloon?.isHidden = false
+                completion()
                 animationContainer?.removeFromSuperview()
             }
         }
@@ -488,11 +470,11 @@ final class CKTranscriptBalloonCell: UICollectionViewCell {
         addSendSpring("position.y", from: sourceY, to: layer.position.y, delay: 0.055, on: layer)
         flight.animateSendWidth(from: source.width)
         CATransaction.commit()
-        animationContainer.follow(balloon, flight: motionView, destination: destination, launchY: sourceY)
-        return true
+        animationContainer.follow(target, flight: motionView, destination: destination, launchY: sourceY)
+        return flight
     }
 
-    private func addSendSpring(_ keyPath: String, from: CGFloat, to: CGFloat, delay: CFTimeInterval = 0, on layer: CALayer) {
+    private static func addSendSpring(_ keyPath: String, from: CGFloat, to: CGFloat, delay: CFTimeInterval = 0, on layer: CALayer) {
         let spring = CASpringAnimation(keyPath: keyPath)
         spring.fromValue = from
         spring.toValue = to

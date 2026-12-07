@@ -10,9 +10,9 @@ struct ConversationMessage: Codable, Identifiable, Equatable {
     let text: String
     let sentAt: Date
 
-    func isContiguous(with other: ConversationMessage) -> Bool {
-        sender == other.sender && abs(sentAt.timeIntervalSince(other.sentAt)) <= 60
-    }
+    // func isContiguous(with other: ConversationMessage) -> Bool {
+    //     sender == other.sender && abs(sentAt.timeIntervalSince(other.sentAt)) <= 60
+    // }
 }
 
 @MainActor

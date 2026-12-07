@@ -13,6 +13,10 @@ The hierarchy comparison currently exits with status 1. The typed accessibility 
 
 The app is a standalone composer. Send appends the draft to the local conversation history, displays it in the transcript, and clears the field after the write succeeds. The transcript reloads the saved history at launch. The plus button presents the seven rows visible in the captured menu. The project uses simulator SDK and system-framework declarations for the private UIKit material and the EmojiKit text view. It reconstructs the backdrop and the version 9 extension bitmap decoder locally. The debug capture checks that ChatKit and BubbleKit are unloaded in the empty, typed, and menu states.
 
+## Connect the simulator to a running DSH Desktop
+
+With DSH Desktop running and the simulator build installed, close DSH Remote in the simulator and run `bash Support/connect-desktop-simulator.sh` from this directory. The command uses the Desktop profile watcher to issue a login URL for the existing gateway, launches DSH Remote with that URL, and restores the Desktop profile. Desktop keeps its existing process and chats. The gateway is reachable from the simulator on the same Mac.
+
 ## Reference and recovery
 
 The input was the preserved arm64 ChatKit build 1491.300.74 on iOS 27.3 (24C5049d), UUID `F4BFA1AB-308F-3D70-AC3A-C4F18871DDBA`, SHA-256 `2940282f9293d552a6830143984a39350c4c3d68614778dc9192a3eea6d2bac6`. IDA 9.5 with Hex-Rays 9.5.0.261026 analyzed a scratch copy. The recovered pseudocode and ARM64 call targets are in [Verification](Verification). The existing reference captures are under [recon/reference/capture](../recon/reference/capture) and [recreation/evidence/runtime](../recreation/evidence/runtime).

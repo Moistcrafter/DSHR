@@ -2,8 +2,112 @@ import XCTest
 
 final class ComposerToolbarTests: XCTestCase {
     @MainActor
+    func testRunningConversationShowsOnlyItsTitle() {
+        let app = XCUIApplication()
+        app.launchArguments = ["--sidebar-fixture"]
+        app.launch()
+        let running = app.cells["thread-Review composer"]
+        if !running.waitForExistence(timeout: 3) { app.cells["project-sloplang"].tap() }
+        let title = running.staticTexts["Review composer"]
+        let idleTitle = app.cells["thread-DSH remote"].staticTexts["DSH remote"]
+        XCTAssertTrue(title.waitForExistence(timeout: 3))
+        XCTAssertTrue(idleTitle.exists)
+        XCTAssertEqual(title.frame.minX, idleTitle.frame.minX, accuracy: 0.5)
+        XCTAssertFalse(running.staticTexts["Working"].exists)
+    }
+
+    @MainActor
+    func testProjectsSidebar() {
+        let app = XCUIApplication()
+        app.launchArguments = ["--sidebar-fixture"]
+        app.launch()
+
+        let project = app.cells["project-sloplang"]
+        let thread = app.cells["thread-DSH remote"]
+        XCTAssertTrue(project.waitForExistence(timeout: 5))
+        if !thread.exists { project.tap() }
+        XCTAssertTrue(thread.waitForExistence(timeout: 3))
+        project.tap()
+        XCTAssertTrue(thread.waitForNonExistence(timeout: 3))
+        project.tap()
+        XCTAssertTrue(thread.waitForExistence(timeout: 3))
+
+        thread.press(forDuration: 1)
+        app.buttons["Pin"].tap()
+        thread.press(forDuration: 1)
+        XCTAssertTrue(app.buttons["Unpin"].exists)
+        app.buttons["Archive"].tap()
+        XCTAssertFalse(thread.exists)
+
+        app.buttons["sidebar-archive"].tap()
+        thread.press(forDuration: 1)
+        app.buttons["Restore"].tap()
+        thread.tap()
+        XCTAssertTrue(app.navigationBars["DSH remote"].waitForExistence(timeout: 5))
+        app.buttons["show-projects"].tap()
+        let close = app.buttons["Close Projects"]
+        XCTAssertTrue(close.waitForExistence(timeout: 3))
+        XCTAssertTrue(thread.isSelected)
+        XCTAssertGreaterThan(close.frame.width, 0)
+        XCTAssertLessThan(close.frame.width, app.frame.width)
+        let portraitDrawerWidth = app.frame.width - close.frame.width
+        close.tap()
+        XCTAssertTrue(app.navigationBars["DSH remote"].waitForExistence(timeout: 3))
+
+        let chat = app.coordinate(withNormalizedOffset: CGVector(dx: 0.25, dy: 0.5))
+        let across = app.coordinate(withNormalizedOffset: CGVector(dx: 0.7, dy: 0.5))
+        chat.press(forDuration: 0.05, thenDragTo: across)
+        XCTAssertTrue(close.waitForExistence(timeout: 3))
+        let strip = close.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+        let left = app.coordinate(withNormalizedOffset: CGVector(dx: 0.2, dy: 0.5))
+        strip.press(forDuration: 0.05, thenDragTo: left)
+        XCTAssertTrue(app.navigationBars["DSH remote"].waitForExistence(timeout: 3))
+
+        XCUIDevice.shared.orientation = .landscapeLeft
+        defer { XCUIDevice.shared.orientation = .portrait }
+        let chatBar = app.navigationBars["DSH remote"]
+        XCTAssertTrue(chatBar.waitForExistence(timeout: 3))
+        let landscapeChatWidth = chatBar.frame.width
+        XCTAssertGreaterThan(app.frame.width, app.frame.height)
+        app.buttons["show-projects"].tap()
+        XCTAssertTrue(close.waitForExistence(timeout: 3))
+        XCTAssertEqual(app.frame.width - close.frame.width, portraitDrawerWidth, accuracy: 1)
+        close.tap()
+        XCTAssertTrue(chatBar.waitForExistence(timeout: 3))
+        XCTAssertEqual(chatBar.frame.width, landscapeChatWidth, accuracy: 1)
+    }
+
+    @MainActor
+    func testDSHTurnTimeline() {
+        let app = XCUIApplication()
+        app.launchArguments = ["--fixture-dsh-transcript"]
+        app.launch()
+        let thinking = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", "Thinking")).firstMatch
+        XCTAssertTrue(thinking.waitForExistence(timeout: 5))
+        let worked = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "Worked for")).firstMatch
+        XCTAssertTrue(worked.waitForExistence(timeout: 15))
+        let markdown = app.descendants(matching: .any)
+            .matching(NSPredicate(format: "label == %@", "Streaming Markdown received.")).firstMatch
+        XCTAssertTrue(markdown.waitForExistence(timeout: 3))
+        XCTAssertTrue(app.buttons["Copy Response"].exists)
+        XCTAssertFalse(app.buttons["Branch in New Chat"].isEnabled)
+        let changes = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "Edited 1 file")).firstMatch
+        XCTAssertTrue(changes.waitForExistence(timeout: 3))
+        changes.tap()
+        XCTAssertTrue(app.staticTexts["fixture.swift"].exists)
+        changes.tap()
+        XCTAssertTrue(app.staticTexts["fixture.swift"].waitForNonExistence(timeout: 3))
+        worked.tap()
+        let command = app.descendants(matching: .any)
+            .matching(NSPredicate(format: "label CONTAINS %@", "Check fixture")).firstMatch
+        XCTAssertTrue(command.waitForExistence(timeout: 3))
+        command.tap()
+        XCTAssertTrue(app.staticTexts["printf ready"].exists)
+    }
+
     func testTranscriptDragDismissesKeyboard() {
         let app = XCUIApplication()
+        app.launchArguments.append("--composer-fixture")
         app.launch()
         let field = app.descendants(matching: .any).matching(identifier: "messageBodyField").firstMatch
         let keyboard = app.keyboards.firstMatch
@@ -25,6 +129,7 @@ final class ComposerToolbarTests: XCTestCase {
         continueAfterFailure = false
         let app = XCUIApplication()
         app.launchArguments += ["--capture-composer"]
+        app.launchArguments.append("--composer-fixture")
         app.launch()
 
         let addButton = app.buttons["add"]
@@ -81,6 +186,7 @@ final class ComposerToolbarTests: XCTestCase {
     func testSendMenuPlacementKeyboardClosed() {
         continueAfterFailure = false
         let app = XCUIApplication()
+        app.launchArguments.append("--composer-fixture")
         app.launch()
 
         let addButton = app.buttons["add"]
@@ -102,6 +208,7 @@ final class ComposerToolbarTests: XCTestCase {
     func testSendMenuPlacementKeyboardOpen() {
         continueAfterFailure = false
         let app = XCUIApplication()
+        app.launchArguments.append("--composer-fixture")
         app.launch()
 
         let message = app.descendants(matching: .any).matching(identifier: "messageBodyField").firstMatch
@@ -130,6 +237,7 @@ final class ComposerToolbarTests: XCTestCase {
         continueAfterFailure = false
         let app = XCUIApplication()
         app.launchArguments = ["--fixture-context-message", "--inset-trace"]
+        app.launchArguments.append("--composer-fixture")
         app.launch()
 
         let message = app.descendants(matching: .any).matching(identifier: "messageBodyField").firstMatch
@@ -149,6 +257,7 @@ final class ComposerToolbarTests: XCTestCase {
         continueAfterFailure = false
         let app = XCUIApplication()
         app.launchArguments = ["--inset-trace"]
+        app.launchArguments.append("--composer-fixture")
         app.launch()
 
         let message = app.descendants(matching: .any).matching(identifier: "messageBodyField").firstMatch
@@ -182,6 +291,7 @@ final class ComposerToolbarTests: XCTestCase {
             app.launchArguments.append("--disable-inset-layout-invalidation")
         }
         app.terminate()
+        app.launchArguments.append("--composer-fixture")
         app.launch()
 
         let message = app.descendants(matching: .any).matching(identifier: "messageBodyField").firstMatch
@@ -201,6 +311,7 @@ final class ComposerToolbarTests: XCTestCase {
     func testComposerFitsMultilineDraft() {
         continueAfterFailure = false
         let app = XCUIApplication()
+        app.launchArguments.append("--composer-fixture")
         app.launch()
 
         let message = app.descendants(matching: .any).matching(identifier: "messageBodyField").firstMatch
@@ -232,6 +343,7 @@ final class ComposerToolbarTests: XCTestCase {
         let app = XCUIApplication()
         app.launchArguments = ["--fixture-parity-message", "--inset-trace"]
         app.terminate()
+        app.launchArguments.append("--composer-fixture")
         app.launch()
 
         let field = app.descendants(matching: .any).matching(identifier: "messageBodyField").firstMatch

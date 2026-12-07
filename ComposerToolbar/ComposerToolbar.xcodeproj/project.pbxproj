@@ -7,8 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0BD86A92390D5A5D5C91E447 /* KaTeX in Resources */ = {isa = PBXBuildFile; fileRef = D38658B57FB91729D7904C05 /* KaTeX */; };
+		17BA15B81BEDC62C77618989 /* DSHTranscriptView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9FFB4D1D13BA0E1FEE024AD /* DSHTranscriptView.swift */; };
 		2209D8ADB0D7ECFE2933AFE8 /* LocalConversation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4737D01301EA205BAF8FFD5A /* LocalConversation.swift */; };
 		2FECD016B5408EA8298A2D60 /* ComposerToolbarTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F477B051D6380A8F417BA0C /* ComposerToolbarTests.swift */; };
+		30DA57E3353D8DAB99B83611 /* SwiftStreamingMarkdown in Frameworks */ = {isa = PBXBuildFile; productRef = 26DC1DEEABF3A3229B5ECE1B /* SwiftStreamingMarkdown */; };
 		344D2C3CA851FC823BB84C36 /* outgoing-gradient-backing.png in Resources */ = {isa = PBXBuildFile; fileRef = 3E1292005573A91F392378B2 /* outgoing-gradient-backing.png */; };
 		362D20120FC60BCB18D9B5E3 /* ComposerUIKit.m in Sources */ = {isa = PBXBuildFile; fileRef = 5FBB97CD793ED8C13F12E1CA /* ComposerUIKit.m */; };
 		405B43248B076077FBCC3E01 /* Capture.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4679095DF6F12C3B0D5235B /* Capture.swift */; };
@@ -16,9 +19,18 @@
 		77BAB3071458A797B10101F8 /* Composer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 910C5FE3A53F2FEFEE8EC7CB /* Composer.swift */; };
 		77E3E05F329FB9108D583537 /* Transcript.swift in Sources */ = {isa = PBXBuildFile; fileRef = 685F23042E27E72AA56AEA7E /* Transcript.swift */; };
 		7C15552FBD23EF534B3F3F70 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5639E7CDCE405C6EA910FF45 /* Assets.xcassets */; };
+		7EA7810CBEAEF3257B095E1E /* DSHScrollController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B96C72D5F541A61FE1ACCE16 /* DSHScrollController.swift */; };
+		809625EFF3A8143C95C5EDCD /* DSHMarkdownPreparer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8FE4F8853B48672FFC2C8BD /* DSHMarkdownPreparer.swift */; };
 		889A288123D77498247F09AF /* SendMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = A07900C2941CC42D51CCF0BD /* SendMenu.swift */; };
+		977D522A778040529B0F9AB3 /* DSHTurns.swift in Sources */ = {isa = PBXBuildFile; fileRef = 687A98C2E4BEF26900674F24 /* DSHTurns.swift */; };
+		9FDB1E1B25027082A4C1A824 /* DSHKaTeXMathView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BD3ED64323B04796B601932 /* DSHKaTeXMathView.swift */; };
+		A423D265BAD296E7BAF42BDB /* DSHRemote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72303CBE44B5049B701F867D /* DSHRemote.swift */; };
+		A891DCB699864931FB41A109 /* RillUI in Frameworks */ = {isa = PBXBuildFile; productRef = 7D9D8E8DD142080AC82A4BF5 /* RillUI */; };
 		B7A5A49875F818517EC410AF /* IncomingBubbleFixture.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6AE16C8B11022A734570CED /* IncomingBubbleFixture.swift */; };
+		CFD23A9AABD608501071C5A7 /* DSHScrollableAttachmentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 918B5001FB4D7DA93B65E107 /* DSHScrollableAttachmentView.swift */; };
+		E6C861A3910928A153CF4700 /* DSHDisclosure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2246CEB84E180E468E6A2318 /* DSHDisclosure.swift */; };
 		E728436BB0F85B711BA8B7FA /* EntryViewButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE51914494E894FA3F9A4774 /* EntryViewButton.swift */; };
+		EADEA12F07C3812D6C59DDF5 /* ProjectsSidebar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6662A1FB162D2370D1C40AB9 /* ProjectsSidebar.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -32,22 +44,46 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		2246CEB84E180E468E6A2318 /* DSHDisclosure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSHDisclosure.swift; sourceTree = "<group>"; };
 		3E1292005573A91F392378B2 /* outgoing-gradient-backing.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "outgoing-gradient-backing.png"; sourceTree = "<group>"; };
 		4737D01301EA205BAF8FFD5A /* LocalConversation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalConversation.swift; sourceTree = "<group>"; };
+		4BD3ED64323B04796B601932 /* DSHKaTeXMathView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSHKaTeXMathView.swift; sourceTree = "<group>"; };
 		5639E7CDCE405C6EA910FF45 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		5FBB97CD793ED8C13F12E1CA /* ComposerUIKit.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ComposerUIKit.m; sourceTree = "<group>"; };
 		657D5B837DA728E403ECBA1B /* ComposerToolbar.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ComposerToolbar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6662A1FB162D2370D1C40AB9 /* ProjectsSidebar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectsSidebar.swift; sourceTree = "<group>"; };
 		685F23042E27E72AA56AEA7E /* Transcript.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transcript.swift; sourceTree = "<group>"; };
+		687A98C2E4BEF26900674F24 /* DSHTurns.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSHTurns.swift; sourceTree = "<group>"; };
 		6F477B051D6380A8F417BA0C /* ComposerToolbarTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposerToolbarTests.swift; sourceTree = "<group>"; };
+		72303CBE44B5049B701F867D /* DSHRemote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSHRemote.swift; sourceTree = "<group>"; };
 		8F6D58100EF756C2A1C55A39 /* ComposerToolbarUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ComposerToolbarUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		910C5FE3A53F2FEFEE8EC7CB /* Composer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Composer.swift; sourceTree = "<group>"; };
+		918B5001FB4D7DA93B65E107 /* DSHScrollableAttachmentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSHScrollableAttachmentView.swift; sourceTree = "<group>"; };
+		9611D00B53F299F029F83258 /* Rill */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Rill; path = Vendor/Rill; sourceTree = SOURCE_ROOT; };
 		A07900C2941CC42D51CCF0BD /* SendMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SendMenu.swift; sourceTree = "<group>"; };
+		A8FE4F8853B48672FFC2C8BD /* DSHMarkdownPreparer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSHMarkdownPreparer.swift; sourceTree = "<group>"; };
+		A9FFB4D1D13BA0E1FEE024AD /* DSHTranscriptView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSHTranscriptView.swift; sourceTree = "<group>"; };
+		B96C72D5F541A61FE1ACCE16 /* DSHScrollController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSHScrollController.swift; sourceTree = "<group>"; };
 		C6DBF09EDE1F5ACC7CF37F8F /* ClearPluginButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClearPluginButton.swift; sourceTree = "<group>"; };
+		D38658B57FB91729D7904C05 /* KaTeX */ = {isa = PBXFileReference; lastKnownFileType = folder; name = KaTeX; path = Resources/KaTeX; sourceTree = SOURCE_ROOT; };
 		D4679095DF6F12C3B0D5235B /* Capture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Capture.swift; sourceTree = "<group>"; };
 		D6AE16C8B11022A734570CED /* IncomingBubbleFixture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IncomingBubbleFixture.swift; sourceTree = "<group>"; };
 		DE51914494E894FA3F9A4774 /* EntryViewButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryViewButton.swift; sourceTree = "<group>"; };
 		ECAC9FBA5836CD228B2B243E /* ComposerUIKit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ComposerUIKit.h; sourceTree = "<group>"; };
+		F1B76ACE4049707C3D6D931F /* SwiftStreamingMarkdown */ = {isa = PBXFileReference; lastKnownFileType = folder; name = SwiftStreamingMarkdown; path = Vendor/SwiftStreamingMarkdown; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DE6E53F472853C072CDB8AED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				30DA57E3353D8DAB99B83611 /* SwiftStreamingMarkdown in Frameworks */,
+				A891DCB699864931FB41A109 /* RillUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		3E8D0DEBEF7DE99763430BD4 /* Products */ = {
@@ -57,6 +93,15 @@
 				8F6D58100EF756C2A1C55A39 /* ComposerToolbarUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		52341C36D990701F17FD933F /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				9611D00B53F299F029F83258 /* Rill */,
+				F1B76ACE4049707C3D6D931F /* SwiftStreamingMarkdown */,
+			);
+			name = Packages;
 			sourceTree = "<group>";
 		};
 		C22D82821DCCBCD243D982A3 /* UITests */ = {
@@ -70,6 +115,8 @@
 		CE44AC1DBE976FFE2B63551F = {
 			isa = PBXGroup;
 			children = (
+				D38658B57FB91729D7904C05 /* KaTeX */,
+				52341C36D990701F17FD933F /* Packages */,
 				E0A37ABFD7DF813C076C0C65 /* Sources */,
 				C22D82821DCCBCD243D982A3 /* UITests */,
 				3E8D0DEBEF7DE99763430BD4 /* Products */,
@@ -85,10 +132,19 @@
 				910C5FE3A53F2FEFEE8EC7CB /* Composer.swift */,
 				ECAC9FBA5836CD228B2B243E /* ComposerUIKit.h */,
 				5FBB97CD793ED8C13F12E1CA /* ComposerUIKit.m */,
+				2246CEB84E180E468E6A2318 /* DSHDisclosure.swift */,
+				4BD3ED64323B04796B601932 /* DSHKaTeXMathView.swift */,
+				A8FE4F8853B48672FFC2C8BD /* DSHMarkdownPreparer.swift */,
+				72303CBE44B5049B701F867D /* DSHRemote.swift */,
+				918B5001FB4D7DA93B65E107 /* DSHScrollableAttachmentView.swift */,
+				B96C72D5F541A61FE1ACCE16 /* DSHScrollController.swift */,
+				A9FFB4D1D13BA0E1FEE024AD /* DSHTranscriptView.swift */,
+				687A98C2E4BEF26900674F24 /* DSHTurns.swift */,
 				DE51914494E894FA3F9A4774 /* EntryViewButton.swift */,
 				D6AE16C8B11022A734570CED /* IncomingBubbleFixture.swift */,
 				4737D01301EA205BAF8FFD5A /* LocalConversation.swift */,
 				3E1292005573A91F392378B2 /* outgoing-gradient-backing.png */,
+				6662A1FB162D2370D1C40AB9 /* ProjectsSidebar.swift */,
 				A07900C2941CC42D51CCF0BD /* SendMenu.swift */,
 				685F23042E27E72AA56AEA7E /* Transcript.swift */,
 			);
@@ -105,6 +161,7 @@
 				9D39BE849CC4DD4609FC52D2 /* Expose recovered UIKit material declarations */,
 				B889034324E0FEB39414A313 /* Sources */,
 				5C73B9BCE7A2C4ABF3FBFB9C /* Resources */,
+				DE6E53F472853C072CDB8AED /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -112,6 +169,8 @@
 			);
 			name = ComposerToolbar;
 			packageProductDependencies = (
+				26DC1DEEABF3A3229B5ECE1B /* SwiftStreamingMarkdown */,
+				7D9D8E8DD142080AC82A4BF5 /* RillUI */,
 			);
 			productName = ComposerToolbar;
 			productReference = 657D5B837DA728E403ECBA1B /* ComposerToolbar.app */;
@@ -158,6 +217,10 @@
 			);
 			mainGroup = CE44AC1DBE976FFE2B63551F;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D39E2AB956960E1C41699457 /* XCLocalSwiftPackageReference "Vendor/Rill" */,
+				1F7A0FDC7CCE49E5A729D336 /* XCLocalSwiftPackageReference "Vendor/SwiftStreamingMarkdown" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 3E8D0DEBEF7DE99763430BD4 /* Products */;
 			projectDirPath = "";
@@ -175,6 +238,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				7C15552FBD23EF534B3F3F70 /* Assets.xcassets in Resources */,
+				0BD86A92390D5A5D5C91E447 /* KaTeX in Resources */,
 				344D2C3CA851FC823BB84C36 /* outgoing-gradient-backing.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -214,9 +278,18 @@
 				41FF63C1069C6EB6BD205AEE /* ClearPluginButton.swift in Sources */,
 				77BAB3071458A797B10101F8 /* Composer.swift in Sources */,
 				362D20120FC60BCB18D9B5E3 /* ComposerUIKit.m in Sources */,
+				E6C861A3910928A153CF4700 /* DSHDisclosure.swift in Sources */,
+				9FDB1E1B25027082A4C1A824 /* DSHKaTeXMathView.swift in Sources */,
+				809625EFF3A8143C95C5EDCD /* DSHMarkdownPreparer.swift in Sources */,
+				A423D265BAD296E7BAF42BDB /* DSHRemote.swift in Sources */,
+				7EA7810CBEAEF3257B095E1E /* DSHScrollController.swift in Sources */,
+				CFD23A9AABD608501071C5A7 /* DSHScrollableAttachmentView.swift in Sources */,
+				17BA15B81BEDC62C77618989 /* DSHTranscriptView.swift in Sources */,
+				977D522A778040529B0F9AB3 /* DSHTurns.swift in Sources */,
 				E728436BB0F85B711BA8B7FA /* EntryViewButton.swift in Sources */,
 				B7A5A49875F818517EC410AF /* IncomingBubbleFixture.swift in Sources */,
 				2209D8ADB0D7ECFE2933AFE8 /* LocalConversation.swift in Sources */,
+				EADEA12F07C3812D6C59DDF5 /* ProjectsSidebar.swift in Sources */,
 				889A288123D77498247F09AF /* SendMenu.swift in Sources */,
 				77E3E05F329FB9108D583537 /* Transcript.swift in Sources */,
 			);
@@ -246,9 +319,12 @@
 			buildSettings = {
 				ARCHS = arm64;
 				ASSETCATALOG_COMPILER_APPICON_NAME = "";
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_ENTITLEMENTS = Support/Simulator.entitlements;
+				CODE_SIGN_IDENTITY = "-";
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "DSH Remote";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -436,9 +512,12 @@
 			buildSettings = {
 				ARCHS = arm64;
 				ASSETCATALOG_COMPILER_APPICON_NAME = "";
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_ENTITLEMENTS = Support/Simulator.entitlements;
+				CODE_SIGN_IDENTITY = "-";
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "DSH Remote";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -491,6 +570,28 @@
 			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		1F7A0FDC7CCE49E5A729D336 /* XCLocalSwiftPackageReference "Vendor/SwiftStreamingMarkdown" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Vendor/SwiftStreamingMarkdown;
+		};
+		D39E2AB956960E1C41699457 /* XCLocalSwiftPackageReference "Vendor/Rill" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Vendor/Rill;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		26DC1DEEABF3A3229B5ECE1B /* SwiftStreamingMarkdown */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SwiftStreamingMarkdown;
+		};
+		7D9D8E8DD142080AC82A4BF5 /* RillUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RillUI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = EA0506600172D760B06F5265 /* Project object */;
 }

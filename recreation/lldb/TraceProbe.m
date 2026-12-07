@@ -36,6 +36,23 @@
 - (NSArray *)layoutAttributes;
 - (BOOL)_dynamicsAreEnabled;
 - (BOOL)isResting;
+- (id)entryView;
+- (id)composition;
+- (void)setComposition:(id)composition;
+- (id)compositionByAppendingMediaObject:(id)mediaObject;
+- (id)mediaObjectWithData:(NSData *)data UTIType:(NSString *)uti filename:(NSString *)name transcoderUserInfo:(id)info;
+- (instancetype)initWithText:(NSAttributedString *)text subject:(id)subject;
++ (id)sharedInstance;
++ (id)linkMetadataFromMediaObject:(id)media withThumbnailPreview:(BOOL)thumbnail forSnapshot:(BOOL)snapshot;
++ (id)sharedBehaviors;
+- (UIEdgeInsets)pluginBalloonInsetsForMessageFromMe:(BOOL)fromMe;
+- (signed char)attachmentBalloonFillColor;
+- (void)configureForMediaObject:(id)media previewWidth:(double)width orientation:(char)orientation forSnapshot:(BOOL)snapshot;
+- (void)prepareForDisplayIfNeeded;
+- (id)attachmentView;
+- (UIColor *)_dominantBackgroundColor;
++ (UIColor *)resolvedBackgroundColorFor:(id)view;
+- (double)balloonCornerRadius;
 @end
 
 static id traceChat;
@@ -194,6 +211,49 @@ static void connectScene(id delegate, SEL callback, UIScene *scene,
     dispatch_async(dispatch_get_main_queue(), ^{
         [root showConversation:conversation animate:YES];
         NSLog(@"TRACE_PROBE conversation shown");
+        if ([NSProcessInfo.processInfo.arguments containsObject:@"-stageReferenceFile"] || [NSProcessInfo.processInfo.arguments containsObject:@"-stageReferencePhoto"] || [NSProcessInfo.processInfo.arguments containsObject:@"-stageReferenceMixed"]) {
+            dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(2.0 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
+                id navigation = [[root childViewControllers] firstObject];
+                id child = [navigation topViewController];
+                if ([child isKindOfClass:UINavigationController.class]) child = [child topViewController];
+                id entry = [child entryView];
+                BOOL mixed = [NSProcessInfo.processInfo.arguments containsObject:@"-stageReferenceMixed"];
+                BOOL photo = mixed || [NSProcessInfo.processInfo.arguments containsObject:@"-stageReferencePhoto"];
+                UIGraphicsImageRenderer *renderer = [[UIGraphicsImageRenderer alloc] initWithSize:CGSizeMake(320, 200)];
+                UIImage *fixture = [renderer imageWithActions:^(UIGraphicsImageRendererContext *context) {
+                    [UIColor.systemBlueColor setFill];
+                    UIRectFill(CGRectMake(0, 0, 320, 200));
+                }];
+                NSData *data = photo ? UIImageJPEGRepresentation(fixture, 0.9) : [@"reference attachment" dataUsingEncoding:NSUTF8StringEncoding];
+                id manager = [NSClassFromString(@"CKMediaObjectManager") sharedInstance];
+                id media = [manager mediaObjectWithData:data UTIType:photo ? @"public.jpeg" : @"public.zip-archive" filename:photo ? @"reference.jpg" : @"sloplang-reference.zip" transcoderUserInfo:nil];
+                if (photo) {
+                    id composition = [entry composition] ?: [[NSClassFromString(@"CKComposition") alloc] initWithText:[[NSAttributedString alloc] initWithString:@""] subject:nil];
+                    if (mixed) {
+                        NSData *zip = [@"reference attachment" dataUsingEncoding:NSUTF8StringEncoding];
+                        id file = [manager mediaObjectWithData:zip UTIType:@"public.zip-archive" filename:@"sloplang-reference.zip" transcoderUserInfo:nil];
+                        composition = [composition compositionByAppendingMediaObject:file];
+                    }
+                    [entry setComposition:[composition compositionByAppendingMediaObject:media]];
+                    return;
+                }
+                id metadata = [NSClassFromString(@"CKAttachmentBalloonView") linkMetadataFromMediaObject:media withThumbnailPreview:NO forSnapshot:YES];
+                id specialization = [metadata valueForKey:@"specialization"];
+                id file = [specialization valueForKey:@"specialization"];
+                id behavior = [NSClassFromString(@"CKUIBehavior") sharedBehaviors];
+                UIEdgeInsets insets = [behavior pluginBalloonInsetsForMessageFromMe:YES];
+                id balloon = [[NSClassFromString(@"CKAttachmentBalloonView") alloc] initWithFrame:CGRectZero];
+                [balloon configureForMediaObject:media previewWidth:226 orientation:1 forSnapshot:YES];
+                [balloon prepareForDisplayIfNeeded];
+                id link = [balloon attachmentView];
+                UIColor *resolved = [NSClassFromString(@"CKMessagesCarouselView") resolvedBackgroundColorFor:link];
+                NSString *metadataInfo = [NSString stringWithFormat:@"metadata=%@ specialization=%@ file=%@ insets=%@ fill=%d link=%@ background=%@ dominant=%@ resolved=%@ radius=%g size=%@\n", metadata, specialization, file, NSStringFromUIEdgeInsets(insets), [behavior attachmentBalloonFillColor], link, [balloon backgroundColor], [link _dominantBackgroundColor], resolved, [behavior balloonCornerRadius], NSStringFromCGSize([balloon sizeThatFits:CGSizeMake(226, CGFLOAT_MAX)])];
+                [metadataInfo writeToFile:[NSHomeDirectory() stringByAppendingPathComponent:@"Documents/reference-file-metadata.txt"] atomically:YES encoding:NSUTF8StringEncoding error:nil];
+                id composition = [entry composition] ?: [[NSClassFromString(@"CKComposition") alloc] initWithText:[[NSAttributedString alloc] initWithString:@""] subject:nil];
+                [entry setComposition:[composition compositionByAppendingMediaObject:media]];
+                NSLog(@"TRACE_PROBE staged reference entry=%@ media=%@", entry, media);
+            });
+        }
         if ([NSProcessInfo.processInfo.arguments containsObject:@"-traceExit"]) {
             dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(6.0 * NSEC_PER_SEC)),
                            dispatch_get_main_queue(), ^{

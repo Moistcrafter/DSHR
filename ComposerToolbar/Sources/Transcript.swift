@@ -350,9 +350,7 @@ final class CKTranscriptCollectionViewController: UIViewController, UICollection
         scrollToLatest = !messages.isEmpty && (!showsContextFixture || sendSource != nil)
         pendingSendSource = sendSource
         if append {
-            let previous = IndexPath(item: previousCount - 1, section: 0)
-            (collection.cellForItem(at: previous) as? CKTranscriptBalloonCell)?
-                .setHasTail(hasTail(at: previous.item), animated: true)
+            // Tail merging is disabled for the DSH transcript.
             let inserted = IndexPath(item: previousCount, section: 0)
             if sendSource != nil {
                 traceSendOffset("before insert", in: collection)
@@ -368,9 +366,9 @@ final class CKTranscriptCollectionViewController: UIViewController, UICollection
         }
     }
 
-    private func hasTail(at index: Int) -> Bool {
-        index + 1 == messages.count || !messages[index].isContiguous(with: messages[index + 1])
-    }
+    // private func hasTail(at index: Int) -> Bool {
+    //     index + 1 == messages.count || !messages[index].isContiguous(with: messages[index + 1])
+    // }
 
     func updateInsets(top: CGFloat, bottom: CGFloat) {
         guard !showsIncomingFixture, !showsOutgoingFixture, let collection = view as? CKTranscriptCollectionView else { return }
@@ -462,7 +460,7 @@ final class CKTranscriptCollectionViewController: UIViewController, UICollection
         } else {
             let message = messages[indexPath.item]
             cell.configure(outgoing: message.sender == .local, text: message.text,
-                           isFixture: false, hasTail: hasTail(at: indexPath.item))
+                           isFixture: false)
         }
         return cell
     }

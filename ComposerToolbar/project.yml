@@ -5,11 +5,23 @@ options:
 settings:
   base:
     CODE_SIGNING_ALLOWED: NO
+packages:
+  SwiftStreamingMarkdown:
+    path: Vendor/SwiftStreamingMarkdown
+  Rill:
+    path: Vendor/Rill
 targets:
   ComposerToolbar:
     type: application
     platform: iOS
-    sources: [Sources]
+    sources:
+      - Sources
+      - path: Resources/KaTeX
+        type: folder
+    dependencies:
+      - package: SwiftStreamingMarkdown
+      - package: Rill
+        product: RillUI
     preBuildScripts:
       - name: Expose recovered UIKit material declarations
         script: /bin/sh "$SRCROOT/Support/prepare-uikit-interface.sh"
@@ -28,7 +40,11 @@ targets:
         SWIFT_ENABLE_EXPLICIT_MODULES: NO
         ENABLE_USER_SCRIPT_SANDBOXING: NO
         PRODUCT_BUNDLE_IDENTIFIER: local.recovery.ComposerToolbar
+        CODE_SIGNING_ALLOWED: YES
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_ENTITLEMENTS: Support/Simulator.entitlements
         GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: DSH Remote
         ASSETCATALOG_COMPILER_APPICON_NAME: ""
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES

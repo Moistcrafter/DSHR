@@ -36,6 +36,8 @@ NS_ASSUME_NONNULL_BEGIN
 + (instancetype)messageBodyEntryTextView;
 @end
 
+UIView * _Nullable CKMakeTextPortal(UIView *sourceView, CGRect frame);
+UIView * _Nullable CKMakeFileAttachmentView(NSString *name, NSString *type, NSUInteger size);
 void CKSetContinuousCornerRadius(UIView *view, CGFloat radius);
 void CKSetSendPlaceholderBlur(CALayer *layer, BOOL enabled);
 void CKConfigureEntryMicButton(UIButton *button);

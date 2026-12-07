@@ -1,4 +1,6 @@
 #import "ComposerUIKit.h"
+#import <dlfcn.h>
+#import <objc/message.h>
 
 @interface UIView (ComposerUIKitMaterial)
 - (void)_setContinuousCornerRadius:(CGFloat)radius;
@@ -20,6 +22,59 @@
 - (instancetype)initWithType:(NSString *)type;
 - (void)setScale:(CGFloat)scale;
 @end
+
+@interface NSObject (ComposerFilePreviewSPI)
+- (void)setSpecialization:(id)value;
+- (void)setName:(NSString *)name;
+- (void)setType:(NSString *)type;
+- (void)setMetadata:(id)metadata;
+- (void)setContentInset:(UIEdgeInsets)insets;
+- (void)_setDisableAnimations:(BOOL)value;
+- (void)_setUsesDeferredLayout:(BOOL)value;
+- (void)_setApplyCornerRadius:(BOOL)value;
+- (void)_setDisableTapGesture:(BOOL)value;
+- (void)_setAllowsTapToLoad:(BOOL)value;
+- (void)_setOverrideBackgroundColor:(UIColor *)color;
+- (void)_setBytesLoaded:(NSUInteger)bytes;
+@end
+
+UIView *CKMakeFileAttachmentView(NSString *name, NSString *type, NSUInteger size) {
+    dlopen("/System/Library/Frameworks/LinkPresentation.framework/LinkPresentation", RTLD_LAZY | RTLD_LOCAL);
+    id metadata = [NSClassFromString(@"LPLinkMetadata") new];
+    id shared = [NSClassFromString(@"LPSharedObjectMetadata") new];
+    id file = [NSClassFromString(@"LPFileMetadata") new];
+    UIView *link = [NSClassFromString(@"LPLinkView") new];
+    if (!metadata || !shared || !file || !link) return nil;
+    [file setName:name];
+    [file setType:type];
+    ((void (*)(id, SEL, NSUInteger))objc_msgSend)(file, @selector(setSize:), size);
+    [shared setSpecialization:file];
+    [metadata setSpecialization:shared];
+    [(id)link _setDisableAnimations:YES];
+    [(id)link _setUsesDeferredLayout:NO];
+    [(id)link _setApplyCornerRadius:NO];
+    [(id)link _setDisableTapGesture:YES];
+    [(id)link _setAllowsTapToLoad:NO];
+    [(id)link _setOverrideBackgroundColor:UIColor.clearColor];
+    [(id)link setContentInset:UIEdgeInsetsMake(0, 0, 6.276125, 0)];
+    [(id)link setMetadata:metadata];
+    [(id)link _setBytesLoaded:size];
+    link.backgroundColor = [UIColor colorWithDynamicProvider:^UIColor *(UITraitCollection *traits) {
+        UIColor *background = [UIColor.systemBackgroundColor resolvedColorWithTraitCollection:traits];
+        UIColor *fill = [UIColor.secondarySystemFillColor resolvedColorWithTraitCollection:traits];
+        CGFloat br = 0, bg = 0, bb = 0, ba = 0, fr = 0, fg = 0, fb = 0, fa = 0;
+        [background getRed:&br green:&bg blue:&bb alpha:&ba];
+        [fill getRed:&fr green:&fg blue:&fb alpha:&fa];
+        return [UIColor colorWithRed:(1 - fa) * br * ba + fr * fa
+                              green:(1 - fa) * bg * ba + fg * fa
+                               blue:(1 - fa) * bb * ba + fb * fa
+                              alpha:fa + ba * (1 - fa)];
+    }];
+    link.userInteractionEnabled = NO;
+    [link _setContinuousCornerRadius:18.5];
+    link.clipsToBounds = YES;
+    return link;
+}
 
 @interface CALayer (ComposerPlaceholderBlending)
 - (void)setAllowsGroupBlending:(BOOL)allowed;
@@ -81,10 +136,18 @@
     return CGSizeMake(ceil(measured.width * scale) / scale, ceil(measured.height * scale) / scale);
 }
 
+- (void)setFont:(UIFont *)font {
+    [super setFont:font];
+    if (font && _placeholderText) {
+        [self setPlaceholderText:_placeholderText];
+    }
+}
+
 - (void)setPlaceholderText:(NSString *)text {
     _placeholderText = [text copy];
+    UIFont *font = self.font ?: [UIFont preferredFontForTextStyle:UIFontTextStyleBody];
     NSAttributedString *placeholder = [[NSAttributedString alloc] initWithString:text
-        attributes:@{NSFontAttributeName: self.font, NSForegroundColorAttributeName: UIColor.tertiaryLabelColor}];
+        attributes:@{NSFontAttributeName: font, NSForegroundColorAttributeName: UIColor.tertiaryLabelColor}];
     [self setAttributedPlaceholder:placeholder];
     [self updatePlaceholderBlendingTreatment];
     [self setNeedsLayout];
@@ -92,12 +155,13 @@
 
 - (void)layoutSubviews {
     [super layoutSubviews];
+    UILabel *label = [self _placeholderLabel];
     if (UIContentSizeCategoryIsAccessibilityCategory(self.traitCollection.preferredContentSizeCategory)) {
-        UILabel *label = [self _placeholderLabel];
         label.adjustsFontSizeToFitWidth = YES;
         label.baselineAdjustment = UIBaselineAdjustmentAlignCenters;
         label.minimumScaleFactor = 0.01;
     }
+
 }
 
 @end
@@ -108,6 +172,7 @@
     UIFontDescriptor *descriptor = [UIFontDescriptor preferredFontDescriptorWithTextStyle:UIFontTextStyleBody
                                                                      addingSymbolicTraits:0x8000 options:0];
     view.font = [UIFont fontWithDescriptor:descriptor size:0];
+    view.adjustsFontForContentSizeCategory = YES;
     [view setPlaceholderText:@"iMessage"];
     [view setSupportsBigEmojiTextStyles:YES];
     view.backgroundColor = UIColor.clearColor;
@@ -125,6 +190,26 @@
     return view;
 }
 @end
+
+UIView *CKMakeTextPortal(UIView *sourceView, CGRect frame) {
+    Class portalClass = NSClassFromString(@"_UIPortalView");
+    UIView *portal = [[portalClass alloc] initWithFrame:frame];
+    if (![portal respondsToSelector:NSSelectorFromString(@"setSourceView:")] ||
+        ![portal respondsToSelector:NSSelectorFromString(@"setMatchesPosition:")] ||
+        ![portal respondsToSelector:NSSelectorFromString(@"setMatchesTransform:")] ||
+        ![portal respondsToSelector:NSSelectorFromString(@"setMatchesAlpha:")] ||
+        ![portal respondsToSelector:NSSelectorFromString(@"setHidesSourceView:")]) {
+        return nil;
+    }
+    [portal setValue:@NO forKey:@"matchesPosition"];
+    [portal setValue:@NO forKey:@"matchesTransform"];
+    [portal setValue:@NO forKey:@"matchesAlpha"];
+    [portal setValue:sourceView forKey:@"sourceView"];
+    [portal setValue:@YES forKey:@"hidesSourceView"];
+    portal.userInteractionEnabled = NO;
+    portal.accessibilityElementsHidden = YES;
+    return portal;
+}
 
 void CKSetContinuousCornerRadius(UIView *view, CGFloat radius) {
     [view _setContinuousCornerRadius:radius];

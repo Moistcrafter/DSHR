@@ -1,17 +1,14 @@
 import UIKit
 
 private enum SendMenuItem: CaseIterable {
-    case camera, photos, audio, images, cash, checkIn, digitalTouch
+    case camera, photos, audio, files
 
     var title: String {
         switch self {
         case .camera: "Camera"
         case .photos: "Photos"
         case .audio: "Audio"
-        case .images: "#images"
-        case .cash: "Apple\u{00a0}Cash"
-        case .checkIn: "Check In"
-        case .digitalTouch: "Digital Touch"
+        case .files: "Files"
         }
     }
 
@@ -21,9 +18,7 @@ private enum SendMenuItem: CaseIterable {
         case .camera: name = "camera"
         case .photos: name = "photos"
         case .audio: name = "audio"
-        case .images, .cash: return nil
-        case .checkIn: name = "check-in"
-        case .digitalTouch: name = "digital-touch"
+        case .files: return nil
         }
         return "send-menu-\(name)-glass-calistoga"
     }
@@ -34,10 +29,7 @@ private enum SendMenuItem: CaseIterable {
         case .camera: plugin = "0000000000:com.apple.FunCamera.MessagesExtension"
         case .photos: plugin = "0000000000:com.apple.mobileslideshow.PhotosMessagesApp"
         case .audio: plugin = "0000000000:com.apple.siri.AudioMessagesApp.AudioMessagesExtension"
-        case .images: plugin = "None:com.apple.siri.parsec.HashtagImagesApp.HashtagImagesExtension"
-        case .cash: plugin = "None:com.apple.PassbookUIService.PeerPaymentMessagesExtension"
-        case .checkIn: plugin = "0000000000:com.apple.SafetyMonitorApp.SafetyMonitorMessages"
-        case .digitalTouch: plugin = "0000000000:com.apple.DigitalTouchBalloonProvider"
+        case .files: plugin = "0000000000:com.apple.DocumentsApp.Files"
         }
         return "com.apple.messages.MSMessageExtensionBalloonPlugin:" + plugin
     }
@@ -67,16 +59,33 @@ final class SendMenuCollectionViewCell: UICollectionViewCell {
     fileprivate func configure(_ item: SendMenuItem) {
         if let asset = item.asset {
             itemImageView.image = UIImage(named: asset)
+            itemImageView.frame.size = CGSize(width: 54, height: 54)
+        } else if item == .files {
+            itemImageView.image = Self.filesIcon()
+            itemImageView.frame.size = CGSize(width: 40, height: 40)
         } else {
             let identifier = item.identifier.components(separatedBy: ":").last!
             itemImageView.image = CKPluginIcon(identifier, traitCollection.displayScale, traitCollection.userInterfaceStyle)
+            itemImageView.frame.size = CGSize(width: 36, height: 40)
         }
         itemImageView.accessibilityIdentifier = item.asset
-        itemImageView.frame.size = item.asset == nil ? CGSize(width: 36, height: 40) : CGSize(width: 54, height: 54)
         setNeedsLayout()
         titleLabel.text = item.title
         accessibilityIdentifier = item.identifier
         accessibilityLabel = item.title
+    }
+
+    private static func filesIcon() -> UIImage {
+        let size = CGSize(width: 40, height: 40)
+        return UIGraphicsImageRenderer(size: size).image { ctx in
+            UIColor.systemBlue.setFill()
+            UIBezierPath(ovalIn: CGRect(origin: .zero, size: size)).fill()
+            let config = UIImage.SymbolConfiguration(pointSize: 18, weight: .semibold)
+            if let symbol = UIImage(systemName: "folder.fill", withConfiguration: config)?.withTintColor(.white, renderingMode: .alwaysOriginal) {
+                let s = symbol.size
+                symbol.draw(in: CGRect(x: (size.width - s.width) / 2, y: (size.height - s.height) / 2, width: s.width, height: s.height))
+            }
+        }
     }
 
     override func layoutSubviews() {
@@ -93,7 +102,7 @@ final class SendMenuCollectionViewCell: UICollectionViewCell {
 final class CKSendMenuViewController: UIViewController, UICollectionViewDelegate {
     private static let rowHeight: CGFloat = 66
     private static let prototypeMaximumWidth: CGFloat = 320
-    private static let preferredNumberOfItems: CGFloat = 6.6
+    private static let preferredNumberOfItems: CGFloat = CGFloat(SendMenuItem.allCases.count)
     private static let bottomInset: CGFloat = 21
     var didSelectExtension: ((String) -> Void)?
 
@@ -111,7 +120,8 @@ final class CKSendMenuViewController: UIViewController, UICollectionViewDelegate
             let item = NSCollectionLayoutItem(layoutSize: size)
             let group = NSCollectionLayoutGroup.horizontal(layoutSize: size, subitems: [item])
             let section = NSCollectionLayoutSection(group: group)
-            section.contentInsets.top = 21
+            section.contentInsets.top = Self.bottomInset
+            section.contentInsets.bottom = Self.bottomInset
             return section
         }
         let collection = UICollectionView(frame: .zero, collectionViewLayout: layout)
@@ -150,7 +160,7 @@ final class CKSendMenuViewController: UIViewController, UICollectionViewDelegate
 
     @objc func updatePreferredContentSize() {
         preferredContentSize = CGSize(width: Self.prototypeMaximumWidth,
-                                      height: Self.rowHeight * Self.preferredNumberOfItems + Self.bottomInset)
+                                      height: Self.rowHeight * Self.preferredNumberOfItems + Self.bottomInset * 2)
     }
 
     func collectionView(_ collectionView: UICollectionView, didSelectItemAt indexPath: IndexPath) {
@@ -239,7 +249,7 @@ final class CKSendMenuPresentation: NSObject, UIPopoverPresentationControllerDel
     }
 
     func dismiss(animated: Bool, completion: @escaping () -> Void) {
-        guard state == .presented, let container else {
+        guard (state == .presented || state == .presenting), let container else {
             completion()
             return
         }
