@@ -6,8 +6,9 @@ image UUID F4BFA1AB-308F-3D70-AC3A-C4F18871DDBA, SHA-256
 The simulator was the 402-point-wide Recreation Verify device. The probe in
 `recreation/lldb/TraceProbe.m`, launched with `-stageReferenceFile`, appends
 a 20-byte `public.zip-archive` with `CKMediaObjectManager` and `CKComposition`.
-No message is sent. The capture and view hierarchy are in
-`recreation/evidence/runtime/composer-attachment/`.
+No message is sent. The view hierarchy is in
+`recreation/evidence/runtime/composer-attachment/`; screenshots were removed
+from the working tree at the user's request.
 
 The visible preview is a horizontal balloon containing the system ZIP icon,
 the filename and `ZIP Archive · 20 bytes`. On this device its staged image is
@@ -31,8 +32,7 @@ before claiming parity.
 Selecting the attachment's one-character range in the reference text view shows
 the standard blue text-selection highlight and handles around the balloon; it
 does not reveal a remove button. Deletion must follow text editing and synchronize
-the staged transfer list. The selected-state capture is
-`recreation/evidence/runtime/composer-attachment/zip-selected.png`.
+the staged transfer list.
 
 The same probe's `-stageReferencePhoto` path stages a 320 × 200-point image.
 The resulting landscape image is approximately 226 × 141 points, rounded and
@@ -44,20 +44,18 @@ width and height when either limit is exceeded. The supplying height limit and
 other image orientations still need verification.
 
 The reconstruction now inserts photos into its editable text layout. On the
-same simulator, `photo-reconstruction.png` shows the 320 × 200 fixture after
-scaling, with the composer height including its empty text line; the matching
-reference capture is `photo-reference.png`. Deleting a selected photo removed
-the preview and disabled Send (`photo-deleted.png`). Undo restored the photo
-and Send (`photo-undo.png`), but the restored attributed string lacked the
+same simulator, the 320 × 200 fixture was scaled with the composer height
+including its empty text line. Deleting a selected photo removed the preview
+and disabled Send. Undo restored the photo and Send, but the restored attributed string lacked the
 synthetic newline that follows a newly inserted attachment. Undo layout and
 mixed/multiple attachments therefore remain unverified, and parity is not
 claimed. These checks used a temporary debug-only staging method, removed from
 the source afterward; they did not send a message.
 
-A later mixed ZIP and photo capture (`mixed-reference.png`) shows both
+A later mixed ZIP and photo capture shows both
 attachments and the trailing line at a 280-point entry height. On this
 simulator `-[CKUIBehavior entryViewMaxHeight]` returned CGFLOAT_MAX. The
-reconstruction now grows for attachment drafts (`mixed-reconstruction.png`),
+reconstruction now grows for attachment drafts,
 although the ZIP background remains visibly darker than the reference.
 
 In the stock reference, deleting the selected attachment leaves its following
