@@ -23,7 +23,7 @@ GatherProvisioningInputs
 CreateBuildDescription
 
 ClangStatCache /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk /tmp/sloplang-composer/CapabilityBuild/SDKStatCaches.noindex/iphonesimulator27.3-24C5049b-9839732bbbaeb55941afa31d70fd75bac2890442e4ccbce83ad7584db6c770c5.sdkstatcache
-    cd /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/ComposerToolbar.xcodeproj
+    cd /Users/<user>/Documents/ChatGPT/sloplang/ComposerToolbar/ComposerToolbar.xcodeproj
     /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode-27.3.0-Beta.2.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk -o /tmp/sloplang-composer/CapabilityBuild/SDKStatCaches.noindex/iphonesimulator27.3-24C5049b-9839732bbbaeb55941afa31d70fd75bac2890442e4ccbce83ad7584db6c770c5.sdkstatcache
 
 PruneExplicitPrecompiledModules /tmp/sloplang-composer/CapabilityBuild/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules

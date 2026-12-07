@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Probe a DeviceInteractionSynthesize call and print its structure."""
 import json
+import os
 import sys
-sys.path.insert(0, "/Users/user/Documents/ChatGPT/sloplang/recreation/lldb")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mcp_client import Client
 
 

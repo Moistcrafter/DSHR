@@ -10,7 +10,7 @@ libsystem_kernel.dylib`macx_swapon:
     0x100858b64 <+4>: svc    #0x80
     0x100858b68 <+8>: ret    
 Target 0: (TraceProbe) stopped.
-Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/50A8EC52-B3C7-484A-8CB9-19D159FBDB42/TraceProbe.app/TraceProbe".
+Executable binary set to "/Users/<user>/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/50A8EC52-B3C7-484A-8CB9-19D159FBDB42/TraceProbe.app/TraceProbe".
 Architecture set to: arm64-apple-ios-simulator.
 (lldb) expr -l objc++ -- id $manager = ((id (*)(id, SEL))objc_msgSend)((id)NSClassFromString(@"CKBalloonPluginManager"), @selector(sharedInstance))
 (lldb) po (id)$manager

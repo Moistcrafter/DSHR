@@ -8,11 +8,11 @@ libsystem_kernel.dylib`__semwait_signal:
     0x103303e5c <+16>: mov    x29, sp
     0x103303e60 <+20>: bl     0x1033022d0               ; cerror
 Target 0: (TraceProbe) stopped.
-Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/062704A2-4077-460B-89AC-EA3EA22B094D/data/Containers/Bundle/Application/6CE932C9-4524-496B-93F8-FE30B862D00E/TraceProbe.app/TraceProbe".
+Executable binary set to "/Users/<user>/Library/Developer/CoreSimulator/Devices/062704A2-4077-460B-89AC-EA3EA22B094D/data/Containers/Bundle/Application/6CE932C9-4524-496B-93F8-FE30B862D00E/TraceProbe.app/TraceProbe".
 Architecture set to: arm64-apple-ios-simulator.
 (lldb) command source -s 0 '/tmp/trace-init.xMS1Ca'
 Executing commands in '/tmp/trace-init.xMS1Ca'.
-(lldb) command script import "/Users/user/Documents/ChatGPT/sloplang/recreation/lldb/trace_chatkit.py"
+(lldb) command script import "/Users/<user>/Documents/ChatGPT/sloplang/recreation/lldb/trace_chatkit.py"
 (lldb) breakpoint set -r '^-\[CKMessagesController '
 Breakpoint 1: 398 locations.
 (lldb) breakpoint command add -s python -F trace_chatkit.on_hit 1

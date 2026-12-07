@@ -1,1 +1,14 @@
 .ignore/
+
+# Local machine state, build products, and credentials
+.DS_Store
+xcuserdata/
+*.xcuserstate
+__pycache__/
+*.py[cod]
+.build/
+DerivedData/
+recreation/build-probe/
+.env
+.env.*
+recreation/build-*/

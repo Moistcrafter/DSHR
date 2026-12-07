@@ -14,7 +14,7 @@ else:
     lines.append("HEXRAYS_BEGIN")
     lines.append(str(cf) if cf else "DECOMP_FAILED")
     lines.append("HEXRAYS_END")
-path = "/Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/Verification/tool-access/06-ida-selected-pseudocode.txt"
+path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "06-ida-selected-pseudocode.txt")
 with open(path, "w") as fh:
     fh.write("\n".join(lines) + "\n")
     fh.flush()

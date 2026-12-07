@@ -8,11 +8,11 @@ dyld_sim`mach_o::GenericTrie::find:
     0x102b34c3c <+108>: lsl    x0, x0, x15
     0x102b34c40 <+112>: orr    x13, x0, x13
 Target 0: (TraceProbe) stopped.
-Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/062704A2-4077-460B-89AC-EA3EA22B094D/data/Containers/Bundle/Application/0B25AE05-38C3-4CA4-B54B-0FCCA96D93B0/TraceProbe.app/TraceProbe".
+Executable binary set to "/Users/<user>/Library/Developer/CoreSimulator/Devices/062704A2-4077-460B-89AC-EA3EA22B094D/data/Containers/Bundle/Application/0B25AE05-38C3-4CA4-B54B-0FCCA96D93B0/TraceProbe.app/TraceProbe".
 Architecture set to: arm64-apple-ios-simulator.
 (lldb) command source -s 0 '/tmp/trace-init.XXXXXX.lldb'
 Executing commands in '/tmp/trace-init.XXXXXX.lldb'.
-(lldb) command script import "/Users/user/Documents/ChatGPT/sloplang/recreation/lldb/trace_chatkit.py"
+(lldb) command script import "/Users/<user>/Documents/ChatGPT/sloplang/recreation/lldb/trace_chatkit.py"
 (lldb) breakpoint set -r '^-\[CKChatController '
 Breakpoint 1: 1313 locations.
 (lldb) breakpoint command add -s python -F trace_chatkit.on_hit 1

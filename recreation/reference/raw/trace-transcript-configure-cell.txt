@@ -10,7 +10,7 @@ libsystem_kernel.dylib`macx_swapon:
     0x100a5cb64 <+4>: svc    #0x80
     0x100a5cb68 <+8>: ret    
 Target 0: (MessagesRecreation) stopped.
-Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/35B8C0D9-8818-4052-B802-C40673CFDA22/MessagesRecreation.app/MessagesRecreation".
+Executable binary set to "/Users/<user>/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/35B8C0D9-8818-4052-B802-C40673CFDA22/MessagesRecreation.app/MessagesRecreation".
 Architecture set to: arm64-apple-ios-simulator.
 (lldb) command source -s 0 '/tmp/cfgcell.lldb'
 Executing commands in '/tmp/cfgcell.lldb'.

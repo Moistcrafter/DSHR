@@ -10,7 +10,7 @@ libsystem_kernel.dylib`macx_swapon:
     0x104574b64 <+4>: svc    #0x80
     0x104574b68 <+8>: ret    
 Target 0: (ComposerToolbar) stopped.
-Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/03A8AC16-9282-4264-AEF2-3BF524F2D555/ComposerToolbar.app/ComposerToolbar".
+Executable binary set to "/Users/<user>/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/03A8AC16-9282-4264-AEF2-3BF524F2D555/ComposerToolbar.app/ComposerToolbar".
 Architecture set to: arm64-apple-ios-simulator.
 (lldb) command source -s 0 '/tmp/sloplang-composer/save081.lldb'
 Executing commands in '/tmp/sloplang-composer/save081.lldb'.

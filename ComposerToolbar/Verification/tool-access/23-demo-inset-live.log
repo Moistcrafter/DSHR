@@ -8,7 +8,7 @@ libsystem_kernel.dylib`pread:
     0x105d82344 <+16>: mov    x29, sp
     0x105d82348 <+20>: bl     0x105d822d0               ; cerror
 Target 0: (ComposerToolbarUITests-Runner) stopped.
-Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/1D68BC39-0CE6-4309-BC3B-D730AE410EB0/ComposerToolbarUITests-Runner.app/ComposerToolbarUITests-Runner".
+Executable binary set to "/Users/<user>/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/1D68BC39-0CE6-4309-BC3B-D730AE410EB0/ComposerToolbarUITests-Runner.app/ComposerToolbarUITests-Runner".
 Architecture set to: arm64-apple-ios-simulator.
 (lldb) command source -s 0 '/tmp/sloplang-composer/demo-inset-live.lldb'
 Executing commands in '/tmp/sloplang-composer/demo-inset-live.lldb'.

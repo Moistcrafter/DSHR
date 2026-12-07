@@ -10,7 +10,7 @@ libsystem_kernel.dylib`macx_swapon:
     0x100694b64 <+4>: svc    #0x80
     0x100694b68 <+8>: ret    
 Target 0: (TraceProbe) stopped.
-Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/062704A2-4077-460B-89AC-EA3EA22B094D/data/Containers/Bundle/Application/29167C57-7C49-4E1F-BCB3-553056EAAAE2/TraceProbe.app/TraceProbe".
+Executable binary set to "/Users/<user>/Library/Developer/CoreSimulator/Devices/062704A2-4077-460B-89AC-EA3EA22B094D/data/Containers/Bundle/Application/29167C57-7C49-4E1F-BCB3-553056EAAAE2/TraceProbe.app/TraceProbe".
 Architecture set to: arm64-apple-ios-simulator.
 (lldb) command source -s 0 '/tmp/d3.lldb'
 Executing commands in '/tmp/d3.lldb'.

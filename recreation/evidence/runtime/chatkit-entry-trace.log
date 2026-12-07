@@ -8,11 +8,11 @@ libobjc.A.dylib`readClass:
     0x1c00602a0 <+136>: cmp    x8, #0xf
     0x1c00602a4 <+140>: b.lo   0x1c006027c               ; <+100>
 Target 0: (TraceProbe) stopped.
-Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/062704A2-4077-460B-89AC-EA3EA22B094D/data/Containers/Bundle/Application/8605012B-B21B-4795-AD11-D19CAD08BF8C/TraceProbe.app/TraceProbe".
+Executable binary set to "/Users/<user>/Library/Developer/CoreSimulator/Devices/062704A2-4077-460B-89AC-EA3EA22B094D/data/Containers/Bundle/Application/8605012B-B21B-4795-AD11-D19CAD08BF8C/TraceProbe.app/TraceProbe".
 Architecture set to: arm64-apple-ios-simulator.
 (lldb) command source -s 0 '/tmp/trace-init.XXXXXX.lldb'
 Executing commands in '/tmp/trace-init.XXXXXX.lldb'.
-(lldb) command script import "/Users/user/Documents/ChatGPT/sloplang/recreation/lldb/trace_chatkit.py"
+(lldb) command script import "/Users/<user>/Documents/ChatGPT/sloplang/recreation/lldb/trace_chatkit.py"
 (lldb) breakpoint set -r '^-\[CKChatController '
 Breakpoint 1: 1313 locations.
 (lldb) breakpoint command add -s python -F trace_chatkit.on_hit 1

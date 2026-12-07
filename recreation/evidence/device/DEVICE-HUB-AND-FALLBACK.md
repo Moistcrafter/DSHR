@@ -2,7 +2,7 @@
 
 ## Result
 
-DeepSeek Harness's Device Hub workflow is **not exposed in this Codex session**. The current tool registry has no `DeviceInteractionStartSession`, `DeviceInteractionStartWorkspaceSession`, `DeviceInteractionInstallAndRun`, `DeviceEventSynthesize`, or `DeviceInteractionEndSession`. The local `device-interaction` skill at `/Users/user/.agents/skills/device-interaction/SKILL.md` documents these calls and the required session lifecycle, but a skill alone does not provide the tools. The local Codex MCP configuration also has no Device Hub server entry. Therefore Device Hub itself could not be set up or verified here.
+DeepSeek Harness's Device Hub workflow is **not exposed in this Codex session**. The current tool registry has no `DeviceInteractionStartSession`, `DeviceInteractionStartWorkspaceSession`, `DeviceInteractionInstallAndRun`, `DeviceEventSynthesize`, or `DeviceInteractionEndSession`. The local `device-interaction` skill at `/Users/<user>/.agents/skills/device-interaction/SKILL.md` documents these calls and the required session lifecycle, but a skill alone does not provide the tools. The local Codex MCP configuration also has no Device Hub server entry. Therefore Device Hub itself could not be set up or verified here.
 
 ## Working simulator path demonstrated
 

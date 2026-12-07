@@ -4,15 +4,15 @@ Date: 2026-12-06. Designated simulator: Recreation Verify, UUID 64A86C9F-43BB-48
 
 ## Xcode MCP — PASS
 
-`mcp__xcode__XcodeOpenWorkspace` on `/Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/ComposerToolbar.xcodeproj` returned:
+`mcp__xcode__XcodeOpenWorkspace` on `/Users/<user>/Documents/ChatGPT/sloplang/ComposerToolbar/ComposerToolbar.xcodeproj` returned:
 
 - workspaceIdentifier: `workspace-OQCMKbYFXy`
-- workspacePath: `/Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/ComposerToolbar.xcodeproj`
+- workspacePath: `/Users/<user>/Documents/ChatGPT/sloplang/ComposerToolbar/ComposerToolbar.xcodeproj`
 - activeScheme: `ComposerToolbar`
 - activeRunDestination: `Recreation Verify`
 
 `mcp__xcode__XcodeListWorkspaces` returned:
-`* workspaceIdentifier: workspace-OQCMKbYFXy, workspacePath: /Users/user/Documents/ChatGPT/sloplang/ComposerToolbar/ComposerToolbar.xcodeproj`
+`* workspaceIdentifier: workspace-OQCMKbYFXy, workspacePath: /Users/<user>/Documents/ChatGPT/sloplang/ComposerToolbar/ComposerToolbar.xcodeproj`
 
 `mcp__xcode__XcodeListSchemes` returned one shared scheme, active `ComposerToolbar` (container `ComposerToolbar project`), zero truncation.
 
@@ -26,7 +26,7 @@ Scratch database copy: `/tmp/sloplang-composer/ChatKit-mcp-scratch.i64`, byte-id
 - instance_id `b6013908919f`
 - backend `idat`
 - status `current`
-- log_path `/Users/user/.idapro/mcp/sessions/f859b70c9d85.jsonl`
+- log_path `/Users/<user>/.idapro/mcp/sessions/f859b70c9d85.jsonl`
 
 `mcp__ida__execute_python` on `0x1d0b79e98`:
 - `FUNC_START 0x1d0b79e98`

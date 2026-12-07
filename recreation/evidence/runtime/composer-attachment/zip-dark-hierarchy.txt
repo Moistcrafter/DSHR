@@ -10,7 +10,7 @@ libsystem_kernel.dylib`macx_swapon:
     0x1043bcb64 <+4>: svc    #0x80
     0x1043bcb68 <+8>: ret    
 Target 0: (TraceProbe) stopped.
-Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/E078E1B3-B5F2-4B7E-B9D7-E4482F8C4B93/TraceProbe.app/TraceProbe".
+Executable binary set to "/Users/<user>/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/E078E1B3-B5F2-4B7E-B9D7-E4482F8C4B93/TraceProbe.app/TraceProbe".
 Architecture set to: arm64-apple-ios-simulator.
 (lldb) expr -l objc++ -O -- (id)[[(id)[UIApplication sharedApplication] keyWindow] recursiveDescription]
 <UIWindow: 0x1055f8000; frame = (0 0; 402 874); autoresize = W+H; gestureRecognizers = <NSArray: 0x115a94a50>; layer = <UIWindowLayer: 0x10855c180>>

@@ -7,7 +7,7 @@
 2026-12-05 17:01:15.120691-0700 [32800:318954] RC_DIAG simulation ready chat=CKIMSimulatedChat service=IMServiceImpl
 
 2026-12-05 17:01:15.122212-0700 [32800:318954] RC_BOOT app=local.sloplang.MessagesReconstruction os=Version 27.3 (Build 24C5049d) chatkitLoaded=1 args=(
-    "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/BBE93709-9E5E-4287-82CC-595C99E538C5/MessagesReconstruction.app/MessagesReconstruction",
+    "/Users/<user>/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/BBE93709-9E5E-4287-82CC-595C99E538C5/MessagesReconstruction.app/MessagesReconstruction",
     "-seedDemo",
     "-seedIncoming"
 )
@@ -18,7 +18,7 @@
 
 2026-12-05 17:01:15.318634-0700 [32800:319370] [State] [com.apple.messages:F4AB4B6C-BD8B-4D43-94E6-70C5FFC6A9E4] Error when getting state, error='Error Domain=BSServiceConnectionErrorDomain Code=3 "XPC error received on message reply handler" UserInfo={BSErrorCodeDescription=OperationFailed, NSLocalizedFailureReason=XPC error received on message reply handler}'
 
-2026-12-05 17:01:15.320687-0700 [32800:318954] [loading] Error loading /System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib (100):  dlopen(/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib, 0x0106): tried: '/Users/user/Library/Developer/Xcode/DerivedData/MessagesReconstruction-gmzfzamjngauhhahozpyxxsvlvjb/Build/Products/Debug-iphonesimulator/IOHIDLib' (no such file), '/private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.PwwoAF/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (no such file), '/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (fat file, but missing compatible architecture (have 'x86_64,arm64e,arm64e.x1', need 'arm64, arm64'))
+2026-12-05 17:01:15.320687-0700 [32800:318954] [loading] Error loading /System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib (100):  dlopen(/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib, 0x0106): tried: '/Users/<user>/Library/Developer/Xcode/DerivedData/MessagesReconstruction-gmzfzamjngauhhahozpyxxsvlvjb/Build/Products/Debug-iphonesimulator/IOHIDLib' (no such file), '/private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.PwwoAF/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (no such file), '/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (fat file, but missing compatible architecture (have 'x86_64,arm64e,arm64e.x1', need 'arm64, arm64'))
 
 2026-12-05 17:01:15.320903-0700 [32800:318954] [plugin] Cannot find function pointer IOHIDLibFactory for factory <CFUUID 0x106bb1d20> 13AA9C44-6F1B-11D4-907C-0005028F18D5 in CFBundle/CFPlugIn 0x103c82ae0 </System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin> (bundle, not loaded)
 
@@ -125,7 +125,7 @@ objc[32800]: Class UIAccessibilityLoaderWebShared is implemented in both /privat
 
 2026-12-05 17:01:18.260550-0700 [32800:319581] [DaemonConnection] Remote object proxy for daemon connection received error: Couldn’t communicate with a helper application.
 
-2026-12-05 17:01:18.265342-0700 [32800:318954] [loading] Error loading /System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib (100):  dlopen(/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib, 0x0106): tried: '/Users/user/Library/Developer/Xcode/DerivedData/MessagesReconstruction-gmzfzamjngauhhahozpyxxsvlvjb/Build/Products/Debug-iphonesimulator/IOHIDLib' (no such file), '/private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.PwwoAF/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (no such file), '/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (fat file, but missing compatible architecture (have 'x86_64,arm64e,arm64e.x1', need 'arm64, arm64'))
+2026-12-05 17:01:18.265342-0700 [32800:318954] [loading] Error loading /System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib (100):  dlopen(/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib, 0x0106): tried: '/Users/<user>/Library/Developer/Xcode/DerivedData/MessagesReconstruction-gmzfzamjngauhhahozpyxxsvlvjb/Build/Products/Debug-iphonesimulator/IOHIDLib' (no such file), '/private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.3.5049.4.PwwoAF/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.3.simruntime/Contents/Resources/RuntimeRoot/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (no such file), '/System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib' (fat file, but missing compatible architecture (have 'x86_64,arm64e,arm64e.x1', need 'arm64, arm64'))
 
 2026-12-05 17:01:18.265422-0700 [32800:318954] [plugin] Cannot find function pointer IOHIDLibFactory for factory <CFUUID 0x106bb1d20> 13AA9C44-6F1B-11D4-907C-0005028F18D5 in CFBundle/CFPlugIn 0x103c82ae0 </System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin> (bundle, not loaded)
 
@@ -1333,9 +1333,9 @@ objc[32800]: Class UIAccessibilityLoaderWebShared is implemented in both /privat
 
 2026-12-05 17:01:19.257061-0700 [32800:318954] [TrackingElementWindowController] The tracking window controller is unable to get the keyboard scene from <UIWindowScene: 0x1068da800; role: UIWindowSceneSessionRoleApplication; persistentIdentifier: DF6E152D-E933-49EF-A5DC-C9346A3F6B29; activationState: UISceneActivationStateForegroundActive> for conversions
 
-2026-12-05 17:01:19.264002-0700 [32800:318954] [framework] CoreUI: -[CUICatalog initWithName:fromBundle:error:] unable to find a bundle 'NSBundle </Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/BBE93709-9E5E-4287-82CC-595C99E538C5/MessagesReconstruction.app> (loaded)' with identifier 'local.sloplang.MessagesReconstruction'
+2026-12-05 17:01:19.264002-0700 [32800:318954] [framework] CoreUI: -[CUICatalog initWithName:fromBundle:error:] unable to find a bundle 'NSBundle </Users/<user>/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/BBE93709-9E5E-4287-82CC-595C99E538C5/MessagesReconstruction.app> (loaded)' with identifier 'local.sloplang.MessagesReconstruction'
 
-2026-12-05 17:01:19.264128-0700 [32800:318954] [framework] CoreUI: -[CUICatalog initWithName:fromBundle:error:] unable to find a bundle 'NSBundle </Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/BBE93709-9E5E-4287-82CC-595C99E538C5/MessagesReconstruction.app> (loaded)' with identifier 'local.sloplang.MessagesReconstruction'
+2026-12-05 17:01:19.264128-0700 [32800:318954] [framework] CoreUI: -[CUICatalog initWithName:fromBundle:error:] unable to find a bundle 'NSBundle </Users/<user>/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/BBE93709-9E5E-4287-82CC-595C99E538C5/MessagesReconstruction.app> (loaded)' with identifier 'local.sloplang.MessagesReconstruction'
 
 2026-12-05 17:01:19.304286-0700 [32800:318954] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
 
@@ -4452,7 +4452,7 @@ IOSurfaceClientSetSurfaceNotify failed e00002c7
 
 2026-12-05 17:01:20.170435-0700 [32800:318954] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
 
-2026-12-05 17:01:20.170392-0700 [32800:319550] [BiomeStorage] Can't create stream folder at /Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Library/Biome/streams/restricted/MLSE.ShareSheet.ConversationUserInteraction/local with error Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.biome.access.user" UserInfo={NSDebugDescription=connection to service named com.apple.biome.access.user}, protectionClass: BMDataProtectionClassC isUnlocked: 1
+2026-12-05 17:01:20.170392-0700 [32800:319550] [BiomeStorage] Can't create stream folder at /Users/<user>/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Library/Biome/streams/restricted/MLSE.ShareSheet.ConversationUserInteraction/local with error Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.biome.access.user" UserInfo={NSDebugDescription=connection to service named com.apple.biome.access.user}, protectionClass: BMDataProtectionClassC isUnlocked: 1
 
 2026-12-05 17:01:20.170514-0700 [32800:318954] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
 
@@ -4490,7 +4490,7 @@ IOSurfaceClientSetSurfaceNotify failed e00002c7
 
 2026-12-05 17:01:20.171374-0700 [32800:318954] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
 
-2026-12-05 17:01:20.171912-0700 [32800:319550] [BiomeStorage] Failed to get contents of directory: /Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Library/Biome/streams/restricted/MLSE.ShareSheet.ConversationUserInteraction/local, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.biome.access.user" UserInfo={NSDebugDescription=connection to service named com.apple.biome.access.user}
+2026-12-05 17:01:20.171912-0700 [32800:319550] [BiomeStorage] Failed to get contents of directory: /Users/<user>/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Library/Biome/streams/restricted/MLSE.ShareSheet.ConversationUserInteraction/local, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.biome.access.user" UserInfo={NSDebugDescription=connection to service named com.apple.biome.access.user}
 
 2026-12-05 17:01:20.173324-0700 [32800:318954] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
 
@@ -4622,9 +4622,9 @@ IOSurfaceClientSetSurfaceNotify failed e00002c7
 
 2026-12-05 17:01:20.179347-0700 [32800:318954] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
 
-2026-12-05 17:01:20.179682-0700 [32800:319550] [BiomeStorage] Failed to open lockfile /Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Library/Biome/streams/restricted/MLSE.ShareSheet.ConversationUserInteraction/lock: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.biome.access.user" UserInfo={NSDebugDescription=connection to service named com.apple.biome.access.user}
+2026-12-05 17:01:20.179682-0700 [32800:319550] [BiomeStorage] Failed to open lockfile /Users/<user>/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Library/Biome/streams/restricted/MLSE.ShareSheet.ConversationUserInteraction/lock: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.biome.access.user" UserInfo={NSDebugDescription=connection to service named com.apple.biome.access.user}
 
-2026-12-05 17:01:20.179780-0700 [32800:319550] [BiomeStorage] Failed to assign a frameStore for: /Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Library/Biome/streams/restricted/MLSE.ShareSheet.ConversationUserInteraction
+2026-12-05 17:01:20.179780-0700 [32800:319550] [BiomeStorage] Failed to assign a frameStore for: /Users/<user>/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Library/Biome/streams/restricted/MLSE.ShareSheet.ConversationUserInteraction
 
 2026-12-05 17:01:20.179929-0700 [32800:318954] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
 

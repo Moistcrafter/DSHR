@@ -10,7 +10,7 @@ import shutil
 import sys
 import time
 
-ROOT = "/Users/user/Documents/ChatGPT/sloplang"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "../.."))
 OUT = os.path.join(ROOT, "recreation/evidence/device")
 DRIVER = os.path.join(OUT, ".driver")
 REQ = os.path.join(DRIVER, "req")

@@ -10,7 +10,7 @@ libsystem_kernel.dylib`macx_swapon:
     0x10139cb64 <+4>: svc    #0x80
     0x10139cb68 <+8>: ret    
 Target 0: (MessagesReconstruction) stopped.
-Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/A98F8589-10B0-4C5D-9DD7-E2ADE0DE825A/MessagesReconstruction.app/MessagesReconstruction".
+Executable binary set to "/Users/<user>/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/A98F8589-10B0-4C5D-9DD7-E2ADE0DE825A/MessagesReconstruction.app/MessagesReconstruction".
 Architecture set to: arm64-apple-ios-simulator.
 (lldb) expr -l objc++ -- id $c = ((id (*)(id, SEL))objc_msgSend)((id)NSClassFromString(@"CKBalloonPluginManager"), @selector(sharedInstance))
 (lldb) po $c

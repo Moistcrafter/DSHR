@@ -16,7 +16,7 @@ import sys
 import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = "/Users/user/Documents/ChatGPT/sloplang"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "../.."))
 DRIVER = os.path.join(ROOT, "recreation/evidence/device/.driver")
 REQ = os.path.join(DRIVER, "req")
 RESP = os.path.join(DRIVER, "resp")

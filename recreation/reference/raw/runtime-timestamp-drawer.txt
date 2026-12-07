@@ -10,7 +10,7 @@ libsystem_kernel.dylib`macx_swapon:
     0x104290b64 <+4>: svc    #0x80
     0x104290b68 <+8>: ret    
 Target 0: (MessagesRecreation) stopped.
-Executable binary set to "/Users/user/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/0C4232A0-5AAC-46F9-83D6-D3F72DF0E377/MessagesRecreation.app/MessagesRecreation".
+Executable binary set to "/Users/<user>/Library/Developer/CoreSimulator/Devices/64A86C9F-43BB-4879-97AD-AE2208A7DC11/data/Containers/Bundle/Application/0C4232A0-5AAC-46F9-83D6-D3F72DF0E377/MessagesRecreation.app/MessagesRecreation".
 Architecture set to: arm64-apple-ios-simulator.
 (lldb) command source -s 0 '/tmp/tstree.lldb'
 Executing commands in '/tmp/tstree.lldb'.
