@@ -12,3 +12,6 @@ recreation/build-probe/
 .env
 .env.*
 recreation/build-*/
+
+# Local research material is not part of the shared source tree.
+/research/
